@@ -35,10 +35,12 @@ export const es = {
 		metaTitle: "Inicio",
 		title: "Hola, {name}",
 		description: "Aquí verás tus cursos y lo que te toca repasar.",
+		coursesTitle: "Tus cursos",
 		emptyTitle: "Aún no hay cursos",
 		emptyBody: "Se están preparando. Mientras tanto, nadie te puede pedir que estudies.",
 		account: "Cuenta",
 		signOut: "Cerrar sesión",
+		signOutFailed: "No se ha podido cerrar la sesión. Vuelve a intentarlo.",
 	},
 	privacy: {
 		metaTitle: "Privacidad",
