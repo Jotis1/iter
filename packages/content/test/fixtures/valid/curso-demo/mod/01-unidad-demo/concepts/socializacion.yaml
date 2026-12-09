@@ -1,0 +1,34 @@
+id: mod-01/socializacion
+section: mod-01/1.1
+order: 1
+name: Socialización
+definition: Proceso por el que una persona se integra en un grupo y asume sus normas.
+status: reviewed
+source:
+    file: MOD_01.pdf
+    page: 3
+    quote_sha256: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+review:
+    verdict: approved
+activities:
+    - id: mod-01/socializacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: MOD_01.pdf
+          page: 3
+          quote_sha256: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      review:
+          verdict: approved
+      data:
+          question: ¿Qué describe la socialización?
+          options:
+              - text: La integración de una persona en un grupo
+                correct: true
+                explanation: Es la definición del material.
+              - text: El crecimiento físico
+                correct: false
+                explanation: Eso es el crecimiento, no la socialización.
+              - text: Un trastorno de la conducta
+                correct: false
+                explanation: No tiene que ver con trastornos.
