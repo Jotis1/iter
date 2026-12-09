@@ -125,7 +125,8 @@
 		{
 			"includes": [
 				"**/app/**/{page,layout,template,loading,error,global-error,not-found,default,opengraph-image,twitter-image,icon,apple-icon,sitemap,robots,manifest}.{ts,tsx}",
-				"**/*.config.{ts,mts,js,mjs}"
+				"**/*.config.{ts,mts,js,mjs}",
+				"**/e2e/global-setup.ts"
 			],
 			"linter": {
 				"rules": {
