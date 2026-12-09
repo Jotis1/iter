@@ -95,6 +95,11 @@ Cabeceras de seguridad (SEC-012), como pide la norma para Next:
 
 Versión de Node en `engines` (STK-006). Secretos solo en las variables de Vercel: `DATABASE_URL`, `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` e `ITER_ALLOWED_EMAILS` (SEC-009). `.env.example` en el repo, `.env` fuera.
 
+Vistas previas, decidido por el responsable al montar el proyecto:
+- Neon crea una rama de la base de datos para cada vista previa. Así, el `prisma migrate deploy` del build de una PR nunca toca la base de producción.
+- En las vistas previas no se puede iniciar sesión: `BETTER_AUTH_URL` apunta a `iter.jotis.me` y Google solo admite esas redirecciones. Sirven para revisar las páginas públicas.
+- La integración de Neon añade variables que la app no usa (`AWS_*`, `NEON_AI_GATEWAY_*`, `NEON_DATA_API_URL`) y no se pueden apagar. Se aceptan: el código no las lee.
+
 ## Risks / Trade-offs
 
 - [Las comprobaciones copiadas se desvían de las de Regula cuando estas cambien] → Versión de origen en la cabecera de cada script; el paquete compartido (decisión 2) lo resuelve de raíz.
@@ -116,5 +121,5 @@ Vuelta atrás: el despliegue anterior de Vercel con «Instant Rollback». Las mi
 ## Open Questions
 
 
-- **Entrar en las vistas previas.** Google exige URIs de redirección exactas, y cada vista previa de Vercel tiene la suya. Opciones: el plugin `oAuthProxy` de better-auth, o vistas previas sin inicio de sesión. Se decide cuando haga falta probar con sesión en una vista previa; no cambia nada de este cambio.
+- **Entrar en las vistas previas.** De momento no se puede (decisión 10). Si hace falta probar con sesión en una vista previa, la vía es el plugin `oAuthProxy` de better-auth, porque Google exige URIs de redirección exactas.
 - **Equipo de Turbo para la caché remota.** Probablemente el mismo equipo de Vercel que Regula. Basta con configurar el secreto y la variable.
