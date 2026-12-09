@@ -1,0 +1,21 @@
+# Postgres de desarrollo y de los e2e en local (design.md de bootstrap-platform, decisión 4). En producción, Neon.
+# Puerto 54330 para no chocar con el Postgres de otros proyectos de la suite.
+services:
+    postgres:
+        image: postgres:17
+        environment:
+            POSTGRES_USER: iter
+            POSTGRES_PASSWORD: iter
+            POSTGRES_DB: iter
+        ports:
+            - "54330:5432"
+        volumes:
+            - iter-postgres:/var/lib/postgresql/data
+        healthcheck:
+            test: ["CMD", "pg_isready", "-U", "iter"]
+            interval: 5s
+            timeout: 5s
+            retries: 10
+
+volumes:
+    iter-postgres:
