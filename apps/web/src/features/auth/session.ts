@@ -11,7 +11,11 @@ import { signInPath } from "./next-path";
 import { SIGN_IN_ERRORS } from "./sign-in-errors";
 
 /** The session of the request, read once per render however many components ask. */
-const currentSession = cache(async () => auth().api.getSession({ headers: await headers() }));
+const currentSession = cache(async () => {
+	// Headers first: reading them marks the page as dynamic, so the build never prerenders it and needs no secrets
+	const requestHeaders = await headers();
+	return auth().api.getSession({ headers: requestHeaders });
+});
 
 /**
  * The session of a page that needs an account, or a redirect: without one, to the sign-in page coming back to `path`;
