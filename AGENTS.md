@@ -43,4 +43,4 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 - Las normas son las de Regula, en <https://regula.jotis.me/standards/>. No se copian aquí: se consultan con el MCP de Regula (`.mcp.json`, herramientas `list_standards` y `get_standard`).
 - La interfaz usa los componentes de `@jotis-me/react`, los logos e iconos de `@jotis-me/assets` y los tokens de `@jotis-me/tokens`. Si Regula ya tiene algo, se usa eso: no se crean componentes, variables ni colores que lo dupliquen. Antes de escribir interfaz se busca en el MCP (`search`, `get_component`).
 - Todo cambio no trivial pasa por OpenSpec antes del código: `/opsx:propose`, `/opsx:apply` y `/opsx:archive`.
-- Todo entra en `main` por PR desde una rama `tipo/descripcion`, con la puerta «CI» en verde. El agente abre la PR; la fusiona siempre una persona.
+- Todo entra en `main` por PR desde una rama `tipo/descripcion`, con la puerta «CI» en verde. El agente abre la PR; la fusiona la persona responsable, o el agente si ella se lo permite expresamente para esa PR (AGT-007).
