@@ -23,14 +23,15 @@
 
 ## 2. Base de datos y carga
 
-- [ ] 2.1 Modelos de Prisma `Course`, `Module`, `Unit`, `Section`, `Concept` y `Activity` (design, decisión 3), y su migración, que solo crea tablas. Verificar: `bun run --cwd apps/web db:migrate` crea las tablas en el Postgres local y `prisma migrate diff` no deja nada pendiente.
-- [ ] 2.2 `apps/web/scripts/sync-content.ts`, que en una transacción hace cuatro cosas: valida con `packages/content`, calcula `contentHash`, hace upsert de lo publicado (`reviewed`) y marca `retiredAt` en lo que falta. Los `draft` nunca se escriben. Verificar: tests de integración contra el Postgres de desarrollo de los escenarios de «Carga idempotente», «Publicación al fusionar» y «Borrador en main». En concreto:
+- [x] 2.1 Modelos de Prisma `Course`, `Module`, `Unit`, `Section`, `Concept` y `Activity` (design, decisión 3), y su migración, que solo crea tablas. Verificar: `bun run --cwd apps/web db:migrate` crea las tablas en el Postgres local y `prisma migrate diff` no deja nada pendiente.
+- [x] 2.2 `apps/web/scripts/sync-content.ts`, que en una transacción hace cuatro cosas: valida con `packages/content`, calcula `contentHash`, hace upsert de lo publicado (`reviewed`) y marca `retiredAt` en lo que falta. Los `draft` nunca se escriben. Verificar: tests de integración contra el Postgres de desarrollo de los escenarios de «Carga idempotente», «Publicación al fusionar» y «Borrador en main». En concreto:
   - dos cargas iguales no escriben nada;
   - un concepto quitado queda retirado y vuelve si se repone;
   - contenido inválido no cambia nada.
-- [ ] 2.3 Test de Vitest en `apps/web` que valida `apps/web/content/` entero, para que la CI falle con contenido inválido («Validación en el CI»). Verificar: el test falla con un concepto sin definición y pasa con la carpeta real.
-- [ ] 2.4 `vercel-build` queda en `prisma migrate deploy && next build && bun run scripts/sync-content.ts`. Añadir a Turbo lo que lee la carga, si no está ya (INT-004). Verificar: `bun run check:ci` pasa, y `bun run --cwd apps/web vercel-build` contra el Postgres local construye y carga.
-- [ ] 2.5 Documentar en `AGENTS.md` y el `README.md` la carpeta `apps/web/content/`, el formato de los archivos y cómo se publica (fusionar es publicar). Verificar: `bun run check:dev` pasa.
+  Nota: los tests de integración van en `test/*.db.test.ts`, con su propio `test:db` y su base de datos `iter_sync`. En la CI corren en el job «Navegador», el que tiene Postgres.
+- [x] 2.3 Test de Vitest en `apps/web` que valida `apps/web/content/` entero, para que la CI falle con contenido inválido («Validación en el CI»). Verificar: el test falla con un concepto sin definición y pasa con la carpeta real.
+- [x] 2.4 `vercel-build` queda en `prisma migrate deploy && next build && bun run scripts/sync-content.ts`. Añadir a Turbo lo que lee la carga, si no está ya (INT-004). Verificar: `bun run check:ci` pasa, y `bun run --cwd apps/web vercel-build` contra el Postgres local construye y carga.
+- [x] 2.5 Documentar en `AGENTS.md` y el `README.md` la carpeta `apps/web/content/`, el formato de los archivos y cómo se publica (fusionar es publicar). Verificar: `bun run check:dev` pasa.
 
 ## 3. Pipeline de ingesta
 

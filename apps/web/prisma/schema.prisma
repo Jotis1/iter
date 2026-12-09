@@ -84,3 +84,123 @@ model RateLimit {
   @@unique([key])
   @@map("rateLimit")
 }
+
+// Contenido de los cursos (content-model-and-ingest, decisión 3). Lo escribe solo la carga del despliegue
+// (scripts/sync-content.ts) a partir de apps/web/content/; la app solo lo lee. Los `id` son los de los archivos.
+// `contentHash` deja saltarse lo que no cambia y `retiredAt` oculta lo que ya no está publicado sin borrarlo, para no
+// romper el progreso que apunte a ello.
+
+model Course {
+  id          String    @id
+  title       String
+  contentHash String
+  retiredAt   DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  modules     Module[]
+
+  @@map("course")
+}
+
+model Module {
+  id          String    @id
+  courseId    String
+  course      Course    @relation(fields: [courseId], references: [id])
+  code        String
+  title       String
+  order       Int
+  contentHash String
+  retiredAt   DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  units       Unit[]
+
+  @@index([courseId])
+  @@map("module")
+}
+
+model Unit {
+  id             String    @id
+  moduleId       String
+  module         Module    @relation(fields: [moduleId], references: [id])
+  number         Int
+  title          String
+  materialFile   String
+  materialSha256 String
+  contentHash    String
+  retiredAt      DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  sections       Section[]
+  concepts       Concept[]
+
+  @@index([moduleId])
+  @@map("unit")
+}
+
+model Section {
+  id                String    @id
+  unitId            String
+  unit              Unit      @relation(fields: [unitId], references: [id])
+  parentId          String?
+  parent            Section?  @relation("SectionTree", fields: [parentId], references: [id])
+  children          Section[] @relation("SectionTree")
+  number            String
+  order             Int
+  title             String
+  body              String
+  sourceFile        String
+  sourcePage        Int
+  sourceQuoteSha256 String
+  contentHash       String
+  retiredAt         DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  concepts          Concept[]
+
+  @@index([unitId])
+  @@index([parentId])
+  @@map("section")
+}
+
+model Concept {
+  id                String     @id
+  unitId            String
+  unit              Unit       @relation(fields: [unitId], references: [id])
+  sectionId         String
+  section           Section    @relation(fields: [sectionId], references: [id])
+  order             Int
+  name              String
+  definition        String
+  sourceFile        String
+  sourcePage        Int
+  sourceQuoteSha256 String
+  contentHash       String
+  retiredAt         DateTime?
+  createdAt         DateTime   @default(now())
+  updatedAt         DateTime   @updatedAt
+  activities        Activity[]
+
+  @@index([unitId])
+  @@index([sectionId])
+  @@map("concept")
+}
+
+model Activity {
+  id                String    @id
+  conceptId         String
+  concept           Concept   @relation(fields: [conceptId], references: [id])
+  order             Int
+  type              String
+  data              Json
+  sourceFile        String
+  sourcePage        Int
+  sourceQuoteSha256 String
+  contentHash       String
+  retiredAt         DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  @@index([conceptId])
+  @@map("activity")
+}

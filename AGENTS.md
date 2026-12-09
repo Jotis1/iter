@@ -14,6 +14,7 @@ bun run --cwd apps/web dev         # arranca la app (http://localhost:3000)
 bun run build                      # construye la app
 bun run test                       # tests unitarios de todos los workspaces
 bun run --cwd apps/web test:e2e    # tests de navegador (Playwright), con el Postgres arrancado
+bun run --cwd apps/web test:db     # tests de la carga del contenido, con el Postgres arrancado
 bun run typecheck                  # comprueba los tipos
 bun run lint                       # Biome: lint y formato
 ```
@@ -31,12 +32,22 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 
 ## Estructura
 
-| Carpeta     | Contenido                                               |
-| ----------- | ------------------------------------------------------- |
-| `apps/web`  | La app Next.js de iter.jotis.me                         |
-| `packages/` | Lo que comparten la app y el pipeline (aún vacío)       |
-| `scripts/`  | Comprobaciones del repo y herramientas del CI           |
-| `openspec/` | Specs y cambios                                         |
+| Carpeta            | Contenido                                                         |
+| ------------------ | ----------------------------------------------------------------- |
+| `apps/web`         | La app Next.js de iter.jotis.me                                   |
+| `apps/web/content` | El contenido de los cursos, en Markdown y YAML                    |
+| `packages/content` | El modelo de contenido: esquemas, tipos de actividad y validación |
+| `scripts/`         | Comprobaciones del repo y herramientas del CI                     |
+| `openspec/`        | Specs y cambios                                                   |
+
+## Contenido
+
+- El contenido vive en `apps/web/content/`; su formato está en [su README](apps/web/content/README.md) y los esquemas, en `packages/content`.
+- **Fusionar es publicar.** El último paso de `vercel-build` (`scripts/sync-content.ts`) valida la carpeta y carga lo que está en `reviewed`, en una transacción. Si algo no valida, el despliegue falla sin tocar la base de datos.
+- Lo que está en `draft` nunca se carga. Lo que se quita o vuelve a `draft` queda retirado (`retiredAt`), no se borra.
+- Un agente no pasa nada a `reviewed` a mano: eso lo hace el verificador del pipeline.
+- Un tipo de actividad nuevo es una carpeta en `packages/content/src/activities/` y una línea en su `index.ts`; nada más cambia.
+- El material original nunca entra en el repo: se cita por archivo, página y SHA-256 de la cita.
 
 ## Cómo se trabaja
 

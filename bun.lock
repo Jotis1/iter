@@ -24,6 +24,7 @@
         "@prisma/client": "^7.10.1",
         "@untitledui/icons": "0.0.23",
         "better-auth": "^1.7.30",
+        "me.jotis.iter.content": "workspace:*",
         "next": "^16.5.1",
         "pg": "^8.23.1",
         "react": "^19.3.1",

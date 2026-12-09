@@ -1,0 +1,30 @@
+# Contenido de los cursos
+
+Aquí está el contenido que Iter enseña, generado por el pipeline de ingesta (`bun run ingest`) y revisado en su PR. Lo carga en la base de datos el último paso de `vercel-build` (`scripts/sync-content.ts`): fusionar en `main` es publicar.
+
+## Carpetas
+
+```text
+<curso>/course.yaml
+<curso>/<módulo>/module.yaml
+<curso>/<módulo>/<NN-unidad>/unit.yaml
+<curso>/<módulo>/<NN-unidad>/sections/<apartado>.md
+<curso>/<módulo>/<NN-unidad>/concepts/<concepto>.yaml
+```
+
+- **Apartados:** un archivo Markdown por apartado o subapartado, con su frontmatter y el texto de la lección. El texto no admite HTML.
+- **Conceptos:** un archivo YAML por concepto, con su definición y sus actividades. Una actividad siempre cuelga de un concepto.
+- **Identificadores:** estables y legibles: `cis-01` para la unidad, `cis-01/2.1.1` para un apartado, `cis-01/socializacion` para un concepto y `cis-01/socializacion/test-1` para una actividad.
+- **Origen:** cada apartado, concepto y actividad apunta al PDF del que sale con `source`: el nombre del archivo, la página y el SHA-256 de la cita normalizada. El texto del material nunca se guarda aquí.
+
+## Estados
+
+- `draft`: no se publica. Es lo que el verificador ha rechazado dos veces, o lo que alguien quiere dejar fuera.
+- `reviewed`: aprobado por el verificador. Se publica al fusionar, si su apartado y su concepto también lo están.
+
+Para retirar algo publicado basta con quitarlo o pasarlo a `draft`: la carga lo marca como retirado y deja de verse, sin borrarlo.
+
+## Comprobaciones
+
+- `bun run test` valida toda la carpeta, igual que la CI: esquemas, identificadores únicos, padres que existen, tipos de actividad registrados y Markdown sin HTML.
+- Los esquemas y los tipos de actividad están en `packages/content`.

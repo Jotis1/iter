@@ -20,20 +20,28 @@ Otros comandos:
 bun run build                      # build de la app
 bun run test                       # tests unitarios
 bun run --cwd apps/web test:e2e    # tests de navegador, con el Postgres arrancado
+bun run --cwd apps/web test:db     # tests de la carga del contenido, con el Postgres arrancado
 bun run typecheck                  # tipos
 bun run lint                       # Biome
 ```
 
 Para entrar en local hace falta un cliente OAuth de Google con `http://localhost:3000/api/auth/callback/google` como redirección (ver «Puesta en marcha»).
 
-| Carpeta     | Contenido                                         |
-| ----------- | ------------------------------------------------- |
-| `apps/web`  | La app Next.js                                    |
-| `packages/` | Lo que comparten la app y el pipeline (aún vacío) |
-| `scripts/`  | Comprobaciones del repo y herramientas del CI     |
-| `openspec/` | Specs y cambios                                   |
+| Carpeta            | Contenido                                                        |
+| ------------------ | ---------------------------------------------------------------- |
+| `apps/web`         | La app Next.js                                                   |
+| `apps/web/content` | El contenido de los cursos, en Markdown y YAML                   |
+| `packages/content` | El modelo de contenido: esquemas, tipos de actividad y validación |
+| `scripts/`         | Comprobaciones del repo y herramientas del CI                    |
+| `openspec/`        | Specs y cambios                                                  |
 
 Las normas son las de [Regula](https://regula.jotis.me/standards/). Cómo se trabaja con agentes, en [AGENTS.md](AGENTS.md).
+
+## Contenido
+
+El contenido de los cursos vive en [`apps/web/content/`](apps/web/content/README.md), en archivos Markdown y YAML revisables en una PR. **Fusionar es publicar:** el último paso del build de Vercel valida la carpeta y carga en la base de datos lo que está en `reviewed`; lo que está en `draft` nunca se carga, y lo que se quita queda retirado sin borrarse. En una vista previa se carga en su rama de Neon.
+
+El material original de los cursos no está en el repositorio: solo se cita por página y por el hash de la cita.
 
 ## Puesta en marcha
 
