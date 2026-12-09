@@ -16,10 +16,10 @@
 
 ## 3. App Next y base de datos
 
-- [ ] 3.1 `apps/web` (`me.jotis.iter.web`) con Next 16, React 19, Tailwind 4, `@jotis-me/react`, `@jotis-me/assets` y `@jotis-me/tokens`, con `src/` limitado a las carpetas de STR-004, `test/` y `e2e/`, y `engines.node` (STK-006). Verificar: `bunx turbo run build typecheck` pasa y `bun run check:dev` no se queja de la estructura.
-- [ ] 3.2 `docker-compose.yml` con `postgres:17` en un puerto propio, y `.env.example` con todas las variables (sin valores reales; SEC-009). Verificar: `docker compose up -d` y `pg_isready` responden.
-- [ ] 3.3 Prisma 7 en `apps/web/prisma`: esquema de better-auth y de `rateLimit`, cliente generado en `src/lib/generated` en `postinstall`, y `db()` con el adaptador Neon o `pg` según la URL, como scaena. Verificar: `bunx prisma migrate dev` crea la primera migración, y un test unitario de `isNeon` cubre las dos URLs.
-- [ ] 3.4 `env()` validado con zod, que falla al usarse y no en el build (así `next build` no necesita secretos). Verificar: tests de variable que falta y de lista de acceso con espacios y mayúsculas.
+- [x] 3.1 `apps/web` (`me.jotis.iter.web`) con Next 16, React 19, Tailwind 4, `@jotis-me/react`, `@jotis-me/assets` y `@jotis-me/tokens`, con `src/` limitado a las carpetas de STR-004, `test/` y `e2e/`, y `engines.node` (STK-006). Verificar: `bunx turbo run build typecheck` pasa y `bun run check:dev` no se queja de la estructura.
+- [x] 3.2 `docker-compose.yml` con `postgres:17` en un puerto propio, y `.env.example` con todas las variables (sin valores reales; SEC-009). Verificar: `docker compose up -d` y `pg_isready` responden.
+- [x] 3.3 Prisma 7 en `apps/web/prisma`: esquema de better-auth y de `rateLimit`, cliente generado en `src/lib/generated` en `postinstall`, y `db()` con el adaptador Neon o `pg` según la URL, como scaena. Verificar: `bunx prisma migrate dev` crea la primera migración, y un test unitario de `isNeon` cubre las dos URLs.
+- [x] 3.4 `env()` validado con zod, que falla al usarse y no en el build (así `next build` no necesita secretos). Verificar: tests de variable que falta y de lista de acceso con espacios y mayúsculas.
 
 ## 4. Interfaz común
 
