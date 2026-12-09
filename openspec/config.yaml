@@ -6,7 +6,7 @@ context: |
   (list_standards, get_standard) y se citan por su ID, sin copiarlas. Scaena es la referencia del stack,
   no de las normas: donde difiera de Regula, manda Regula.
   Iter no genera nada en vivo: el contenido se genera por lotes, lo verifica un agente con contexto limpio
-  y lo publica la fusión de la PR, que hace siempre la persona responsable, nunca el agente (AGT-007).
+  y lo publica la fusión de la PR, que hace la persona responsable o el agente con su permiso expreso para esa PR (AGT-007).
 
 # Project context (optional)
 # Add only constraints that should guide OpenSpec artifacts and workflows.
