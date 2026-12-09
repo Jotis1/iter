@@ -25,6 +25,8 @@ bun test scripts/      # tests de las comprobaciones
 bun run check:dev      # normas de desarrollo (estructura, código, agentes, dependencias...)
 bun run check:ci       # normas del CI
 bun run check:audit    # auditoría de dependencias
+bun run check:weight   # peso por página pública, sobre el build
+bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 ```
 
 ## Estructura

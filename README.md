@@ -35,6 +35,31 @@ Para entrar en local hace falta un cliente OAuth de Google con `http://localhost
 
 Las normas son las de [Regula](https://regula.jotis.me/standards/). Cómo se trabaja con agentes, en [AGENTS.md](AGENTS.md).
 
+## Puesta en marcha
+
+Lo hace el responsable del proyecto, una vez. Los agentes no tocan estas cuentas.
+
+1. **Google.** En Google Cloud, un cliente OAuth de tipo «Aplicación web», con la pantalla de consentimiento en «Externo» y los permisos `openid`, `email` y `profile`.
+   - Orígenes autorizados: `http://localhost:3000` y `https://iter.jotis.me`.
+   - URI de redirección: `http://localhost:3000/api/auth/callback/google` y `https://iter.jotis.me/api/auth/callback/google`.
+2. **Vercel.** Un proyecto importado de este repositorio, con `apps/web` como directorio raíz. `apps/web/vercel.json` ya fija el build, con las migraciones, y cuándo no desplegar.
+3. **Neon.** Desde el Marketplace de Vercel (Storage), enlazado al proyecto. Da `DATABASE_URL` y `DATABASE_URL_UNPOOLED`.
+4. **Variables** del proyecto en Vercel. Son secretos, así que solo viven ahí y en tu `.env`:
+
+   | Variable               | Valor                                                                         |
+   | ---------------------- | ----------------------------------------------------------------------------- |
+   | `BETTER_AUTH_SECRET`   | Una cadena aleatoria de 32 caracteres o más: `openssl rand -base64 32`        |
+   | `BETTER_AUTH_URL`      | `https://iter.jotis.me`                                                       |
+   | `GOOGLE_CLIENT_ID`     | El del cliente OAuth                                                          |
+   | `GOOGLE_CLIENT_SECRET` | El del cliente OAuth                                                          |
+   | `ITER_ALLOWED_EMAILS`  | Los correos que pueden entrar, separados por comas. Vacía, entra cualquiera.  |
+
+5. **Dominio.** Añadir `iter.jotis.me` al proyecto en Vercel. En Cloudflare, un `CNAME` de `iter` al destino que indique Vercel, en modo «solo DNS» (nube gris), para que el certificado lo gestione Vercel.
+6. **Caché de Turbo** (opcional). En GitHub, el secreto `TURBO_TOKEN` y la variable `TURBO_TEAM`. Sin ellos, el CI construye sin caché remota.
+7. **Ruleset de `main`**, después de fusionar la primera PR: solo por PR, con la puerta «CI» como check obligatorio.
+
+En los despliegues de vista previa no se puede entrar con Google: el cliente OAuth solo conoce `localhost` e `iter.jotis.me`.
+
 ## Licencia
 
 MIT, solo para el código de este repositorio.
