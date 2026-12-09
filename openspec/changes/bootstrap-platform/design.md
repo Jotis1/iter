@@ -58,6 +58,7 @@ Rutas en inglés (LNG-004): `/`, `/sign-in`, `/home`, `/privacy` y `/api/auth/[.
 | Cabecera interna con la cuenta y cerrar sesión | `HeaderNav` con `AvatarLabel` y `Dropdown` |
 | Cabecera y pie de las páginas públicas | `MarketingNav` y `Footer` |
 | Inicio sin cursos | `EmptyState` |
+| Páginas 404 y de error | `FeaturedIcon`, el título como `h1` y `Button`, como el 404 de Regula (el título de `EmptyState` es un `h3` y rompe el orden de encabezados) |
 | Avisos de la entrada (acceso cerrado, cancelado, demasiados intentos) | `Alert` |
 | Título de página | `PageHeader` |
 | Icono de la app y favicon | `AppIcon` con `letters="It"` y `hue="rose"` (el único tono libre según el fundamento de marca) |

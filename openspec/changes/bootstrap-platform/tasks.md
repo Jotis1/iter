@@ -23,10 +23,10 @@
 
 ## 4. Interfaz común
 
-- [ ] 4.1 Catálogo `src/data/messages/es.ts` con un `t()` tipado y los textos del cambio, con el tono de la suite (fundamento «Contenido y tono»). Verificar: un test de tipos falla con una clave que no existe.
-- [ ] 4.2 Layout raíz con `lang="es"`, temas claro y oscuro de los tokens, enlace de salto hecho con `@jotis-me/tokens` (no hay componente en Regula; anotar para proponerlo) y región principal. Usar `AppIcon` con `letters="It"` y `hue="rose"` para el icono y el favicon. Verificar: e2e del salto al contenido con el teclado.
-- [ ] 4.3 Portada `/` con `MarketingNav`, `Footer` y `SocialButton` de Google, y `/privacy`, con título, descripción, canonical y tarjeta para redes. `robots.txt` y `sitemap.xml` solo con lo público. Verificar: tests de metadatos y de sitemap, y e2e con axe en los dos temas.
-- [ ] 4.4 Páginas 404 y de error propias, con `noindex` y `EmptyState`. Verificar: e2e de `/no-existe` (404, enlace a la portada, axe).
+- [x] 4.1 Catálogo `src/data/messages/es.ts` con un `t()` tipado y los textos del cambio, con el tono de la suite (fundamento «Contenido y tono»). Verificar: un test de tipos falla con una clave que no existe.
+- [x] 4.2 Layout raíz con `lang="es"`, temas claro y oscuro de los tokens, enlace de salto hecho con `@jotis-me/tokens` (no hay componente en Regula; anotar para proponerlo) y región principal. Usar `AppIcon` con `letters="It"` y `hue="rose"` para el icono y el favicon. Verificar: e2e del salto al contenido con el teclado.
+- [x] 4.3 Portada `/` con `MarketingNav`, `Footer` y `SocialButton` de Google, y `/privacy`, con título, descripción, canonical y tarjeta para redes. `robots.txt` y `sitemap.xml` solo con lo público. Verificar: tests de metadatos y de sitemap, y e2e con axe en los dos temas.
+- [x] 4.4 Páginas 404 y de error propias, con `noindex`, `FeaturedIcon` y `Button` (design, decisión 6). Verificar: e2e de `/no-existe` (404, enlace a la portada, axe).
 
 ## 5. Cuentas
 
