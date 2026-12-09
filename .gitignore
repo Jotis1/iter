@@ -1,0 +1,34 @@
+# Dependencias
+node_modules/
+
+# Builds
+dist/
+.next/
+.vercel/
+.turbo/
+out/
+*.tsbuildinfo
+*.tgz
+next-env.d.ts
+
+# Cliente de Prisma generado en postinstall (STR-008)
+apps/web/src/lib/generated/
+
+# Tests
+coverage/
+playwright-report/
+test-results/
+.lighthouseci/
+
+# Entorno (SEC-009)
+.env
+.env.*
+!.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Agentes (AGT-005): la configuración personal no se comparte
+.claude/settings.local.json
