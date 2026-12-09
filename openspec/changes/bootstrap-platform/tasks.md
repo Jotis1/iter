@@ -30,11 +30,11 @@
 
 ## 5. Cuentas
 
-- [ ] 5.1 better-auth con Google, sesión de 30 días con renovación, cookie `HttpOnly`, `Secure` y `SameSite=Lax`, y `rateLimit` en base de datos para las rutas de autenticación. Ruta `/api/auth/[...all]`. Verificar: tests unitarios de la configuración (cookies y límite) con la base de datos en memoria.
-- [ ] 5.2 Lista de acceso `ITER_ALLOWED_EMAILS` en el hook antes de crear usuario o sesión, y otra vez en `requireSession()`. Verificar: tests de correo fuera de la lista (sin filas creadas), dentro con otras mayúsculas, lista vacía y correo quitado con la sesión abierta.
-- [ ] 5.3 `proxy.ts` que redirige sin cookie a `/sign-in?next=…`, y validación de `next` (solo rutas propias, nunca `//`). Verificar: tests de `next` con otro dominio, `//evil` y una ruta interna.
-- [ ] 5.4 `/sign-in` con `SocialButton` y `Alert` para los avisos (cancelado, acceso cerrado, demasiados intentos), y `noindex`. Verificar: e2e de cada aviso por su parámetro de error, con axe.
-- [ ] 5.5 `/home` con `HeaderNav`, `AvatarLabel` y `Dropdown` para cerrar sesión, `PageHeader` y `EmptyState` sin cursos. Cerrar sesión invalida la sesión en el servidor. Verificar: e2e con una sesión creada en la base de datos (usuario, cuenta y sesión, más la cookie firmada, como scaena): ve su nombre, cierra sesión, la cookie vieja ya no vale y volver atrás lleva a `/sign-in`.
+- [x] 5.1 better-auth con Google, sesión de 30 días con renovación, cookie `HttpOnly`, `Secure` y `SameSite=Lax`, y `rateLimit` en base de datos para las rutas de autenticación. Ruta `/api/auth/[...all]`. Verificar: tests unitarios de la configuración (cookies y límite) con la base de datos en memoria.
+- [x] 5.2 Lista de acceso `ITER_ALLOWED_EMAILS` en el hook antes de crear usuario o sesión, y otra vez en `requireSession()`. Verificar: tests de correo fuera de la lista (sin filas creadas), dentro con otras mayúsculas, lista vacía y correo quitado con la sesión abierta.
+- [x] 5.3 `proxy.ts` que redirige sin cookie a `/sign-in?next=…`, y validación de `next` (solo rutas propias, nunca `//`). Verificar: tests de `next` con otro dominio, `//evil` y una ruta interna.
+- [x] 5.4 `/sign-in` con `SocialButton` y `Alert` para los avisos (cancelado, acceso cerrado, demasiados intentos), y `noindex`. Verificar: e2e de cada aviso por su parámetro de error, con axe.
+- [x] 5.5 `/home` con `HeaderNav`, `AvatarLabel` y `Dropdown` para cerrar sesión, `PageHeader` y `EmptyState` sin cursos. Cerrar sesión invalida la sesión en el servidor. Verificar: e2e con una sesión creada en la base de datos (usuario, cuenta y sesión, más la cookie firmada, como scaena): ve su nombre, cierra sesión, la cookie vieja ya no vale y volver atrás lleva a `/sign-in`.
 
 ## 6. CI
 
@@ -49,5 +49,5 @@
 
 ## Workflow follow-up
 
-- Proponer en Regula, con OpenSpec: un paquete compartido con las comprobaciones de normas, un componente de enlace de salto, aclarar SEC-017 para apps sin contraseña y añadir Iter a la tabla de iconos de app.
+- Proponer en Regula, con OpenSpec: un paquete compartido con las comprobaciones de normas, un componente de enlace de salto, aclarar SEC-017 para apps sin contraseña, añadir Iter a la tabla de iconos de app y un `headingLevel` en `EmptyState` (su título es siempre un `h3`).
 - Archivar el cambio con `/opsx:archive` cuando la PR esté fusionada y verificada en producción.
