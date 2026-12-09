@@ -85,11 +85,17 @@ export type IngestReport = {
 
 /** Asks the model and checks the answer against its schema; a wrong answer or a failed call is retried once. */
 async function ask<T>(model: Model, schema: z.ZodType<T>, prompt: string): Promise<T> {
-	const json = jsonSchemaOf(schema);
+	// The API wants an object at the root of the schema; an activity is an `anyOf`, so it goes inside `value`
+	const inner = jsonSchemaOf(schema);
+	const wrapped = inner.type !== "object";
+	const json = wrapped
+		? { type: "object", properties: { value: inner }, required: ["value"], additionalProperties: false }
+		: inner;
 	let last = "";
 	for (let attempt = 0; attempt < 2; attempt++) {
 		try {
-			const parsed = schema.safeParse(await model({ prompt, schema: json }));
+			const raw = await model({ prompt, schema: json });
+			const parsed = schema.safeParse(wrapped ? (raw as { value?: unknown } | null)?.value : raw);
 			if (parsed.success) return plainTypography(parsed.data);
 			last = parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ");
 		} catch (error) {

@@ -132,8 +132,9 @@ function fakeModel(reject: Record<string, number> = {}): Fake {
 		if (prompt.includes("se ha rechazado en la verificación")) {
 			const body = prompt.slice(prompt.indexOf("{"), prompt.indexOf("\n}\n") + 2);
 			const { concepto, ...rest } = JSON.parse(body) as Record<string, unknown>;
-			void concepto;
-			return rest;
+			// Like the API: the root of every schema is an object; an activity comes wrapped in `value`
+			expect(request.schema.type).toBe("object");
+			return concepto === undefined ? rest : { value: rest };
 		}
 		throw new Error(`prompt inesperado: ${prompt.slice(0, 80)}`);
 	};
