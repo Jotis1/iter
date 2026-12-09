@@ -10,9 +10,9 @@
 
 ## 2. Comprobaciones de normas
 
-- [ ] 2.1 Copiar de Regula `check-dev`, `check-ci`, `check-audit`, `check-commit-typography`, `ci-changes` y `ci-gate` con sus tests en `scripts/`, con la versión de origen en la cabecera y adaptados a Iter (nombres `me.jotis.iter`, sin las reglas de paquetes publicados). Verificar: `bun test scripts/` pasa, y los casos de la spec (test dentro de `src`, paquete llamado `web`, acción sin SHA) hacen fallar la comprobación nombrando la norma.
-- [ ] 2.2 `audit-exceptions.json` y `standards-exceptions.json` vacíos, con su formato de caducidad. Verificar: `bun run check:audit` pasa.
-- [ ] 2.3 Comprobación de colores fuera de los tokens, tomada de scaena. Verificar: un test con un `#4f46e5` en un archivo de prueba la hace fallar.
+- [x] 2.1 Copiar de Regula `check-dev`, `check-ci`, `check-audit`, `check-commit-typography`, `ci-changes` y `ci-gate` con sus tests en `scripts/`, con la versión de origen en la cabecera y adaptados a Iter (nombres `me.jotis.iter`, sin las reglas de paquetes publicados). Verificar: `bun test scripts/` pasa, y los casos de la spec (test dentro de `src`, paquete llamado `web`, acción sin SHA) hacen fallar la comprobación nombrando la norma.
+- [x] 2.2 `audit-exceptions.json` y `standards-exceptions.json` vacíos, con su formato de caducidad. Verificar: `bun run check:audit` pasa.
+- [x] 2.3 Comprobación de colores fuera de los tokens, tomada de scaena. Verificar: un test con un `#4f46e5` en un archivo de prueba la hace fallar.
 
 ## 3. App Next y base de datos
 
