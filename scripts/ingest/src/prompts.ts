@@ -74,9 +74,11 @@ function activityJsonSchema(): Record<string, unknown> {
 /** JSON Schema of an answer for `claude -p`, with the activities typed by their registered types. */
 export function jsonSchemaOf(schema: z.ZodType): Record<string, unknown> {
 	const json = z.toJSONSchema(schema) as Record<string, unknown>;
-	return JSON.parse(JSON.stringify(json), (_key, value) =>
+	// `claude -p` rejects the `$schema` of draft 2020-12 that Zod writes; the schema works the same without it
+	const typed = JSON.parse(JSON.stringify(json), (_key, value) =>
 		value && typeof value === "object" && isActivitySchema(value) ? activityJsonSchema() : value,
 	);
+	return JSON.parse(JSON.stringify(typed), (key, value) => (key === "$schema" ? undefined : value));
 }
 
 function isActivitySchema(value: Record<string, unknown>): boolean {

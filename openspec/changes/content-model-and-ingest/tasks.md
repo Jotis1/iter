@@ -58,7 +58,7 @@
 
 ## 5. Norma de fusión
 
-- [ ] 5.1 Alinear la spec principal `standards-compliance` con AGT-007 (requisito «Todo entra por PR con la puerta en verde»), como recoge el delta de este cambio. No hace falta tocar código: `openspec/config.yaml` y `AGENTS.md` ya lo dicen desde la PR #4. Verificar: `openspec validate content-model-and-ingest --strict` pasa.
+- [x] 5.1 Alinear la spec principal `standards-compliance` con AGT-007 (requisito «Todo entra por PR con la puerta en verde»), como recoge el delta de este cambio. No hace falta tocar código: `openspec/config.yaml` y `AGENTS.md` ya lo dicen desde la PR #4. Verificar: `openspec validate content-model-and-ingest --strict` pasa.
 
 ## Workflow follow-up
 
