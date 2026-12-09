@@ -43,7 +43,7 @@
 
 ## 7. Despliegue
 
-- [ ] 7.1 `apps/web/vercel.json` con `ignoreCommand` de Turbo (INT-005), las cabeceras de seguridad en `next.config.ts` y la CSP con nonce en `proxy.ts` (SEC-012, design, decisión 10), y el script `vercel-build` con `prisma migrate deploy`. Verificar: `check:ci` lo acepta y un build local con `vercel build` termina.
+- [x] 7.1 `apps/web/vercel.json` con `ignoreCommand` de Turbo (INT-005), las cabeceras de seguridad en `next.config.ts` y la CSP con nonce en `proxy.ts` (SEC-012, design, decisión 10), y el script `vercel-build` con `prisma migrate deploy`. Verificar: `check:ci` lo acepta y el build en Vercel termina (comprobado con el primer despliegue real).
 - [ ] 7.2 Pasos del responsable, escritos en el README (este agente no los hace): proyecto en Vercel con raíz `apps/web`; Neon desde el Marketplace; cliente OAuth de Google con `localhost` e `iter.jotis.me`; `CNAME` de `iter` en Cloudflare sin proxy; variables de entorno con `ITER_ALLOWED_EMAILS`. Verificar: el responsable confirma cada paso.
 - [ ] 7.3 Abrir con `gh pr create` la PR de `feat/bootstrap-platform`, con el CI en verde y los casos sin norma anotados (PRO-003); la fusiona el responsable. Después, con su permiso, crear con `gh api` el ruleset de `main` con «CI» como único check obligatorio y sin push directo (GIT-004, INT-003). Verificar en producción: la portada responde en `https://iter.jotis.me` con las cabeceras de seguridad, se entra con Google con un correo de la lista y uno fuera de la lista ve el aviso.
 
