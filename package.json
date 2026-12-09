@@ -20,7 +20,8 @@
 		"check:dev": "bun test scripts/check-dev.test.ts scripts/check-commit-typography.test.ts && bun run scripts/check-dev.ts",
 		"check:audit": "bun test scripts/check-audit.test.ts && bun run scripts/check-audit.ts",
 		"check:ci": "bun test scripts/ci-changes.test.ts scripts/ci-gate.test.ts scripts/check-ci.test.ts && bun run scripts/check-ci.ts",
-		"check:colors": "bun test scripts/check-colors.test.ts && bun run scripts/check-colors.ts apps/web/src"
+		"check:colors": "bun test scripts/check-colors.test.ts && bun run scripts/check-colors.ts apps/web/src",
+		"check:weight": "bun run scripts/page-weight.ts apps/web"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
