@@ -4,7 +4,6 @@ import { SocialGoogleLogo } from "@jotis-me/assets/logos";
 import { SocialButton } from "@jotis-me/react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { authClient } from "./auth-client";
 import { SIGN_IN_ERRORS } from "./sign-in-errors";
 
 /**
@@ -17,6 +16,8 @@ export function GoogleSignIn({ next = "/home", label }: { next?: string; label: 
 
 	async function signIn() {
 		setBusy(true);
+		// Loaded on click: the landing does not carry the better-auth client until someone wants to sign in (PRF-002)
+		const { authClient } = await import("./auth-client");
 		const { error } = await authClient.signIn.social({
 			provider: "google",
 			callbackURL: next,
