@@ -1,8 +1,9 @@
-// What each public page of the Next app downloads on load (PRF-002), in gzip: its prerendered HTML, the style sheets
-// it links and the scripts it loads from `/_next/static`. Fails when a page goes over its limit in the budget.
+// What each public page of the Next app downloads on load (PRF-002), in gzip: its HTML, the style sheets it links and the
+// scripts it loads from `/_next/static`. Fails when a page goes over its limit in the budget. The pages are rendered per
+// request (the CSP nonce of SEC-012), so the HTML comes from `next start` on the build; the assets, from `.next/static`.
 // Regula measures its Astro output (apps/docs/scripts/page-weight.ts); Next writes something else, so this is Iter's own.
 // Usage: bun run scripts/page-weight.ts [app dir] [budget file]
-import { existsSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
 
@@ -52,9 +53,28 @@ export function overBudget(weights: PageWeight[], budget: Budget): string[] {
 	return problems;
 }
 
-/** Where Next leaves the prerendered HTML of `page`. */
-export function htmlFile(appDir: string, page: string): string {
-	return join(appDir, ".next/server/app", page === "/" ? "index.html" : `${page.slice(1)}.html`);
+/** Starts `next start` in `appDir` on `port` and waits until it answers; returns how to stop it. */
+async function startServer(appDir: string, port: number): Promise<() => void> {
+	// Next's own entry, in this process's Bun: through `bun run start` the server is a grandchild, which on Windows
+	// outlives `kill()` and keeps the port and the pipes open
+	const server = Bun.spawn(
+		[process.execPath, "node_modules/next/dist/bin/next", "start", "-p", String(port)],
+		{
+			cwd: appDir,
+			stdout: "ignore",
+			stderr: "pipe",
+		},
+	);
+	for (let i = 0; i < 120; i++) {
+		try {
+			await fetch(`http://localhost:${port}/robots.txt`);
+			return () => server.kill();
+		} catch {
+			await Bun.sleep(500);
+		}
+	}
+	server.kill();
+	throw new Error(`next start did not answer on port ${port}: build the app first.`);
 }
 
 if (import.meta.main) {
@@ -64,14 +84,22 @@ if (import.meta.main) {
 	) as Budget & {
 		pages: string[];
 	};
-	const weights = budget.pages.map((page) => {
-		const file = htmlFile(appDir, page);
-		if (!existsSync(file))
-			throw new Error(`${page} has no prerendered HTML in ${file}: build the app first.`);
-		return weigh(page, readFileSync(file, "utf8"), (url) =>
-			readFileSync(join(appDir, ".next/static", url.replace(/^\/_next\/static\//, ""))),
-		);
-	});
+	const port = 3300;
+	const stop = await startServer(appDir, port);
+	const weights: PageWeight[] = [];
+	try {
+		for (const page of budget.pages) {
+			const res = await fetch(`http://localhost:${port}${page}`);
+			if (!res.ok) throw new Error(`${page} answered ${res.status}.`);
+			weights.push(
+				weigh(page, await res.text(), (url) =>
+					readFileSync(join(appDir, ".next/static", url.replace(/^\/_next\/static\//, ""))),
+				),
+			);
+		}
+	} finally {
+		stop();
+	}
 	console.table(weights);
 	const problems = overBudget(weights, budget);
 	if (problems.length) {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import type { ReactNode } from "react";
 import { t } from "@/lib/messages";
 import { SITE_URL } from "@/lib/site";
@@ -10,13 +11,15 @@ export const metadata: Metadata = {
 	icons: { icon: { url: "/icon.svg", type: "image/svg+xml" } },
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default async function RootLayout({ children }: { children: ReactNode }) {
+	// The nonce of this request's CSP (proxy.ts): with `strict-dynamic`, a script without it does not run
+	const nonce = (await headers()).get("x-nonce") ?? undefined;
 	return (
 		// `theme-init.js` sets `dark-mode` before React hydrates, so the class differs from the server's on purpose
 		<html lang="es" suppressHydrationWarning>
 			<head>
 				{/* Blocking on purpose: the theme has to be set before the first frame */}
-				<script src="/theme-init.js" />
+				<script src="/theme-init.js" nonce={nonce} />
 			</head>
 			<body className="bg-primary font-body text-primary antialiased">
 				{/* Regula has no skip link component yet: built with its tokens, as in its Next example (ACC-003) */}

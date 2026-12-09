@@ -1,6 +1,6 @@
 import { describe, expect, it } from "bun:test";
 import { gzipSync } from "node:zlib";
-import { assetsOf, type Budget, htmlFile, overBudget, weigh } from "./page-weight";
+import { assetsOf, type Budget, overBudget, weigh } from "./page-weight";
 
 const HTML = `<!DOCTYPE html><html><head>
 <link rel="stylesheet" href="/_next/static/chunks/a.css" data-precedence="next"/>
@@ -41,12 +41,5 @@ describe("page weight", () => {
 		expect(overBudget([{ page: "/", html: 5.3, css: 23.1, js: 255.7 }], lowered)).toEqual([
 			"PRF-002: / carga 255.7 kB de js y su límite es 200 kB.",
 		]);
-	});
-
-	it("knows where Next leaves each prerendered page", () => {
-		expect(htmlFile("apps/web", "/").replaceAll("\\", "/")).toBe("apps/web/.next/server/app/index.html");
-		expect(htmlFile("apps/web", "/privacy").replaceAll("\\", "/")).toBe(
-			"apps/web/.next/server/app/privacy.html",
-		);
 	});
 });
