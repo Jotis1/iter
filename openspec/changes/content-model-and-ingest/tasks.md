@@ -35,19 +35,21 @@
 
 ## 3. Pipeline de ingesta
 
-- [ ] 3.1 Crear el workspace `scripts/ingest` (`me.jotis.iter.ingest`) y añadirlo a los workspaces de la raíz. Script `ingest` en la raíz. `ITER_SOURCES_DIR` va en `.env.example`. Verificar: `bun run check:dev` y `check:names` pasan.
-- [ ] 3.2 Configuración y guardas:
+- [x] 3.1 Crear el workspace `scripts/ingest` (`me.jotis.iter.ingest`) y añadirlo a los workspaces de la raíz. Script `ingest` en la raíz. `ITER_SOURCES_DIR` va en `.env.example`. Verificar: `bun run check:dev` y `check:names` pasan.
+  Nota: `ITER_SOURCES_DIR` va en `scripts/ingest/.env.example`, la carpeta desde la que Bun carga el `.env` del pipeline, y no en el de la app, que no la usa.
+- [x] 3.2 Configuración y guardas:
   - falta `ITER_SOURCES_DIR`: error con el nombre de la variable;
   - carpeta dentro del repo (con la ruta real resuelta): se niega;
   - la unidad ya existe y no se pasa `--replace`: se niega antes de cualquier llamada.
   Verificar: tests de «Carpeta sin configurar», «Material dentro del repo» y «Unidad existente».
-- [ ] 3.3 La llamada al modelo detrás de una función (prompt y esquema de entrada, JSON de salida). La implementación real usa `claude -p`, con las opciones de la decisión 7 comprobadas contra `claude --help` de la versión instalada, en una carpeta temporal con solo la copia del PDF. Verificar:
+- [x] 3.3 La llamada al modelo detrás de una función (prompt y esquema de entrada, JSON de salida). La implementación real usa `claude -p`, con las opciones de la decisión 7 comprobadas contra `claude --help` de la versión instalada, en una carpeta temporal con solo la copia del PDF. Verificar:
   - tests con una función falsa;
   - una prueba manual con una llamada de eco, que confirma que solo está disponible la herramienta Read.
-- [ ] 3.4 Extracción del texto por página con `unpdf`, en memoria, y comprobación de citas con la normalización de 1.4. Verificar: tests de «Cita inventada» con un PDF pequeño de ejemplo creado para el test, no con el material.
-- [ ] 3.5 Pasos de estructura, generación por apartado, verificación por apartado con veredicto por elemento y un único reintento (design, decisión 6). Los prompts usan las instrucciones y las rúbricas de los tipos, y tratan el material como dato (AGT-010). Las rayas y los puntos medios se cambian por guiones (LNG-005). Verificar: tests con la función falsa de «Unidad generada», «Aprobado», «Segundo rechazo», «Unidad nueva» y «Instrucción en el material».
-- [ ] 3.6 Escritura de los archivos con el formato de la decisión 2, metadatos de generación en `unit.yaml` (modelo, versión de Claude Code y del pipeline, fecha y SHA-256 del PDF), validación final con `packages/content` e informe en español («Informe de la ejecución»). Verificar: test de la ejecución completa con la función falsa, cuya carpeta resultante pasa la validación.
-- [ ] 3.7 Documentar en `AGENTS.md` el comando `ingest`, sus opciones y qué necesita en local. Verificar: el comando documentado arranca y muestra la ayuda.
+  Nota: además de las opciones de la decisión 7 va `--restricted` (Claude Code 2.1.341): ignora los archivos de ajustes y limita las herramientas de archivos a la carpeta de trabajo. La llamada de eco devolvió solo `Read` y `StructuredOutput`, y la respuesta llega en `structured_output`.
+- [x] 3.4 Extracción del texto por página con `unpdf`, en memoria, y comprobación de citas con la normalización de 1.4. Verificar: tests de «Cita inventada» con un PDF pequeño de ejemplo creado para el test, no con el material.
+- [x] 3.5 Pasos de estructura, generación por apartado, verificación por apartado con veredicto por elemento y un único reintento (design, decisión 6). Los prompts usan las instrucciones y las rúbricas de los tipos, y tratan el material como dato (AGT-010). Las rayas y los puntos medios se cambian por guiones (LNG-005). Verificar: tests con la función falsa de «Unidad generada», «Aprobado», «Segundo rechazo», «Unidad nueva» y «Instrucción en el material».
+- [x] 3.6 Escritura de los archivos con el formato de la decisión 2, metadatos de generación en `unit.yaml` (modelo, versión de Claude Code y del pipeline, fecha y SHA-256 del PDF), validación final con `packages/content` e informe en español («Informe de la ejecución»). Verificar: test de la ejecución completa con la función falsa, cuya carpeta resultante pasa la validación.
+- [x] 3.7 Documentar en `AGENTS.md` el comando `ingest`, sus opciones y qué necesita en local. Verificar: el comando documentado arranca y muestra la ayuda.
 
 ## 4. Primera unidad
 

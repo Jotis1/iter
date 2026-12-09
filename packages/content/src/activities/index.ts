@@ -1,8 +1,11 @@
+import { z } from "zod";
 import type { ActivityProblem, ActivityType } from "./contract";
 import { testActivity } from "./test";
 
 /** A registered type: its contract, with its data type erased, and `check`, which parses and validates any data. */
 export type RegisteredActivityType = Omit<ActivityType<unknown>, "schema" | "validate"> & {
+	/** JSON Schema of the type's data, for the model that generates it. */
+	jsonSchema: Record<string, unknown>;
 	/** Checks `data` against the type: schema first, then the type's own rules. */
 	check: (data: unknown) => ActivityProblem[];
 };
@@ -13,6 +16,7 @@ function register<Data>(type: ActivityType<Data>): RegisteredActivityType {
 		name: type.name,
 		generation: type.generation,
 		rubric: type.rubric,
+		jsonSchema: z.toJSONSchema(type.schema) as Record<string, unknown>,
 		check(data) {
 			const parsed = type.schema.safeParse(data);
 			if (!parsed.success)

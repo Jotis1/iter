@@ -1,0 +1,24 @@
+{
+	"name": "me.jotis.iter.ingest",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"license": "MIT",
+	"description": "Pipeline de ingesta de Iter: genera y verifica el contenido de una unidad a partir de su PDF, en local",
+	"scripts": {
+		"ingest": "bun run src/cli.ts",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"me.jotis.iter.content": "workspace:*",
+		"unpdf": "^2.2.3",
+		"yaml": "^2.9.1",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.11",
+		"typescript": "^6",
+		"vitest": "^5.1.2"
+	}
+}

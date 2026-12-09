@@ -20,6 +20,7 @@ describe("activity type registry", () => {
 			expect(type.generation.trim(), `${type.id}: generation`).not.toBe("");
 			expect(type.rubric.trim(), `${type.id}: rubric`).not.toBe("");
 			expect(typeof type.check, `${type.id}: check`).toBe("function");
+			expect(type.jsonSchema, `${type.id}: jsonSchema`).toMatchObject({ type: "object" });
 		}
 	});
 

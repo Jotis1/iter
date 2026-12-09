@@ -7,12 +7,14 @@
 	"packageManager": "bun@1.4.4",
 	"workspaces": [
 		"apps/*",
-		"packages/*"
+		"packages/*",
+		"scripts/ingest"
 	],
 	"scripts": {
 		"build": "turbo run build",
 		"test": "turbo run test",
 		"typecheck": "turbo run typecheck",
+		"ingest": "bun run --cwd scripts/ingest ingest",
 		"lint": "biome check .",
 		"format": "biome format --write .",
 		"ci": "biome ci --error-on-warnings . && turbo run build typecheck test",
