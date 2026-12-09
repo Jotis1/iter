@@ -1,0 +1,35 @@
+{
+	"ci": {
+		"collect": {
+			"url": ["http://localhost:3200/", "http://localhost:3200/privacy"],
+			"startServerCommand": "bun run start -p 3200",
+			"startServerReadyPattern": "Ready",
+			"numberOfRuns": 3,
+			"settings": {
+				"chromeFlags": "--headless=new --no-sandbox"
+			}
+		},
+		"assert": {
+			"assertMatrix": [
+				{
+					"matchingUrlPattern": ".*",
+					"assertions": {
+						"categories:performance": [
+							"warn",
+							{ "minScore": 0.9, "aggregationMethod": "median-run" }
+						],
+						"categories:accessibility": [
+							"error",
+							{ "minScore": 0.9, "aggregationMethod": "median-run" }
+						],
+						"cumulative-layout-shift": ["error", { "maxNumericValue": 0.1 }]
+					}
+				}
+			]
+		},
+		"upload": {
+			"target": "filesystem",
+			"outputDir": "./.lighthouseci/reports"
+		}
+	}
+}

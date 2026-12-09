@@ -1,0 +1,13 @@
+{
+	"$comment": "Weight per public page, in KiB of gzip, measured with `bun run check:weight` on a production build (PRF-002). `pages` are the pages measured; each type has a `default` limit and may have its own per page. Raising a limit is a change of this file, with its reason in the PR and here.",
+	"pages": ["/", "/privacy"],
+	"html": { "$comment": "/ measured 5,3 kB (2026-12-09), plus about 10 %.", "default": 6 },
+	"css": {
+		"$comment": "One global sheet, Tailwind with Regula's tokens: 23,1 kB (2026-12-09), plus about 10 %.",
+		"default": 26
+	},
+	"js": {
+		"$comment": "/ measured 255,7 kB (2026-12-09), plus about 10 %. Most of it is the React and Next runtime (about 160 kB) and react-aria under Regula's MarketingNav, Footer and SocialButton (61 kB); the better-auth client loads only on click.",
+		"default": 282
+	}
+}

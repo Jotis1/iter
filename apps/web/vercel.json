@@ -1,0 +1,5 @@
+{
+	"$schema": "https://openapi.vercel.sh/vercel.json",
+	"ignoreCommand": "npx -y turbo@2.11.13 query affected --packages me.jotis.iter.web --base \"$VERCEL_GIT_PREVIOUS_SHA\" --exit-code || exit 1",
+	"buildCommand": "bun run vercel-build"
+}

@@ -1,0 +1,175 @@
+# Continuous integration: on every PR and every push to main. Vercel deploys on its own; what blocks a merge is here.
+# Adapted from Regula's ci.yml (design.md of bootstrap-platform, decision 7).
+name: CI
+
+on:
+    pull_request:
+    push:
+        branches: [main]
+
+# INT-008: a new push cancels the run of the previous one
+concurrency:
+    group: ci-${{ github.ref }}
+    cancel-in-progress: true
+
+permissions:
+    contents: read
+
+jobs:
+    # INT-002: is there code to check? `code=false` only when everything changed is on the paths no check reads
+    # (scripts/ci-changes.ts). The code jobs are then skipped and the «CI» job accepts it.
+    changes:
+        name: Cambios
+        runs-on: ubuntu-latest
+        outputs:
+            code: ${{ steps.detect.outputs.code }}
+        steps:
+            - uses: actions/checkout@v7
+              with:
+                  fetch-depth: 0
+            - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+              with:
+                  bun-version-file: package.json
+            - name: ¿Cambia código?
+              id: detect
+              run: bun run scripts/ci-changes.ts "$BASE" "$HEAD"
+              env:
+                  BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+                  HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+
+    # Checks without a browser: format and lint, the standards, the audit, types, unit tests, build, colours and weight
+    checks:
+        name: Comprobaciones
+        needs: changes
+        if: needs.changes.outputs.code == 'true'
+        runs-on: ubuntu-latest
+        # INT-006: Turbo's remote cache when the team has one; without the secret, Turbo builds locally
+        env:
+            TURBO_TOKEN: ${{ secrets.TURBO_TOKEN }}
+            TURBO_TEAM: ${{ vars.TURBO_TEAM }}
+        steps:
+            - uses: actions/checkout@v7
+            - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+              with:
+                  bun-version-file: package.json
+            - run: bun install --frozen-lockfile
+            - name: Biome
+              run: bunx biome ci --error-on-warnings .
+            # NAM-001: the packages are named in reverse domain
+            - name: Nombres de paquete
+              run: bun run check:names
+            # INT-001, INT-003, INT-005, INT-006 and INT-008, on this workflow and apps/web/vercel.json
+            - name: Normas de CI
+              run: bun run check:ci
+            # STR, STK, COD, DOC, AGT and LNG: structure, stack, tsconfig, suppressions, JSDoc, agents and typography
+            - name: Normas de desarrollo
+              run: bun run check:dev
+            # SEC-001 and SEC-002: high or critical advisories, with their exceptions (audit-exceptions.json)
+            - name: Auditoría
+              run: bun run check:audit
+            - name: Tests de las comprobaciones
+              run: bun test scripts/
+            # Without secrets on purpose: the build must not need them (design.md, decision 4)
+            - name: Tipos, tests y build
+              run: bunx turbo run build typecheck test
+            - name: Colores fuera de los tokens
+              run: bun run check:colors
+            # On the build of the previous step: HTML, CSS and JS of each public page against weight-budget.json (PRF-002)
+            - name: Peso por página
+              run: bun run check:weight
+
+    # GIT-001 and LNG-005: every commit of the PR follows Conventional Commits, without middle dots or dashes
+    commits:
+        name: Commits
+        if: github.event_name == 'pull_request'
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v7
+              with:
+                  fetch-depth: 0
+            - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+              with:
+                  bun-version-file: package.json
+            - run: bun install --frozen-lockfile
+            # SEC-008: the event's values come in through `env:`, never inside `run:`
+            - name: Conventional Commits
+              env:
+                  BASE: ${{ github.event.pull_request.base.sha }}
+                  HEAD: ${{ github.event.pull_request.head.sha }}
+              run: bunx commitlint --from "$BASE" --to "$HEAD" --verbose
+            - name: Tipografía
+              env:
+                  BASE: ${{ github.event.pull_request.base.sha }}
+                  HEAD: ${{ github.event.pull_request.head.sha }}
+              run: bun run scripts/check-commit-typography.ts "$BASE" "$HEAD"
+
+    # Browser tests on Ubuntu: Iter has no approved screenshots to compare, so the system does not matter (decision 7).
+    # A real Postgres, as in production, for the sessions of the e2e (decision 8).
+    browser:
+        name: Navegador
+        needs: changes
+        if: needs.changes.outputs.code == 'true'
+        runs-on: ubuntu-latest
+        services:
+            postgres:
+                image: postgres:17
+                env:
+                    POSTGRES_USER: iter
+                    POSTGRES_PASSWORD: iter
+                    POSTGRES_DB: iter
+                ports:
+                    - 5432:5432
+                options: >-
+                    --health-cmd "pg_isready -U iter"
+                    --health-interval 5s
+                    --health-timeout 5s
+                    --health-retries 10
+        env:
+            E2E_DATABASE_URL: postgres://iter:iter@localhost:5432/iter_e2e
+        steps:
+            - uses: actions/checkout@v7
+            - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+              with:
+                  bun-version-file: package.json
+            - run: bun install --frozen-lockfile
+            - name: Chromium de Playwright
+              run: bunx playwright install --with-deps chromium
+              working-directory: apps/web
+            # Builds the app, creates the e2e database with its migrations and runs every e2e with axe
+            - name: Playwright
+              run: bun run test:e2e
+              working-directory: apps/web
+            # On the build Playwright left: mobile, CLS and accessibility as errors (PRF-003)
+            - name: Lighthouse (móvil, CLS y accesibilidad)
+              run: bun run test:lighthouse
+              working-directory: apps/web
+            - name: Resultados si algo falla
+              if: failure()
+              uses: actions/upload-artifact@v7
+              with:
+                  name: resultados-navegador
+                  # `.lighthouseci` is a hidden folder: without this, upload-artifact leaves it out
+                  include-hidden-files: true
+                  path: |
+                      apps/web/.lighthouseci/
+                      apps/web/test-results/
+                      apps/web/playwright-report/
+                  retention-days: 7
+
+    # INT-003: the only required check of the ruleset. GitHub accepts a skipped job even when it was skipped because
+    # another one failed, so this one reads the result of each (scripts/ci-gate.ts). The arguments are the jobs that
+    # must run whenever there is code.
+    gate:
+        name: CI
+        needs: [changes, checks, commits, browser]
+        if: always()
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v7
+            - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+              with:
+                  bun-version-file: package.json
+            - name: Resultado de cada job
+              run: bun run scripts/ci-gate.ts checks browser
+              env:
+                  NEEDS: ${{ toJSON(needs) }}

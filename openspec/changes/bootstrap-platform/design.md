@@ -58,6 +58,7 @@ Rutas en inglés (LNG-004): `/`, `/sign-in`, `/home`, `/privacy` y `/api/auth/[.
 | Cabecera interna con la cuenta y cerrar sesión | `HeaderNav` con `AvatarLabel` y `Dropdown` |
 | Cabecera y pie de las páginas públicas | `MarketingNav` y `Footer` |
 | Inicio sin cursos | `EmptyState` |
+| Páginas 404 y de error | `FeaturedIcon`, el título como `h1` y `Button`, como el 404 de Regula (el título de `EmptyState` es un `h3` y rompe el orden de encabezados) |
 | Avisos de la entrada (acceso cerrado, cancelado, demasiados intentos) | `Alert` |
 | Título de página | `PageHeader` |
 | Icono de la app y favicon | `AppIcon` con `letters="It"` y `hue="rose"` (el único tono libre según el fundamento de marca) |
@@ -85,9 +86,12 @@ Como scaena: el e2e inserta usuario, cuenta y sesión en el Postgres de pruebas 
 - Mientras la puerta «CI» no exista en `main`, el ruleset no puede exigirla. Por eso se activa justo después de fusionar la primera PR.
 
 ### 10. Despliegue en Vercel
-Proyecto con raíz en `apps/web` y dominio `iter.jotis.me`. El DNS de `jotis.me` está en Cloudflare: `iter` es un `CNAME` a Vercel en modo «solo DNS» (nube gris), para que Vercel emita y renueve el certificado y no haya dos proxies con sus cachés y cabeceras encima. `vercel.json` con:
-- `ignoreCommand` de Turbo para desplegar solo si cambia la app (INT-005);
-- las cabeceras de seguridad de Regula (SEC-012).
+Proyecto con raíz en `apps/web` y dominio `iter.jotis.me`. El DNS de `jotis.me` está en Cloudflare: `iter` es un `CNAME` a Vercel en modo «solo DNS» (nube gris), para que Vercel emita y renueve el certificado y no haya dos proxies con sus cachés y cabeceras encima. `vercel.json` lleva el `ignoreCommand` de Turbo, para desplegar solo si cambia la app (INT-005), y el `buildCommand` con las migraciones.
+
+Cabeceras de seguridad (SEC-012), como pide la norma para Next:
+- `headers()` de `next.config.ts`: `Strict-Transport-Security`, `nosniff`, `Referrer-Policy` y `Permissions-Policy`.
+- `proxy.ts`: la CSP con un nonce por petición (`script-src` con nonce y `strict-dynamic`, sin `unsafe-inline`; `frame-ancestors 'none'`). El layout pasa el nonce a `theme-init.js`.
+- Consecuencia, aceptada por el responsable: Next solo pone el nonce en páginas que se renderizan en cada petición, así que ninguna página es estática. Por eso la comprobación de peso mide contra `next start` y no sobre HTML prerenderizado.
 
 Versión de Node en `engines` (STK-006). Secretos solo en las variables de Vercel: `DATABASE_URL`, `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` e `ITER_ALLOWED_EMAILS` (SEC-009). `.env.example` en el repo, `.env` fuera.
 

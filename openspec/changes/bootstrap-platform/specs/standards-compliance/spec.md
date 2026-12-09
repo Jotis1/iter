@@ -51,11 +51,11 @@ Una comprobación del repo SHALL fallar, nombrando la norma y el archivo, cuando
 - **THEN** la comprobación falla, cita NAM-001 y propone `me.jotis.iter.web`
 
 ### Requirement: Workflows seguros comprobados
-Una comprobación del repo SHALL fallar si un workflow usa una acción de terceros sin fijar por SHA (SEC-007), no declara `permissions` mínimos (SEC-006), mete valores del evento dentro de un `run:` (SEC-008), filtra por rutas o ramas un workflow con checks obligatorios (INT-001) o no cancela la ejecución anterior en la misma rama (INT-008).
+Una comprobación del repo SHALL fallar si un workflow usa una acción de terceros (fuera de `actions/` y `github/`) sin fijar por SHA (SEC-007), no declara `permissions` mínimos (SEC-006), mete valores del evento dentro de un `run:` (SEC-008), filtra por rutas o ramas un workflow con checks obligatorios (INT-001) o no cancela la ejecución anterior en la misma rama (INT-008).
 
 #### Scenario: Acción por etiqueta
-- **WHEN** una PR añade `uses: actions/upload-artifact@v7`
-- **THEN** la comprobación de CI falla, cita SEC-007 y nombra la línea
+- **WHEN** una PR añade `uses: oven-sh/setup-bun@v2`
+- **THEN** la comprobación de normas de desarrollo falla, cita SEC-007 y nombra la acción
 
 ### Requirement: Commits comprobados
 En cada PR, el CI SHALL comprobar que todos sus commits siguen Conventional Commits (GIT-001) y no llevan punto medio ni rayas (LNG-005), nombrando el commit que falla. Los commits de fusión que genera GitHub SHALL quedar fuera.
