@@ -28,7 +28,7 @@
 
 ## 4. Páginas del lector
 
-- [ ] 4.1 Componente de servidor para el texto de la lección: `react-markdown` con `skipHtml`, títulos desplazados para empezar en `h2` y estilo con los tokens de tipografía de Regula, sin colores propios. Verificar: tests de «Títulos del texto», «Lista numerada» y un texto con HTML que no se pinta.
+- [ ] 4.1 Componente de servidor para el texto de la lección: `react-markdown` con `skipHtml`, títulos desplazados para empezar en `h2`, dentro de un contenedor `.prose` con las reglas de la `.prose` de la web de Regula copiadas en `globals.css` y su ruta de origen en un comentario (design, decisión 3). Verificar: tests de «Títulos del texto», «Lista numerada» y un texto con HTML que no se pinta.
 - [ ] 4.2 Página del curso, `/courses/[course]`: módulos y unidades con su avance (`LinkCard`, `ProgressBar`), `noindex` y 404 si no existe o está retirado. Verificar: e2e de «Abrir un curso», «Curso que no existe» y «Sin empezar».
 - [ ] 4.3 Página de la unidad, `/courses/[course]/[unit]`: índice anidado con la numeración, `Badge` de leído y migas de pan. Verificar: e2e de «Subapartados en el índice» y de «Índice con avance» tras responder los tests de un apartado.
 - [ ] 4.4 Página del apartado, `/courses/[course]/[unit]/[section]`: `h1` con número y título, texto, tests en orden con la última respuesta ya corregida, migas de pan y `Pager`. Verificar: e2e de «Primer apartado», «Apartado que no existe», «Una sola correcta», «Varias correctas», «Acierto parcial» y «Responder dos veces», y un test de «HTML de un apartado» que pide el HTML sin responder y no encuentra explicaciones ni `correct`.
@@ -49,4 +49,4 @@
 ## Workflow follow-up
 
 - Tras la fusión, archivar `lesson-reader` en la rama del siguiente cambio, sin PR propia.
-- Propuestas no bloqueantes a Regula, al final: componente de prosa para el texto largo, además de las que ya estaban pendientes.
+- Propuestas no bloqueantes a Regula, al final: publicar la clase `.prose` de su web en un paquete, además de las que ya estaban pendientes. Cuando se publique, Iter sustituye su copia por el import.

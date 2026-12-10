@@ -8,7 +8,7 @@ La unidad 1 de CIS ya está publicada en la base de datos de producción, pero n
 
 - **Navegación:** el inicio lista los cursos publicados. Cada curso lleva a sus módulos y unidades, y cada unidad a su índice de apartados, con los subapartados en su sitio y el orden del material.
 - **Lectura de un apartado:**
-  - una página por apartado con su texto de lección, en Markdown pintado en el servidor;
+  - una página por apartado con su texto de lección, en Markdown pintado en el servidor con los estilos de texto largo de Regula;
   - migas de pan hasta la unidad;
   - enlaces al apartado anterior y al siguiente.
 - **Tests al final del apartado:**

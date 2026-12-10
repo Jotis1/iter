@@ -18,7 +18,7 @@
 - **Regula 0.11.1:**
   - tiene `Breadcrumbs`, `Pager`, `LinkCard`, `ProgressBar`, `RadioGroup`, `Checkbox`, `Button`, `Alert` y `Badge`;
   - no tiene componente para texto largo en Markdown;
-  - tiene los tokens de tipografía.
+  - su web de documentación pinta el texto largo con una clase `.prose` en `apps/docs/src/styles/global.css`, hecha solo con tokens (tamaños, colores de texto, `max-w-paragraph`). Esa hoja no se publica en ningún paquete.
 - **Lo que ya está decidido** (ver proposal):
   - los tests van al final del apartado;
   - se corrigen al responder cada uno;
@@ -73,7 +73,8 @@
 
 - **Librería:** `react-markdown` en un componente de servidor, con `skipHtml`. No manda JavaScript al navegador y no hace falta `dangerouslySetInnerHTML`.
 - **Niveles de título:** un plugin pequeño los desplaza para que el más alto del texto quede en `h2`, bajo el `h1` del apartado. Así se cumple el orden de títulos aunque un texto empiece en `#` o en `###`.
-- **Estilo:** cada elemento (párrafo, lista, título, negrita) se pinta con su componente y las clases de los tokens de tipografía de Regula. No se añade ningún color ni variable.
+- **Estilo:** el texto va dentro de un contenedor `.prose` con las mismas reglas que la `.prose` de la web de Regula, copiadas en `globals.css` con un comentario que apunta a su origen. Solo se copian las que usa una lección: párrafos, títulos `h2` y `h3`, listas, negritas, cursivas y enlaces. No se añade ningún color ni variable. Cuando Regula publique la clase en un paquete, se borra la copia y se importa.
+- **Alternativa descartada: clases sueltas en cada componente de `react-markdown`.** Repetiría a mano lo que Regula ya decidió para el texto largo.
 - **Alternativas descartadas:**
   - `marked` con HTML en crudo: obliga a inyectar una cadena de HTML;
   - MDX: compila código y no hace falta.
@@ -165,7 +166,7 @@ Antes de escribir cada página se mira la ficha del componente en el MCP de Regu
 
 ## Risks / Trade-offs
 
-- **[Riesgo] Regula no tiene componente para el texto de una lección.** → El estilo del texto se hace con los tokens de tipografía y se propone a Regula un componente de prosa, entre las propuestas no bloqueantes del final.
+- **[Riesgo] La `.prose` de Regula no está publicada y la copia puede quedarse atrás.** → La copia lleva un comentario con la ruta de origen y se propone a Regula publicarla en `@jotis-me/react/styles.css` o en `@jotis-me/tokens`, entre las propuestas no bloqueantes del final. Al publicarse, se sustituye la copia por el import.
 - **[Riesgo] `react-markdown` trae varias dependencias (unified, remark, mdast).** → Solo corre en el servidor, no suma peso a la página. Se audita antes de instalarlo (AGT-011). Si no pasa la revisión, `marked` con su lexer y un pintor propio a React es la salida.
 - **[Riesgo] Calcular el avance en memoria no escala a cursos muy grandes.** → Hoy hay cientos de actividades por curso. Si crece, se pasa a una consulta agregada sin cambiar las specs.
 - **[Compromiso] Sin barajar las opciones,** la posición de la correcta se puede recordar al responder otra vez. → Se acepta en este cambio. La repetición espaciada decidirá si baraja.
