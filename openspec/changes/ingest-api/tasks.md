@@ -66,7 +66,7 @@
 
 - [x] 7.1 `cli.ts`: `--api`, `--add-activities`, `--sections` y `--fresh`, con la ayuda en español. Verificar: `bun run ingest --help` y tests de la CLI.
 - [x] 7.2 Informe: la tabla de consumo por modelo con el coste equivalente, los apartados que faltan y el comando para retomar. Verificar: tests de `formatReport` con una ejecución completa, una parada por el límite y una de `--add-activities`.
-- [ ] 7.3 Documentación:
+- [x] 7.3 Documentación:
   - `AGENTS.md`, sección «Ingesta de una unidad»: los dos modos, el Markdown, retomar, añadir actividades y el consumo;
   - `scripts/ingest/.env.example`, con las variables `ITER_MODEL_*`.
 

@@ -72,7 +72,11 @@ async function main(): Promise<number> {
 	const text = formatReport(report);
 	console.log(text);
 	if (cli.report) writeFileSync(cli.report, `${text}\n`);
-	const finished = report.problems.length === 0 && !report.stopped && report.missing.length === 0;
+	// With --sections the other sections are missing on purpose
+	const finished =
+		report.problems.length === 0 &&
+		!report.stopped &&
+		(report.only !== null || report.missing.length === 0);
 	return finished ? 0 : 1;
 }
 
