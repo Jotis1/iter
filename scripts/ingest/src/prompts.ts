@@ -155,7 +155,7 @@ function activityInstructions(): string {
 	return ACTIVITY_TYPES.map((t) => `Tipo «${t.id}» (${t.name}):\n${t.generation}`).join("\n\n");
 }
 
-const TYPE_CHOICE = `Elige para cada concepto los tipos que mejor lo evalúan según lo que dice el material: «ordering» solo si el material da una secuencia real y «matching» solo si da varias parejas claras. Si un tipo no encaja con el concepto, usa otro.`;
+const TYPE_CHOICE = `Elige para cada concepto los tipos que mejor lo evalúan según lo que dice el material: «ordering» solo si el material da una secuencia real y «matching» solo si da varias parejas claras. Si un tipo no encaja con el concepto, usa otro. En las de verdadero o falso, mezcla afirmaciones verdaderas y falsas, más o menos a partes iguales en el apartado: si todas tienen la misma respuesta, el alumno aprende a adivinarla.`;
 
 export function sectionPrompt(s: SectionContext): string {
 	return `Índice de la unidad, para que no repitas lo que toca a otros apartados:

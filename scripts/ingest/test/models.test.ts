@@ -17,11 +17,11 @@ const usage = (input: number, write: number, read: number, output: number): Usag
 });
 
 describe("modelsFor", () => {
-	it("gives Sonnet for the mechanical tasks and Opus for generating and verifying by default", () => {
+	it("gives Sonnet for every task by default, as measured with unit 1", () => {
 		expect(modelsFor({})).toEqual({
 			structure: "claude-sonnet-5-5",
-			generate: "claude-opus-5-5",
-			verify: "claude-opus-5-5",
+			generate: "claude-sonnet-5-5",
+			verify: "claude-sonnet-5-5",
 		});
 		expect(modelsFor({})).toEqual(DEFAULT_MODELS);
 	});
@@ -29,7 +29,7 @@ describe("modelsFor", () => {
 	it("takes the model of a task from its variable, ignoring an empty one", () => {
 		const models = modelsFor({ ITER_MODEL_GENERATE: "claude-opus-5", ITER_MODEL_VERIFY: "  " });
 		expect(models.generate).toBe("claude-opus-5");
-		expect(models.verify).toBe("claude-opus-5-5");
+		expect(models.verify).toBe("claude-sonnet-5-5");
 	});
 });
 

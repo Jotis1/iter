@@ -9,8 +9,8 @@ export type Task = (typeof TASKS)[number];
 /** The model each task uses when its variable is not set. */
 export const DEFAULT_MODELS: Record<Task, string> = {
 	structure: "claude-sonnet-5-5",
-	generate: "claude-opus-5-5",
-	verify: "claude-opus-5-5",
+	generate: "claude-sonnet-5-5",
+	verify: "claude-sonnet-5-5",
 };
 
 /** The variable that changes the model of each task, in scripts/ingest/.env. */

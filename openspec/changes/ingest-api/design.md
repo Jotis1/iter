@@ -110,10 +110,12 @@
 | Tarea | Por defecto | Variable para cambiarlo |
 | --- | --- | --- |
 | Estructura | `claude-sonnet-5-5` | `ITER_MODEL_STRUCTURE` |
-| Generación y reintento | `claude-opus-5-5` | `ITER_MODEL_GENERATE` |
-| Verificación | `claude-opus-5-5` | `ITER_MODEL_VERIFY` |
+| Generación y reintento | `claude-sonnet-5-5` | `ITER_MODEL_GENERATE` |
+| Verificación | `claude-sonnet-5-5` | `ITER_MODEL_VERIFY` |
 
-- **Sirven en los dos modos.** Por ejemplo, `ITER_MODEL_GENERATE=claude-opus-5` genera con Opus 5.
+- **Por qué Sonnet en todo:** en el apartado 1.1 de la unidad 1, Sonnet generó actividades tan buenas como Opus por algo más de la mitad del coste. Para verificar, Haiku costaba un tercio, pero aprobó un distractor que no encajaba y que Sonnet rechazó; el verificador decide qué se publica, así que verifica Sonnet. Las medidas están en las tareas (8.2).
+
+- **Sirven en los dos modos.** Por ejemplo, `ITER_MODEL_GENERATE=claude-opus-5-5` genera con Opus 5.5.
 - **Las variables** van en `scripts/ingest/.env`, documentadas en `.env.example`. Los valores por defecto viven en el código.
 - **Los precios por modelo** también viven en el código, para el coste equivalente. Con un modelo sin precio, el coste sale como desconocido, sin fallar.
 - **`unit.yaml`:**

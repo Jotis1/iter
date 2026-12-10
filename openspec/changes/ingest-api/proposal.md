@@ -18,7 +18,7 @@ La suscripción sigue siendo la forma más barata de generar: la API cobra por t
   - es la única fuente de la verdad: las llamadas lo reciben como texto, las citas se comprueban contra él y ningún modelo lee el PDF.
 - **Llamadas más ligeras con la suscripción:** `claude -p` sigue siendo el modo por defecto, pero sin herramientas y con un prompt de sistema propio y corto en lugar del de Claude Code.
 - **La API como alternativa:** con `--api`, la ingesta usa la API de Anthropic con la API de lotes (la mitad de precio), caché de prompt y salida estructurada. Sirve para cuando la cuota de la suscripción esté gastada o haya prisa.
-- **Modelo por tarea, configurable:** Sonnet 5.5 saca la estructura; Opus 5.5 genera, verifica y reintenta. Cada uno se cambia con una variable.
+- **Modelo por tarea, configurable:** Sonnet 5.5 saca la estructura, genera, verifica y reintenta, tras medirlo contra Opus y Haiku con la unidad 1. Cada uno se cambia con una variable.
 - **Nada se pierde:**
   - cada apartado terminado se guarda en disco, fuera del repo;
   - una ejecución cortada se retoma sin repetir lo hecho;

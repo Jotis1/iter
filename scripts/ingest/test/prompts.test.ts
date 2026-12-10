@@ -58,6 +58,7 @@ describe("the types in the prompts", () => {
 		expect(prompt).toContain("3 actividades de tipos distintos");
 		expect(prompt).toMatch(/«ordering» solo si/);
 		expect(prompt).toMatch(/«matching» solo si/);
+		expect(prompt).toContain("mezcla afirmaciones verdaderas y falsas");
 		for (const t of ACTIVITY_TYPES) expect(prompt).toContain(`Tipo «${t.id}»`);
 	});
 

@@ -97,7 +97,7 @@ bun run ingest --help              # todas las opciones
 - **Dos modos:**
   - por defecto, la suscripción: cada llamada es `claude -p` con un prompt de sistema propio, sin herramientas, sin servidores MCP ni ajustes del usuario;
   - con `--api`, la API de Anthropic en lotes, a mitad de precio: cada fase va en un lote, y el material, en la caché de una hora.
-- **Modelos:** Sonnet 5.5 para la estructura; Opus 5.5 para generar y verificar. Se cambian con `ITER_MODEL_STRUCTURE`, `ITER_MODEL_GENERATE` e `ITER_MODEL_VERIFY`.
+- **Modelos:** Sonnet 5.5 para todo, por defecto: en la unidad 1 generó como Opus por la mitad, y verificó con más criterio que Haiku. Se cambian con `ITER_MODEL_STRUCTURE`, `ITER_MODEL_GENERATE` e `ITER_MODEL_VERIFY`.
 - **Qué necesita en local:**
   - `ITER_SOURCES_DIR` en `scripts/ingest/.env` (copia `scripts/ingest/.env.example`): la carpeta del material, fuera del repo. Si está dentro, se niega.
   - `pdftotext` (Poppler o Xpdf). En Windows viene con MSYS2; en macOS, `brew install poppler`; en Linux, `poppler-utils`.
