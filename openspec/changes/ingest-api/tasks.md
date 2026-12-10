@@ -20,7 +20,7 @@
 - [x] 2.3 Detectar el límite de uso en el error de `claude -p` y sacar la hora a la que se repone. Verificar: tests con el texto real visto el 2026-12-10 («You've hit your 5-hour limit», seguido de la hora a la que se repone, «resets 9:50pm»), con otro error, que no cuenta como límite, y con dos fallos seguidos con el mismo error desconocido, que paran.
 - [x] 2.4 Quitar de `prompts.ts` la petición «Léelo con la herramienta Read». Verificar: `grep` sin `Read` en los prompts de generación, verificación y estructura, y los tests en verde.
 
-## 3. El Markdown del material
+## 3. El material
 
 - [x] 3.1 La conversión con `pdftotext`, sin modelo, con las marcas de página y los títulos de los apartados numerados (design, decisión 1). Verificar: tests con un extractor falso y uno con el `pdftotext` real, que se salta si no está instalado.
 - [x] 3.2 Las citas se comprueban contra el material, sin el `#` de los títulos. Verificar: tests de una cita entre líneas, de una que cruza un título y de una en otra página.
@@ -74,11 +74,11 @@
 ## 8. Medida y entrega
 
 - [x] 8.1 Comprobaciones en local: lint, typecheck, test, check:dev, check:ci, check:audit y `openspec validate ingest-api --strict`. Verificar: todo en verde.
-- [ ] 8.2 Con la suscripción del responsable, y con su visto bueno antes de cada paso:
-  - convertir el PDF de la unidad 1 y revisar el Markdown;
+- [x] 8.2 Con la suscripción del responsable, y con su visto bueno antes de cada paso:
+  - convertir el PDF de la unidad 1 y revisar el material;
   - medir `--add-activities --sections 1.1`.
 
-  Anotar aquí el umbral de la comprobación y el consumo real. Verificar: el informe de la medida.
+  Anotar aquí el consumo real. Verificar: el informe de la medida.
 
   Medida de la conversión con Sonnet (2026-12-10): 31 páginas en 4 llamadas, 1 minuto, unos 1,21 $ a precios de la API. Se descartó: `pdftotext` da las mismas palabras sin modelo (design, decisión 1).
 
