@@ -158,7 +158,7 @@ export function ActivityFrame({
 
 /**
  * Classes for every `Select` of an activity. Regula's `Select` paints its empty text («Elige») in `text-placeholder`,
- * #737373 in both themes, which falls short of AA contrast on the dark background; `text-tertiary` is Regula's token for
- * secondary text and meets it. Remove once Regula fixes it (proposal pending, see the Regula proposals).
+ * the same grey in both themes, which falls short of AA contrast on the dark background; `text-tertiary` is Regula's
+ * token for secondary text and meets it. Remove once Regula fixes it (proposal pending, see the Regula proposals).
  */
 export const SELECT_PLACEHOLDER_FIX = "[&_.text-placeholder]:text-tertiary";
