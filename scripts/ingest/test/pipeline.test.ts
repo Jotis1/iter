@@ -41,6 +41,13 @@ const test = (question: string, quote: string, page: number) => ({
 	},
 });
 
+const trueFalse = (statement: string, quote: string, page: number) => ({
+	type: "true-false",
+	quote,
+	page,
+	data: { statement, correct: true, explanation: "Lo dice el material." },
+});
+
 const SECTIONS: Record<string, unknown> = {
 	"1": {
 		lesson: {
@@ -56,8 +63,8 @@ const SECTIONS: Record<string, unknown> = {
 				page: 2,
 				activities: [
 					test("¿Qué es la socialización?", Q1, 2),
-					test(
-						"¿Qué inventa el modelo?",
+					trueFalse(
+						"La socialización es un trastorno.",
 						"la socializacion es un trastorno que se cura con descanso",
 						2,
 					),
@@ -80,7 +87,7 @@ const SECTIONS: Record<string, unknown> = {
 				definition: "Conductas que se esperan de quien ocupa una posición social.",
 				quote: Q2,
 				page: 3,
-				activities: [test("¿Qué es un rol?", Q2, 3), test("¿Quién define un rol?", Q2, 3)],
+				activities: [test("¿Qué es un rol?", Q2, 3), trueFalse("Un rol lo define el grupo.", Q2, 3)],
 			},
 		],
 	},
@@ -184,7 +191,7 @@ describe("runIngest", () => {
 		expect(content.concepts.find((c) => c.id === "cis-01/socializacion")?.status).toBe("reviewed");
 		expect(content.activities.map((a) => a.id).sort()).toEqual([
 			"cis-01/rol/test-1",
-			"cis-01/rol/test-2",
+			"cis-01/rol/true-false-1",
 			"cis-01/socializacion/test-1",
 		]);
 		expect(report.counts.activities).toEqual({ reviewed: 3, draft: 0 });
@@ -221,7 +228,7 @@ describe("runIngest", () => {
 		const report = await runIngest(o);
 		expect(report.rejected).toEqual([
 			{ id: "cis-01/rol/test-1", reasons: ["Motivo segundo de 1.1/concepto-1-actividad-1."] },
-			{ id: "cis-01/rol/test-2", reasons: ["Motivo segundo de 1.1/concepto-1-actividad-2."] },
+			{ id: "cis-01/rol/true-false-1", reasons: ["Motivo segundo de 1.1/concepto-1-actividad-2."] },
 		]);
 		expect(fake.calls.filter((c) => c.prompt.includes("se ha rechazado")).length).toBe(2);
 		const { content } = loadContent(o.contentRoot);
@@ -295,6 +302,29 @@ describe("runIngest", () => {
 		const lesson = readFileSync(join(unitDir(o), "sections", "1-la-socializacion.md"), "utf8");
 		expect(lesson).toContain("grupo-y lo hace suyo");
 		expect(lesson).not.toContain(EM_DASH);
+	});
+
+	it("keeps the first activity of a type in a concept and discards a later one of the same type («Tipos distintos»)", async () => {
+		const base = fakeModel();
+		const model: Model = async (r) => {
+			const answer = await base.model(r);
+			if (!r.prompt.includes("Tarea: genera el contenido del apartado 1.1")) return answer;
+			const section = structuredClone(answer) as { concepts: { activities: unknown[] }[] };
+			section.concepts[0]?.activities.push(test("¿Quién define un rol?", Q2, 3));
+			return section;
+		};
+		const o = setup({ model, calls: [] });
+		const report = await runIngest(o);
+		expect(report.discarded).toContainEqual({
+			where: "apartado 1.1, concepto «Rol», actividad 3",
+			reason: "repite el tipo «test» de otra actividad del concepto",
+		});
+		const ids = loadContent(o.contentRoot).content.activities.map((a) => a.id);
+		expect(ids.filter((id) => id.startsWith("cis-01/rol/")).sort()).toEqual([
+			"cis-01/rol/test-1",
+			"cis-01/rol/true-false-1",
+		]);
+		expect(formatReport(report)).toContain("repite el tipo «test»");
 	});
 
 	it("aborts a section whose answers never fit the schema, and says so", async () => {

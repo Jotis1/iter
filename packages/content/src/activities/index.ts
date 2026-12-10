@@ -1,6 +1,10 @@
 import { z } from "zod";
 import type { ActivityProblem, ActivityType, Grade } from "./contract";
+import { gapsActivity } from "./gaps";
+import { matchingActivity } from "./matching";
+import { orderingActivity } from "./ordering";
 import { testActivity } from "./test";
+import { trueFalseActivity } from "./true-false";
 
 /** The answer of a registered type once checked: the parsed answer, or the problems that make it invalid. */
 export type CheckedAnswer = { ok: true; answer: unknown } | { ok: false; problems: ActivityProblem[] };
@@ -59,7 +63,13 @@ function issues(error: z.ZodError): ActivityProblem[] {
  * The only place where activity types are registered. Adding a type is creating its folder, adding it here and giving
  * it its component in the app; the content model, the pipeline, the loading and the progress do not change.
  */
-export const ACTIVITY_TYPES: readonly RegisteredActivityType[] = [register(testActivity)];
+export const ACTIVITY_TYPES: readonly RegisteredActivityType[] = [
+	register(testActivity),
+	register(trueFalseActivity),
+	register(matchingActivity),
+	register(orderingActivity),
+	register(gapsActivity),
+];
 
 /** The registered activity type with that id, or `undefined`. */
 export function activityType(id: string): RegisteredActivityType | undefined {
@@ -77,5 +87,13 @@ export function validateActivityData(type: string, data: unknown): ActivityProbl
 }
 
 export type { ActivityProblem, ActivityType, Grade } from "./contract";
+export type { GapsAnswer, GapsData, GapsFeedback, GapsPrompt } from "./gaps";
+export { gapsActivity } from "./gaps";
+export type { MatchingAnswer, MatchingData, MatchingFeedback, MatchingPrompt } from "./matching";
+export { matchingActivity } from "./matching";
+export type { OrderingAnswer, OrderingData, OrderingFeedback, OrderingPrompt } from "./ordering";
+export { orderingActivity } from "./ordering";
 export type { TestAnswer, TestData, TestFeedback, TestPrompt } from "./test";
 export { testActivity } from "./test";
+export type { TrueFalseAnswer, TrueFalseData, TrueFalseFeedback, TrueFalsePrompt } from "./true-false";
+export { trueFalseActivity } from "./true-false";

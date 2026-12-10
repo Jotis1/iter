@@ -2,12 +2,12 @@
 
 ## 1. Tipos en `packages/content`
 
-- [ ] 1.1 Sacar a un módulo compartido el `shuffle` del test, sin cambiar su comportamiento. Verificar: los tests del tipo `test` siguen en verde.
-- [ ] 1.2 Tipo `true-false`: carpeta con su esquema, `validate`, `generation`, `rubric`, `prompt`, `answer` y `grade` (design, decisiones 1 a 4), y su línea en `index.ts`. Verificar: tests unitarios de «Sin explicación», del `prompt` sin `correct` ni `explanation`, de una respuesta sin elección rechazada y del fallo de la spec.
-- [ ] 1.3 Tipo `matching`, igual. Verificar: tests unitarios de «Pocas parejas», «Lado repetido», del `prompt` con las dos listas barajadas con un `random` fijo y sin decir qué va con qué, de «Una pareja mal» y de respuestas inválidas (una izquierda repetida o que falta, un texto de la derecha que no existe).
-- [ ] 1.4 Tipo `ordering`, igual. Verificar: tests unitarios de «Elementos repetidos», del `prompt` que nunca sale en el orden correcto (también con un `random` que lo daría), de un orden mal con las marcas por posición y de «Orden incompleto».
-- [ ] 1.5 Tipo `gaps`, igual. Verificar: tests unitarios de «Hueco que falta en el texto», de un `{{n}}` repetido o fuera de rango, de «Distractor que repite una correcta», de los `segments` del `prompt`, de «Un hueco mal» y de una palabra fuera del banco.
-- [ ] 1.6 Comprobar que los cuatro salen en el JSON Schema de la ingesta (`activityJsonSchema`) y que `validateActivityData` valida un YAML de cada tipo. Verificar: tests de `packages/content` y `scripts/ingest` en verde.
+- [x] 1.1 Sacar a un módulo compartido el `shuffle` del test, sin cambiar su comportamiento. Verificar: los tests del tipo `test` siguen en verde.
+- [x] 1.2 Tipo `true-false`: carpeta con su esquema, `validate`, `generation`, `rubric`, `prompt`, `answer` y `grade` (design, decisiones 1 a 4), y su línea en `index.ts`. Verificar: tests unitarios de «Sin explicación», del `prompt` sin `correct` ni `explanation`, de una respuesta sin elección rechazada y del fallo de la spec.
+- [x] 1.3 Tipo `matching`, igual. Verificar: tests unitarios de «Pocas parejas», «Lado repetido», del `prompt` con las dos listas barajadas con un `random` fijo y sin decir qué va con qué, de «Una pareja mal» y de respuestas inválidas (una izquierda repetida o que falta, un texto de la derecha que no existe).
+- [x] 1.4 Tipo `ordering`, igual. Verificar: tests unitarios de «Elementos repetidos», del `prompt` que nunca sale en el orden correcto (también con un `random` que lo daría), de un orden mal con las marcas por posición y de «Orden incompleto».
+- [x] 1.5 Tipo `gaps`, igual. Verificar: tests unitarios de «Hueco que falta en el texto», de un `{{n}}` repetido o fuera de rango, de «Distractor que repite una correcta», de los `segments` del `prompt`, de «Un hueco mal» y de una palabra fuera del banco.
+- [x] 1.6 Comprobar que los cuatro salen en el JSON Schema de la ingesta (`activityJsonSchema`) y que `validateActivityData` valida un YAML de cada tipo. Verificar: tests de `packages/content` y `scripts/ingest` en verde.
 
 ## 2. Componentes en `apps/web`
 
@@ -25,8 +25,8 @@
 
 ## 4. Ingesta
 
-- [ ] 4.1 `AMOUNTS.activitiesPerConcept = 3`, prompt de sección con tipos distintos según el concepto y regla de la cita generalizada (design, decisión 6). Verificar: tests de los prompts que comprueban el número, la petición de tipos distintos y que salen las instrucciones de los cinco tipos.
-- [ ] 4.2 Descartar una actividad de un tipo repetido en un concepto y contarlo en el informe. Verificar: test del pipeline con una respuesta del modelo simulada que repite un tipo («Tipos distintos»).
+- [x] 4.1 `AMOUNTS.activitiesPerConcept = 3`, prompt de sección con tipos distintos según el concepto y regla de la cita generalizada (design, decisión 6). Verificar: tests de los prompts que comprueban el número, la petición de tipos distintos y que salen las instrucciones de los cinco tipos.
+- [x] 4.2 Descartar una actividad de un tipo repetido en un concepto y contarlo en el informe. Verificar: test del pipeline con una respuesta del modelo simulada que repite un tipo («Tipos distintos»). Además, un reintento que cambia a un tipo que ya tiene otra actividad del concepto se descarta igual. Los datos de prueba del pipeline pasan a un test y un verdadero o falso por concepto.
 
 ## 5. Documentación y cierre
 
