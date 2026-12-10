@@ -14,6 +14,8 @@ Aquí está el contenido que Iter enseña, generado por el pipeline de ingesta (
 
 - **Apartados:** un archivo Markdown por apartado o subapartado, con su frontmatter y el texto de la lección. El texto no admite HTML.
 - **Conceptos:** un archivo YAML por concepto, con su definición y sus actividades. Una actividad siempre cuelga de un concepto.
+- **Actividades:** de los tipos registrados en `packages/content`: `test`, `true-false`, `matching`, `ordering` y `gaps`. La ingesta genera tres por concepto, de tipos distintos.
+- **Textos sin repetir:** en `matching`, `ordering` y `gaps` las respuestas nombran las piezas por su texto, así que la validación no deja repetir un texto dentro de una actividad.
 - **Identificadores:** estables y legibles: `cis-01` para la unidad, `cis-01/2.1.1` para un apartado, `cis-01/socializacion` para un concepto y `cis-01/socializacion/test-1` para una actividad.
 - **Origen:** cada apartado, concepto y actividad apunta al PDF del que sale con `source`: el nombre del archivo, la página y el SHA-256 de la cita normalizada. El texto del material nunca se guarda aquí.
 

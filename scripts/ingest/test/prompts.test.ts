@@ -1,5 +1,15 @@
+import { ACTIVITY_TYPES } from "me.jotis.iter.content";
 import { describe, expect, it } from "vitest";
-import { jsonSchemaOf, plainTypography, sectionAnswer, structureAnswer } from "../src/prompts";
+import {
+	AMOUNTS,
+	jsonSchemaOf,
+	plainTypography,
+	type SectionContext,
+	sectionAnswer,
+	sectionPrompt,
+	structureAnswer,
+	verificationPrompt,
+} from "../src/prompts";
 
 describe("jsonSchemaOf", () => {
 	it("leaves out `$schema`, which claude -p rejects", () => {
@@ -22,5 +32,35 @@ describe("plainTypography", () => {
 			b: "l-l",
 			n: 3,
 		});
+	});
+});
+
+describe("the types in the prompts", () => {
+	const s: SectionContext = {
+		number: "2.3",
+		title: "Actitudes",
+		first_page: 13,
+		last_page: 14,
+		outline: "2.3 Actitudes",
+	};
+
+	it("types an activity of every registered type in the answer's schema", () => {
+		const json = JSON.stringify(jsonSchemaOf(sectionAnswer));
+		for (const id of ["test", "true-false", "matching", "ordering", "gaps"])
+			expect(json).toContain(`"const":"${id}"`);
+	});
+
+	it("asks for 3 activities per concept, of different types chosen by the concept", () => {
+		const prompt = sectionPrompt("u.pdf", s);
+		expect(AMOUNTS.activitiesPerConcept).toBe(3);
+		expect(prompt).toContain("3 actividades de tipos distintos");
+		expect(prompt).toMatch(/«ordering» solo si/);
+		expect(prompt).toMatch(/«matching» solo si/);
+		for (const t of ACTIVITY_TYPES) expect(prompt).toContain(`Tipo «${t.id}»`);
+	});
+
+	it("gives the verifier the rubric of every type", () => {
+		const prompt = verificationPrompt("u.pdf", s, []);
+		for (const t of ACTIVITY_TYPES) expect(prompt).toContain(`Actividad «${t.id}»`);
 	});
 });

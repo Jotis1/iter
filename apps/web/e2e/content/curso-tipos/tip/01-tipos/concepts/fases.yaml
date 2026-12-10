@@ -1,0 +1,28 @@
+id: tip-01/fases
+section: tip-01/1
+order: 2
+name: fases
+definition: Fases de la relación entre grupos.
+status: reviewed
+source:
+    file: E2E_02.pdf
+    page: 1
+    quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: tip-01/fases/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: E2E_02.pdf
+          page: 1
+          quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena las fases de la relación entre grupos.
+          items: [Contacto, Conflicto, Acomodación, Asimilación]
+          explanation: Es el orden del ciclo de relaciones.

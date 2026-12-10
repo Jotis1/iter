@@ -187,6 +187,18 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 		return problems.length === 0;
 	};
 
+	// The activities of a concept are of different types (specs/content-ingest, «Generación por unidad»): the first one
+	// stays and a later one of the same type is discarded, like an element whose quote is not on its page
+	const repeatsType = (
+		where: string,
+		type: string,
+		others: readonly Element<ActivityAnswer>[],
+	): boolean => {
+		if (!others.some((o) => o.answer.type === type)) return false;
+		report.discarded.push({ where, reason: `repite el tipo «${type}» de otra actividad del concepto` });
+		return true;
+	};
+
 	const processSection = async (s: (typeof sections)[number]): Promise<SectionResult | null> => {
 		const context: SectionContext = { ...s, outline };
 		const at = `apartado ${s.number}`;
@@ -209,6 +221,7 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 			for (const [ai, a] of activities.entries()) {
 				const aw = `${where}, actividad ${ai + 1}`;
 				if (!validActivity(aw, a)) continue;
+				if (repeatsType(aw, a.type, kept)) continue;
 				const as = sourceOf(aw, a);
 				if (as) kept.push({ answer: a, source: as, status: "draft", review: approved() });
 			}
@@ -282,6 +295,12 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 			if (review.verdict === "rejected") retry.push(slot);
 		});
 
+		// The other activities of the concept an activity belongs to
+		const siblingsOf = (slot: Slot): Element<ActivityAnswer>[] =>
+			result.concepts
+				.find((c) => c.activities.includes(slot.element as Element<ActivityAnswer>))
+				?.activities.filter((a) => a !== slot.element) ?? [];
+
 		// One retry: regenerate each rejected element with the reasons, check it and verify all of them again
 		const regenerated: Slot[] = [];
 		for (const slot of retry) {
@@ -293,6 +312,11 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 					regenerationPrompt(o.pdfName, context, slot.item, slot.element.review.reasons),
 				)) as { quote: string; page: number };
 				if (slot.item.kind === "actividad" && !validActivity(where, fresh as ActivityAnswer))
+					continue;
+				if (
+					slot.item.kind === "actividad" &&
+					repeatsType(where, (fresh as ActivityAnswer).type, siblingsOf(slot))
+				)
 					continue;
 				const source = sourceOf(where, fresh);
 				if (!source) continue;

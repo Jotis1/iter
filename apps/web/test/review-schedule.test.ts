@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { dayOf, pickTest, type ScheduledAnswer, schedule } from "@/features/review/schedule";
+import { dayOf, pickActivity, type ScheduledAnswer, schedule } from "@/features/review/schedule";
 
 // specs/spaced-repetition: «Cajas e intervalos», «Primera respuesta», «Fallo», «Acierto», «Calendario calculado» and
-// «Qué test se pregunta». Times are noon in Madrid unless a test is about midnight.
+// «Qué actividad se pregunta». Times are noon in Madrid unless a test is about midnight.
 
 const at = (day: string, time = "12:00:00+01:00") => new Date(`${day}T${time}`);
 const answer = (
@@ -37,6 +37,13 @@ describe("dayOf", () => {
 describe("schedule", () => {
 	it("puts a concept in box 1, due the next day, with its first answer, even when right", () => {
 		expect(slotOf([answer("2026-03-02", true)])).toEqual({ box: 1, due: dayNumber("2026-03-03") });
+	});
+
+	it("puts a concept in box 1 with a first answer of another type, even when wrong («Primera respuesta de otro tipo»)", () => {
+		expect(slotOf([answer("2026-03-02", false, "c/ordering-1")])).toEqual({
+			box: 1,
+			due: dayNumber("2026-03-03"),
+		});
 	});
 
 	it("leaves out concepts with no answers", () => {
@@ -98,15 +105,15 @@ describe("schedule", () => {
 	});
 });
 
-describe("pickTest", () => {
+describe("pickActivity", () => {
 	it("asks the test answered longest ago", () => {
 		const answers = [answer("2026-03-01", true, "c/test-2"), answer("2026-03-07", true, "c/test-1")];
-		expect(pickTest(["c/test-1", "c/test-2"], answers)).toBe("c/test-2");
+		expect(pickActivity(["c/test-1", "c/test-2"], answers)).toBe("c/test-2");
 	});
 
 	it("asks a test never answered before any answered one", () => {
 		const answers = [answer("2026-03-01", true, "c/test-1"), answer("2026-03-02", true, "c/test-2")];
-		expect(pickTest(["c/test-1", "c/test-2", "c/test-3"], answers)).toBe("c/test-3");
+		expect(pickActivity(["c/test-1", "c/test-2", "c/test-3"], answers)).toBe("c/test-3");
 	});
 
 	it("goes by the last answer of each test, and by order on a tie", () => {
@@ -115,11 +122,19 @@ describe("pickTest", () => {
 			answer("2026-03-02", true, "c/test-2"),
 			answer("2026-03-05", true, "c/test-1"),
 		];
-		expect(pickTest(["c/test-1", "c/test-2"], answers)).toBe("c/test-2");
-		expect(pickTest(["c/test-1", "c/test-2"], [])).toBe("c/test-1");
+		expect(pickActivity(["c/test-1", "c/test-2"], answers)).toBe("c/test-2");
+		expect(pickActivity(["c/test-1", "c/test-2"], [])).toBe("c/test-1");
+	});
+
+	it("asks the activity answered longest ago, whatever its type («Rotación»)", () => {
+		const answers = [
+			answer("2026-03-09", true, "c/test-1"),
+			answer("2026-03-03", true, "c/true-false-1"),
+		];
+		expect(pickActivity(["c/test-1", "c/true-false-1"], answers)).toBe("c/true-false-1");
 	});
 
 	it("asks nothing when the concept has no tests", () => {
-		expect(pickTest([], [])).toBeUndefined();
+		expect(pickActivity([], [])).toBeUndefined();
 	});
 });
