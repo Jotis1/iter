@@ -1,0 +1,61 @@
+id: cis-01/innovacion-social
+section: cis-01/3.3
+order: 5
+name: Innovación social
+definition: Proceso fundamental de la vida social, no una forma de desviación. Supone un conflicto entre las fuerzas de cambio y las de control, implica crear actitudes nuevas o cambiar juicios existentes y puede venir desde arriba (líderes) o desde abajo (una minoría).
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 6acf601420ac14b57cf6ab6b2969525fc2527b1abebc9372775864f6a75c2175
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/innovacion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 6acf601420ac14b57cf6ab6b2969525fc2527b1abebc9372775864f6a75c2175
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones sobre la innovación social son correctas según el material?
+          options:
+              - text: Es un proceso fundamental de la existencia social.
+                correct: true
+                explanation: El material indica que es preciso tomar la innovación social como un proceso fundamental de la existencia social.
+              - text: No debe entenderse como una forma de desviación.
+                correct: true
+                explanation: El material afirma expresamente que la innovación social no es una forma de desviación.
+              - text: Es una forma de no conformidad con las normas del grupo.
+                correct: false
+                explanation: El material niega que la innovación social sea una forma de no conformidad.
+              - text: Es un fenómeno excepcional, ajeno al funcionamiento habitual de la sociedad.
+                correct: false
+                explanation: Según el material, la innovación social no es algo excepcional, sino un proceso fundamental de la existencia social.
+    - id: cis-01/innovacion-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: a53d7e06afdb9fc43a4a248c9ce74d45af28f6615234dd74dcb02db993a99888
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una asociación, un pequeño grupo de socios consigue que se adopte una nueva forma de trabajar que la dirección no había propuesto. ¿Qué tipo de innovación es?
+          options:
+              - text: Innovación desde abajo, porque el cambio surge de la acción de una minoría.
+                correct: true
+                explanation: El material explica que la innovación desde abajo resulta de la acción de una minoría.
+              - text: Innovación desde arriba, porque el cambio afecta a toda la asociación.
+                correct: false
+                explanation: La innovación desde arriba consiste en cambios impuestos por líderes o personas con autoridad, y aquí no es así.
+              - text: No es innovación, sino una conducta desviada del grupo.
+                correct: false
+                explanation: El material afirma que la innovación no es desviación, sino un proceso fundamental de la vida social.

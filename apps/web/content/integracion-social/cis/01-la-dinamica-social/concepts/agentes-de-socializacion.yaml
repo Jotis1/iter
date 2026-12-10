@@ -1,0 +1,64 @@
+id: cis-01/agentes-de-socializacion
+section: cis-01/1.3
+order: 1
+name: Agentes de socialización
+definition: Personas e instituciones que se ocupan de que el individuo interiorice de forma efectiva la estructura social. Una persona actúa como agente socializador cuando tiene capacidad para influir en nuestro comportamiento.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 0a957cbddffcd966e1541c96a1dd90b21c72ec21358c8a1ca57354a79673737a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/agentes-de-socializacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: de59041d6af605eba4dff6b7af82b130dd7c234dafd5b9e5e0389acdda180f49
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué condición debe cumplir una persona de nuestra vida cotidiana para considerarse un agente socializador?
+          options:
+              - text: Tener capacidad para influir en nuestro comportamiento.
+                correct: true
+                explanation: Correcta. El material indica que una persona con la que interaccionamos es agente socializador siempre que pueda influir en nuestro comportamiento.
+              - text: Formar parte de una institución oficial, como la escuela.
+                correct: false
+                explanation: Incorrecta. Los agentes pueden ser personas o instituciones; no se exige pertenecer a una institución.
+              - text: Ser un familiar directo de la persona.
+                correct: false
+                explanation: "Incorrecta. La familia es un agente fundamental, pero no el único: también lo son la escuela, los iguales o la comunidad."
+              - text: Tener más edad que la persona a la que socializa.
+                correct: false
+                explanation: Incorrecta. Los grupos de iguales también son agentes socializadores, y con ellos la relación es más simétrica.
+    - id: cis-01/agentes-de-socializacion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 8484b8caa28313240525313ea4be88b92fdd4829c260409632c56c42e9c0b765
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿a través de qué vías se lleva a cabo el proceso de socialización?
+          options:
+              - text: El contacto con personas.
+                correct: true
+                explanation: Correcta. El contacto con personas es una de las vías de socialización que se mencionan.
+              - text: El contacto con instituciones.
+                correct: true
+                explanation: Correcta. Las instituciones también son vías de socialización.
+              - text: Los medios de comunicación y el uso de las nuevas tecnologías.
+                correct: true
+                explanation: Correcta. El material incluye expresamente los medios de comunicación y las nuevas tecnologías.
+              - text: Únicamente la familia, ya que el resto de contextos solo transmite información.
+                correct: false
+                explanation: Incorrecta. La socialización se produce en muchos contextos, no solo en la familia.

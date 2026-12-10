@@ -1,0 +1,64 @@
+id: cis-01/desindividuacion
+section: cis-01/2.1
+order: 3
+name: Desindividuación
+definition: Estado subjetivo en el que la persona, dentro de una multitud, se preocupa menos por la evaluación social, pierde su identidad y con ella las restricciones que normalmente limitan su conducta.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 1382da7aaba171d99a06f95290c6873b17c11ac400cf6725fdb9ce8e7cec4be8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/desindividuacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 8eeeb1fca9e6af53afcdd44f89664ef340b7c44ac8fd23889457a80a7d10ff91
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes factores refuerzan la conducta en un estado de desindividuación, según el material?
+          options:
+              - text: El anonimato
+                correct: true
+                explanation: "Correcto: el anonimato figura entre los factores que refuerzan la conducta en la desindividuación."
+              - text: La difusión de la responsabilidad
+                correct: true
+                explanation: "Correcto: la difusión de la responsabilidad es uno de los factores citados."
+              - text: La magnitud del grupo
+                correct: true
+                explanation: "Correcto: el tamaño del grupo aparece entre los factores que refuerzan la conducta."
+              - text: Una mayor preocupación por cómo nos valoran los demás
+                correct: false
+                explanation: "Incorrecto: la desindividuación implica justo lo contrario, una disminución de la preocupación por la evaluación social."
+    - id: cis-01/desindividuacion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: b267f719a29b10a5ae25cda5979b9fff8fe4d8f306c5dbb90e22bbb59f3e3a68
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué le ocurre a una persona en una multitud cuando se encuentra en estado de desindividuación?
+          options:
+              - text: Pierde su identidad y las restricciones que normalmente limitan su conducta
+                correct: true
+                explanation: "Correcto: el material afirma que el individuo en multitud pierde su identidad y con ello esas restricciones."
+              - text: Refuerza su identidad personal frente al grupo
+                correct: false
+                explanation: "Incorrecto: en la desindividuación la identidad se pierde, no se refuerza."
+              - text: Controla más su conducta porque se siente observada
+                correct: false
+                explanation: "Incorrecto: disminuye la preocupación por la evaluación social, por lo que desaparecen límites, no aumenta el control."
+              - text: Actúa solo según actitudes que ya tenía antes de unirse a la multitud
+                correct: false
+                explanation: "Incorrecto: actuar según predisposiciones previas compartidas es lo que plantea la convergencia."

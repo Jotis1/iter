@@ -1,0 +1,61 @@
+id: cis-01/adquisicion-y-uso-de-los-estereotipos
+section: cis-01/2.5
+order: 2
+name: Adquisición y uso de los estereotipos
+definition: "Los estereotipos no son innatos: se aprenden en la interacción social. Todas las personas los crean y utilizan, pero en ellas puede convivir también la capacidad de prescindir de ellos y responder a cada individuo."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: 30ef42c79752cb27d02aa762b449e1b06933371673d46c6fa9bd72fcedf82e91
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/adquisicion-y-uso-de-los-estereotipos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 7ac2471c92ec3c9931d896e3827bbd850d17ec5f8ea8d9410a4369733eefedc1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el origen de los estereotipos según el material?
+          options:
+              - text: Son adquiridos y se aprenden en la interacción social.
+                correct: true
+                explanation: El material indica que no son innatos, sino aprendidos al relacionarnos con los demás.
+              - text: Son innatos y se heredan biológicamente.
+                correct: false
+                explanation: El material afirma expresamente que los estereotipos no son innatos.
+              - text: Aparecen solo en la edad adulta, cuando la persona ya tiene opiniones formadas.
+                correct: false
+                explanation: El material vincula la creación de estereotipos con las primeras etapas del desarrollo, no solo con la edad adulta.
+              - text: Solo los forman las personas que ya tienen prejuicios hacia un grupo.
+                correct: false
+                explanation: Todas las personas crean y utilizan estereotipos; además, el estereotipo es la creencia que puede llevar al prejuicio, no al revés.
+    - id: cis-01/adquisicion-y-uso-de-los-estereotipos/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: d9bdcdde46bd12b708fd21ea5cf9dbdf6fe14476cc2b45a45a5b6797f7e45294
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Si todas las personas usan estereotipos, ¿qué puede pasar cuando alguien conoce a un miembro de un grupo estereotipado?
+          options:
+              - text: Puede dejar de lado el estereotipo, distinguir entre el individuo y la clase estereotipada y responder a esa persona concreta.
+                correct: true
+                explanation: El material señala que la tendencia a usar estereotipos puede convivir con la capacidad de prescindir de ellos.
+              - text: Responderá siempre según el estereotipo, porque no es posible prescindir de él.
+                correct: false
+                explanation: Aunque no podemos funcionar sin estereotipos, el material afirma que sí es posible prescindir de ellos en cada caso.
+              - text: Solo podrá distinguir al individuo si antes elimina por completo todos sus estereotipos.
+                correct: false
+                explanation: "El material habla de coexistencia: la tendencia y la capacidad de prescindir conviven en la misma persona."

@@ -1,0 +1,64 @@
+id: cis-01/sociologia
+section: cis-01/2
+order: 1
+name: Sociología
+definition: Ciencia que estudia de forma sistemática la sociedad, la acción social y los grupos sociales, analizando su organización interna, las relaciones entre sus miembros y con el sistema, y su grado de cohesión.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: e45d2085724c30381e8933e6bc71cb47dfa9906bad6980cd4d4a1962f4190f29
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/sociologia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: e62ae0118e2085dd211c18c33f62c64a32cbfbb0849fa08d31fe933d68e2c6c0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aspectos de los grupos sociales analiza la sociología?
+          options:
+              - text: Las formas internas de organización del grupo.
+                correct: true
+                explanation: Es uno de los aspectos que, según el material, analiza la sociología.
+              - text: El grado de cohesión existente en la estructura social.
+                correct: true
+                explanation: El material incluye expresamente la cohesión de la estructura social entre los objetos de análisis de la sociología.
+              - text: Las relaciones que los sujetos mantienen entre sí y con el sistema.
+                correct: true
+                explanation: La sociología estudia tanto las relaciones entre los sujetos como su relación con el sistema.
+              - text: Los cambios celulares y biológicos de cada miembro del grupo.
+                correct: false
+                explanation: Los cambios biológicos no forman parte del objeto de la sociología, que se centra en la organización, las relaciones y la cohesión social.
+    - id: cis-01/sociologia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 322a13e9f6c1315a403a1ef75d1b478c07904ceef73464ba3fabe82c94b3d9bb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Para la sociología, ¿qué es un grupo social?
+          options:
+              - text: Un conjunto de individuos que conviven agrupados en diversos tipos de asociaciones.
+                correct: true
+                explanation: Es la definición de grupo social que da el material al presentar la sociología.
+              - text: Un individuo aislado que actúa según sus propios procesos mentales.
+                correct: false
+                explanation: Un individuo aislado no constituye un grupo; el grupo social implica convivencia entre varios individuos.
+              - text: Una multitud pasajera reunida al azar sin ningún tipo de asociación.
+                correct: false
+                explanation: El material define el grupo social como individuos que conviven agrupados en asociaciones, no como una reunión casual.
+              - text: Un conjunto de procesos psicológicos que explican la conducta individual.
+                correct: false
+                explanation: Esto se acerca al enfoque de la psicología social, no a la definición de grupo social.

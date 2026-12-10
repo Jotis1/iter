@@ -1,0 +1,63 @@
+id: cis-01/retroalimentacion-con-los-demas
+section: cis-01/1.4
+order: 4
+name: Retroalimentación con los demás
+definition: Proceso por el que la conversación constante con otras personas, al compartir puntos de vista y experiencias, ayuda a replantear los propios pensamientos y a modificar el autoconcepto. Sin ella se tendría una visión egocéntrica.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: 3de4cca9e6b5f28207b18f9d77592b8d8d3e77594509c0a3d388145c7e343972
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/retroalimentacion-con-los-demas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 3de4cca9e6b5f28207b18f9d77592b8d8d3e77594509c0a3d388145c7e343972
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué papel tiene la relación con los demás en la construcción del autoconcepto?
+          options:
+              - text: El significado que otros dan a lo que hemos vivido nos ayuda a replantear nuestros propios pensamientos.
+                correct: true
+                explanation: El material explica que la conversación con los demás funciona como retroalimentación y ayuda a revisar el propio punto de vista.
+              - text: Ninguno, porque el autoconcepto depende solo de lo que la persona piensa de sí misma.
+                correct: false
+                explanation: El material insiste en que el autoconcepto también se crea y se modifica gracias a la relación y la comunicación con los demás.
+              - text: Los demás imponen una imagen fija que la persona ya no puede cambiar.
+                correct: false
+                explanation: La relación con los demás permite crear una y otra vez el propio punto de vista, no fijarlo para siempre.
+    - id: cis-01/retroalimentacion-con-los-demas/test-2
+      type: test
+      status: draft
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: da7cce8b629b4b975be41f9d5fa49443f48d8d9ad5f6cfe75f1b07a098e643f1
+      review:
+          verdict: rejected
+          reasons:
+              - La cita no contiene la idea de la visión egocéntrica, que es lo que hace correcta la primera opción correcta.
+              - La cita empieza a mitad de frase («sino que también...») y corta la idea.
+      data:
+          question: Según el material, ¿qué ocurriría si una persona construyera su autoconcepto solo a partir de sus propias experiencias, sin contrastarlas con nadie?
+          options:
+              - text: Tendría una visión egocéntrica, porque no verificaría sus significados con los demás.
+                correct: true
+                explanation: El material indica que producir el propio significado sin verificarlo con los demás crea una visión egocéntrica.
+              - text: Su autoconcepto sería más objetivo, porque no tendría influencias externas.
+                correct: false
+                explanation: El material no lo presenta como más objetivo, sino como una visión egocéntrica.
+              - text: No habría crecimiento humano, porque el autoconcepto necesita compartirse.
+                correct: true
+                explanation: El material afirma que si no se comparte, no hay crecimiento humano.
+              - text: Su autoconcepto sería más positivo y estable.
+                correct: false
+                explanation: El material no establece esa relación. Destaca la necesidad de la comunicación con los demás.

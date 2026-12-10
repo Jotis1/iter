@@ -1,0 +1,61 @@
+id: cis-01/discriminacion-positiva
+section: cis-01/2.7
+order: 6
+name: Discriminación positiva
+definition: Políticas sociales dirigidas a mejorar la calidad de vida de grupos desfavorecidos, dándoles la oportunidad de conseguir alimentos y de disponer de derechos civiles.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 378ff7e874e83e66f22fe6361ec15e6d58b57e3e6ccdb946f8ccba70c678f9cd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/discriminacion-positiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 378ff7e874e83e66f22fe6361ec15e6d58b57e3e6ccdb946f8ccba70c678f9cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué se diferencia la discriminación positiva de los demás tipos de discriminación descritos en el material?
+          options:
+              - text: Busca mejorar la calidad de vida de grupos desfavorecidos, en lugar de perjudicar a un grupo.
+                correct: true
+                explanation: El material la define como políticas sociales dirigidas a mejorar la calidad de vida de grupos desfavorecidos.
+              - text: Es un rechazo causado por la incomprensión de las ideas de otras personas.
+                correct: false
+                explanation: Eso describe la discriminación ideológica, no la positiva.
+              - text: Es una forma de rechazo hacia las minorías raciales.
+                correct: false
+                explanation: Eso corresponde a la discriminación racial; la positiva pretende favorecer a grupos desfavorecidos.
+    - id: cis-01/discriminacion-positiva/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 378ff7e874e83e66f22fe6361ec15e6d58b57e3e6ccdb946f8ccba70c678f9cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué oportunidades proporcionan a los grupos desfavorecidos las políticas de discriminación positiva?
+          options:
+              - text: La oportunidad de conseguir alimentos.
+                correct: true
+                explanation: El material menciona expresamente la oportunidad de conseguir alimentos.
+              - text: La oportunidad de disponer de derechos civiles.
+                correct: true
+                explanation: El material incluye también la posibilidad de disponer de derechos civiles.
+              - text: La retirada de derechos a otros grupos de la sociedad.
+                correct: false
+                explanation: El material no habla de quitar derechos a nadie; estas políticas buscan mejorar la vida de los grupos desfavorecidos.
+              - text: La exención de cumplir las normas sociales.
+                correct: false
+                explanation: El material no menciona nada parecido; se centra en alimentos y derechos civiles.

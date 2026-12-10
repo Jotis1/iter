@@ -1,0 +1,64 @@
+id: cis-01/proceso-de-atribucion
+section: cis-01/2.2
+order: 1
+name: Proceso de atribución
+definition: Tendencia más o menos automática a inferir las motivaciones, rasgos, intenciones y capacidades de otras personas a partir de la observación de su conducta, buscando una causa o explicación para lo que hacen.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: ba78a34b11ec053888e684b129e96b291e34170fed03f3e18b8011afca8cf19c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/proceso-de-atribucion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: ba78a34b11ec053888e684b129e96b291e34170fed03f3e18b8011afca8cf19c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aspectos de otra persona tratamos de inferir mediante el proceso de atribución?
+          options:
+              - text: Sus motivaciones y sus intenciones.
+                correct: true
+                explanation: "Correcto: el material indica que la atribución consiste en inferir, entre otras cosas, las motivaciones e intenciones de los demás."
+              - text: Sus rasgos y sus capacidades.
+                correct: true
+                explanation: "Correcto: los rasgos y las capacidades también forman parte de lo que inferimos al observar la conducta ajena."
+              - text: Su historia familiar completa, a partir de lo que nos cuentan otras personas.
+                correct: false
+                explanation: "Incorrecto: la atribución se basa en la observación de la conducta, no en relatos de terceros sobre la historia de la persona."
+              - text: Las normas que el grupo impone a sus miembros.
+                correct: false
+                explanation: "Incorrecto: eso se relaciona con la conformación social de la conducta, no con la atribución, que busca explicar las acciones de una persona."
+    - id: cis-01/proceso-de-atribucion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 36f7d65e82c47ef3dad2451e25eb14c3ae6c1fefa5b0c3a423e89647b3992203
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuándo comienza y cuándo termina el proceso atributivo?
+          options:
+              - text: Comienza con la observación de una conducta y termina cuando el observador cree encontrar la causa que la produjo.
+                correct: true
+                explanation: "Correcto: así delimita el material el inicio y el final del proceso atributivo."
+              - text: Comienza cuando el observador conoce la causa y termina cuando predice la conducta futura.
+                correct: false
+                explanation: "Incorrecto: la causa no se conoce al principio; encontrarla es precisamente lo que pone fin al proceso."
+              - text: Comienza cuando la persona observada explica sus motivos y termina cuando el observador los acepta.
+                correct: false
+                explanation: "Incorrecto: el proceso lo realiza el observador a partir de la conducta que ve, no de las explicaciones de la persona observada."
+              - text: Comienza con una emoción hacia la persona y termina cuando esa emoción desaparece.
+                correct: false
+                explanation: "Incorrecto: el punto de partida es la observación de una conducta, no una emoción."

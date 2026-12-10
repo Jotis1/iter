@@ -1,0 +1,64 @@
+id: cis-01/condiciones-de-las-redes-comunitarias
+section: cis-01/4
+order: 2
+name: Condiciones de las redes comunitarias
+definition: "Requisitos que debe reunir una red para considerarse comunitaria. La primera condición es la independencia: la red no debe depender de sectores gubernamentales, empresariales ni de otros que representen intereses ajenos a los de la comunidad en la que surge."
+status: draft
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: 3061c038852e42e5dd95426f90d7384c74c52dc3151953a148a04be87404855b
+review:
+    verdict: rejected
+    reasons:
+        - "La definición no explica el concepto en conjunto: dice que son requisitos y luego solo desarrolla la independencia, que es una de las once condiciones de la página 28."
+        - Quien la lea sin ver el resto puede pensar que la independencia es lo esencial de las condiciones. Faltan ideas clave del material, como la participación, la organización horizontal o la pluralidad de miembros.
+        - La cita solo respalda la independencia, no el concepto general de condiciones que deben tener las redes comunitarias.
+activities:
+    - id: cis-01/condiciones-de-las-redes-comunitarias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 3061c038852e42e5dd95426f90d7384c74c52dc3151953a148a04be87404855b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una red vecinal pasa a estar controlada por una empresa que busca sus propios beneficios. ¿Qué condición de las redes comunitarias deja de cumplirse?
+          options:
+              - text: La independencia respecto de sectores que representan intereses ajenos a la comunidad.
+                correct: true
+                explanation: Correcto. Las redes comunitarias deben ser independientes de sectores gubernamentales, empresariales o de otros con intereses ajenos a la comunidad.
+              - text: La estabilidad, porque la red deja de tener permanencia en el tiempo.
+                correct: false
+                explanation: Incorrecto. La situación descrita no afecta a la permanencia de la red, sino a su independencia.
+              - text: Ninguna, porque una empresa puede dirigir la red si aporta recursos.
+                correct: false
+                explanation: Incorrecto. Que la red dependa de intereses empresariales ajenos a la comunidad vulnera la condición de independencia.
+    - id: cis-01/condiciones-de-las-redes-comunitarias/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: b1169e4b810868ba67109cb899500dda800d411ecdfe92ece5309fdcbc24d1ef
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué tipo de organización interna corresponde a una red comunitaria?
+          options:
+              - text: Una organización horizontal, sin sistemas jerárquicos.
+                correct: true
+                explanation: Correcto. Una de las condiciones de las redes comunitarias es tener una organización horizontal que no supone jerarquías.
+              - text: Una organización piramidal, con un mando único en la cúspide.
+                correct: false
+                explanation: Incorrecto. La estructura piramidal es jerárquica, lo contrario de lo que exige una red comunitaria.
+              - text: Una organización por niveles en la que los miembros de base solo ejecutan órdenes.
+                correct: false
+                explanation: Incorrecto. Esta organización es jerárquica y, además, choca con la condición de que todos los miembros puedan participar.
+              - text: Una organización dirigida desde la administración pública.
+                correct: false
+                explanation: Incorrecto. Además de ser jerárquica, vulneraría la independencia respecto de los sectores gubernamentales.

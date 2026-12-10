@@ -1,0 +1,64 @@
+id: cis-01/persuasion-o-cambio-de-actitudes
+section: cis-01/3.4
+order: 2
+name: Persuasión o cambio de actitudes
+definition: Técnica o proceso de influencia social, de carácter intencional, que busca modificar las actitudes de una persona para cambiar su comportamiento.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: 68ad20cb37694e92ea1a27c996e1c8f67df6cd475e78268994f631b738724ab2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/persuasion-o-cambio-de-actitudes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 68ad20cb37694e92ea1a27c996e1c8f67df6cd475e78268994f631b738724ab2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el mecanismo que caracteriza a la persuasión?
+          options:
+              - text: Modificar las actitudes de una persona para cambiar así su comportamiento
+                correct: true
+                explanation: El material define la persuasión como un cambio de actitudes que busca cambiar el comportamiento.
+              - text: Dar órdenes directas desde una autoridad legítima para que la persona las cumpla
+                correct: false
+                explanation: Eso corresponde a la obediencia social, otra forma de influencia distinta de la persuasión.
+              - text: Imponer una norma de grupo mediante sanciones, sin actuar sobre las actitudes
+                correct: false
+                explanation: La persuasión actúa precisamente sobre las actitudes; no se basa en imponer normas mediante sanciones.
+              - text: Transmitir información neutra sin intención de cambiar la conducta
+                correct: false
+                explanation: La persuasión siempre busca influir en el comportamiento a través del cambio de actitudes.
+    - id: cis-01/persuasion-o-cambio-de-actitudes/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 846db001f34a135c250e7b673d63b03163b4f42e5a3871ce4156d1af1ea22d17
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué relación hay entre la influencia no intencionada y la persuasión?
+          options:
+              - text: La influencia puede ser no intencionada, pero la persuasión es la forma intencional de influencia
+                correct: true
+                explanation: El material reconoce que la influencia no siempre es deliberada y identifica la persuasión con la influencia intencional.
+              - text: Toda influencia es deliberada, así que no existe influencia no intencionada
+                correct: false
+                explanation: El material afirma que la influencia puede ser también no intencionada.
+              - text: La persuasión es un tipo de influencia no intencionada
+                correct: false
+                explanation: "Es al revés: la persuasión se identifica con la influencia intencional."
+              - text: La influencia no intencionada es la única que puede cambiar actitudes
+                correct: false
+                explanation: La persuasión, que es intencional, tiene como objetivo precisamente cambiar actitudes.

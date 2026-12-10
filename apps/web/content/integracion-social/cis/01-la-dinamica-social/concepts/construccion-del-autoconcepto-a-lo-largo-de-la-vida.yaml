@@ -1,0 +1,64 @@
+id: cis-01/construccion-del-autoconcepto-a-lo-largo-de-la-vida
+section: cis-01/1.4
+order: 3
+name: Construcción del autoconcepto a lo largo de la vida
+definition: "El autoconcepto empieza a formarse con las primeras experiencias y no es algo fijo ni de todo o nada: es un proceso continuo que se modifica según las experiencias, sensaciones, deseos y preferencias de la persona."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: 46fb6da01787ab4187cff2e827c0609ac591938c4e889052877ef9226e6521a8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/construccion-del-autoconcepto-a-lo-largo-de-la-vida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: e2f136b6f8ceb75024c299664c731319f31e43b53698c8797244852452ff13eb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuándo comienza a formarse el autoconcepto, según el material?
+          options:
+              - text: Con las primeras experiencias, como sonidos, colores y voces, que se consolidan cuando la persona se desarrolla como alguien diferente de los demás.
+                correct: true
+                explanation: El material sitúa su origen en las primeras experiencias, que se van consolidando a medida que la persona se diferencia de los demás.
+              - text: En la adolescencia, cuando la persona empieza a relacionarse con su grupo de iguales.
+                correct: false
+                explanation: El material sitúa el inicio mucho antes, en las primeras experiencias.
+              - text: En la edad adulta, cuando la personalidad ya está completamente formada.
+                correct: false
+                explanation: "No empieza en la edad adulta: se inicia con las primeras experiencias y continúa a lo largo de toda la vida."
+              - text: Al entrar en la escuela, con la socialización secundaria.
+                correct: false
+                explanation: La escuela influye, pero el autoconcepto comienza antes, con las primeras experiencias.
+    - id: cis-01/construccion-del-autoconcepto-a-lo-largo-de-la-vida/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 80e38805795b25c27a93499be49d46ac913d160f9377e2f9abd2a61a46cef8cc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona adulta cambia la forma en que se ve a sí misma después de vivir experiencias nuevas. ¿Cómo explica el material este cambio?
+          options:
+              - text: La imagen de uno mismo se va haciendo según las experiencias, sensaciones, deseos y preferencias, que cambian constantemente.
+                correct: true
+                explanation: El material explica que la imagen de uno mismo no es invariable y se va construyendo en función de esos elementos cambiantes.
+              - text: Es una situación anómala, porque el autoconcepto queda fijado al terminar la infancia.
+                correct: false
+                explanation: El material afirma que la imagen de uno mismo no es invariable y que su construcción es un proceso que no termina en la infancia.
+              - text: Solo puede ocurrir si la persona pasa por una resocialización.
+                correct: false
+                explanation: "El material no vincula el cambio del autoconcepto a la resocialización: lo explica por las experiencias, sensaciones, deseos y preferencias."
+              - text: "El autoconcepto funciona como un todo o nada: o se tiene o no se tiene."
+                correct: false
+                explanation: El material dice expresamente que no es un todo o nada.

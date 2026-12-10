@@ -1,0 +1,64 @@
+id: cis-01/causas-de-la-conformidad-segun-aronson
+section: cis-01/2.1.1
+order: 4
+name: Causas de la conformidad según Aronson
+definition: "Aronson propone tres motivos por los que una persona se conforma: la sumisión (obtener recompensas y evitar castigos), la identificación (parecerse a alguien) y la internalización (estar en lo cierto)."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 79982d803e470e622703a6e596ce5daa4873262801056eca1f48ecc3a74764a7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/causas-de-la-conformidad-segun-aronson/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 49762e2f36f2e4395812d78abca7fb4be0305864595bd28fb41c505ff2f17ef4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un trabajador sigue las costumbres de su equipo solo porque así consigue un plus y evita que le llamen la atención. Según Aronson, ¿qué motivo explica su conformidad?
+          options:
+              - text: El deseo de obtener una ventaja y librarse de una sanción.
+                correct: true
+                explanation: Correcta. Es la sumisión, la causa de conformidad que Aronson relaciona con el deseo de obtener recompensas y evitar castigos.
+              - text: El deseo de parecerse a unos compañeros a los que admira.
+                correct: false
+                explanation: Incorrecta. Ese motivo corresponde a la identificación, que Aronson define como el deseo de parecerse a alguien. El trabajador no busca parecerse a nadie, sino conseguir el plus.
+              - text: La convicción de que esas costumbres son la forma correcta de actuar.
+                correct: false
+                explanation: Incorrecta. Ese motivo corresponde a la internalización, que responde al deseo de estar en lo cierto. El trabajador no cree que las costumbres sean correctas, solo le compensan.
+              - text: El cumplimiento de una orden directa dada por una autoridad legítima.
+                correct: false
+                explanation: Incorrecta. Someterse a las órdenes directas de una autoridad legítima es la obediencia social, otro proceso de influencia distinto de la conformidad con el grupo.
+    - id: cis-01/causas-de-la-conformidad-segun-aronson/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 79982d803e470e622703a6e596ce5daa4873262801056eca1f48ecc3a74764a7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una estudiante cambia su opinión para coincidir con la de su grupo porque cree que el grupo tiene razón. Según Aronson, ¿qué causa de conformidad actúa aquí?
+          options:
+              - text: Internalización.
+                correct: true
+                explanation: Correcta. La internalización corresponde al deseo de estar en lo cierto.
+              - text: Sumisión.
+                correct: false
+                explanation: Incorrecta. La sumisión se basa en obtener recompensas y evitar castigos, no en buscar la opinión correcta.
+              - text: Identificación.
+                correct: false
+                explanation: Incorrecta. La identificación se basa en el deseo de parecerse a alguien.
+              - text: Estado agéntico.
+                correct: false
+                explanation: Incorrecta. El estado agéntico es un concepto de Milgram sobre la obediencia, no una causa de conformidad.

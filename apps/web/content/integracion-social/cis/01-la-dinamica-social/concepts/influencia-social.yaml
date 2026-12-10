@@ -1,0 +1,64 @@
+id: cis-01/influencia-social
+section: cis-01/3.4
+order: 1
+name: Influencia social
+definition: Proceso por el que una persona intenta influir en los comportamientos y actitudes de otras. Incluye la persuasión, la conformidad social, la aceptación social y la obediencia social, y puede deberse a la presencia real, imaginada o implícita de otras personas.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: 533714a92e09e6190ff5257428feda1a147fd50abc3bfa4c1f40bd8896e709bf
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/influencia-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 533714a92e09e6190ff5257428feda1a147fd50abc3bfa4c1f40bd8896e709bf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué procesos forman parte de la influencia social según el material?
+          options:
+              - text: La persuasión
+                correct: true
+                explanation: Es una de las formas de influencia social que recoge el material, y la que se estudia en este apartado.
+              - text: La conformidad social
+                correct: true
+                explanation: El material la incluye de forma expresa entre los procesos de influencia social.
+              - text: La obediencia social
+                correct: true
+                explanation: Aparece en el material junto a la persuasión, la conformidad y la aceptación social.
+              - text: La categorización social
+                correct: false
+                explanation: La categorización social se estudia como teoría explicativa del prejuicio, no como una forma de influencia social.
+    - id: cis-01/influencia-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 97fea2d8a619ed9bf0d90c6a5786159292cb9abab0244f9171babde0ca8d57c1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la definición de Allport, ¿qué tipo de presencia de otras personas puede influir en nuestros pensamientos, sentimientos y conductas?
+          options:
+              - text: La presencia real
+                correct: true
+                explanation: Allport incluye la presencia real de otras personas como fuente de influencia.
+              - text: La presencia imaginada
+                correct: true
+                explanation: Allport señala que también influye la presencia imaginada de otras personas.
+              - text: La presencia implícita
+                correct: true
+                explanation: La definición de Allport recoge también la presencia implícita de otras personas.
+              - text: Solo la presencia física y directa de una autoridad
+                correct: false
+                explanation: "La definición no se limita a la presencia física ni a figuras de autoridad: también cuentan la presencia imaginada y la implícita de cualquier persona."

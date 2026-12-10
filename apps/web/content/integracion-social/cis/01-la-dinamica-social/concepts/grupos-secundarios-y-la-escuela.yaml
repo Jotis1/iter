@@ -1,0 +1,64 @@
+id: cis-01/grupos-secundarios-y-la-escuela
+section: cis-01/1.3
+order: 3
+name: Grupos secundarios y la escuela
+definition: Agentes de socialización que aparecen después de la familia, como la escuela, los iguales o la comunidad. Son más amplios, tienen menor afectividad y representan valores y estilos sociales. La escuela es el primero y sirve de nexo entre la familia y la sociedad.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 3e3776668c0c546b33b236e02575ca7a089b0e2fa5c0179442d91ce6456f1294
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/grupos-secundarios-y-la-escuela/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 3e3776668c0c546b33b236e02575ca7a089b0e2fa5c0179442d91ce6456f1294
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué se diferencian los grupos secundarios del grupo primario?
+          options:
+              - text: Son grupos más amplios.
+                correct: true
+                explanation: Correcta. El material los describe como más amplios que el grupo primario.
+              - text: En ellos hay menor afectividad.
+                correct: true
+                explanation: Correcta. La carga afectiva es menor que en la familia.
+              - text: Representan valores y estilos sociales.
+                correct: true
+                explanation: Correcta. Es uno de los rasgos que el material atribuye a los grupos secundarios.
+              - text: Tienen mayor carga afectiva, porque se eligen libremente.
+                correct: false
+                explanation: "Incorrecta. Ocurre lo contrario: en los grupos secundarios la afectividad es menor."
+    - id: cis-01/grupos-secundarios-y-la-escuela/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: d1cc3400b5c86a6e75b271c4feadd177e16745f2d1119c05188f12cc2bb6a14f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos tiene el centro educativo como primer grupo secundario, comparado con la familia?
+          options:
+              - text: Tiene una estructura mucho más formal.
+                correct: true
+                explanation: Correcta. El material destaca que su estructura es mucho más formal que la familiar.
+              - text: Aparecen nuevas figuras de autoridad y reglas institucionalizadas.
+                correct: true
+                explanation: Correcta. La escuela introduce nuevas figuras de autoridad y reglas institucionalizadas.
+              - text: Sus esquemas de comportamiento son más flexibles que los familiares.
+                correct: false
+                explanation: Incorrecta. El material afirma que son más rígidos y distintos a los vividos hasta entonces.
+              - text: Sustituye la función de la familia, que deja de influir.
+                correct: false
+                explanation: Incorrecta. La escuela continúa, complementa y amplía la función familiar; no la sustituye.

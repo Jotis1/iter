@@ -1,0 +1,61 @@
+id: cis-01/construccion-colectiva
+section: cis-01/4
+order: 4
+name: Construcción colectiva
+definition: Rasgo de las redes comunitarias según el cual lo que se produce en ellas es fruto de una labor conjunta, basada en la transmisión e intercambio de experiencias y conocimientos entre sus integrantes.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: 24dad210d649901c81a3f1b0e00ec9a17ec1919a440ce21ab89eed9d9fbd6ad1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/construccion-colectiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 24dad210d649901c81a3f1b0e00ec9a17ec1919a440ce21ab89eed9d9fbd6ad1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una red comunitaria, ¿de dónde surgen los productos que se manejan dentro de ella?
+          options:
+              - text: De una labor conjunta de sus integrantes.
+                correct: true
+                explanation: Correcto. Por el carácter dinámico de la red, sus productos son el resultado de una labor conjunta.
+              - text: Del trabajo individual del miembro con más experiencia.
+                correct: false
+                explanation: Incorrecto. La construcción colectiva implica que los productos no dependen de una sola persona, sino de todos.
+              - text: De las decisiones que toma una entidad externa a la red.
+                correct: false
+                explanation: Incorrecto. Los productos se construyen dentro de la red, entre quienes forman parte de ella.
+    - id: cis-01/construccion-colectiva/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 24dad210d649901c81a3f1b0e00ec9a17ec1919a440ce21ab89eed9d9fbd6ad1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué supone la construcción colectiva dentro de una red comunitaria? Selecciona las opciones correctas.
+          options:
+              - text: Transmitir experiencias entre los miembros de la red.
+                correct: true
+                explanation: Correcto. La labor conjunta supone la transmisión de experiencias entre quienes forman parte de la red.
+              - text: Intercambiar conocimientos entre los integrantes.
+                correct: true
+                explanation: Correcto. El intercambio de conocimientos es parte de la construcción colectiva.
+              - text: Reservar la información para quienes ocupan cargos de dirección.
+                correct: false
+                explanation: Incorrecto. La construcción colectiva se basa en compartir experiencias y conocimientos entre todos, no en reservarlos.
+              - text: Mantener fijos los productos de la red para que no cambien.
+                correct: false
+                explanation: Incorrecto. La construcción colectiva se apoya en el carácter dinámico de la red, no en la inmovilidad.

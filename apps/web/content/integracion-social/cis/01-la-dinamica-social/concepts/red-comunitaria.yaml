@@ -1,0 +1,64 @@
+id: cis-01/red-comunitaria
+section: cis-01/4
+order: 1
+name: Red comunitaria
+definition: Conjunto de conexiones o articulaciones entre grupos y personas unidas por un objetivo común, que actúa como hilo conductor de sus relaciones. Su rasgo distintivo es la relación social (parentesco, información, intercambio de bienes y servicios), que forma la trama de la red.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: e61e9827c6d3d36cc5f1ca01ab0084ab8f0db6644fd0630a96876ccc7afcd9ed
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/red-comunitaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: e61e9827c6d3d36cc5f1ca01ab0084ab8f0db6644fd0630a96876ccc7afcd9ed
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según las ciencias comunitarias, ¿qué es lo que articula y da sentido a las relaciones dentro de una red comunitaria?
+          options:
+              - text: Un objetivo común que sirve de hilo conductor entre grupos y personas.
+                correct: true
+                explanation: Correcto. Las redes se definen como conexiones entre grupos y personas con un objetivo común que guía esas relaciones.
+              - text: Una autoridad central que coordina y dirige a todos los miembros.
+                correct: false
+                explanation: Incorrecto. La red no se articula en torno a una autoridad central, sino en torno a un objetivo compartido.
+              - text: La pertenencia de todos sus miembros a una misma familia.
+                correct: false
+                explanation: Incorrecto. Las relaciones familiares son solo uno de los posibles tipos de vínculo; las redes pueden llegar hasta los movimientos sociales.
+              - text: Un contrato formal firmado por las organizaciones participantes.
+                correct: false
+                explanation: Incorrecto. El material no define la red por un contrato, sino por las conexiones guiadas por un objetivo común.
+    - id: cis-01/red-comunitaria/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 16f245af7eb1707dd66989f06c821bcee3b4ac1ed70e13605119510672a55f90
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué elemento permite que se forme la trama de una red comunitaria?
+          options:
+              - text: La relación social entre sus miembros, ya sea de parentesco, de información o de intercambio de bienes y servicios.
+                correct: true
+                explanation: Correcto. El material señala la relación social como el aspecto distintivo que forma la trama de la red.
+              - text: La proximidad geográfica, aunque los miembros no se relacionen entre sí.
+                correct: false
+                explanation: Incorrecto. Sin relación social no hay trama; vivir cerca no basta para formar una red.
+              - text: La existencia de una estructura jerárquica que asigna funciones.
+                correct: false
+                explanation: Incorrecto. La trama surge de las relaciones sociales, y además las redes comunitarias tienen una organización horizontal.
+              - text: El número de miembros, independientemente del tipo de vínculo.
+                correct: false
+                explanation: Incorrecto. Lo distintivo es el tipo de relación que une a las personas, no la cantidad de miembros.

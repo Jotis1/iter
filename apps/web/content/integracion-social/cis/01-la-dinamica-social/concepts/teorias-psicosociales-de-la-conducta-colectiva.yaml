@@ -1,0 +1,64 @@
+id: cis-01/teorias-psicosociales-de-la-conducta-colectiva
+section: cis-01/2.1
+order: 4
+name: Teorías psicosociales de la conducta colectiva
+definition: Teorías que explican el comportamiento colectivo a partir de la interacción social, destacando las presiones hacia la conformidad que ejerce la multitud sobre sus miembros.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 16f31faad4f0ed03c881717eef920c2b17827e2a20d4669ef67006d940de9a1a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/teorias-psicosociales-de-la-conducta-colectiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 16f31faad4f0ed03c881717eef920c2b17827e2a20d4669ef67006d940de9a1a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué ponen el énfasis las teorías psicosociales para explicar el comportamiento colectivo?
+          options:
+              - text: En la interacción social
+                correct: true
+                explanation: "Correcto: estas teorías explican el comportamiento colectivo a partir de la interacción social."
+              - text: En los rasgos que cada persona tenía antes de unirse a la multitud
+                correct: false
+                explanation: "Incorrecto: la importancia de los rasgos o actitudes previas es propia de la convergencia, una teoría psicológica."
+              - text: En la suma de identificaciones sociales que forman el autoconcepto
+                correct: false
+                explanation: "Incorrecto: eso corresponde a las teorías de la identidad social."
+              - text: En la transmisión de la conducta por imitación entre participantes
+                correct: false
+                explanation: "Incorrecto: la imitación como vía de difusión de la conducta forma parte del contagio, dentro de las teorías psicológicas."
+    - id: cis-01/teorias-psicosociales-de-la-conducta-colectiva/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: c56974401c55375cc8aa7ea8fc1db1d5de614c64f80c852031a4c0dcddca0a49
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Desde las teorías psicosociales, ¿por qué una persona puede no oponerse a lo que hace la multitud aunque no esté de acuerdo?
+          options:
+              - text: Porque la multitud genera presiones hacia la conformidad con el grupo
+                correct: true
+                explanation: "Correcto: según estas teorías, la multitud presiona hacia la conformidad, y eso hace que sus miembros no ejerzan la oposición."
+              - text: Porque en realidad ya compartía las mismas actitudes antes de unirse
+                correct: false
+                explanation: "Incorrecto: la pregunta plantea que no está de acuerdo; además, compartir actitudes previas es la explicación de la convergencia."
+              - text: Porque su identidad social es independiente de su identidad personal
+                correct: false
+                explanation: "Incorrecto: la relación entre identidad social y personal pertenece a otro bloque teórico y no explica la falta de oposición."
+              - text: Porque las multitudes eliminan cualquier tipo de influencia entre sus miembros
+                correct: false
+                explanation: "Incorrecto: estas teorías afirman lo contrario: la interacción en la multitud genera presión e influencia."

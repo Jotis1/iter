@@ -1,0 +1,64 @@
+id: cis-01/multitud
+section: cis-01/3.1
+order: 3
+name: Multitud
+definition: Amplio número de personas que comparten un centro de interés común durante un tiempo limitado y que son conscientes de que se influyen mutuamente.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: c0aad7b4ab8cafaf5b19919695b911fa77a64c64a22391f182c7c1ff712178bf
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/multitud/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: c0aad7b4ab8cafaf5b19919695b911fa77a64c64a22391f182c7c1ff712178bf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué elementos forman parte de la definición de multitud?
+          options:
+              - text: Un amplio número de personas con un centro de interés común.
+                correct: true
+                explanation: La definición habla de un amplio número de personas que comparten un centro de interés común.
+              - text: Una duración limitada en el tiempo.
+                correct: true
+                explanation: Según el material, las personas comparten ese interés durante un tiempo limitado.
+              - text: La conciencia de influirse mutuamente.
+                correct: true
+                explanation: El material añade que las personas son conscientes de su influencia mutua.
+              - text: Una permanencia indefinida con objetivos a largo plazo.
+                correct: false
+                explanation: La multitud dura un tiempo limitado y no tiene previsto continuar en el futuro.
+    - id: cis-01/multitud/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 455776f5c56eb46851d48e3011e4e186a8d651b9117cdc958171a7baa89da785
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué afirmaciones describen correctamente a las multitudes en relación con su continuidad en el tiempo?
+          options:
+              - text: Son inestables y no pueden sostenerse durante largos períodos de tiempo.
+                correct: true
+                explanation: El material indica que las multitudes son inestables y que no pueden sostenerse durante largos períodos de tiempo.
+              - text: Carecen de objetivos o planes elaborados, puesto que no tienen previsto continuar en el futuro.
+                correct: true
+                explanation: El material explica que no tienen objetivos ni planes elaborados precisamente porque no tienen previsto continuar en el futuro.
+              - text: Elaboran planes a largo plazo para asegurar su continuidad.
+                correct: false
+                explanation: "Es lo contrario de lo que dice el material: las multitudes no tienen planes elaborados ni prevén continuar."
+              - text: Poseen una estructura sólida que les permite mantenerse unidas durante años.
+                correct: false
+                explanation: El material señala que, al ser inestables, generalmente tienen una estructura deficitaria y no se sostienen mucho tiempo.

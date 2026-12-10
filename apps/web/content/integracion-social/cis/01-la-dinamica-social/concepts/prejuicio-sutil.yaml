@@ -1,0 +1,61 @@
+id: cis-01/prejuicio-sutil
+section: cis-01/2.6
+order: 2
+name: Prejuicio sutil
+definition: Forma de prejuicio que no se expresa de manera abierta. Se basa en defender los valores del endogrupo, en negar las emociones positivas hacia el exogrupo y en exagerar las diferencias entre ambos grupos.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 0e457fd85460f5224b0de1125efe44e8ba25ade4095095b164603cc26a99cee6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/prejuicio-sutil/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 1fa8b1951d223d5e2c72a3c558f3bdced2d886833ac3f135c33a442b3e0764a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona dice abiertamente que no quiere tener ningún contacto con los miembros de otro grupo porque los ve como un peligro. Según Pettigrew, ¿qué tipo de prejuicio muestra?
+          options:
+              - text: Prejuicio manifiesto.
+                correct: true
+                explanation: Correcta. El prejuicio manifiesto se basa en ver al exogrupo como una amenaza y en rechazar de forma explícita el contacto con él.
+              - text: Prejuicio sutil.
+                correct: false
+                explanation: Incorrecta. El prejuicio sutil no consiste en un rechazo explícito, sino en defender los valores del endogrupo, negar emociones positivas y exagerar diferencias.
+              - text: Ningún prejuicio, porque solo expresa una preferencia personal.
+                correct: false
+                explanation: Incorrecta. Ver al exogrupo como una amenaza y rechazar abiertamente el contacto con él es justo lo que define al prejuicio manifiesto.
+    - id: cis-01/prejuicio-sutil/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 0e457fd85460f5224b0de1125efe44e8ba25ade4095095b164603cc26a99cee6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos corresponden al prejuicio sutil, según Pettigrew?
+          options:
+              - text: Defender los valores del propio grupo.
+                correct: true
+                explanation: Correcta. El prejuicio sutil se basa en la defensa de los valores del endogrupo.
+              - text: Negar las emociones positivas hacia el exogrupo.
+                correct: true
+                explanation: Correcta. La negación de emociones positivas hacia el exogrupo es uno de sus rasgos.
+              - text: Exagerar las diferencias entre el propio grupo y el ajeno.
+                correct: true
+                explanation: Correcta. El prejuicio sutil incluye exagerar las diferencias entre ambos grupos.
+              - text: Rechazar de forma explícita todo contacto con el exogrupo.
+                correct: false
+                explanation: Incorrecta. El rechazo explícito del contacto es propio del prejuicio manifiesto, no del sutil.

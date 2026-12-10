@@ -1,0 +1,67 @@
+id: cis-01/dinamica-social
+section: cis-01/3
+order: 2
+name: Dinámica social
+definition: Evolución y desarrollo de la sociedad, en la que intervienen procesos como la innovación, la influencia de los grupos sociales y los movimientos sociales.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: 1ee575e24428c5fffce2103bf83a8b00023097d6fdcf5f01ef4a6e8685ed4919
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/dinamica-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 1ee575e24428c5fffce2103bf83a8b00023097d6fdcf5f01ef4a6e8685ed4919
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas definiciones corresponde a la dinámica social?
+          options:
+              - text: La evolución y el desarrollo de la sociedad
+                correct: true
+                explanation: Correcta. Es la definición que da el material de la dinámica social.
+              - text: La distribución de los individuos de un grupo en estratos, clases e instituciones
+                correct: false
+                explanation: Incorrecta. Esa es la definición de estructura social, que describe la organización y no el cambio.
+              - text: El proceso por el cual un individuo deja de ser un ser aislado para convertirse en un ser social
+                correct: false
+                explanation: Incorrecta. Eso describe la socialización de una persona, no la evolución de la sociedad en su conjunto.
+              - text: Un conjunto estable e invariable de normas que regulan la conducta de un grupo
+                correct: false
+                explanation: Incorrecta. La dinámica social hace referencia precisamente a la evolución y el desarrollo, no a algo invariable.
+    - id: cis-01/dinamica-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 1ee575e24428c5fffce2103bf83a8b00023097d6fdcf5f01ef4a6e8685ed4919
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes procesos intervienen en la dinámica social según el material?
+          options:
+              - text: Los procesos de innovación
+                correct: true
+                explanation: Correcta. La innovación aparece como uno de los procesos que intervienen en la dinámica social.
+              - text: La influencia de los grupos sociales
+                correct: true
+                explanation: Correcta. El material incluye la influencia de grupos sociales entre los procesos de la dinámica social.
+              - text: Los movimientos sociales
+                correct: true
+                explanation: Correcta. Los movimientos sociales son otro de los procesos que menciona el material.
+              - text: Las clases sociales
+                correct: false
+                explanation: Incorrecta. Las clases sociales son un componente de la estructura social, no un proceso de la dinámica.
+              - text: Los estratos sociales
+                correct: false
+                explanation: Incorrecta. Los estratos sociales forman parte de la estructura social, no de los procesos de cambio.

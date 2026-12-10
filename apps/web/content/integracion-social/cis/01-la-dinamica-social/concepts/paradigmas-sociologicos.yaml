@@ -1,0 +1,64 @@
+id: cis-01/paradigmas-sociologicos
+section: cis-01/2
+order: 5
+name: Paradigmas sociológicos
+definition: Grandes marcos teóricos de la sociología; entre ellos destacan el funcionalismo, el marxismo o teoría del conflicto, el interaccionismo simbólico, el estructuralismo y la teoría de sistemas.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: 38c7930642bcf0676b83cef015458bb96ec29b531ba7ad744721102ebe41d735
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/paradigmas-sociologicos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: bfbe37aa3c0c4a3f306ce3f522200ed55f1ed682cd6212baba584f7a7e7901e7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirma el funcionalismo sobre las instituciones sociales?
+          options:
+              - text: Que son medios desarrollados de forma colectiva para satisfacer necesidades de la sociedad.
+                correct: true
+                explanation: Es la idea central del funcionalismo según el material.
+              - text: Que son fruto del conflicto entre clases sociales.
+                correct: false
+                explanation: El conflicto es el eje del marxismo, no del funcionalismo.
+              - text: Que su rasgo principal es el carácter simbólico de la acción social.
+                correct: false
+                explanation: Resaltar el carácter simbólico de la acción social es propio del interaccionismo simbólico.
+              - text: Que dependen exclusivamente de los procesos mentales de cada individuo.
+                correct: false
+                explanation: El funcionalismo habla de medios desarrollados colectivamente, no de procesos individuales.
+    - id: cis-01/paradigmas-sociologicos/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 38c7930642bcf0676b83cef015458bb96ec29b531ba7ad744721102ebe41d735
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes figuran entre los principales paradigmas sociológicos citados en el material?
+          options:
+              - text: El interaccionismo simbólico, que resalta el carácter simbólico de la acción social.
+                correct: true
+                explanation: El material lo cita como paradigma sociológico con esa característica.
+              - text: El marxismo, también conocido como teoría del conflicto.
+                correct: true
+                explanation: El material lo incluye entre los paradigmas e indica que equivale a la teoría del conflicto.
+              - text: La teoría de sistemas.
+                correct: true
+                explanation: Aparece en la lista de paradigmas sociológicos junto al estructuralismo.
+              - text: El método cuantitativo.
+                correct: false
+                explanation: El método cuantitativo es un método de estudio, no un paradigma sociológico.

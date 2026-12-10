@@ -1,0 +1,64 @@
+id: cis-01/identidad-social
+section: cis-01/2.1
+order: 5
+name: Identidad social
+definition: Parte del autoconcepto que procede de pertenecer a uno o varios grupos sociales. Está formada por la suma de las identificaciones sociales y, junto con la identidad personal, compone el concepto de yo.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: a277a604f4b2d2ea0f3cef0d30e77bc5c76d463a8ca0195f1623f53eabc1a492
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/identidad-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 420c0837709eaa6e09a12adfe848a764efc983f46c846720a3e1c832513175dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según las teorías de la identidad social, ¿cómo se relacionan la identidad personal, la identidad social y el autoconcepto?
+          options:
+              - text: La identidad personal y la social son relativamente independientes y, juntas, forman el autoconcepto
+                correct: true
+                explanation: "Correcto: el material indica que ambas identidades son relativamente independientes y que la suma de las dos forma el autoconcepto o concepto de yo."
+              - text: La identidad social sustituye a la identidad personal cuando la persona entra en un grupo
+                correct: false
+                explanation: "Incorrecto: no se sustituyen; ambas coexisten y forman juntas el autoconcepto."
+              - text: El autoconcepto depende solo de la identidad personal
+                correct: false
+                explanation: "Incorrecto: según estas teorías, el autoconcepto incluye también la identidad social."
+              - text: La identidad social está formada por una única identificación con el grupo más importante
+                correct: false
+                explanation: "Incorrecto: la identidad social es la suma de las diversas identificaciones sociales de la persona."
+    - id: cis-01/identidad-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: a277a604f4b2d2ea0f3cef0d30e77bc5c76d463a8ca0195f1623f53eabc1a492
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿De dónde procede la identidad social de una persona?
+          options:
+              - text: De su pertenencia a uno o varios grupos sociales
+                correct: true
+                explanation: "Correcto: la identidad social se define como la parte del autoconcepto que procede de la pertenencia a un grupo o grupos sociales."
+              - text: Exclusivamente de sus rasgos individuales de personalidad
+                correct: false
+                explanation: "Incorrecto: lo que la distingue es precisamente su origen en la pertenencia a grupos, no los rasgos individuales."
+              - text: De la pérdida de identidad que se produce en las multitudes
+                correct: false
+                explanation: "Incorrecto: la pérdida de identidad en la multitud describe la desindividuación."
+              - text: De la imitación de la conducta de otros participantes de una multitud
+                correct: false
+                explanation: "Incorrecto: la imitación como vía de difusión de la conducta corresponde al contagio."

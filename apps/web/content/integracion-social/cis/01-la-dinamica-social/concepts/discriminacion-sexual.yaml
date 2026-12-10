@@ -1,0 +1,64 @@
+id: cis-01/discriminacion-sexual
+section: cis-01/2.7
+order: 4
+name: Discriminación sexual
+definition: Comportamiento desigual, injusto y diferenciado que sitúa en clara inferioridad a uno de los sexos, generalmente el femenino, por el mero hecho de pertenecer a él; incluye la homofobia.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 3b575f44ff6c5f82963b837ef97f693152d49b8cf8b14221bc6e55d0bfcac15f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/discriminacion-sexual/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 3b575f44ff6c5f82963b837ef97f693152d49b8cf8b14221bc6e55d0bfcac15f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a la discriminación sexual según el material?
+          options:
+              - text: Sitúa a uno de los sexos en clara situación de inferioridad por el mero hecho de pertenecer a él.
+                correct: true
+                explanation: El material la define como un comportamiento desigual que coloca a uno de los sexos en situación inferior solo por su género.
+              - text: Generalmente afecta al sexo femenino.
+                correct: true
+                explanation: El material precisa que el sexo perjudicado es, generalmente, el femenino.
+              - text: Solo puede afectar a las mujeres, nunca a otro colectivo.
+                correct: false
+                explanation: El material dice generalmente, no exclusivamente, y además incluye la homofobia en este tipo.
+              - text: Se basa en diferencias de rendimiento demostradas entre hombres y mujeres.
+                correct: false
+                explanation: El material la describe como injusta y basada en el mero hecho de pertenecer a un género, no en el rendimiento.
+    - id: cis-01/discriminacion-sexual/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 16441f085f80c13abc547d154a9680ccc7448c163c2699c0697f0c32ddaec46c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Dentro de qué tipo de discriminación incluye el material la homofobia?
+          options:
+              - text: Discriminación sexual.
+                correct: true
+                explanation: El material sitúa la homofobia, entendida como odio hacia las personas homosexuales, dentro de la discriminación sexual.
+              - text: Discriminación ideológica.
+                correct: false
+                explanation: La ideológica se refiere a la incomprensión de ideales, creencias o pensamientos, no a la homofobia.
+              - text: Discriminación positiva.
+                correct: false
+                explanation: La discriminación positiva son políticas para mejorar la vida de grupos desfavorecidos; la homofobia es odio hacia las personas homosexuales.
+              - text: Discriminación laboral.
+                correct: false
+                explanation: El material no la incluye en la discriminación laboral, sino en la sexual.

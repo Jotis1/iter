@@ -1,0 +1,64 @@
+id: cis-01/contagio
+section: cis-01/2.1
+order: 1
+name: Contagio
+definition: Fenómeno que explica la homogeneidad de una multitud como la difusión rápida del afecto o de la conducta de un participante a otro, mediante imitación, inducción simpática, reacción circular o efecto de murmullo.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 43dc19a1a3065057549bf4f983ed0dca6773ddc7c276ff2a7b945bb09dd21389
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/contagio/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 43dc19a1a3065057549bf4f983ed0dca6773ddc7c276ff2a7b945bb09dd21389
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un concierto, una persona empieza a saltar y gritar, y en pocos segundos la conducta se extiende por imitación a quienes la rodean. ¿Qué fenómeno describe mejor esta situación?
+          options:
+              - text: Contagio
+                correct: true
+                explanation: "Correcto: el contagio es la difusión del afecto o la conducta de un participante de la multitud a otro, por ejemplo mediante la imitación."
+              - text: Convergencia
+                correct: false
+                explanation: "Incorrecto: la convergencia explica la unidad de la multitud por actitudes o intereses que sus miembros ya compartían antes de reunirse, no por una conducta que se transmite en el momento."
+              - text: Identidad social
+                correct: false
+                explanation: "Incorrecto: la identidad social es la parte del autoconcepto que procede de pertenecer a grupos sociales; no describe la transmisión de una conducta entre personas."
+              - text: Desindividuación
+                correct: false
+                explanation: "Incorrecto: la desindividuación es un estado subjetivo de menor preocupación por la evaluación social, no el mecanismo por el que una conducta pasa de una persona a otra."
+    - id: cis-01/contagio/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: bc1ca778b0441acf121661eb1c3dae736ede83172b1cebb2cebedc9c0fe8a3a2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aspecto del comportamiento colectivo pretende explicar, sobre todo, el fenómeno del contagio?
+          options:
+              - text: La homogeneidad de la multitud, entendida como resultado de procesos acelerados de interacción o influencia interpersonal
+                correct: true
+                explanation: "Correcto: el material indica que el contagio explica el comportamiento colectivo y, en particular, la homogeneidad de la multitud mediante esos procesos."
+              - text: Que las personas se reúnen porque ya compartían intereses antes de formar la multitud
+                correct: false
+                explanation: "Incorrecto: esa es la explicación de la convergencia, que atribuye la unidad a un factor previo a la formación de la multitud."
+              - text: Que la identidad social y la personal forman juntas el autoconcepto
+                correct: false
+                explanation: "Incorrecto: esto corresponde a las teorías de la identidad social, no al contagio."
+              - text: La creación de normas grupales a largo plazo
+                correct: false
+                explanation: "Incorrecto: el contagio se refiere a procesos acelerados de influencia dentro de una multitud, no a la elaboración duradera de normas."

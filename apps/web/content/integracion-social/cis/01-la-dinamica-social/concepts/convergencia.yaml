@@ -1,0 +1,64 @@
+id: cis-01/convergencia
+section: cis-01/2.1
+order: 2
+name: Convergencia
+definition: Explicación según la cual la multitud actúa como una unidad porque sus integrantes ya compartían parecer, actitudes o intereses antes de reunirse, y se juntan precisamente para actuar de acuerdo con ellos.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: df740f871e316d70c5fb459e54ee2782de310cd202f8822d3fd39b17d84084e7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/convergencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: df740f871e316d70c5fb459e54ee2782de310cd202f8822d3fd39b17d84084e7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la convergencia, ¿cuándo surge el factor que hace que una multitud actúe como una unidad?
+          options:
+              - text: Antes de que la multitud se forme
+                correct: true
+                explanation: "Correcto: la convergencia atribuye la unidad de la multitud a un factor que precede a su formación."
+              - text: Durante la interacción, cuando una conducta se transmite de unos a otros
+                correct: false
+                explanation: "Incorrecto: la transmisión de la conducta durante la interacción es lo que describe el contagio."
+              - text: Cuando las personas pierden su identidad por el anonimato
+                correct: false
+                explanation: "Incorrecto: la pérdida de identidad en la multitud se relaciona con la desindividuación, no con la convergencia."
+              - text: Cuando el grupo presiona a quien no está de acuerdo para que no se oponga
+                correct: false
+                explanation: "Incorrecto: la presión hacia la conformidad es el foco de las teorías psicosociales."
+    - id: cis-01/convergencia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: d6b172cb9ab9538fc718e67216820adf6f57d38fcb2df87ce4be1296d4c7c09f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un grupo de vecinos que ya rechazaba el cierre de un parque se reúne para protestar y actúa de forma coordinada. ¿Qué rasgos de la situación encajan con la explicación de la convergencia?
+          options:
+              - text: Los participantes tienen las mismas actitudes o intereses antes de reunirse
+                correct: true
+                explanation: "Correcto: la convergencia señala que quienes integran la multitud son del mismo parecer o tienen las mismas actitudes o intereses."
+              - text: Se reúnen para actuar de acuerdo con esos intereses, con predisposiciones similares
+                correct: true
+                explanation: "Correcto: según el material, por esa coincidencia previa se reúnen para actuar de acuerdo con ella, con predisposiciones similares."
+              - text: Su unidad se debe a que han dejado de preocuparse por la evaluación social
+                correct: false
+                explanation: "Incorrecto: la menor preocupación por la evaluación social define la desindividuación, no la convergencia."
+              - text: Actúan igual porque temen al ridículo si se oponen
+                correct: false
+                explanation: "Incorrecto: el temor al ridículo como presión hacia la conformidad pertenece a las teorías psicosociales."

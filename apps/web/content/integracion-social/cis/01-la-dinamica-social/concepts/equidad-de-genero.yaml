@@ -1,0 +1,64 @@
+id: cis-01/equidad-de-genero
+section: cis-01/2.8
+order: 6
+name: Equidad de género
+definition: Enfoque que reconoce que mujeres y hombres tienen necesidades diferentes y que esas diferencias deben identificarse y tratarse para corregir el desequilibrio que existe entre los sexos.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 8748288d5a2cda882cb145c9ff7c041dced239b21c7e4f0c7938e6f4299bcd69
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/equidad-de-genero/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 8748288d5a2cda882cb145c9ff7c041dced239b21c7e4f0c7938e6f4299bcd69
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué plantea la equidad de género frente a la simple igualdad de trato?
+          options:
+              - text: Que las necesidades de mujeres y hombres son diferentes y que hay que identificar y tratar esas diferencias para corregir el desequilibrio entre los sexos.
+                correct: true
+                explanation: Es lo que reconoce la equidad de género según el material.
+              - text: Que basta con reconocer en las leyes la igualdad entre mujeres y hombres.
+                correct: false
+                explanation: Eso es lo que se pensó en un principio; la equidad de género va más allá del reconocimiento jurídico.
+              - text: Que hay que tratar a todas las personas de forma idéntica e ignorar sus diferencias.
+                correct: false
+                explanation: La equidad de género pide identificar y tratar las diferencias, no ignorarlas.
+              - text: Que mujeres y hombres tienen exactamente las mismas necesidades.
+                correct: false
+                explanation: La equidad de género parte de que sus necesidades son diferentes.
+    - id: cis-01/equidad-de-genero/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: e826e741683fc682b78f1985b96de059dad7471394083020cba23569dd5620ff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes son acciones positivas según el material?
+          options:
+              - text: Medidas que contrarrestan o corrigen las discriminaciones de prácticas o sistemas sociales.
+                correct: true
+                explanation: El material define así las acciones positivas.
+              - text: Medidas temporales, como acciones formativas, que facilitan el acceso a recursos para incorporarse al mercado laboral.
+                correct: true
+                explanation: Es el ejemplo de acción positiva que da el material.
+              - text: Medidas permanentes que sustituyen al principio de igualdad.
+                correct: false
+                explanation: El material describe las acciones positivas como medidas temporales para corregir discriminaciones.
+              - text: Campañas para mantener el reparto tradicional de tareas entre mujeres y hombres.
+                correct: false
+                explanation: Mantener el reparto tradicional de tareas no corrige ninguna discriminación, que es lo que buscan las acciones positivas.

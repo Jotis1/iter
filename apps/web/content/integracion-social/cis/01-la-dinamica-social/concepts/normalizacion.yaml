@@ -1,0 +1,64 @@
+id: cis-01/normalizacion
+section: cis-01/2.1.1
+order: 2
+name: Normalización
+definition: Proceso de influencia recíproca entre dos personas o grupos cuando ninguna de las partes tiene un juicio, una norma previa ni un marco de referencia; es una vía importante de adquisición de normas.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 8ddc162549eb9b80779df70a21058c07d03f99bb6772dbd07d580a548d93b197
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/normalizacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 8ddc162549eb9b80779df70a21058c07d03f99bb6772dbd07d580a548d93b197
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué situación se da el proceso de normalización?
+          options:
+              - text: Cuando ninguna de las partes que interactúan tiene un juicio, una norma previa ni un marco de referencia.
+                correct: true
+                explanation: Correcta. Esta ausencia de referencia previa es lo que caracteriza a la normalización.
+              - text: Cuando una mayoría con una norma ya establecida presiona a una persona para que la acepte.
+                correct: false
+                explanation: Incorrecta. Eso describe el conformismo, en el que ya existe una norma del colectivo.
+              - text: Cuando una autoridad legítima da órdenes directas.
+                correct: false
+                explanation: Incorrecta. Eso corresponde a la obediencia social.
+              - text: Cuando una de las partes tiene un marco de referencia claro y la otra no.
+                correct: false
+                explanation: Incorrecta. En la normalización ninguna de las dos partes tiene un marco de referencia.
+    - id: cis-01/normalizacion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 8ddc162549eb9b80779df70a21058c07d03f99bb6772dbd07d580a548d93b197
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgo distingue la influencia que se produce en la normalización?
+          options:
+              - text: "Es recíproca: las dos partes se influyen mutuamente."
+                correct: true
+                explanation: Correcta. El material la define como un proceso de influencia recíproca entre personas o grupos.
+              - text: "Es unidireccional: una parte impone su criterio a la otra."
+                correct: false
+                explanation: Incorrecta. En la normalización ninguna parte tiene una norma previa que imponer; la influencia es mutua.
+              - text: Se basa en el temor al castigo de una autoridad.
+                correct: false
+                explanation: Incorrecta. El material no relaciona la normalización con la autoridad ni con el castigo.
+              - text: Solo puede darse entre grupos, nunca entre dos personas.
+                correct: false
+                explanation: Incorrecta. Puede darse entre dos personas y/o grupos.

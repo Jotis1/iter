@@ -1,0 +1,64 @@
+id: cis-01/solidaridad-cooperacion-y-conocimiento-compartido
+section: cis-01/4.1
+order: 3
+name: Solidaridad, cooperación y conocimiento compartido
+definition: Las relaciones en una red comunitaria se basan en la solidaridad y la cooperación, no en la coacción, y se apoyan en la información y el conocimiento que sus miembros comparten.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: c7e757fdafbb1fa8ffaf9b56a3bc2921f5a276fd9d8087d78190c740e4db5555
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/solidaridad-cooperacion-y-conocimiento-compartido/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: c7e757fdafbb1fa8ffaf9b56a3bc2921f5a276fd9d8087d78190c740e4db5555
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué se basan las relaciones dentro de una red comunitaria?
+          options:
+              - text: En la solidaridad.
+                correct: true
+                explanation: Correcta. El material señala la solidaridad como una de las bases de las redes comunitarias.
+              - text: En la cooperación.
+                correct: true
+                explanation: Correcta. La cooperación es, junto a la solidaridad, la base de estas redes.
+              - text: En la coacción sobre los miembros.
+                correct: false
+                explanation: Incorrecta. El material indica expresamente que las redes no se basan en la coacción.
+              - text: En la obediencia a una autoridad que dirige la red.
+                correct: false
+                explanation: Incorrecta. El material no fundamenta las redes en la obediencia, sino en la solidaridad y la cooperación.
+    - id: cis-01/solidaridad-cooperacion-y-conocimiento-compartido/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 30aa31215dd504f499debd7c3b635a58dbf1122fc8fc4934d1937871ad34b3a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una red vecinal, una sola persona guarda la información y es la única que conoce cómo se organizan las actividades. ¿Qué rasgo propio de las redes comunitarias se está incumpliendo?
+          options:
+              - text: Basarse en la información y el conocimiento compartidos.
+                correct: true
+                explanation: Correcta. Las redes comunitarias se basan en información y conocimiento compartidos, no reservados a una sola persona.
+              - text: Tener estructuras rígidas.
+                correct: false
+                explanation: Incorrecta. Las redes carecen de estructuras rígidas, así que tenerlas no es un rasgo propio que se esté incumpliendo.
+              - text: Depender de la coacción para funcionar.
+                correct: false
+                explanation: Incorrecta. La coacción no es un rasgo de las redes comunitarias; el material indica que no se basan en ella.
+              - text: Mantenerse al margen del tejido social.
+                correct: false
+                explanation: Incorrecta. Las redes forman parte del tejido social; mantenerse al margen no es una característica suya.

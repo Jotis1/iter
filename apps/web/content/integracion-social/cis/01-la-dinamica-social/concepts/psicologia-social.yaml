@@ -1,0 +1,64 @@
+id: cis-01/psicologia-social
+section: cis-01/2
+order: 2
+name: Psicología social
+definition: Rama de la psicología que parte de que existen procesos psicológicos que determinan el funcionamiento de la sociedad y la interacción social, y que estudia los aspectos sociales del comportamiento y del funcionamiento mental.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: be9de98be7f5fed75c7fef0b4fe3429dfd4c44f5ae58ce1340e6f9eef1afee85
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/psicologia-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 3ce92c7979a3a3b00cbde9bbed5498214836f06326c3594c9bd86bd489261b5a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Dónde y cuándo se desarrolló la psicología social, según el material?
+          options:
+              - text: Comenzó a desarrollarse a comienzos del siglo XX en Estados Unidos.
+                correct: true
+                explanation: El material sitúa su inicio a comienzos del siglo XX en Estados Unidos.
+              - text: Alcanzó la madurez en teoría y método durante los años 1980 y 1990.
+                correct: true
+                explanation: Según el material, su madurez teórica y metodológica llegó en esas dos décadas.
+              - text: Nació en Europa a finales del siglo XIX y alcanzó su madurez en los años 1920.
+                correct: false
+                explanation: El material indica Estados Unidos, comienzos del siglo XX y madurez en los años 1980 y 1990.
+              - text: Surgió en los años 1990 como una rama de la sociología.
+                correct: false
+                explanation: Es una rama de la psicología, no de la sociología, y su desarrollo comenzó a principios del siglo XX.
+    - id: cis-01/psicologia-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 15bc502c12c33572b1f67a04cb5550c40d22f9b597e9cb3a2f9ebb020ae5c4e7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué áreas de la psicología social son las que más han crecido en los últimos años?
+          options:
+              - text: La atribución.
+                correct: true
+                explanation: El material la señala entre las áreas que más han aumentado recientemente.
+              - text: La cognición social.
+                correct: true
+                explanation: Es otra de las áreas que el material destaca por su crecimiento.
+              - text: El concepto del yo.
+                correct: true
+                explanation: El material la incluye entre las áreas de mayor crecimiento.
+              - text: El análisis estadístico de clases sociales.
+                correct: false
+                explanation: El material no menciona esta área entre las de mayor crecimiento de la psicología social.

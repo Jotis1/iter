@@ -1,0 +1,64 @@
+id: cis-01/socializacion-segun-levine-1969
+section: cis-01/1.1
+order: 3
+name: Socialización según Levine (1969)
+definition: Para Levine (1969), la socialización es un proceso de naturaleza esencialmente interactiva. Implica que la persona socializada aprende, y por ello experimenta distintos cambios.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: f675413e51dd719e4cbdaa0d7522b2b70692455dd367829d311163c474b58d4a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/socializacion-segun-levine-1969/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: b0c6e03faedf782202548fd12eeaccef5a64f73d2e6f2c115abfe2aa773eb283
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según Quintana (1994), ¿qué recibe el individuo al ser moldeado por la socialización?
+          options:
+              - text: Las aptitudes, actitudes, hábitos, ideas y sentimientos que necesita para integrarse bien en su sociedad.
+                correct: true
+                explanation: "Correcto: así resume Quintana lo que aporta la socialización."
+              - text: Solo las capacidades físicas que se adquieren con el crecimiento.
+                correct: false
+                explanation: "Incorrecto: Quintana habla de aptitudes, actitudes, hábitos, ideas y sentimientos, no de capacidades físicas."
+              - text: Los rasgos de personalidad heredados de sus progenitores.
+                correct: false
+                explanation: "Incorrecto: la definición se refiere a un moldeamiento para la integración social, no a la herencia."
+              - text: Las herramientas necesarias para vivir al margen de la sociedad.
+                correct: false
+                explanation: "Incorrecto: el fin del moldeamiento es la buena integración en la sociedad a la que pertenece."
+    - id: cis-01/socializacion-segun-levine-1969/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 65574fa995b31be7ef30fe787d99c816b15b1736dab073486ce5e5044fa7b3c7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según Levine (1969), ¿por qué la socialización es necesariamente un proceso educativo?
+          options:
+              - text: Porque implica aprender una serie de contenidos que la sociedad ha preparado para ese fin.
+                correct: true
+                explanation: "Correcto: es la razón que da Levine."
+              - text: Porque solo tiene lugar dentro de los centros educativos.
+                correct: false
+                explanation: "Incorrecto: Levine no la limita a la escuela; lo educativo es el aprendizaje de los contenidos sociales."
+              - text: Porque depende sobre todo de la maduración biológica de la persona.
+                correct: false
+                explanation: "Incorrecto: Levine la explica por el aprendizaje, no por la maduración biológica."
+              - text: Porque la persona socializada no experimenta ningún cambio.
+                correct: false
+                explanation: "Incorrecto: según Levine, la persona socializada aprende y experimenta diferentes cambios."

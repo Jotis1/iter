@@ -1,0 +1,61 @@
+id: cis-01/teorias-de-la-consistencia-cognitiva
+section: cis-01/2.3
+order: 4
+name: Teorías de la consistencia cognitiva
+definition: Teorías según las cuales la incoherencia entre dos estados de conciencia produce malestar, de modo que la persona cambia sus pensamientos o sus acciones para recuperar la coherencia.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 3df2124eef9950fa47eb757d9b1f4ebd48d7e90fb4ff1c92125e627803465ec6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/teorias-de-la-consistencia-cognitiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: ca3593e5a87b60624b64dc02afb211081fad3aa28bfb855172b42f8317870a7a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según las teorías de la consistencia cognitiva, ¿qué hace una persona cuando nota incoherencia entre lo que piensa y lo que hace?
+          options:
+              - text: Cambia sus pensamientos para que sean coherentes con lo que hace.
+                correct: true
+                explanation: Cambiar los pensamientos es una de las dos vías que señala el material para recuperar la coherencia.
+              - text: Cambia sus acciones para que sean coherentes con lo que piensa.
+                correct: true
+                explanation: Cambiar las acciones es la otra vía que recoge el material para ser coherente.
+              - text: Mantiene la incoherencia, porque no le provoca ninguna molestia.
+                correct: false
+                explanation: "Es falso: estas teorías afirman que la incoherencia hace que las personas se sientan incómodas."
+              - text: Espera a recibir un refuerzo externo para decidir qué hacer.
+                correct: false
+                explanation: El refuerzo es la idea central de las teorías del aprendizaje, no de las de consistencia.
+    - id: cis-01/teorias-de-la-consistencia-cognitiva/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 3df2124eef9950fa47eb757d9b1f4ebd48d7e90fb4ff1c92125e627803465ec6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué impulsa el cambio de actitudes según las teorías de la consistencia cognitiva?
+          options:
+              - text: El malestar que provoca la incoherencia entre dos estados de conciencia.
+                correct: true
+                explanation: Para estas teorías, la incoherencia produce incomodidad y la persona cambia para eliminarla.
+              - text: El número de recompensas recibidas por mantener una actitud.
+                correct: false
+                explanation: Esa explicación corresponde a las teorías del aprendizaje.
+              - text: La necesidad biológica de satisfacer el hambre o la sed.
+                correct: false
+                explanation: Son motivos biosociales no aprendidos y no tienen relación con la consistencia cognitiva.

@@ -1,0 +1,64 @@
+id: cis-01/teoria-del-prejuicio-directo-intergrupal
+section: cis-01/2.6
+order: 3
+name: Teoría del prejuicio directo intergrupal
+definition: Teoría que explica el prejuicio como consecuencia de la competición entre grupos por recursos escasos. Cuanto más dura la competición, más negativa es la imagen del grupo rival.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 4e67a1ecc71f14ec5d45767e46d01bb925718451a0c57e195f7217815c86b81e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/teoria-del-prejuicio-directo-intergrupal/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 4e67a1ecc71f14ec5d45767e46d01bb925718451a0c57e195f7217815c86b81e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la teoría del prejuicio directo intergrupal, ¿cuál es el origen del prejuicio?
+          options:
+              - text: La competición entre grupos por conseguir recursos escasos, como bienes valorados o comodidades.
+                correct: true
+                explanation: Correcta. Esta teoría explica el prejuicio como consecuencia de la competición por recursos escasos.
+              - text: La observación de familiares y amigos que ya tienen prejuicios.
+                correct: false
+                explanation: Incorrecta. Aprender el prejuicio observando a personas cercanas es lo que propone la teoría del rol del aprendizaje social.
+              - text: La tendencia a clasificar a los demás como miembros del propio grupo o de otro.
+                correct: false
+                explanation: Incorrecta. Esa explicación corresponde a la teoría de la categorización social.
+              - text: La abundancia de recursos, que hace innecesaria la cooperación.
+                correct: false
+                explanation: Incorrecta. La teoría habla de recursos escasos, no abundantes.
+    - id: cis-01/teoria-del-prejuicio-directo-intergrupal/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: c80d51e25d7290a3fe26926af8bfa2f895d0f0ea5e13580fb24367d3edff158d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el experimento de Sherif en un campamento, ¿qué ocurrió al introducir la competición y, después, las tareas cooperativas?
+          options:
+              - text: La competición hizo que la violencia entre grupos fuera en aumento.
+                correct: true
+                explanation: Correcta. Al introducir la competición se fue creando cada vez más violencia.
+              - text: Las tareas cooperativas se usaron para reducir el prejuicio y la violencia, y surgieron algunas amistades entre grupos.
+                correct: true
+                explanation: Correcta. Con las tareas cooperativas se intentó reducir el prejuicio y se consiguieron algunas amistades intergrupales.
+              - text: La competición mejoró la relación entre los grupos.
+                correct: false
+                explanation: Incorrecta. La competición aumentó la violencia, no mejoró la relación.
+              - text: Las tareas cooperativas aumentaron la violencia entre los grupos.
+                correct: false
+                explanation: Incorrecta. Las tareas cooperativas sirvieron para reducir el prejuicio y la violencia.

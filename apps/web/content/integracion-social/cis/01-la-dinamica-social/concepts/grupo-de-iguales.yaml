@@ -1,0 +1,64 @@
+id: cis-01/grupo-de-iguales
+section: cis-01/1.3
+order: 4
+name: Grupo de iguales
+definition: "Agente socializador que aparece dentro de los grupos secundarios. Con los iguales, a diferencia de lo que ocurre con los adultos, se establece una relación más simétrica: la persona asimila nuevos valores y normas y pone en marcha nuevas habilidades sociales."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: b29f168a4a366ea3ee8a7f110fc60e385abf05f920428cc0ea8bc70995fc03c7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/grupo-de-iguales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 6f191fc79227b340786f746c7447ac0d1b96bdbfebcaa313409e0c2011a0e6ec
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aporta la relación con el grupo de iguales, a diferencia de la relación con los adultos?
+          options:
+              - text: Una relación más simétrica.
+                correct: true
+                explanation: Correcta. El material señala que, frente a la relación con los adultos, la de los iguales es más simétrica.
+              - text: La puesta en marcha de nuevas habilidades sociales.
+                correct: true
+                explanation: Correcta. En el grupo de iguales se ponen en marcha nuevas habilidades sociales.
+              - text: La asimilación de nuevos valores y normas.
+                correct: true
+                explanation: Correcta. El grupo de iguales transmite nuevos valores y normas.
+              - text: Una relación basada en la dependencia hacia figuras de autoridad.
+                correct: false
+                explanation: Incorrecta. La dependencia caracteriza al otro significativo y la autoridad a la escuela, no a los iguales.
+    - id: cis-01/grupo-de-iguales/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 14200103cb57fe02d420bc2acc2bd93cde43eec14a7329552c4364ed5777278e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué ocurre con los agentes de socialización cuando la persona llega a la adolescencia?
+          options:
+              - text: El contacto con los iguales hace que la relación con la familia quede en segundo plano.
+                correct: true
+                explanation: Correcta. El material indica que en la adolescencia el grupo primario se relega a un segundo plano.
+              - text: La familia recupera el protagonismo que había perdido en la etapa escolar.
+                correct: false
+                explanation: "Incorrecta. Sucede lo contrario: la familia pasa a un segundo plano frente a los iguales."
+              - text: El grupo de iguales deja de influir y la escuela se convierte en el agente principal.
+                correct: false
+                explanation: Incorrecta. En la adolescencia el contacto con los iguales gana peso.
+              - text: La persona deja de necesitar agentes de socialización.
+                correct: false
+                explanation: Incorrecta. La socialización continúa después, con asociaciones, organizaciones y medios de comunicación.

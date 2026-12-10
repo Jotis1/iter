@@ -1,0 +1,64 @@
+id: cis-01/caracteristicas-de-las-minorias-como-fuente-de-influencia
+section: cis-01/3.2
+order: 2
+name: Características de las minorías como fuente de influencia
+definition: Las minorías defienden una postura desviada o prohibida que puede ser coherente en un momento concreto. Pueden provocar un conflicto aunque la mayoría lo rechace, y su éxito depende más de su comportamiento y su convicción que de su número o su prestigio.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 24
+    quote_sha256: 32c2a89993843da56f2bd51de5e093c0cca81a858bd8e67a58fb5815923665e1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/caracteristicas-de-las-minorias-como-fuente-de-influencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 5fb496b2e96805905cf3ab78c2a10f3e1f8afbc8703eed4eb838e1a91e4b4803
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿de qué depende sobre todo que una minoría tenga éxito al influir?
+          options:
+              - text: Del comportamiento de la minoría y de su convicción sobre un punto de vista.
+                correct: true
+                explanation: Correcta. El éxito depende más del comportamiento y la convicción que de otros factores.
+              - text: De que represente a un gran número de personas.
+                correct: false
+                explanation: Incorrecta. El material dice expresamente que el número de personas pesa menos que el comportamiento y la convicción.
+              - text: De que sus miembros sean especialistas en el tema.
+                correct: false
+                explanation: Incorrecta. Ser especialista se menciona como un factor menos importante que la convicción.
+              - text: Del prestigio social del que gocen sus miembros.
+                correct: false
+                explanation: Incorrecta. El prestigio también importa menos que el comportamiento y la convicción de la minoría.
+    - id: cis-01/caracteristicas-de-las-minorias-como-fuente-de-influencia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: bd74b8d681d1e3bd28cfa9db9e75ec67a00552a00d0a1b8c1ba74c36f1e90259
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué relación tienen las minorías con el conflicto social?
+          options:
+              - text: Pueden provocar un conflicto aunque la mayoría intente evitar o rechace esa crisis de cambio.
+                correct: true
+                explanation: Correcta. Las minorías pueden generar conflicto aunque la mayoría lo rechace.
+              - text: Solo generan conflicto cuando la mayoría acepta antes la crisis de cambio.
+                correct: false
+                explanation: Incorrecta. El material indica que el conflicto puede producirse aunque la mayoría lo evite o lo rechace.
+              - text: Siempre evitan el conflicto para no ser vistas como una amenaza.
+                correct: false
+                explanation: Incorrecta. Las minorías pueden provocar conflictos, y la mayoría puede verlas como una amenaza.
+              - text: El conflicto lo inicia siempre la mayoría, nunca la minoría.
+                correct: false
+                explanation: Incorrecta. El material atribuye a las minorías la capacidad de provocar el conflicto.

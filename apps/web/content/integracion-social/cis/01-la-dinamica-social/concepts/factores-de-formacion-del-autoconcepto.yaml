@@ -1,0 +1,64 @@
+id: cis-01/factores-de-formacion-del-autoconcepto
+section: cis-01/1.4
+order: 5
+name: Factores de formación del autoconcepto
+definition: "Elementos que determinan cómo se forma el autoconcepto. Se agrupan en tres factores: la opinión de los otros, la autobservación y otros factores, como el sexo o la clase social."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: e87834b6ab7a4ef4e82019353db1db20d4a575129a2e72639a715859541d1e35
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/factores-de-formacion-del-autoconcepto/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: e87834b6ab7a4ef4e82019353db1db20d4a575129a2e72639a715859541d1e35
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes elementos recoge el material como factores que determinan la formación del autoconcepto?
+          options:
+              - text: La opinión de los otros.
+                correct: true
+                explanation: "Es el primer factor de la lista: el autoconcepto se forma también a partir de lo que los demás nos comunican."
+              - text: La autobservación.
+                correct: true
+                explanation: La autobservación figura entre los factores que determinan la formación del autoconcepto.
+              - text: El sexo y la clase social.
+                correct: true
+                explanation: El material los incluye dentro de los otros factores que intervienen en la formación del autoconcepto.
+              - text: La herencia genética, como factor único y determinante.
+                correct: false
+                explanation: El material no menciona la herencia genética entre los factores del autoconcepto, y además no presenta ningún factor como único.
+    - id: cis-01/factores-de-formacion-del-autoconcepto/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: a6c6e97f8bffc7f3cfe086ad89b91fc83e7fb93860fb164f734f5e0097418ce0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según algunos autores citados en el material, ¿cuál es la primera fuente de formación de la autoestima?
+          options:
+              - text: La familia.
+                correct: true
+                explanation: El material indica que algunos autores sitúan a la familia como primera fuente.
+              - text: La opinión de los compañeros y compañeras.
+                correct: false
+                explanation: Para estos autores, la opinión de los compañeros y de las personas importantes es la segunda fuente, no la primera.
+              - text: La autobservación.
+                correct: false
+                explanation: La autobservación aparece como tercera fuente, en la etapa de socialización secundaria.
+              - text: El sexo, la raza y la clase social.
+                correct: false
+                explanation: Estos elementos se sitúan como cuarta fuente.

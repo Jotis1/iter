@@ -1,0 +1,64 @@
+id: cis-01/relacion-entre-crecimiento-maduracion-y-aprendizaje
+section: cis-01/1
+order: 4
+name: Relación entre crecimiento, maduración y aprendizaje
+definition: "Para que el ser humano se desarrolle correctamente hacen falta crecimiento y maduración, y además un elemento fundamental: el aprendizaje. Lo importante no es solo distinguir estos términos, sino entender cómo se relacionan."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 8b995741a271b4c7031049b990ace0c1b857717177d96ea94af206431950a885
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/relacion-entre-crecimiento-maduracion-y-aprendizaje/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 8b995741a271b4c7031049b990ace0c1b857717177d96ea94af206431950a885
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué elementos son imprescindibles para que una persona se desarrolle de manera correcta? Marca todas las respuestas correctas.
+          options:
+              - text: La maduración.
+                correct: true
+                explanation: El material señala que es imprescindible que la persona madure para desarrollarse correctamente.
+              - text: El crecimiento.
+                correct: true
+                explanation: El crecimiento es otro de los requisitos imprescindibles para un desarrollo correcto.
+              - text: El aprendizaje.
+                correct: true
+                explanation: El aprendizaje se presenta como el elemento fundamental que hay que añadir al crecimiento y a la maduración.
+              - text: Solo los cambios biológicos, porque el aprendizaje no influye en el desarrollo.
+                correct: false
+                explanation: El material destaca el aprendizaje como elemento fundamental, así que no basta con los cambios biológicos.
+    - id: cis-01/relacion-entre-crecimiento-maduracion-y-aprendizaje/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 9c660d77b8a91c609d813c99efe77658802d10853bb006a0c6529ecaeb070233
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué es lo más importante al estudiar los conceptos de crecimiento, maduración y desarrollo?
+          options:
+              - text: Entender la relación que hay entre ellos.
+                correct: true
+                explanation: El material afirma que, además de conocer los términos y sus diferencias, lo realmente relevante es la relación entre ellos.
+              - text: Memorizar cada definición por separado, porque son procesos independientes.
+                correct: false
+                explanation: "El material no los presenta como procesos aislados: lo importante es cómo se relacionan."
+              - text: Centrarse solo en el crecimiento, porque es el único que se puede medir.
+                correct: false
+                explanation: El material da importancia a los tres conceptos y, sobre todo, a la relación entre ellos.
+              - text: Conocer sus diferencias, sin tener en cuenta cómo influyen unos en otros.
+                correct: false
+                explanation: Conocer las diferencias es necesario, pero el material insiste en que lo realmente relevante es la relación entre ellos.

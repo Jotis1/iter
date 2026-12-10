@@ -1,0 +1,64 @@
+id: cis-01/desarrollo-evolutivo-en-la-intervencion-social
+section: cis-01/1
+order: 5
+name: Desarrollo evolutivo en la intervención social
+definition: Para analizar bien el contexto de una intervención social, el Técnico o la Técnica en Integración Social debe conocer el desarrollo evolutivo de las personas implicadas y el momento evolutivo del grupo. Así puede ajustar la intervención a su realidad.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 7926c58ed3f35990cd8ed4a64f7b3fe85623ad76554bfb2ca7f20ca449216a42
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/desarrollo-evolutivo-en-la-intervencion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 7926c58ed3f35990cd8ed4a64f7b3fe85623ad76554bfb2ca7f20ca449216a42
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué debe conocer el Técnico o la Técnica en Integración Social los procesos del desarrollo evolutivo de las personas con las que interviene?
+          options:
+              - text: Porque es uno de los elementos fundamentales para hacer un buen análisis del contexto de la intervención.
+                correct: true
+                explanation: El material presenta el conocimiento del desarrollo evolutivo como un elemento fundamental para analizar bien el contexto.
+              - text: Porque su función principal es diagnosticar problemas médicos.
+                correct: false
+                explanation: El material relaciona este conocimiento con el análisis del contexto de la intervención social, no con un diagnóstico médico.
+              - text: Porque así puede aplicar el mismo programa a todas las personas, sin importar su edad.
+                correct: false
+                explanation: "Ocurre lo contrario: conocer el desarrollo evolutivo sirve para adaptar la intervención a cada persona o grupo."
+              - text: Porque el contexto no influye en la intervención y basta con conocer a la persona de forma aislada.
+                correct: false
+                explanation: El material afirma que conocer el contexto es fundamental, y el desarrollo evolutivo es una parte clave de ese contexto.
+    - id: cis-01/desarrollo-evolutivo-en-la-intervencion-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 60d1a444421c6f5fbc6ad8985cfbd924c13ab843d695980d0ae727daf469a780
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una integradora social va a diseñar un programa para un grupo nuevo. Según el material, ¿qué necesita conocer para poder ajustar la intervención?
+          options:
+              - text: El momento evolutivo en que se encuentra el grupo.
+                correct: true
+                explanation: El material indica que, para ajustar la intervención, hay que conocer el momento evolutivo del grupo con el que se va a trabajar.
+              - text: Solo los recursos materiales de que dispone la entidad.
+                correct: false
+                explanation: Los recursos pueden ser importantes, pero el material señala el momento evolutivo del grupo como lo necesario para ajustar la intervención.
+              - text: Únicamente sus propias preferencias como profesional.
+                correct: false
+                explanation: La intervención debe ajustarse a la realidad del grupo, no a las preferencias de quien la diseña.
+              - text: Ningún dato previo, porque la intervención se ajusta sola una vez que ha empezado.
+                correct: false
+                explanation: El material plantea que hay que conocer el momento evolutivo antes de aplicar la intervención para poder ajustarla.

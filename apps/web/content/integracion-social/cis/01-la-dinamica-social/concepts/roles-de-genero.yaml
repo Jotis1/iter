@@ -1,0 +1,64 @@
+id: cis-01/roles-de-genero
+section: cis-01/2.8
+order: 4
+name: Roles de género
+definition: Construcción cultural que reúne los comportamientos aceptados como femeninos o masculinos y el reparto de tareas entre mujeres y hombres. No es un hecho natural ni biológico.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: ae50652f4fd48b8261157efce7400effb415ed0889b3426315c1451bfcd879a4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/roles-de-genero/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: a4d87f73aebc3d35ea39239548ad51fb943becd1c0842657323bd5a68326d436
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el origen de que a mujeres y hombres se les asignen funciones, tareas y responsabilidades distintas según su género?
+          options:
+              - text: Es una construcción cultural.
+                correct: true
+                explanation: El material afirma que esa distinción es una construcción cultural.
+              - text: Es un hecho natural propio de la especie humana.
+                correct: false
+                explanation: El material niega expresamente que sea un hecho natural.
+              - text: Se debe a diferencias biológicas entre los sexos.
+                correct: false
+                explanation: El material afirma que no es un hecho biológico.
+              - text: Lo imponen las leyes constitucionales basadas en la igualdad.
+                correct: false
+                explanation: Los sistemas constitucionales se basan en la igualdad; el reparto de funciones según el género tiene un origen cultural.
+    - id: cis-01/roles-de-genero/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ae50652f4fd48b8261157efce7400effb415ed0889b3426315c1451bfcd879a4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué incluyen los roles de género?
+          options:
+              - text: Los comportamientos aceptados como femeninos o masculinos.
+                correct: true
+                explanation: El material incluye estos comportamientos en los roles de género.
+              - text: El reparto de tareas entre mujeres y hombres.
+                correct: true
+                explanation: El reparto de tareas es otro de los elementos que el material incluye en los roles de género.
+              - text: Las características biológicas que diferencian a los sexos.
+                correct: false
+                explanation: Los roles de género son una construcción cultural, no características biológicas.
+              - text: Las medidas temporales para corregir discriminaciones.
+                correct: false
+                explanation: Esas medidas son acciones positivas, no roles de género.

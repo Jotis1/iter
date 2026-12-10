@@ -1,0 +1,61 @@
+id: cis-01/hiperdependencia
+section: cis-01/4
+order: 5
+name: Hiperdependencia
+definition: "Relación entre los integrantes de una red comunitaria en la que la participación de cada uno es importante pero no indispensable: ninguna parte es imprescindible y todas son necesarias, lo que exige interdependencia y no autosuficiencia excluyente."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: b6ee9f9778fd3c418a9ce833ba40093c8d7c735e29e7d24606ea452739f2abcd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/hiperdependencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 35043912ff9e18369e8df84b9214669d4551ca6e15209d913206b47c1b9e9de3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el concepto de hiperdependencia, ¿cómo valora cada integrante su propia participación y la de los demás en la red?
+          options:
+              - text: Como importante para la acción y la toma de decisiones, pero no indispensable.
+                correct: true
+                explanation: Correcto. Cada integrante reconoce que su participación y la de los otros son importantes, aunque no indispensables.
+              - text: Como indispensable, de modo que la red no funciona si falta cualquiera.
+                correct: false
+                explanation: Incorrecto. El material indica que ninguna participación es indispensable para el funcionamiento de la red.
+              - text: Como irrelevante, porque las decisiones las toma un órgano directivo.
+                correct: false
+                explanation: Incorrecto. La participación de todos es importante para la acción y la toma de decisiones.
+    - id: cis-01/hiperdependencia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 3be4ef86173cf36316ad4e34a794321e635fab23779e13e1d6e4a09be580aba3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una organización de una red comunitaria decide actuar por su cuenta, sin contar con las demás, porque se considera capaz de resolverlo todo sola. ¿Por qué esta actitud contradice la hiperdependencia?
+          options:
+              - text: Porque en la red no debe haber autosuficiencia excluyente, sino interdependencia entre todos los actores.
+                correct: true
+                explanation: Correcto. La hiperdependencia rechaza la independencia y la autosuficiencia excluyente y exige interdependencia.
+              - text: Porque esa organización es la única parte imprescindible de la red.
+                correct: false
+                explanation: Incorrecto. Según el material, ninguna parte de la red es imprescindible para su funcionamiento.
+              - text: Porque todas las partes de la red son necesarias, aunque ninguna sea imprescindible.
+                correct: true
+                explanation: Correcto. Al ser todas las partes necesarias, ninguna debería actuar al margen de las demás.
+              - text: "No la contradice: la hiperdependencia defiende que cada parte actúe de forma independiente."
+                correct: false
+                explanation: "Incorrecto. La hiperdependencia afirma lo contrario: no debe haber independencia excluyente en las relaciones en red."

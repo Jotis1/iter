@@ -1,0 +1,61 @@
+id: cis-01/teoria-de-la-categorizacion-social
+section: cis-01/2.6
+order: 5
+name: Teoría de la categorización social
+definition: "Teoría que explica el prejuicio por la forma en que clasificamos a los demás: como miembros de nuestro grupo (endogrupo) o de otro grupo (exogrupo). Esa clasificación cambia cómo los valoramos: a las personas del endogrupo las percibimos de forma más favorable, y a las del exogrupo las vemos más homogéneas, como si todas fueran similares."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 8011a5965fc0e8d15202ba3c467887ccb8a3f3b377ad4b39c57acabe02c397be
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/teoria-de-la-categorizacion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 8011a5965fc0e8d15202ba3c467887ccb8a3f3b377ad4b39c57acabe02c397be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la teoría de la categorización social, ¿cómo percibimos a las personas del endogrupo y del exogrupo?
+          options:
+              - text: A las del endogrupo las vemos de forma más favorable.
+                correct: true
+                explanation: Correcta. Las personas del mismo grupo que nosotros se perciben como más favorables.
+              - text: A las del exogrupo las vemos más homogéneas, como si todas fueran parecidas.
+                correct: true
+                explanation: Correcta. El material dice que las personas del exogrupo se perciben más homogéneas.
+              - text: A las del exogrupo las vemos más variadas y diferentes entre sí.
+                correct: false
+                explanation: "Incorrecta. Ocurre lo contrario: el exogrupo se percibe como homogéneo."
+              - text: A las del endogrupo las vemos de forma más negativa por la competencia interna.
+                correct: false
+                explanation: Incorrecta. Al endogrupo se le percibe de forma más favorable.
+    - id: cis-01/teoria-de-la-categorizacion-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: bfda73c1dd8f356d3cb3a5232cdf7c1e3e886871dce86d0b482fe1dc1ba201af
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona de otro grupo consigue un buen resultado en un examen. Según la teoría de la categorización social, ¿a qué tendemos a atribuir ese éxito?
+          options:
+              - text: A causas externas e inestables, como la suerte o las circunstancias.
+                correct: true
+                explanation: Correcta. Las conductas favorables del exogrupo se atribuyen a causas externas e inestables.
+              - text: A causas internas y estables, como su capacidad.
+                correct: false
+                explanation: Incorrecta. Las causas internas y estables se reservan para las conductas favorables del endogrupo.
+              - text: A las mismas causas que si lo hubiera conseguido alguien de nuestro grupo.
+                correct: false
+                explanation: Incorrecta. La teoría señala que explicamos de forma distinta la conducta favorable según el grupo de quien la realiza.

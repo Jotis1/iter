@@ -1,0 +1,66 @@
+id: cis-01/vias-de-influencia-de-las-minorias
+section: cis-01/3.2
+order: 4
+name: Vías de influencia de las minorías
+definition: Las mayorías pueden ejercer más presión, pero las minorías influyen por vías más íntimas y subjetivas, como las conversaciones personales frecuentes. Esta influencia se relaciona con un mayor nivel de instrucción, los medios de comunicación y la reacción ante la masificación social.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 24
+    quote_sha256: 5a9dec1e2de05224f83de4311b66e1b96dcaec7f54f239166cb3b8e0c16bc729
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/vias-de-influencia-de-las-minorias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 5a9dec1e2de05224f83de4311b66e1b96dcaec7f54f239166cb3b8e0c16bc729
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué se diferencia la forma de influir de las minorías de la de las mayorías?
+          options:
+              - text: Las minorías influyen por vías más íntimas y subjetivas, como las conversaciones personales frecuentes.
+                correct: true
+                explanation: Correcta. Esta es la ventaja que el material atribuye a las minorías frente a las mayorías.
+              - text: Las mayorías pueden ejercer una presión mayor que las minorías.
+                correct: true
+                explanation: Correcta. El material reconoce que las mayorías pueden ejercer mayor presión.
+              - text: Las minorías ejercen más presión que las mayorías gracias a su número.
+                correct: false
+                explanation: Incorrecta. Es la mayoría la que puede ejercer más presión, y las minorías son numéricamente inferiores.
+              - text: Las minorías influyen sobre todo mediante órdenes directas de una autoridad.
+                correct: false
+                explanation: Incorrecta. Las órdenes de una autoridad corresponden a la obediencia. Las minorías usan vías íntimas y subjetivas.
+    - id: cis-01/vias-de-influencia-de-las-minorias/test-2
+      type: test
+      status: draft
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 921642ccd5be5d352471cc32d0f1e52c459f17eb1f5829c8f8e959a2e3363e7a
+      review:
+          verdict: rejected
+          reasons:
+              - "La pregunta no evalúa el concepto del que cuelga. En el material, las «vías» de influencia de las minorías son las vías más íntimas y subjetivas, como las conversaciones personales más frecuentes. La pregunta, en cambio, trata de los factores con los que el material relaciona el fenómeno: nivel de instrucción, escolarización, medios, etc."
+              - La cita empieza a media frase («ejercida por minorías, que...»), sin el sujeto «la influencia, la contaminación y la sugestión», así que la idea queda cortada.
+      data:
+          question: ¿Con qué factores relaciona el material la influencia que ejercen las minorías?
+          options:
+              - text: Con un mayor nivel general de instrucción y con la escolarización.
+                correct: true
+                explanation: Correcta. El material relaciona la influencia ejercida por minorías con la elevación general del nivel de instrucción y con la escolarización.
+              - text: Con los medios de comunicación y la reacción ante la masificación social.
+                correct: true
+                explanation: Correcta. Ambos factores aparecen en el material relacionados con la influencia ejercida por minorías.
+              - text: Con la individualidad que queda escondida en una gran masa que da anonimato.
+                correct: true
+                explanation: Correcta. El material también relaciona la influencia de las minorías con la individualidad escondida en la gran masa que confiere anonimato.
+              - text: Con un aumento de la obediencia a las autoridades legítimas.
+                correct: false
+                explanation: Incorrecta. El material presenta la influencia de las minorías como algo distinto de la obediencia y la presión grupal, que explican la conducta grupal de otra manera.

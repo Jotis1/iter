@@ -1,0 +1,64 @@
+id: cis-01/formacion-y-cambio-de-actitudes
+section: cis-01/2.3
+order: 6
+name: Formación y cambio de actitudes
+definition: Según el análisis atributivo, las personas deducen lo que sienten observando lo que hacen. Además, la eficacia de la comunicación persuasiva para cambiar actitudes depende de la fuente del mensaje, de la forma de expresarlo y de las características de la audiencia.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 9b275aab5d524227325710aad397e1165e65d12c5727e08674cd1cc0779e28d8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/formacion-y-cambio-de-actitudes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 5a72b8a2f0a6d65cf78851e0fa6a673162e9882f9696109dce215f1c458eaca3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones sobre los factores que determinan la eficacia de la comunicación persuasiva para cambiar actitudes son correctas? Marca todas las respuestas correctas.
+          options:
+              - text: La fuente del mensaje influye en la eficacia de la persuasión.
+                correct: true
+                explanation: El material incluye la fuente del mensaje entre los factores que determinan la efectividad de la comunicación persuasiva.
+              - text: El modo de expresar el mensaje influye en la eficacia de la persuasión.
+                correct: true
+                explanation: El material cita el modo de expresar el mensaje como uno de esos factores.
+              - text: Las características de la audiencia influyen en la eficacia de la persuasión.
+                correct: true
+                explanation: El material incluye también las características de la audiencia, es decir, de quien recibe el mensaje.
+              - text: La eficacia depende solo del contenido del mensaje, sin importar quién lo emite ni quién lo recibe.
+                correct: false
+                explanation: "Es falso: el material señala que la fuente del mensaje y las características de la audiencia sí determinan la efectividad de la persuasión."
+              - text: La fuente, el modo de expresar el mensaje y la audiencia son los únicos factores que pueden influir.
+                correct: false
+                explanation: "Es falso: el material habla de una serie de factores y dice que entre ellos se incluyen estos tres, así que no los presenta como una lista cerrada."
+    - id: cis-01/formacion-y-cambio-de-actitudes/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 9b275aab5d524227325710aad397e1165e65d12c5727e08674cd1cc0779e28d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el análisis atributivo, ¿cómo llega una persona a saber qué actitud tiene ante algo?
+          options:
+              - text: Observando su propio comportamiento y deduciendo lo que siente a partir de lo que hace.
+                correct: true
+                explanation: El análisis atributivo plantea que atribuimos lo que sentimos a lo que hacemos.
+              - text: Repitiendo la actitud que adoptan los grupos que no le resultan simpáticos.
+                correct: false
+                explanation: "Es falso: el material dice que las actitudes se toman de los grupos con los que más simpatizamos, y esto no forma parte del análisis atributivo."
+              - text: Calculando cuántas recompensas ha recibido por mantener esa actitud.
+                correct: false
+                explanation: El papel de las recompensas es propio de las teorías del aprendizaje.

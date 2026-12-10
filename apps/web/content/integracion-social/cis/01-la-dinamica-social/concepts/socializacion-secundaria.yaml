@@ -1,0 +1,64 @@
+id: cis-01/socializacion-secundaria
+section: cis-01/1.2
+order: 2
+name: Socialización secundaria
+definition: Socialización en la que la persona conoce contextos distintos del familiar y aprende sus normas. En ella las relaciones tienen menos carga emocional, se organizan por jerarquía y las reglas son colectivas y menos flexibles.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 7b498476c82e1f771f92e7ab3479a7196258957b0096014f257c1696e401c595
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/socializacion-secundaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 3693b1a80a90531b85734efd149cc1a066c27ec1533f3349c2061a626eade2d1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a las relaciones en la socialización secundaria?
+          options:
+              - text: Tienen menos carga emocional y afectiva que en la socialización primaria.
+                correct: true
+                explanation: Correcta. El material señala que en la socialización secundaria las relaciones afectivas y la carga emocional son menores.
+              - text: Se establecen por jerarquía.
+                correct: true
+                explanation: Correcta. El material indica que en este tipo de socialización las relaciones se establecen por jerarquía.
+              - text: Tienen una fuerte carga afectiva porque siguen centradas en la familia.
+                correct: false
+                explanation: Incorrecta. La fuerte carga afectiva y el vínculo con la familia son propios de la socialización primaria.
+              - text: Son relaciones entre iguales, sin diferencias de posición.
+                correct: false
+                explanation: Incorrecta. El material afirma que estas relaciones se organizan por jerarquía.
+    - id: cis-01/socializacion-secundaria/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 2c30200eea85764c296ceeb3d174adfb75b4d70ed20e7b5194839d0984bbdfa7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué la socialización secundaria es menos relevante en las sociedades más primitivas?
+          options:
+              - text: Porque su cultura es muy homogénea y estable.
+                correct: true
+                explanation: Correcta. El material explica que esas sociedades poseen una cultura muy homogénea y estable.
+              - text: Porque en ellas no existe la familia como agente socializador.
+                correct: false
+                explanation: Incorrecta. El material no da esa razón; atribuye la menor relevancia a la homogeneidad y estabilidad de su cultura.
+              - text: Porque su cultura cambia muy rápido y no da tiempo a aprender nuevas normas.
+                correct: false
+                explanation: "Incorrecta. El material dice lo contrario: su cultura es estable, no cambiante."
+              - text: Porque en ellas las instituciones tienen más peso que en las sociedades desarrolladas.
+                correct: false
+                explanation: Incorrecta. Según el material, la socialización en contextos institucionales es muy importante precisamente en las sociedades más desarrolladas.

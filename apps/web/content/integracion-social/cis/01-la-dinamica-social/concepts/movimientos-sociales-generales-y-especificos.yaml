@@ -1,0 +1,61 @@
+id: cis-01/movimientos-sociales-generales-y-especificos
+section: cis-01/3.3
+order: 2
+name: Movimientos sociales generales y específicos
+definition: En los movimientos generales los valores cambian de forma no dirigida ni organizada, aunque en una dirección común. Esos cambios graduales sirven de base para que surjan los movimientos específicos.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: c808465ff4bbfc163aeab9be471588ac70112264be2d30d35c70e08c397ffda0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/movimientos-sociales-generales-y-especificos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: c808465ff4bbfc163aeab9be471588ac70112264be2d30d35c70e08c397ffda0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se produce el cambio de valores en un movimiento social general?
+          options:
+              - text: De forma no dirigida y desorganizada, aunque en una dirección común.
+                correct: true
+                explanation: Así describe el material el cambio de valores en los movimientos generales.
+              - text: De forma planificada por una dirección que fija objetivos y tareas.
+                correct: false
+                explanation: El material señala que en los movimientos generales el cambio no está dirigido ni organizado.
+              - text: De forma caótica, con cada persona avanzando en una dirección diferente.
+                correct: false
+                explanation: Aunque el cambio no esté organizado, avanza en una dirección común.
+              - text: De forma repentina, por la decisión de una autoridad.
+                correct: false
+                explanation: El material habla de cambios graduales y acumulativos, no de decisiones repentinas de una autoridad.
+    - id: cis-01/movimientos-sociales-generales-y-especificos/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: cb70d03eebe0cd8f2acf7cfbffb6d6a67de434ca55e46f39e9fa19c82cac71fe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué relación hay entre los movimientos sociales generales y los específicos?
+          options:
+              - text: Los movimientos generales son la base de la que surgen los movimientos específicos.
+                correct: true
+                explanation: El material explica que los cambios acumulativos de los movimientos generales dan lugar a los específicos.
+              - text: Los movimientos específicos son la base de la que surgen los generales.
+                correct: false
+                explanation: "El orden es el contrario: primero se producen los cambios generales en la cultura y de ellos nacen los específicos."
+              - text: "No tienen relación: son dos fenómenos independientes."
+                correct: false
+                explanation: El material los presenta como parte de un mismo proceso, en el que unos dan lugar a los otros.

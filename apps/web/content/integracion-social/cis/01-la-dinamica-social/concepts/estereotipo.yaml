@@ -1,0 +1,64 @@
+id: cis-01/estereotipo
+section: cis-01/2.5
+order: 1
+name: Estereotipo
+definition: Tendencia a atribuir características generalizadas y simplificadas a grupos de personas en forma de etiquetas verbales. Es el componente cognitivo de una actitud y, como simplifica la realidad para ahorrar esfuerzo mental, puede distorsionarla.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: 18c4b228d4e5c97f11b002679ca5ca0021199841988d831e444473f5fe304c5e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/estereotipo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: ec2991976647d165c7401efc4e8549e6cbe1d1a3a1b38da359e8390172530d21
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de las siguientes definiciones corresponde a un estereotipo?
+          options:
+              - text: La tendencia a atribuir características generalizadas y simplificadas a grupos de personas en forma de etiquetas verbales.
+                correct: true
+                explanation: Es la definición de estereotipo que da el material.
+              - text: Una conducta injusta y desigual que priva a un grupo de los derechos de los que disfrutan otros.
+                correct: false
+                explanation: Eso describe la discriminación, que es un comportamiento, no la creencia que constituye el estereotipo.
+              - text: Una opinión sobre un grupo basada en la observación directa y detallada de cada uno de sus miembros.
+                correct: false
+                explanation: El estereotipo generaliza y simplifica; no se basa en analizar a cada persona por separado.
+              - text: Un impulso innato que todas las personas traen al nacer para clasificar a los demás.
+                correct: false
+                explanation: El material señala que los estereotipos no son innatos, sino que se aprenden en la interacción social.
+    - id: cis-01/estereotipo/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: f2b37818d5adc1083c8d4da14f778a9ba47847cdc60a53e7e1a2739331862e03
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo relaciona el material el estereotipo con el prejuicio y la discriminación?
+          options:
+              - text: El estereotipo es una creencia que puede llevar al prejuicio, que es una actitud, y producir discriminación, que es un comportamiento.
+                correct: true
+                explanation: "El material distingue así los tres niveles: creencia, actitud y comportamiento."
+              - text: El estereotipo es un comportamiento que nace de la discriminación, entendida como creencia.
+                correct: false
+                explanation: "Invierte los términos: el estereotipo es la creencia y la discriminación es el comportamiento."
+              - text: Estereotipo, prejuicio y discriminación son tres nombres para el mismo fenómeno.
+                correct: false
+                explanation: "El material los diferencia: creencia, actitud y comportamiento son niveles distintos."
+              - text: El prejuicio es la creencia de la que surge el estereotipo, que es una actitud.
+                correct: false
+                explanation: "Es al revés: el estereotipo es la creencia y puede llevar al prejuicio como actitud."

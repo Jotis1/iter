@@ -1,0 +1,61 @@
+id: cis-01/autoconcepto-como-marco-de-referencia
+section: cis-01/1.4
+order: 2
+name: Autoconcepto como marco de referencia
+definition: "Función del autoconcepto como base desde la que la persona organiza sus experiencias e interpreta la realidad: el significado y el valor de lo que vive dependen en gran parte de cómo se ve a sí misma."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: c280c61e2c614a034a302d13b6d76c2781868e929ca0544316774e7b44159b7e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/autoconcepto-como-marco-de-referencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: c280c61e2c614a034a302d13b6d76c2781868e929ca0544316774e7b44159b7e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué quiere decir que el autoconcepto actúa como marco de referencia?
+          options:
+              - text: Que sirve de base para organizar las experiencias y da pautas para interpretarlas.
+                correct: true
+                explanation: "Así lo describe el material: es la base sobre la que se organizan las experiencias y que proporciona pautas para interpretarlas."
+              - text: Que es un conjunto de normas sociales que la persona debe cumplir.
+                correct: false
+                explanation: El autoconcepto es la imagen de uno mismo, no un conjunto de normas externas.
+              - text: Que solo sirve para comparar a la persona con su grupo de iguales.
+                correct: false
+                explanation: El material dice que organiza todas las experiencias, no que sirva solo para compararse con los iguales.
+              - text: Que la persona deja de interpretar la realidad y la acepta tal como se la presentan.
+                correct: false
+                explanation: "Es al contrario: el autoconcepto da pautas para interpretar la realidad."
+    - id: cis-01/autoconcepto-como-marco-de-referencia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 44cbd7dc79740685987efc4154b03618d59fc3f04c4fd520a00b300cd3c09701
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Dos personas viven la misma situación y la valoran de forma muy distinta. Según el material sobre el autoconcepto, ¿qué puede explicar esta diferencia?
+          options:
+              - text: Que cada una interpreta la realidad según el concepto que tiene de sí misma.
+                correct: true
+                explanation: El material afirma que el significado y el valor de la realidad dependen en gran parte de cómo se ve la persona a sí misma.
+              - text: Que la realidad tiene un significado fijo y una de las dos se equivoca.
+                correct: false
+                explanation: "El material no presenta un significado fijo: el valor de la realidad depende en gran parte de la imagen que la persona tiene de sí misma."
+              - text: Que el autoconcepto no influye en cómo se interpretan las situaciones.
+                correct: false
+                explanation: "Sí influye: según el concepto que la persona tenga de sí misma interpretará la realidad."

@@ -1,0 +1,67 @@
+id: cis-01/resocializacion
+section: cis-01/1.2
+order: 4
+name: Resocialización
+definition: Proceso evolutivo por el que una persona adulta se reintegra a la sociedad sustituyendo la socialización realizada anteriormente. Se parece a la socialización primaria, pero ocurre en la etapa adulta.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: df1a360b08ab6447241739dd674176246b6e6529e8e6ddb83bb7c2fa83b5a47f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/resocializacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: b25fe62d5d254e7ae8b64755216af7de72e91a7977e7d45f2d604adf767bfe93
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es la principal dificultad de la resocialización?
+          options:
+              - text: Necesita condiciones propias de la socialización primaria, como vínculos afectivos o normas flexibles, que normalmente no son posibles en la edad adulta.
+                correct: true
+                explanation: Correcta. El material señala que requiere condiciones de la socialización primaria, como relaciones emocionales, vínculos afectivos o flexibilización de normas, pero que esto normalmente no es posible en la época adulta.
+              - text: Solo puede hacerse durante la niñez, cuando la persona todavía es flexible.
+                correct: false
+                explanation: Incorrecta. La resocialización se realiza durante la fase adulta del individuo; precisamente por eso cuesta reunir las condiciones que necesita.
+              - text: Exige relaciones jerárquicas y reglas colectivas que la persona adulta rechaza.
+                correct: false
+                explanation: Incorrecta. Lo que requiere son condiciones de la socialización primaria, no las reglas colectivas y jerárquicas propias de la socialización secundaria.
+              - text: Necesita que la persona conserve intacta la socialización que ya tenía.
+                correct: false
+                explanation: Incorrecta. La resocialización consiste precisamente en sustituir la socialización realizada anteriormente.
+    - id: cis-01/resocializacion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 80b6d3a0bdbe44f968ab178d8454adb239e3385be5cb67e592572763fe99d92c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas son condiciones necesarias para que se produzca una resocialización?
+          options:
+              - text: Control total sobre el individuo.
+                correct: true
+                explanation: Correcta. Es una de las condiciones que enumera el material.
+              - text: Negación del valor moral del viejo yo.
+                correct: true
+                explanation: Correcta. El material la incluye entre las condiciones de la resocialización.
+              - text: Participación del individuo en su propia resocialización.
+                correct: true
+                explanation: Correcta. El material señala que la persona debe participar en su propia resocialización.
+              - text: Conservación de los estatus pasados.
+                correct: false
+                explanation: "Incorrecta. El material exige lo contrario: la supresión de los estatus pasados."
+              - text: Reducción de las presiones sobre la persona.
+                correct: false
+                explanation: Incorrecta. Una de las condiciones es la intensificación de las presiones, no su reducción.

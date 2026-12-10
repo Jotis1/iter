@@ -1,0 +1,64 @@
+id: cis-01/dimensiones-psicosociales-de-los-movimientos-sociales
+section: cis-01/3.3
+order: 4
+name: Dimensiones psicosociales de los movimientos sociales
+definition: "Cinco aspectos que deben tenerse en cuenta para analizar un movimiento social: la dimensión microsocial, la de la personalidad, la de socialización, la cognitiva y la afectiva."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 8c907ecaaca21756661f1a7dc3f987dbf99717eafe02a05b3ffcd5acf6bba829
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/dimensiones-psicosociales-de-los-movimientos-sociales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 04ffdd687a9bd884d4db4b1188f2498e5dfb5f4bae8f964afc016150956fffca
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirma la dimensión microsocial sobre el origen de los movimientos sociales?
+          options:
+              - text: Que nacen de grupos, redes de afiliación o estructuras de relación social que ya existían.
+                correct: true
+                explanation: El material indica que todos los movimientos se arraigan en grupos o redes preexistentes.
+              - text: Que surgen de la nada, entre personas que no tenían ninguna relación previa.
+                correct: false
+                explanation: "La dimensión microsocial afirma lo contrario: los movimientos nacen de relaciones sociales ya existentes."
+              - text: Que dependen solo de los rasgos de personalidad de cada participante.
+                correct: false
+                explanation: Eso corresponde a la dimensión de la personalidad, no a la microsocial.
+              - text: Que se explican por las emociones que despierta el contexto.
+                correct: false
+                explanation: Eso describe la dimensión afectiva.
+    - id: cis-01/dimensiones-psicosociales-de-los-movimientos-sociales/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: ebf1471449138773faad7b5196c8d395e5734ffd2278cc3950e78c5c3833cfe0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Para estudiar un movimiento social se analiza cómo deciden las personas participar en él y qué atribuciones hacen al tomar esa decisión. ¿Qué dimensión se está considerando?
+          options:
+              - text: La dimensión cognitiva.
+                correct: true
+                explanation: La dimensión cognitiva incluye la decisión de participar, cómo se toma y las atribuciones que se hacen durante ella.
+              - text: La dimensión de socialización.
+                correct: false
+                explanation: Esta dimensión trata del aprendizaje de valores, normas, motivos, creencias y roles, no de la toma de decisiones.
+              - text: La dimensión afectiva.
+                correct: false
+                explanation: La dimensión afectiva se centra en las emociones, no en el proceso de decisión.
+              - text: La dimensión microsocial.
+                correct: false
+                explanation: La dimensión microsocial se refiere a las redes y grupos previos de los que nace el movimiento.

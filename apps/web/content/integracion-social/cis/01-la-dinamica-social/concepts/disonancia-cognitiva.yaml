@@ -1,0 +1,58 @@
+id: cis-01/disonancia-cognitiva
+section: cis-01/2.3
+order: 5
+name: Disonancia cognitiva
+definition: Según Festinger, estado de malestar psicológico que aparece cuando mantenemos dos ideas, actitudes u opiniones contradictorias, o cuando actuamos en contra de nuestras creencias, y que nos lleva a hacer algo para reducirlo.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 66ba795e0b4954e8555e2332c6026f85ea089669649347140a7d40e599bd9efc
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/disonancia-cognitiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 6efc0c3401551528f28125d787551f30e6e335d9c5d575f83ea75dee8ce88e60
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según Festinger, ¿qué consecuencia tiene encontrarse en un estado de disonancia cognitiva?
+          options:
+              - text: Nos sentimos incómodos psicológicamente y tratamos de reducir la disonancia.
+                correct: true
+                explanation: El material explica que la disonancia produce incomodidad psicológica y nos obliga a hacer algo para disminuirla.
+              - text: Aceptamos la contradicción sin sentir ningún malestar.
+                correct: false
+                explanation: "Es falso: la disonancia provoca incomodidad psicológica."
+              - text: Reforzamos ambas ideas contradictorias para que convivan.
+                correct: false
+                explanation: El material indica que hay que reducir la disonancia, no mantener la contradicción.
+    - id: cis-01/disonancia-cognitiva/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 8257ed759f332c5f0447e2d452ea375796740cd50dc72efffd3d9ec922f8b02b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas situaciones puede producir disonancia cognitiva?
+          options:
+              - text: Hacer algo que va en contra de nuestras creencias más firmes sobre lo que es correcto.
+                correct: true
+                explanation: El material la cita como una de las situaciones que generan disonancia cognitiva.
+              - text: Actuar de forma totalmente coherente con lo que consideramos apropiado.
+                correct: false
+                explanation: Si no hay contradicción entre creencia y conducta, no hay disonancia.
+              - text: Recibir información que confirma lo que ya pensábamos.
+                correct: false
+                explanation: La disonancia surge de la contradicción, no de la confirmación de nuestras ideas.

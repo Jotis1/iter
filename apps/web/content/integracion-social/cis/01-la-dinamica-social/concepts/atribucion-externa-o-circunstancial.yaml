@@ -1,0 +1,58 @@
+id: cis-01/atribucion-externa-o-circunstancial
+section: cis-01/2.2
+order: 4
+name: Atribución externa o circunstancial
+definition: Tipo de atribución en el que la causa de la conducta se sitúa en un factor, agente o fuerza exterior que escapa al control de la persona, por lo que esta percibe que no tiene opción y no se siente responsable.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 07cbf906e3a33309e92c7231bfa34f526f4cdbe4a6c548c96932db11ea891cd3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/atribucion-externa-o-circunstancial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 07cbf906e3a33309e92c7231bfa34f526f4cdbe4a6c548c96932db11ea891cd3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a los factores que intervienen en una atribución externa o circunstancial?
+          options:
+              - text: Quedan fuera del control de la persona, que percibe que no tiene ninguna opción.
+                correct: true
+                explanation: "Correcto: el material describe así los factores externos."
+              - text: Dependen de la inteligencia de la persona.
+                correct: false
+                explanation: "Incorrecto: la inteligencia es el ejemplo típico de factor interno."
+              - text: La persona puede elegir libremente si dejarse influir por ellos o no.
+                correct: false
+                explanation: "Incorrecto: la posibilidad de elegir corresponde a la atribución interna; en la externa la persona percibe que no tiene opción."
+    - id: cis-01/atribucion-externa-o-circunstancial/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: b8f1da64dc75a45f46abe6f20a524551da5b0a032c28537b6b85f9a85f7c9116
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Si una persona explica su conducta mediante una atribución externa, ¿cómo se siente respecto a su comportamiento?
+          options:
+              - text: No responsable, porque su conducta está influida, limitada o determinada por factores fuera de su control.
+                correct: true
+                explanation: "Correcto: en la atribución externa la persona se siente no responsable de su comportamiento."
+              - text: Plenamente responsable, porque eligió comportarse así.
+                correct: false
+                explanation: "Incorrecto: la elección y la responsabilidad son propias de la atribución interna."
+              - text: Responsable solo cuando la causa es su propia motivación.
+                correct: false
+                explanation: "Incorrecto: la motivación es una causa interna, por lo que no se trataría de una atribución externa."

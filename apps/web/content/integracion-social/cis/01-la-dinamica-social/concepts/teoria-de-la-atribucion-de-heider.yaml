@@ -1,0 +1,67 @@
+id: cis-01/teoria-de-la-atribucion-de-heider
+section: cis-01/2.2
+order: 2
+name: Teoría de la atribución de Heider
+definition: Teoría de Fritz Heider que explica cómo percibimos el comportamiento propio y ajeno generando explicaciones causales, y según la cual atribuimos la conducta de los demás a una causa interna o a una causa externa.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 16063b9d2bb78949960829157c6c584190c8faa4bf7982a385345f1fbf76afc4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/teoria-de-la-atribucion-de-heider/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 278386ae250b027fae7a246ca7aae63c575c62799feb3331c538f31b98d53c75
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la teoría de Heider, ¿cuáles de las siguientes son causas externas de una conducta?
+          options:
+              - text: La suerte.
+                correct: true
+                explanation: "Correcto: Heider incluye la suerte entre las causas externas."
+              - text: La situación.
+                correct: true
+                explanation: "Correcto: la situación es uno de los ejemplos de causa externa que recoge el material."
+              - text: Las acciones de terceras personas.
+                correct: true
+                explanation: "Correcto: lo que hacen otras personas se considera una causa externa."
+              - text: La motivación de la persona.
+                correct: false
+                explanation: "Incorrecto: la motivación es una causa interna, junto con los rasgos de personalidad y la inteligencia."
+              - text: Sus rasgos de personalidad.
+                correct: false
+                explanation: "Incorrecto: los rasgos de personalidad son el primer ejemplo de causa interna que da el material."
+    - id: cis-01/teoria-de-la-atribucion-de-heider/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 16063b9d2bb78949960829157c6c584190c8faa4bf7982a385345f1fbf76afc4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué permite evaluar la teoría de la atribución de Heider?
+          options:
+              - text: Cómo percibe la gente el comportamiento propio y el de los demás, generando explicaciones causales.
+                correct: true
+                explanation: "Correcto: así define el material el propósito de la teoría de Heider."
+              - text: Solo cómo percibe la gente el comportamiento de los demás, nunca el propio.
+                correct: false
+                explanation: "Incorrecto: la teoría se refiere tanto al comportamiento de uno mismo como al de los demás."
+              - text: El grado de obediencia de una persona ante una autoridad legítima.
+                correct: false
+                explanation: "Incorrecto: la obediencia a la autoridad corresponde a otro apartado y no es el objeto de la teoría de la atribución."
+              - text: Las actitudes que una persona adopta del grupo con el que simpatiza.
+                correct: false
+                explanation: "Incorrecto: eso se refiere a las actitudes; la teoría de Heider trata de las explicaciones causales de la conducta."

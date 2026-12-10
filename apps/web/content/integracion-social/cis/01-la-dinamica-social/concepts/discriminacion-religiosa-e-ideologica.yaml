@@ -1,0 +1,58 @@
+id: cis-01/discriminacion-religiosa-e-ideologica
+section: cis-01/2.7
+order: 5
+name: Discriminación religiosa e ideológica
+definition: Rechazo hacia quienes practican otra religión o tienen otros ideales, creencias o pensamientos, originado por la falta de comprensión hacia los demás.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 60c34a44d4044c9db180cdf9bc90fbcf47c274453646ac96bcfc08cb9eff38ca
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/discriminacion-religiosa-e-ideologica/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: f7b681ad3369a4e6310b43eb5090d85a4e8502a2f42d030970e7f400269c645b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿cuál es la razón del rechazo a quienes practican otra religión o credo?
+          options:
+              - text: La falta de comprensión por las costumbres de nuestros semejantes.
+                correct: true
+                explanation: El material señala esta falta de comprensión como la razón de la discriminación religiosa.
+              - text: La competencia por puestos de trabajo escasos.
+                correct: false
+                explanation: Eso se relaciona con el contexto de la discriminación laboral, no con la religiosa.
+              - text: El aspecto físico o el color de piel de las personas.
+                correct: false
+                explanation: Eso corresponde a la discriminación racial, no a la religiosa.
+    - id: cis-01/discriminacion-religiosa-e-ideologica/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 60c34a44d4044c9db180cdf9bc90fbcf47c274453646ac96bcfc08cb9eff38ca
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué tiene en común la discriminación ideológica con la religiosa según el material?
+          options:
+              - text: Ambas tienen su causa en la incomprensión hacia lo que piensan o creen otras personas.
+                correct: true
+                explanation: El material indica que, al igual que la religiosa, la ideológica surge de la incomprensión hacia ideales, creencias, pensamientos o sueños ajenos.
+              - text: Ambas son políticas sociales para mejorar la vida de grupos desfavorecidos.
+                correct: false
+                explanation: Eso describe la discriminación positiva, no la ideológica ni la religiosa.
+              - text: Ambas se dan sobre todo en el mercado de trabajo por la crisis económica.
+                correct: false
+                explanation: Ese contexto corresponde a la discriminación laboral; las otras dos se originan en la incomprensión.

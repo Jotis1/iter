@@ -1,0 +1,61 @@
+id: cis-01/componentes-de-la-actitud
+section: cis-01/2.3
+order: 2
+name: Componentes de la actitud
+definition: "Toda actitud tiene tres elementos: el cognoscitivo (percepciones, creencias e información sobre el objeto), el afectivo (sentimiento a favor o en contra, que es el más característico) y el conductual (tendencia a reaccionar de cierta manera, que es el componente activo)."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 9ce65715f23ffcd49ce2ee56c7cfedba8736a7eccf15796cc8b2be4b1859c88d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/componentes-de-la-actitud/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: c71ecc2d95ff504d05ab4427fd431ce1ea16b04bb906bfcbe07d312f9c53e4a7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué componente de la actitud se considera el más característico?
+          options:
+              - text: El componente afectivo, es decir, el sentimiento a favor o en contra de un objeto social.
+                correct: true
+                explanation: El material lo presenta como el componente más característico de las actitudes.
+              - text: El componente cognoscitivo, formado por las creencias y la información sobre el objeto.
+                correct: false
+                explanation: El componente cognoscitivo es necesario, pero es el que caracteriza a las creencias y opiniones, no el más característico de las actitudes.
+              - text: El componente conductual, que es la tendencia a reaccionar de una manera determinada.
+                correct: false
+                explanation: El conductual es el componente activo de la actitud, pero no el más característico.
+    - id: cis-01/componentes-de-la-actitud/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 64cae63ea5e8936a61b984d99de0924bb46fe6a43b460d70abfeab4958b90bf4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo influye la calidad de la representación cognoscitiva de un objeto en el afecto que sentimos hacia él? Marca todas las respuestas correctas.
+          options:
+              - text: Si la representación es vaga, el afecto hacia el objeto tiende a ser poco intenso.
+                correct: true
+                explanation: Así lo indica el material para el caso de una representación vaga.
+              - text: Si la representación es errónea, la intensidad del afecto no se ve afectada.
+                correct: true
+                explanation: El material afirma que una representación errónea no afecta en nada a la intensidad del afecto.
+              - text: Si la representación es errónea, el afecto se vuelve mucho más intenso.
+                correct: false
+                explanation: "Es falso: según el material, una representación errónea no cambia la intensidad del afecto."
+              - text: Si la representación es vaga, el afecto se vuelve más intenso.
+                correct: false
+                explanation: "Ocurre lo contrario: con una representación vaga el afecto tiende a ser poco intenso."

@@ -1,0 +1,61 @@
+id: cis-01/socializacion-primaria
+section: cis-01/1.2
+order: 1
+name: Socialización primaria
+definition: Primera socialización por la que pasa la persona. Se produce en la niñez, está muy ligada a la familia, tiene una fuerte carga afectiva y en ella las normas se aprenden de forma personalizada y flexible.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 9e18ef42734e732a6654ec13c7582a173e3f11638b22f280ba99a0104adfb1dd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/socializacion-primaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 51a132daabda71a10ace126a03afb54ac39ac7b3b4b7a6cb9f621fa23c4b9463
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se aprenden las normas en la socialización primaria?
+          options:
+              - text: De forma personalizada y flexible.
+                correct: true
+                explanation: Correcta. El material indica que en este tipo de socialización las normas se aprenden de forma personalizada y flexible.
+              - text: Muchas veces las normas son negociables.
+                correct: true
+                explanation: Correcta. Según el material, en la socialización primaria las normas son negociables en muchas ocasiones.
+              - text: Como reglas colectivas, iguales para todos y poco flexibles.
+                correct: false
+                explanation: Incorrecta. Las reglas colectivas y menos flexibles son propias de la socialización secundaria, no de la primaria.
+              - text: A través de relaciones organizadas por jerarquía.
+                correct: false
+                explanation: Incorrecta. Las relaciones establecidas por jerarquía caracterizan a la socialización secundaria.
+    - id: cis-01/socializacion-primaria/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 4e1e9bab01ecf254e14b43b381cc58f35f802efc5378d92c4b6b5b2fb0abc76f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Sobre los contenidos que se transmiten en la socialización primaria, ¿qué afirmación es correcta?
+          options:
+              - text: Cambian de una sociedad a otra y de una cultura a otra.
+                correct: true
+                explanation: Correcta. El material destaca que los contenidos de la socialización primaria varían entre sociedades y entre culturas.
+              - text: Son los mismos en todas las culturas, porque la niñez es igual en todas partes.
+                correct: false
+                explanation: "Incorrecta. El material afirma justo lo contrario: esos contenidos varían de una cultura a otra."
+              - text: Solo cambian entre sociedades primitivas y desarrolladas, pero no entre culturas.
+                correct: false
+                explanation: Incorrecta. El material señala que varían tanto de una sociedad a otra como de una cultura a otra.

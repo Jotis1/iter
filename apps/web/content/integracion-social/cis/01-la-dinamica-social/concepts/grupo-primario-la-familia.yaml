@@ -1,0 +1,64 @@
+id: cis-01/grupo-primario-la-familia
+section: cis-01/1.3
+order: 2
+name: "Grupo primario: la familia"
+definition: Primer agente de socialización, que proporciona al niño o la niña las herramientas básicas para su comportamiento social. Sus miembros actúan como "otro significativo" y en él se construyen las bases de la identidad personal y del concepto de sí mismo.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 3b036766d630345d2d4fc1cec89a03c915f0681060e4574102c310836f39ac5f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/grupo-primario-la-familia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 002f229dff6bf6b70718e8ff7a7a35bafa364f1db46a10569ed3e8ab804cf6d1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgo define a las personas que actúan como "otro significativo" para un niño o una niña?
+          options:
+              - text: El niño o la niña siente hacia ellas afecto, admiración y dependencia.
+                correct: true
+                explanation: Correcta. El "otro significativo" es quien tiene para el niño una estimación de afecto, admiración y dependencia.
+              - text: Deben ser obligatoriamente el padre o la madre.
+                correct: false
+                explanation: Incorrecta. También pueden serlo hermanos, abuelos, cuidadores o cualquier persona con un atractivo especial para él.
+              - text: Son las figuras de autoridad del centro educativo.
+                correct: false
+                explanation: Incorrecta. El "otro significativo" pertenece al grupo primario, no a la escuela, que es un grupo secundario.
+              - text: Mantienen con el niño una relación simétrica, de igual a igual.
+                correct: false
+                explanation: Incorrecta. La relación simétrica es propia de los grupos de iguales, no del vínculo de dependencia con el otro significativo.
+    - id: cis-01/grupo-primario-la-familia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 7dec8f102d8f3bf52a9c7e87d4cbce3b361e1bcfc01f9fa16605ee9f4a2d145c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se construye gracias a la socialización en el grupo primario?
+          options:
+              - text: Las bases de la identidad personal.
+                correct: true
+                explanation: Correcta. El material señala que en la familia se construyen las bases de la identidad personal.
+              - text: El concepto de sí mismo.
+                correct: true
+                explanation: Correcta. El concepto de sí mismo se forma a partir de esta socialización.
+              - text: Las herramientas sociales básicas para entrar en un mundo social más amplio.
+                correct: true
+                explanation: Correcta. Estas herramientas permiten después ingresar en un mundo social más amplio y diferente.
+              - text: Un sistema propio de valores éticos e independencia económica.
+                correct: false
+                explanation: Incorrecta. Según el material, esto se adquiere tras la adolescencia, no en el grupo primario.
