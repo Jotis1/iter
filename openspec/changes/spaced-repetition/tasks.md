@@ -25,6 +25,6 @@
 
 ## 5. Documentación y cierre
 
-- [ ] 5.1 Actualizar `AGENTS.md` y `README.md` con el repaso: la ruta, las cajas, que el calendario se calcula y la zona horaria. Verificar: `check:dev` en verde.
+- [x] 5.1 Actualizar `AGENTS.md` y `README.md` con el repaso: la ruta, las cajas, que el calendario se calcula y la zona horaria. Verificar: `check:dev` en verde.
 - [ ] 5.2 Pasar en local `lint`, `typecheck`, `test`, `test:db`, `test:e2e`, `check:dev`, `check:ci`, `check:weight`, `check:audit` y `openspec validate --strict`; subir la rama y abrir la PR con «CI» en verde. Verificar: enlace a la PR con los checks en verde.
 - [ ] 5.3 Comprobar en local, con la unidad 1 de CIS y la sesión de `localhost`, que tras responder tests aparece lo que toca al día siguiente (con respuestas antiguas escritas en la base de desarrollo) y que el repaso funciona. Verificar: nota en la PR.
