@@ -12,7 +12,7 @@
 ## 2. Datos del progreso y consultas del lector
 
 - [x] 2.1 Añadir `ActivityAnswer` al esquema de Prisma (design, decisión 6), con cascada desde `User` y sin cascada desde `Activity`, y crear su migración, que solo crea la tabla. Verificar: `bun run --cwd apps/web db:migrate` aplica la migración en el Postgres local, y el SQL generado solo tiene `CREATE TABLE`, el índice y las claves ajenas.
-- [ ] 2.2 Funciones puras del árbol de una unidad en `src/features/reader/`:
+- [x] 2.2 Funciones puras del árbol de una unidad en `src/features/reader/`:
   - orden de lectura en preorden;
   - poda de los descendientes de un retirado;
   - anterior y siguiente.
