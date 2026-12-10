@@ -90,8 +90,9 @@
   | Sonnet + Sonnet (material de unpdf) | 5 | 5 | 0,64 $ | 1 min 59 s |
   | Sonnet + Haiku (material de pdftotext) | 10 | 0 | 0,32 $ | 1 min 57 s |
   | Sonnet + Sonnet (material de pdftotext) | 8 | 0 | 0,91 $ | 3 min 9 s |
+  | Sonnet + Sonnet (material en el prompt de sistema) | 9 | 0 | 0,47 $ | 1 min 56 s |
 
-  Cada llamada escribe unos 37.000 tokens en caché y casi no lee nada de la anterior.
+  Con el material en el mensaje, cada llamada escribía unos 37.000 tokens en caché y casi no leía nada de la anterior. Con el material en el prompt de sistema, las llamadas con el mismo esquema lo leen de la caché.
 - [ ] 8.3 PR con el informe de la medida y «CI» en verde. La fusión la hace el responsable, o el agente con su permiso expreso para esta PR.
 
 ## Workflow follow-up
