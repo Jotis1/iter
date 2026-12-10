@@ -51,11 +51,19 @@ test.describe("with a session", () => {
 		await user.signIn(context);
 	});
 
-	test("the landing takes the person to their home, which greets them by name", async ({ page }) => {
+	test("the landing takes the person to their home, which greets them and lists the courses", async ({
+		page,
+	}) => {
 		await page.goto("/");
 		await expect(page).toHaveURL(/\/home$/);
 		await expect(page.getByRole("heading", { level: 1, name: "Hola, Ana" })).toBeVisible();
-		await expect(page.getByText("Aún no hay cursos")).toBeVisible();
+		// The empty home is checked in test/home.test.ts: the e2e database always has the e2e course
+		await expect(page.getByRole("link", { name: /Curso de prueba/ })).toHaveAttribute(
+			"href",
+			"/courses/curso-e2e",
+		);
+		await expect(page.getByText("0 de 2 apartados leídos")).toBeVisible();
+		await expect(page.getByText("Aún no hay cursos")).toHaveCount(0);
 		await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
 	});
 

@@ -2,7 +2,8 @@ import { spawnSync } from "node:child_process";
 import pg from "pg";
 import { E2E_DATABASE_URL } from "./setup";
 
-// Before the tests: the database of the e2e exists, has the migrations and holds no users from a run cut halfway.
+// Before the tests: the database of the e2e exists, has the migrations, holds no users from a run cut halfway and has
+// the e2e content loaded, the same way a deployment loads the real one (design.md of lesson-reader, decision 7).
 export default async function globalSetup() {
 	const url = new URL(E2E_DATABASE_URL);
 	const name = url.pathname.slice(1);
@@ -30,6 +31,13 @@ export default async function globalSetup() {
 		shell: process.platform === "win32",
 	});
 	if (migrate.status !== 0) throw new Error(`prisma migrate deploy failed: ${migrate.stderr}`);
+
+	const sync = spawnSync("bun", ["run", "scripts/sync-content.ts", "e2e/content"], {
+		env: { ...process.env, DATABASE_URL: E2E_DATABASE_URL },
+		encoding: "utf8",
+		shell: process.platform === "win32",
+	});
+	if (sync.status !== 0) throw new Error(`loading the e2e content failed: ${sync.stderr || sync.stdout}`);
 
 	const db = new pg.Client({ connectionString: E2E_DATABASE_URL });
 	await db.connect();

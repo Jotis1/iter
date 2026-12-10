@@ -46,8 +46,17 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 - **Fusionar es publicar.** El último paso de `vercel-build` (`scripts/sync-content.ts`) valida la carpeta y carga lo que está en `reviewed`, en una transacción. Si algo no valida, el despliegue falla sin tocar la base de datos.
 - Lo que está en `draft` nunca se carga. Lo que se quita o vuelve a `draft` queda retirado (`retiredAt`), no se borra.
 - Un agente no pasa nada a `reviewed` a mano: eso lo hace el verificador del pipeline.
-- Un tipo de actividad nuevo es una carpeta en `packages/content/src/activities/` y una línea en su `index.ts`; nada más cambia.
+- Un tipo de actividad nuevo es una carpeta en `packages/content/src/activities/` con su contrato completo (esquema, generación, validación, rúbrica, `prompt`, `answer` y `grade`), una línea en su `index.ts` y su componente en `apps/web/src/features/activities/registry.tsx`. Nada más cambia: un test de la app falla si un tipo registrado no tiene componente.
 - El material original nunca entra en el repo: se cita por archivo, página y SHA-256 de la cita.
+
+### Lector y progreso
+
+- **Rutas:** `/courses/<curso>`, `/courses/<curso>/<unidad>` y `/courses/<curso>/<unidad>/<número>` (por ejemplo `/courses/integracion-social/cis-01/2.1.1`). Todas piden sesión.
+- **Lo visible:** el lector solo enseña lo que no está retirado y cuyos padres tampoco lo están (`src/features/reader/content.ts`).
+- **La solución no sale del servidor** hasta responder: la página manda el `prompt` del tipo, y la acción `answerActivity` corrige con `grade` y guarda la respuesta con el usuario de la sesión.
+- **El progreso** son solo las respuestas (`activity_answer`), sin borrar las anteriores. Un apartado está leído cuando cada una de sus actividades visibles tiene al menos una respuesta; se calcula, no se guarda.
+- **El texto de la lección** usa la clase `.prose`, copiada de la web de Regula en `globals.css` hasta que Regula la publique en un paquete.
+- **Los e2e** cargan su propio contenido (`apps/web/e2e/content/`) con `scripts/sync-content.ts`, no el real.
 
 ### Ingesta de una unidad
 

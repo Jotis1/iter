@@ -1,2 +1,51 @@
 @import "tailwindcss";
 @import "@jotis-me/react/styles.css";
+
+/*
+ * Texto de una lección. Copia de la `.prose` de la web de Regula (`apps/docs/src/styles/global.css`, Regula 0.11.1),
+ * solo con lo que usa una lección: párrafos, títulos, listas, negritas y enlaces. Son tokens de la guía, sin colores
+ * propios. Cuando Regula publique la clase en un paquete, esta copia se borra y se importa (design.md de
+ * lesson-reader, decisión 3).
+ */
+@layer components {
+	.prose {
+		@apply text-md text-tertiary;
+	}
+	.prose h2 {
+		@apply mt-12 mb-4 font-display text-display-xs font-semibold text-primary;
+	}
+	.prose h3 {
+		@apply mt-8 mb-3 text-lg font-semibold text-primary;
+	}
+	.prose p,
+	.prose ul,
+	.prose ol {
+		@apply my-4;
+	}
+	/* El texto corrido no pasa de 720px */
+	.prose > p,
+	.prose > ul,
+	.prose > ol,
+	.prose > h2,
+	.prose > h3 {
+		@apply max-w-paragraph;
+	}
+	.prose ul {
+		@apply list-disc pl-6;
+	}
+	.prose ol {
+		@apply list-decimal pl-6;
+	}
+	.prose li {
+		@apply my-2 pl-1;
+	}
+	.prose li > ul {
+		@apply my-2;
+	}
+	.prose strong {
+		@apply font-semibold text-secondary;
+	}
+	.prose a {
+		@apply font-semibold text-brand-secondary underline-offset-2 hover:text-brand-secondary_hover hover:underline;
+	}
+}

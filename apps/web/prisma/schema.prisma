@@ -13,15 +13,16 @@ datasource db {
 }
 
 model User {
-  id            String    @id
+  id            String           @id
   name          String
   email         String
-  emailVerified Boolean   @default(false)
+  emailVerified Boolean          @default(false)
   image         String?
-  createdAt     DateTime  @default(now())
-  updatedAt     DateTime  @updatedAt
+  createdAt     DateTime         @default(now())
+  updatedAt     DateTime         @updatedAt
   sessions      Session[]
   accounts      Account[]
+  answers       ActivityAnswer[]
 
   @@unique([email])
   @@map("user")
@@ -187,9 +188,9 @@ model Concept {
 }
 
 model Activity {
-  id                String    @id
+  id                String           @id
   conceptId         String
-  concept           Concept   @relation(fields: [conceptId], references: [id])
+  concept           Concept          @relation(fields: [conceptId], references: [id])
   order             Int
   type              String
   data              Json
@@ -198,9 +199,28 @@ model Activity {
   sourceQuoteSha256 String
   contentHash       String
   retiredAt         DateTime?
-  createdAt         DateTime  @default(now())
-  updatedAt         DateTime  @updatedAt
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+  answers           ActivityAnswer[]
 
   @@index([conceptId])
   @@map("activity")
+}
+
+// Progreso: cada respuesta de una cuenta a una actividad, sin borrar las anteriores (design.md de lesson-reader,
+// decisión 6). Que un apartado esté leído se calcula a partir de ellas. Se borran con la cuenta; con la actividad no,
+// porque el contenido no se borra: se retira, y lo retirado deja de contar.
+
+model ActivityAnswer {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  activityId String
+  activity   Activity @relation(fields: [activityId], references: [id])
+  answer     Json
+  correct    Boolean
+  answeredAt DateTime @default(now())
+
+  @@index([userId, activityId])
+  @@map("activity_answer")
 }

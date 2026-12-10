@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ACTIVITY_TYPES, type TestData, testActivity, validateActivityData } from "../src";
+import { ACTIVITY_TYPES, activityType, type TestData, testActivity, validateActivityData } from "../src";
 
 const valid: TestData = {
 	question: "¿Qué es la socialización?",
@@ -13,7 +13,7 @@ const valid: TestData = {
 const withOptions = (options: TestData["options"]) => ({ ...valid, options });
 
 describe("activity type registry", () => {
-	it("gives every registered type the four pieces of the contract", () => {
+	it("gives every registered type all the pieces of the contract", () => {
 		expect(ACTIVITY_TYPES.length).toBeGreaterThan(0);
 		for (const type of ACTIVITY_TYPES) {
 			expect(type.id, "id").toMatch(/^[a-z]+(-[a-z]+)*$/);
@@ -21,6 +21,9 @@ describe("activity type registry", () => {
 			expect(type.rubric.trim(), `${type.id}: rubric`).not.toBe("");
 			expect(typeof type.check, `${type.id}: check`).toBe("function");
 			expect(type.jsonSchema, `${type.id}: jsonSchema`).toMatchObject({ type: "object" });
+			expect(typeof type.prompt, `${type.id}: prompt`).toBe("function");
+			expect(typeof type.checkAnswer, `${type.id}: checkAnswer`).toBe("function");
+			expect(typeof type.grade, `${type.id}: grade`).toBe("function");
 		}
 	});
 
@@ -87,5 +90,71 @@ describe("test", () => {
 		expect(testActivity.rubric).toMatch(/plausible/);
 		expect(testActivity.rubric).toMatch(/concepto/);
 		expect(testActivity.rubric).toMatch(/autoevaluaci/);
+	});
+});
+
+describe("answering a test", () => {
+	const test = activityType("test");
+	if (!test) throw new Error("test is not registered");
+	const twoCorrect = withOptions([
+		{ ...valid.options[0], correct: true },
+		{ ...valid.options[1], correct: true },
+		{ ...valid.options[2], correct: false },
+	] as TestData["options"]);
+
+	it("shows the question and options without the solution", () => {
+		const prompt = test.prompt(valid);
+		expect(prompt).toEqual({
+			question: valid.question,
+			options: valid.options.map((o) => o.text),
+			multiple: false,
+		});
+		const json = JSON.stringify(prompt);
+		expect(json).not.toContain("correct");
+		expect(json).not.toContain("explanation");
+		for (const o of valid.options) expect(json).not.toContain(o.explanation);
+	});
+
+	it("says when several options are correct", () => {
+		expect(test.prompt(twoCorrect)).toMatchObject({ multiple: true });
+	});
+
+	it("is right only with exactly the correct options", () => {
+		expect(test.grade(valid, { selected: [0] }).correct).toBe(true);
+		expect(test.grade(valid, { selected: [1] }).correct).toBe(false);
+		expect(test.grade(twoCorrect, { selected: [1, 0] }).correct).toBe(true);
+		expect(test.grade(twoCorrect, { selected: [0, 1, 2] }).correct).toBe(false);
+	});
+
+	it("counts a partial answer as wrong and shows every correct option and every explanation", () => {
+		const graded = test.grade(twoCorrect, { selected: [0] });
+		expect(graded.correct).toBe(false);
+		expect(graded.feedback).toEqual({
+			options: twoCorrect.options.map((o, i) => ({ ...o, selected: i === 0 })),
+		});
+	});
+
+	it.each([
+		["an option the test does not have", valid, { selected: [3] }],
+		["a negative index", valid, { selected: [-1] }],
+		["no option", valid, { selected: [] }],
+		["the same option twice", twoCorrect, { selected: [0, 0] }],
+		["two options in a test with one correct", valid, { selected: [0, 1] }],
+		["something that is not an answer", valid, { chosen: [0] }],
+	])("rejects %s", (_, data, answer) => {
+		const checked = test.checkAnswer(data, answer);
+		expect(checked.ok).toBe(false);
+		if (!checked.ok) expect(checked.problems.length).toBeGreaterThan(0);
+	});
+
+	it("accepts several options when several are correct", () => {
+		expect(test.checkAnswer(twoCorrect, { selected: [0, 2] })).toEqual({
+			ok: true,
+			answer: { selected: [0, 2] },
+		});
+	});
+
+	it("refuses to grade data that is not a valid test", () => {
+		expect(() => test.grade({ question: "x" }, { selected: [0] })).toThrow();
 	});
 });
