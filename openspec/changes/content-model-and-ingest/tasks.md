@@ -53,7 +53,7 @@
 
 ## 4. Primera unidad
 
-- [ ] 4.1 Lanzar el pipeline sobre la unidad 1 de CIS (`CIS_01_Contenidos_VI.pdf`) desde la máquina del responsable. El informe va en la descripción de la PR, con lo rechazado primero. Verificar: los archivos están en `apps/web/content/integracion-social/cis/01-la-dinamica-social/`, la validación pasa y `git status` no muestra ningún archivo del material.
+- [x] 4.1 Lanzar el pipeline sobre la unidad 1 de CIS (`CIS_01_Contenidos_VI.pdf`) desde la máquina del responsable. El informe va en la descripción de la PR, con lo rechazado primero. Verificar: los archivos están en `apps/web/content/integracion-social/cis/01-la-dinamica-social/`, la validación pasa y `git status` no muestra ningún archivo del material.
 - [ ] 4.2 Revisar que la preview carga la unidad en su rama de Neon. Verificar: el log del build muestra la carga con el número de apartados, conceptos y tests publicados, y una segunda carga del mismo commit no escribe nada.
 
 ## 5. Norma de fusión
