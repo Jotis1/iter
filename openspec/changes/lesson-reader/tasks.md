@@ -44,7 +44,7 @@
 
 - [x] 6.1 Actualizar `AGENTS.md` y `README.md` con las rutas del lector y el contrato ampliado de los tipos de actividad. Verificar: `bun run check:dev` pasa.
 - [x] 6.2 Pasar todo antes de subir: `bun run lint`, `typecheck`, `test`, `test:db`, `test:e2e`, `check:dev`, `check:ci`, `check:weight`, `test:lighthouse` y `openspec validate --strict`. Verificar: todo en verde y la puerta «CI» de la PR en verde.
-- [ ] 6.3 Ver en local (`bun run --cwd apps/web dev`, con la unidad 1 de CIS cargada en el Postgres de desarrollo y la sesión de Google de `localhost`) un apartado de la unidad 1: responder sus tests y comprobar que queda leído. En las vistas previas no se puede entrar con Google (design.md de bootstrap-platform, decisión 10). Verificar: nota en la PR.
+- [x] 6.3 Ver en local (`bun run --cwd apps/web dev`, con la unidad 1 de CIS cargada en el Postgres de desarrollo y la sesión de Google de `localhost`) un apartado de la unidad 1: responder sus tests y comprobar que queda leído. En las vistas previas no se puede entrar con Google (design.md de bootstrap-platform, decisión 10). Verificar: nota en la PR. Resultado: el responsable entró en local, respondió los tests de un apartado de la unidad 1 y quedó leído.
 
 ## Workflow follow-up
 
