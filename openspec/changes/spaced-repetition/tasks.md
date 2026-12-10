@@ -17,11 +17,11 @@
 
 ## 4. Repaso e interfaz
 
-- [ ] 4.1 Buscar en el MCP de Regula `Alert`, `Button`, `EmptyState`, `PageHeader` y lo que haga falta para el resumen, y añadir al catálogo `es.ts` los textos del aviso, el repaso, el resumen y «nada que repasar», con frases enteras y plurales (LOC-003, LOC-004). Verificar: `bun run lint` y `check:dev` en verde.
-- [ ] 4.2 Contexto `ActivityEvents` con `onResult(correct)`, al que llama el componente del test tras corregir, sin efecto si no hay contexto (design, decisión 5). Verificar: test unitario del componente con y sin contexto.
-- [ ] 4.3 Página `/courses/[course]/[unit]/review` con `ReviewSession`: un test cada vez con «Concepto X de N», «Siguiente» tras corregir, resumen al final y `EmptyState` si no toca nada; `noindex` y sesión obligatoria. Verificar: e2e «Repaso completo», «Nada que repasar», «HTML de un repaso» y un repaso hecho solo con el teclado.
-- [ ] 4.4 Aviso en el índice de la unidad («Hoy te tocan N conceptos» y «Repasar») y «N para repasar hoy» en cada unidad de la página del curso, solo si N > 0. Verificar: e2e «Conceptos pendientes» y «Unidad sin nada que repasar».
-- [ ] 4.5 Contenido y datos de los e2e: un segundo concepto con dos tests en el contenido de prueba, y una ayuda que escribe respuestas con fechas pasadas en la base de los e2e para la cuenta de prueba. Verificar: los e2e de 4.3 y 4.4 la usan, y axe sin fallos en el repaso, en los dos temas, antes y después de corregir.
+- [x] 4.1 Buscar en el MCP de Regula `Alert`, `Button`, `EmptyState`, `PageHeader` y lo que haga falta para el resumen, y añadir al catálogo `es.ts` los textos del aviso, el repaso, el resumen y «nada que repasar», con frases enteras y plurales (LOC-003, LOC-004). Verificar: `bun run lint` y `check:dev` en verde.
+- [x] 4.2 Contexto `ActivityEvents` con `onResult(correct)`, al que llama el componente del test tras corregir, sin efecto si no hay contexto (design, decisión 5). Verificar: tests unitarios que pintan el componente con y sin contexto (sin DOM en los unitarios); que llama a `onResult` lo cubre el e2e del repaso, donde «Siguiente» solo sale tras corregir.
+- [x] 4.3 Página `/courses/[course]/[unit]/review` con `ReviewSession`: un test cada vez con «Concepto X de N», «Siguiente» tras corregir, resumen al final y `EmptyState` si no toca nada; `noindex` y sesión obligatoria. Verificar: e2e «Repaso completo», «Nada que repasar», «HTML de un repaso» y un repaso hecho solo con el teclado.
+- [x] 4.4 Aviso en el índice de la unidad («Hoy te tocan N conceptos» y «Repasar») y «N para repasar hoy» en cada unidad de la página del curso, solo si N > 0. Verificar: e2e «Conceptos pendientes» y «Unidad sin nada que repasar».
+- [x] 4.5 Contenido y datos de los e2e: un segundo concepto con dos tests en el contenido de prueba (ya lo era `agentes`, así que el contenido no cambia), y una ayuda que escribe respuestas con fechas pasadas en la base de los e2e para la cuenta de prueba. Verificar: los e2e de 4.3 y 4.4 la usan, y axe sin fallos en el repaso, en los dos temas, antes y después de corregir.
 
 ## 5. Documentación y cierre
 

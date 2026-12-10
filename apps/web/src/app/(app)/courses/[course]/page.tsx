@@ -7,6 +7,7 @@ import { requireSession } from "@/features/auth/session";
 import { unitsProgress } from "@/features/progress/progress";
 import { getCourse } from "@/features/reader/data";
 import { coursePath, percent, unitPath } from "@/features/reader/paths";
+import { dueConcepts } from "@/features/review/due";
 import { db } from "@/lib/db";
 import { t } from "@/lib/messages";
 import { internalMetadata } from "@/lib/metadata";
@@ -22,11 +23,11 @@ export default async function CoursePage({ params }: PageProps<"/courses/[course
 	const { user } = await requireSession(coursePath(courseId));
 	const course = await getCourse(courseId);
 	if (!course) notFound();
-	const progress = await unitsProgress(
-		db(),
-		user.id,
-		course.modules.flatMap((m) => m.units.map((u) => u.id)),
-	);
+	const unitIds = course.modules.flatMap((m) => m.units.map((u) => u.id));
+	const [progress, due] = await Promise.all([
+		unitsProgress(db(), user.id, unitIds),
+		dueConcepts(db(), user.id, unitIds, new Date()),
+	]);
 	return (
 		<AppShell user={user}>
 			<div className="flex flex-col gap-8">
@@ -52,6 +53,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[course
 									read: new Set(),
 									total: 0,
 								};
+								const dueCount = due.get(unit.id)?.length ?? 0;
 								const title = t("reader.unitTitle", {
 									number: unit.number,
 									title: unit.title,
@@ -62,7 +64,20 @@ export default async function CoursePage({ params }: PageProps<"/courses/[course
 										as="li"
 										href={unitPath(course.id, unit.id)}
 										title={title}
-										description={t("reader.progress", { read: read.size, total })}
+										description={
+											<>
+												<span className="block">
+													{t("reader.progress", { read: read.size, total })}
+												</span>
+												{dueCount > 0 ? (
+													<span className="block font-medium text-brand-secondary">
+														{dueCount === 1
+															? t("review.unitDueOne")
+															: t("review.unitDueMany", { count: dueCount })}
+													</span>
+												) : null}
+											</>
+										}
 										preview={
 											<div className="px-4 pt-4">
 												<ProgressBar value={percent(read.size, total)} />

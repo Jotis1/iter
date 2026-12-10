@@ -7,6 +7,9 @@ export const coursePath = (courseId: string) => `/courses/${courseId}`;
 /** The index of a unit. */
 export const unitPath = (courseId: string, unitId: string) => `/courses/${courseId}/${unitId}`;
 
+/** The review of a unit (design.md of spaced-repetition, decision 5). */
+export const reviewPath = (courseId: string, unitId: string) => `/courses/${courseId}/${unitId}/review`;
+
 /** The page of a section, by its number in the unit (`2.1.1`). */
 export const sectionPath = (courseId: string, unitId: string, number: string) =>
 	`/courses/${courseId}/${unitId}/${number}`;

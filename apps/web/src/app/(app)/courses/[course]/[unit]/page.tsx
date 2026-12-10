@@ -1,4 +1,4 @@
-import { Badge, PageHeader } from "@jotis-me/react";
+import { Alert, Badge, Button, PageHeader } from "@jotis-me/react";
 import { HomeLine } from "@untitledui/icons";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -7,8 +7,9 @@ import { AppShell } from "@/components/app-shell";
 import { requireSession } from "@/features/auth/session";
 import { unitProgress } from "@/features/progress/progress";
 import { getUnit } from "@/features/reader/data";
-import { coursePath, sectionPath, unitPath } from "@/features/reader/paths";
+import { coursePath, reviewPath, sectionPath, unitPath } from "@/features/reader/paths";
 import type { SectionNode } from "@/features/reader/tree";
+import { dueConcepts } from "@/features/review/due";
 import { db } from "@/lib/db";
 import { t } from "@/lib/messages";
 import { internalMetadata } from "@/lib/metadata";
@@ -67,7 +68,11 @@ export default async function UnitPage({ params }: Props) {
 	const { user } = await requireSession(unitPath(courseId, unitId));
 	const view = await getUnit(courseId, unitId);
 	if (!view) notFound();
-	const { read, total } = await unitProgress(db(), user.id, view.unit.id);
+	const [{ read, total }, due] = await Promise.all([
+		unitProgress(db(), user.id, view.unit.id),
+		dueConcepts(db(), user.id, [view.unit.id], new Date()),
+	]);
+	const dueCount = due.get(view.unit.id)?.length ?? 0;
 	const title = unitTitle(view.unit);
 	return (
 		<AppShell user={user}>
@@ -81,6 +86,18 @@ export default async function UnitPage({ params }: Props) {
 					title={title}
 					description={t("reader.progress", { read: read.size, total })}
 				/>
+				{dueCount > 0 ? (
+					<Alert
+						color="brand"
+						title={dueCount === 1 ? t("review.dueOne") : t("review.dueMany", { count: dueCount })}
+						description={t("review.dueBody")}
+						actions={
+							<Button hierarchy="link-color" href={reviewPath(view.course.id, view.unit.id)}>
+								{t("review.start")}
+							</Button>
+						}
+					/>
+				) : null}
 				<section aria-labelledby="sections" className="flex flex-col gap-4">
 					<h2 id="sections" className="text-lg font-semibold text-primary">
 						{t("reader.sectionsTitle")}

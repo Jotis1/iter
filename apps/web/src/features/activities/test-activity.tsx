@@ -8,6 +8,7 @@ import type { TestFeedback, TestPrompt } from "me.jotis.iter.content";
 import { useEffect, useId, useRef, useState, useTransition } from "react";
 import type { es } from "@/data/messages/es";
 import { answerActivity } from "@/features/progress/actions";
+import { useActivityEvents } from "./events";
 import type { ActivityViewProps } from "./types";
 
 type Labels = (typeof es)["test"];
@@ -19,6 +20,7 @@ export function TestActivity({ activityId, position, prompt, result, labels }: A
 	const [selected, setSelected] = useState<number[]>([]);
 	const [error, setError] = useState<string | null>(null);
 	const [pending, startTransition] = useTransition();
+	const events = useActivityEvents();
 	const questionId = useId();
 	const hintId = useId();
 	const root = useRef<HTMLFieldSetElement>(null);
@@ -41,6 +43,7 @@ export function TestActivity({ activityId, position, prompt, result, labels }: A
 					setError(null);
 					focusNext.current = "again";
 					setGraded({ correct: answer.correct, feedback: answer.feedback as TestFeedback });
+					events.onResult(answer.correct);
 				} else
 					setError(
 						answer.reason === "session"

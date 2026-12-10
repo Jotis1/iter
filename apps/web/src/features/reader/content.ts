@@ -224,3 +224,17 @@ export async function visibleActivities(
 	}
 	return result;
 }
+
+/** The visible activities with those ids, with their data as published, in the order of `ids`. */
+export async function findActivities(
+	prisma: PrismaClient,
+	ids: readonly string[],
+): Promise<SectionActivity[]> {
+	if (ids.length === 0) return [];
+	const rows = await prisma.activity.findMany({
+		where: { id: { in: [...ids] }, ...visible },
+		select: { id: true, type: true, data: true },
+	});
+	const byId = new Map(rows.map((r) => [r.id, r]));
+	return ids.flatMap((id) => byId.get(id) ?? []);
+}

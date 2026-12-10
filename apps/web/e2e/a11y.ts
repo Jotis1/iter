@@ -11,8 +11,12 @@ export async function openIn(page: Page, path: string, theme: (typeof THEMES)[nu
 	await expect(page.locator("html")).toHaveClass(theme === "dark" ? /dark-mode/ : /^(?!.*dark-mode)/);
 }
 
-/** No axe violations on the page as it is (TST-005). */
+/**
+ * No axe violations on the page as it is (TST-005), once its transitions end: a button caught halfway through fading in
+ * or changing its focus style reads as low contrast.
+ */
 export async function expectNoAxeViolations(page: Page) {
+	await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== "running"));
 	const { violations } = await new AxeBuilder({ page }).analyze();
 	expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual(
 		[],
