@@ -17,7 +17,7 @@
   - poda de los descendientes de un retirado;
   - anterior y siguiente.
   Verificar: tests unitarios de «Del padre al primer hijo», «Del último hijo al siguiente padre» y «Subapartados en el índice» con datos en memoria.
-- [ ] 2.3 Consultas `server-only` del contenido visible: cursos con sus módulos y unidades, una unidad con su árbol, y un apartado con sus conceptos y actividades en orden. Lo retirado o con un padre retirado no se ve. Verificar: tests de base de datos (`test:db`) que cargan un contenido, retiran un apartado y un test, y comprueban «Apartado retirado», «Test retirado» y «Orden de los tests».
+- [x] 2.3 Consultas `server-only` del contenido visible: cursos con sus módulos y unidades, una unidad con su árbol, y un apartado con sus conceptos y actividades en orden. Lo retirado o con un padre retirado no se ve. Verificar: tests de base de datos (`test:db`) que cargan un contenido, retiran un apartado y un test, y comprueban «Apartado retirado», «Test retirado» y «Orden de los tests».
 - [ ] 2.4 Consultas del progreso: apartados leídos de una unidad y avance por unidad y por curso, sin contar los apartados sin actividades visibles. Verificar: tests de base de datos de «Último test respondido», «Test nuevo en un apartado leído», «Test retirado» (de `study-progress`), «Otra persona» y «Cuenta borrada».
 
 ## 3. Responder un test
