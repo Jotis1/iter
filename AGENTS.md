@@ -68,6 +68,13 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 - **Un componente de actividad** llama a `useActivityEvents().onResult` tras corregir: el repaso lo escucha para ofrecer la siguiente pregunta.
 - **Los e2e del repaso** escriben respuestas con fechas pasadas (`apps/web/e2e/answers.ts`).
 
+### Tema
+
+- **Sistema, Claro u Oscuro,** como en la web de Regula. Se elige en la fila «Tema» del desplegable de la cuenta (`src/features/auth/account-menu.tsx`, con `src/features/theme/theme.ts`).
+- **Se guarda en el navegador** con la clave `iter-tema` (`claro` u `oscuro`). «Sistema» no guarda nada y sigue al sistema.
+- **Se aplica antes de pintar** en `public/theme-init.js`, que pone `dark-mode` y `data-tema` en `<html>`. Los e2e fijan el tema con `openIn` (`e2e/a11y.ts`).
+- **`apps/web/AGENTS.md` lo escribe `next dev`,** que lo reescribe si cambia: no se edita a mano, y la comprobación de tipografía no lo mira.
+
 ### Ingesta de una unidad
 
 ```sh

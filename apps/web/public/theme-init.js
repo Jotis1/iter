@@ -1,22 +1,28 @@
-// Copied from Scaena (public/theme-init.js). The theme before the first paint: in Regula, `dark:` follows the
-// `dark-mode` class, not the system preference. A stored choice (`theme`: "light" or "dark") wins; without one, the system.
+// The theme before the first paint, as Regula's site does it (ThemeScript.astro): in Regula, `dark:` follows the
+// `dark-mode` class, not the system preference. A stored choice (`iter-tema`: "claro" or "oscuro") wins; without one,
+// the choice is "sistema" and the system decides, also when it changes with the page open. The choice is left in
+// `data-tema` of <html>. Choosing is in `src/features/theme/theme.ts`.
 (() => {
 	const root = document.documentElement;
 	const media = window.matchMedia("(prefers-color-scheme: dark)");
-	const stored = () => {
+	const choice = () => {
 		try {
-			const value = localStorage.getItem("theme");
-			return value === "light" || value === "dark" ? value : null;
+			const value = localStorage.getItem("iter-tema");
+			return value === "claro" || value === "oscuro" ? value : "sistema";
 		} catch {
-			return null;
+			return "sistema";
 		}
 	};
 	const apply = () => {
-		const choice = stored();
-		root.classList.toggle("dark-mode", choice ? choice === "dark" : media.matches);
+		const current = choice();
+		root.classList.toggle("dark-mode", current === "sistema" ? media.matches : current === "oscuro");
+		root.dataset.tema = current;
 	};
 	apply();
 	media.addEventListener("change", () => {
-		if (!stored()) apply();
+		if (choice() === "sistema") {
+			apply();
+			window.dispatchEvent(new CustomEvent("iter:theme"));
+		}
 	});
 })();

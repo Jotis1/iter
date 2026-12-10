@@ -36,7 +36,7 @@ Además, mientras la elección sea `sistema`, sigue los cambios de la preferenci
 
 ### 2. `src/features/theme/theme.ts`, sacado de `lib/theme.ts` de Regula
 
-Exporta `ThemeChoice`, `THEME_OPTIONS`, `themeChoice()`, `setTheme(choice)` y `onThemeChange(fn)`. Son las mismas funciones de Regula, con la clave `iter-tema` y el evento `iter:theme`.
+Exporta `ThemeChoice`, `themeChoice()`, `setTheme(choice)` y `onThemeChange(fn)`. Son las mismas funciones de Regula, con la clave `iter-tema` y el evento `iter:theme`. Los nombres de las opciones no van aquí, sino en el catálogo de textos (LOC-003).
 
 - **`setTheme`** guarda la elección, o la borra si es `sistema`. Después actualiza `data-tema`, aplica `dark-mode` y avisa con el evento.
 - **Seguir al sistema con la página abierta** ya lo hace `theme-init.js`, que corre en todas las páginas. Por eso aquí no hace falta `followSystem()`: un solo sitio escucha `prefers-color-scheme`.

@@ -536,8 +536,12 @@ const FORBIDDEN = new RegExp(DASH);
 // No spaces inside the backticks: "`right` - `left`" with a dot would otherwise look like a mention.
 const MENTION = new RegExp(`«[ ]?${DASH}[ ]?»|\`${DASH}\``, "g");
 const TEXT_FILE = /\.(md|mdx|ya?ml|jsonc?|tsx?|mts|astro|mjs|cjs|js|css|html|svg|txt)$/;
-/** History, frozen copies, files written by outside tools and generated output stay as they are. */
-const OUT_OF_TYPOGRAPHY = /^(openspec\/changes\/archive\/|\.claude\/)|(^|\/)CHANGELOG\.md$|\.generated\./;
+/**
+ * History, frozen copies, files written by outside tools and generated output stay as they are. `apps/web/AGENTS.md` is
+ * written by `next dev`, which puts its own text back whenever it differs.
+ */
+const OUT_OF_TYPOGRAPHY =
+	/^(openspec\/changes\/archive\/|\.claude\/|apps\/web\/AGENTS\.md$)|(^|\/)CHANGELOG\.md$|\.generated\./;
 
 /** Whether LNG-005 applies to a file tracked by Git. */
 export const inTypographyScope = (path: string): boolean =>

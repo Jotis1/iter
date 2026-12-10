@@ -1,12 +1,15 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, type Page } from "@playwright/test";
 
-/** The two themes of Regula: `dark-mode` on `<html>` comes from the stored choice that `theme-init.js` reads. */
+/** The two themes of Regula: `dark-mode` on `<html>` comes from the stored choice (`iter-tema`) that `theme-init.js` reads. */
 export const THEMES = ["light", "dark"] as const;
 
 /** Opens `path` in `theme` before the first paint. */
 export async function openIn(page: Page, path: string, theme: (typeof THEMES)[number]) {
-	await page.addInitScript((value) => localStorage.setItem("theme", value), theme);
+	await page.addInitScript(
+		(value) => localStorage.setItem("iter-tema", value),
+		theme === "dark" ? "oscuro" : "claro",
+	);
 	await page.goto(path);
 	await expect(page.locator("html")).toHaveClass(theme === "dark" ? /dark-mode/ : /^(?!.*dark-mode)/);
 }
