@@ -7,13 +7,13 @@
 
 ## 2. Calendario
 
-- [ ] 2.1 `src/features/review/schedule.ts`: `dayOf(date)` en `Europe/Madrid` y `schedule(answers)` con las cajas 1 a 5 y sus intervalos (design, decisiones 1 y 2). Verificar: tests unitarios de «Caja 3», «Primer test de un concepto», «Fallo antes de tiempo», «Acierto cuando toca», «Varios aciertos seguidos», «Caja 5», «Mismo historial», y de un cambio de día a medianoche en Madrid con la hora de verano.
-- [ ] 2.2 Elegir qué test se pregunta de un concepto (design, decisión 3), también como función pura. Verificar: test unitario de «Rotación» y de un test sin responder que va antes.
+- [x] 2.1 `src/features/review/schedule.ts`: `dayOf(date)` en `Europe/Madrid` y `schedule(answers)` con las cajas 1 a 5 y sus intervalos (design, decisiones 1 y 2). Verificar: tests unitarios de «Caja 3», «Primer test de un concepto», «Fallo antes de tiempo», «Acierto cuando toca», «Varios aciertos seguidos», «Caja 5», «Mismo historial», y de un cambio de día a medianoche en Madrid con la hora de verano.
+- [x] 2.2 Elegir qué test se pregunta de un concepto (design, decisión 3), también como función pura. Verificar: test unitario de «Rotación» y de un test sin responder que va antes.
 
 ## 3. Consultas de lo que toca
 
-- [ ] 3.1 `visibleActivities` da también el concepto de cada actividad, y `src/features/review/due.ts` calcula, para una cuenta y unas unidades, los conceptos que tocan hoy, en orden, con el test que se pregunta (design, decisión 3). `now` entra como argumento. Verificar: tests de base de datos de «Retrasado», «Concepto retirado», «Concepto sin responder», y de que un test retirado no se pregunta pero sus respuestas cuentan.
-- [ ] 3.2 Contar lo que toca por unidad para la página del curso, en una sola pasada por el curso. Verificar: test de base de datos con dos unidades y respuestas en las dos.
+- [x] 3.1 `visibleActivities` da también el concepto de cada actividad, y `src/features/review/due.ts` calcula, para una cuenta y unas unidades, los conceptos que tocan hoy, en orden, con el test que se pregunta (design, decisión 3). `now` entra como argumento. Verificar: tests de base de datos de «Retrasado», «Concepto retirado», «Concepto sin responder», y de que un test retirado no se pregunta pero sus respuestas cuentan.
+- [x] 3.2 Contar lo que toca por unidad para la página del curso, en una sola pasada por el curso. Verificar: test de base de datos con dos unidades y respuestas en las dos.
 
 ## 4. Repaso e interfaz
 

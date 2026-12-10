@@ -144,14 +144,20 @@ export async function findSection(
 	};
 }
 
+/** A visible concept of a unit, with its section and its visible activities in order. */
+export type VisibleConcept = { id: string; sectionId: string; activities: string[] };
+
+/** The visible sections of a unit in reading order, and its visible concepts in that order. */
+type UnitContent = { sections: string[]; concepts: VisibleConcept[] };
+
 /**
- * The visible activities of each visible section of the units, by unit and section. The progress counts with them, so
- * an activity under a retired concept, section or parent section does not count.
+ * What is visible inside each unit, by unit id: the sections in preorder, and the concepts and activities by their order.
+ * A concept under a retired section or parent section is left out, and so is a retired concept or activity.
  */
-export async function visibleActivities(
+async function unitsContent(
 	prisma: PrismaClient,
 	unitIds: readonly string[],
-): Promise<Map<string, Map<string, string[]>>> {
+): Promise<Map<string, UnitContent>> {
 	const sections = await prisma.section.findMany({
 		where: { unitId: { in: [...unitIds] } },
 		select: {
@@ -164,25 +170,56 @@ export async function visibleActivities(
 			retiredAt: true,
 			concepts: {
 				where: visible,
-				select: { activities: { where: visible, select: { id: true } } },
+				orderBy: { order: "asc" },
+				select: {
+					id: true,
+					activities: { where: visible, orderBy: { order: "asc" }, select: { id: true } },
+				},
 			},
 		},
 	});
-	const result = new Map<string, Map<string, string[]>>();
+	const result = new Map<string, UnitContent>();
 	for (const unitId of unitIds) {
 		const rows = sections.filter((s) => s.unitId === unitId);
-		const visibleIds = new Set(
-			readingOrder(sectionTree(rows.map((s) => ({ ...s, retired: s.retiredAt !== null })))).map(
-				(s) => s.id,
+		const byId = new Map(rows.map((s) => [s.id, s]));
+		const order = readingOrder(sectionTree(rows.map((s) => ({ ...s, retired: s.retiredAt !== null }))));
+		result.set(unitId, {
+			sections: order.map((node) => node.id),
+			concepts: order.flatMap((node) =>
+				(byId.get(node.id)?.concepts ?? []).map((c) => ({
+					id: c.id,
+					sectionId: node.id,
+					activities: c.activities.map((a) => a.id),
+				})),
 			),
-		);
-		const bySection = new Map<string, string[]>();
-		for (const s of rows)
-			if (visibleIds.has(s.id))
-				bySection.set(
-					s.id,
-					s.concepts.flatMap((c) => c.activities.map((a) => a.id)),
-				);
+		});
+	}
+	return result;
+}
+
+/** The visible concepts of each unit, by unit id, in reading order. */
+export async function visibleConcepts(
+	prisma: PrismaClient,
+	unitIds: readonly string[],
+): Promise<Map<string, VisibleConcept[]>> {
+	const content = await unitsContent(prisma, unitIds);
+	return new Map([...content].map(([unitId, unit]) => [unitId, unit.concepts]));
+}
+
+/**
+ * The visible activities of each visible section of the units, by unit and section. The progress counts with them, so
+ * an activity under a retired concept, section or parent section does not count. A visible section without visible
+ * concepts is there with no activities.
+ */
+export async function visibleActivities(
+	prisma: PrismaClient,
+	unitIds: readonly string[],
+): Promise<Map<string, Map<string, string[]>>> {
+	const content = await unitsContent(prisma, unitIds);
+	const result = new Map<string, Map<string, string[]>>();
+	for (const [unitId, unit] of content) {
+		const bySection = new Map<string, string[]>(unit.sections.map((id) => [id, []]));
+		for (const concept of unit.concepts) bySection.get(concept.sectionId)?.push(...concept.activities);
 		result.set(unitId, bySection);
 	}
 	return result;

@@ -37,9 +37,9 @@ describe("recordAnswer", () => {
 			correct: true,
 			feedback: {
 				options: [
-					{ text: "Esto", correct: true, selected: true, explanation: "Sí." },
-					{ text: "Aquello", correct: false, selected: false, explanation: "No." },
-					{ text: "Lo otro", correct: false, selected: false, explanation: "Tampoco." },
+					{ id: 0, text: "Esto", correct: true, selected: true, explanation: "Sí." },
+					{ id: 1, text: "Aquello", correct: false, selected: false, explanation: "No." },
+					{ id: 2, text: "Lo otro", correct: false, selected: false, explanation: "Tampoco." },
 				],
 			},
 		});

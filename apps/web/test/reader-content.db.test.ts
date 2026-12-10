@@ -49,7 +49,7 @@ describe("courses", () => {
 						id: "mod",
 						code: "MOD",
 						title: "Módulo",
-						units: [{ id: UNIT, number: 1, title: "Unidad" }],
+						units: [{ id: UNIT, number: 1, title: "Unidad 1" }],
 					},
 				],
 			},
