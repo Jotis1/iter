@@ -7,7 +7,7 @@ Cómo cumple Iter las normas de la suite definidas en Regula: las comprobaciones
 ## Requirements
 
 ### Requirement: Todo entra por PR con la puerta en verde
-La rama `main` SHALL aceptar cambios solo por PR, y el único check obligatorio SHALL ser el job puerta «CI» (GIT-004, INT-003). La puerta SHALL fallar si falla, se cancela o no corre un job de código que tenía que correr. Ninguna PR SHALL fusionarla un agente (AGT-007).
+La rama `main` SHALL aceptar cambios solo por PR, y el único check obligatorio SHALL ser el job puerta «CI» (GIT-004, INT-003). La puerta SHALL fallar si falla, se cancela o no corre un job de código que tenía que correr. Un agente SHALL fusionar una PR solo con permiso expreso de la persona responsable para esa PR (AGT-007).
 
 #### Scenario: Un job de código falla
 - **WHEN** en una PR falla el job de comprobaciones
