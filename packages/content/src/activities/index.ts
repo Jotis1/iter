@@ -15,7 +15,7 @@ export type RegisteredActivityType = Pick<ActivityType<unknown>, "id" | "name" |
 	/** Checks `data` against the type: schema first, then the type's own rules. */
 	check: (data: unknown) => ActivityProblem[];
 	/** What is shown before answering, without the solution. */
-	prompt: (data: unknown) => unknown;
+	prompt: (data: unknown, random: () => number) => unknown;
 	/** Checks an answer against the activity's answer schema. */
 	checkAnswer: (data: unknown, answer: unknown) => CheckedAnswer;
 	/** Grades an answer that `checkAnswer` accepted. */
@@ -37,7 +37,7 @@ function register<Data, Answer, Prompt, Graded>(
 			if (!parsed.success) return issues(parsed.error);
 			return type.validate(parsed.data);
 		},
-		prompt: (data) => type.prompt(parse(data)),
+		prompt: (data, random) => type.prompt(parse(data), random),
 		checkAnswer(data, answer) {
 			const parsed = type.answer(parse(data)).safeParse(answer);
 			return parsed.success

@@ -166,6 +166,30 @@ test.describe("section", () => {
 		await expect(question(page, "¿Qué es la socialización?").getByText("¡Correcto!")).toBeVisible();
 	});
 
+	test("shuffles the options on each visit, and grades the option marked, wherever it is", async ({
+		page,
+	}) => {
+		const orders = new Set<string>();
+		for (let visit = 0; visit < 10 && orders.size < 2; visit++) {
+			await page.goto(FIRST);
+			const labels = await question(page, "¿Qué es la socialización?")
+				.getByRole("radio")
+				.evaluateAll((radios) =>
+					radios.map(
+						(radio) =>
+							radio.getAttribute("aria-label") ?? radio.closest("label")?.textContent ?? "",
+					),
+				);
+			orders.add(labels.join("|"));
+		}
+		expect(orders.size).toBeGreaterThan(1);
+
+		const test1 = question(page, "¿Qué es la socialización?");
+		await choose(test1, "La adaptación de una persona a un grupo");
+		await test1.getByRole("button", { name: "Comprobar" }).click();
+		await expect(test1.getByText("¡Correcto!")).toBeVisible();
+	});
+
 	test("the HTML of a section not answered carries neither the solution nor the explanations", async ({
 		page,
 	}) => {
@@ -186,7 +210,7 @@ test.describe("section", () => {
 	}) => {
 		await page.goto(FIRST);
 		const test1 = question(page, "¿Qué es la socialización?");
-		await test1.getByRole("radio").first().focus();
+		await test1.getByRole("radio", { name: "La adaptación de una persona a un grupo" }).focus();
 		await page.keyboard.press("Space");
 		await page.keyboard.press("Tab");
 		await expect(test1.getByRole("button", { name: "Comprobar" })).toBeFocused();

@@ -19,8 +19,11 @@ export type ActivityType<Data, Answer = unknown, Prompt = unknown, Graded = unkn
 	validate: (data: Data) => ActivityProblem[];
 	/** What the verifier must check before approving an activity of this type, in Spanish. */
 	rubric: string;
-	/** What is shown before answering: never the solution, since it reaches the browser. */
-	prompt: (data: Data) => Prompt;
+	/**
+	 * What is shown before answering: never the solution, since it reaches the browser. `random` (like `Math.random`)
+	 * lets a type shuffle what it shows; the answer still names things the way the data does.
+	 */
+	prompt: (data: Data, random: () => number) => Prompt;
 	/** Schema of an answer to this activity; it depends on the data (how many options, how many correct). */
 	answer: (data: Data) => z.ZodType<Answer>;
 	/** Corrects a valid answer: whether it is right and what to show once corrected. */

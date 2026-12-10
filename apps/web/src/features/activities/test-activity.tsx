@@ -1,6 +1,7 @@
 "use client";
 // A `test` on screen (specs/activity-types, «Responder un test» and «Corrección del test»). It only knows the question
-// and the option texts until the server grades the answer; then it shows which were correct and why.
+// and the option texts, already shuffled, until the server grades the answer; then it shows which were correct and why,
+// in the same order. Each option is named by its id (its index in the data), never by where it is shown.
 
 import { Alert, Badge, Button, Checkbox, RadioGroup } from "@jotis-me/react";
 import type { TestFeedback, TestPrompt } from "me.jotis.iter.content";
@@ -60,9 +61,15 @@ export function TestActivity({ activityId, position, prompt, result, labels }: A
 		focusNext.current = "options";
 	}
 
-	function toggle(index: number, on: boolean) {
-		setSelected((current) => (on ? [...current, index] : current.filter((i) => i !== index)));
+	function toggle(id: number, on: boolean) {
+		setSelected((current) => (on ? [...current, id] : current.filter((i) => i !== id)));
 	}
+
+	// The correction in the order the options were shown
+	const order = new Map(options.map((option, index) => [option.id, index]));
+	const corrected = graded
+		? [...graded.feedback.options].sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0))
+		: [];
 
 	return (
 		<fieldset
@@ -84,8 +91,8 @@ export function TestActivity({ activityId, position, prompt, result, labels }: A
 
 			{graded ? (
 				<ul className="flex flex-col gap-3">
-					{graded.feedback.options.map((option) => (
-						<li key={option.text} className="flex flex-col gap-1">
+					{corrected.map((option) => (
+						<li key={option.id} className="flex flex-col gap-1">
 							<span className="flex flex-wrap items-center gap-2">
 								<span className="text-sm font-medium text-secondary">{option.text}</span>
 								{option.correct ? (
@@ -105,12 +112,12 @@ export function TestActivity({ activityId, position, prompt, result, labels }: A
 				</ul>
 			) : multiple ? (
 				<div className="flex flex-col gap-3" aria-describedby={hintId}>
-					{options.map((text, index) => (
+					{options.map((option) => (
 						<Checkbox
-							key={text}
-							label={text}
-							checked={selected.includes(index)}
-							onChange={(event) => toggle(index, event.target.checked)}
+							key={option.id}
+							label={option.text}
+							checked={selected.includes(option.id)}
+							onChange={(event) => toggle(option.id, event.target.checked)}
 						/>
 					))}
 				</div>
@@ -119,7 +126,7 @@ export function TestActivity({ activityId, position, prompt, result, labels }: A
 					aria-label={question}
 					value={selected[0] === undefined ? "" : String(selected[0])}
 					onChange={(value) => setSelected([Number(value)])}
-					options={options.map((text, index) => ({ value: String(index), label: text }))}
+					options={options.map((option) => ({ value: String(option.id), label: option.text }))}
 				/>
 			)}
 

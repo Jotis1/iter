@@ -2,8 +2,8 @@
 
 ## 1. Test barajado
 
-- [ ] 1.1 Cambiar el `prompt` del tipo `test` para que reciba `random: () => number` y devuelva `options: { id, text }[]` barajadas con Fisher-Yates, con `id` el índice en el archivo; `grade` da cada opción con su `id` (design, decisión 4). La respuesta y su esquema no cambian. Verificar: tests unitarios con un `random` fijo que comprueban el orden, que los `id` son los del archivo, y que `prompt` sigue sin `correct` ni `explanation`.
-- [ ] 1.2 Pasar el barajado al lector: la página del apartado llama a `prompt` con `Math.random`, y el componente del test manda los `id` marcados y pinta la corrección en el orden en que pintó las opciones. Verificar: e2e «Orden barajado» (marcar la correcta por su texto, en cualquier posición, y que la corrección sea de acierto) y los e2e del lector siguen en verde.
+- [x] 1.1 Cambiar el `prompt` del tipo `test` para que reciba `random: () => number` y devuelva `options: { id, text }[]` barajadas con Fisher-Yates, con `id` el índice en el archivo; `grade` da cada opción con su `id` (design, decisión 4). La respuesta y su esquema no cambian. Verificar: tests unitarios con un `random` fijo que comprueban el orden, que los `id` son los del archivo, y que `prompt` sigue sin `correct` ni `explanation`.
+- [x] 1.2 Pasar el barajado al lector: la página del apartado llama a `prompt` con `Math.random`, y el componente del test manda los `id` marcados y pinta la corrección en el orden en que pintó las opciones. Verificar: e2e «Orden barajado» (marcar la correcta por su texto, en cualquier posición, y que la corrección sea de acierto) y los e2e del lector siguen en verde.
 
 ## 2. Calendario
 

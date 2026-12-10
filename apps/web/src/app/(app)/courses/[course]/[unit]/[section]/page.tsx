@@ -74,7 +74,7 @@ export default async function SectionPage({ params }: Props) {
 											n: index + 1,
 											total: activities.length,
 										})}
-										prompt={type.prompt(data)}
+										prompt={type.prompt(data, Math.random)}
 										result={results.get(id) ?? null}
 									/>
 								</li>
