@@ -1,0 +1,68 @@
+id: cis-01/estados-autonomo-y-agentico-milgram
+section: cis-01/2.1.1
+order: 6
+name: Estados autónomo y agéntico (Milgram)
+definition: Dos estados psicológicos con los que Stanley Milgram explica la obediencia a una autoridad. En el estado autónomo, la persona se guía por su propia conciencia y no por una autoridad externa, por eso no obedece las órdenes que considera incorrectas. En el estado agéntico, la persona siente que forma parte de una estructura mayor, ordenada de manera jerárquica.
+status: draft
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 29f733788e3c6d05d961bf8969c783113491f012f19b534a2feeccbc074d4652
+review:
+    verdict: rejected
+    reasons:
+        - "La definición del estado agéntico está incompleta: omite lo que explica la obediencia, que la persona usa como guía las órdenes de sus superiores y atribuye la responsabilidad a los niveles altos de la jerarquía."
+        - Sin esa parte, la definición no deja claro en qué se diferencian los dos estados respecto a obedecer y no se entiende sin leer el resto.
+        - "La cita corta la idea: empieza sin nombrar el estado autónomo y termina antes de la parte del estado agéntico que explica la obediencia."
+        - La cita reúne varias frases de dos estados distintos en lugar de ser una sola frase entera.
+activities:
+    - id: cis-01/estados-autonomo-y-agentico-milgram/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: f02a07a37963edfb7366b4c685a47e46cac67352930193861bf07cf4ae7d953d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una enfermera recibe una orden que considera incorrecta y se niega a cumplirla porque se siente responsable de lo que hace. Según Milgram, ¿en qué estado se encuentra?
+          options:
+              - text: Estado autónomo.
+                correct: true
+                explanation: Correcta. En este estado la persona se siente responsable y se guía por su propia conciencia, por lo que no obedece órdenes que considera incorrectas.
+              - text: Estado agéntico.
+                correct: false
+                explanation: Incorrecta. En el estado agéntico la persona se guía por las órdenes de sus superiores y les atribuye la responsabilidad.
+              - text: Complacencia.
+                correct: false
+                explanation: Incorrecta. La complacencia es una forma de conformidad de Kelman, no un estado psicológico de Milgram.
+              - text: Sumisión.
+                correct: false
+                explanation: Incorrecta. La sumisión es una causa de conformidad según Aronson, relacionada con recompensas y castigos.
+    - id: cis-01/estados-autonomo-y-agentico-milgram/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 5082e2b524015977e101caa4eacaeebb0e7ac7acc3bfce821c26afbd475d5977
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a una persona en estado agéntico, según Milgram?
+          options:
+              - text: Considera que los niveles superiores de la jerarquía son responsables de sus acciones.
+                correct: true
+                explanation: Correcta. En el estado agéntico la responsabilidad se atribuye a quienes ocupan los niveles más altos.
+              - text: Toma como guía de acción correcta las órdenes de sus superiores.
+                correct: true
+                explanation: Correcta. El material indica que en este estado la persona se guía por las órdenes de sus superiores.
+              - text: Se guía por su propia conciencia y rechaza las órdenes que considera incorrectas.
+                correct: false
+                explanation: Incorrecta. Eso describe el estado autónomo.
+              - text: Se siente plenamente responsable de sus actos.
+                correct: false
+                explanation: Incorrecta. Sentirse responsable de los propios actos es propio del estado autónomo.

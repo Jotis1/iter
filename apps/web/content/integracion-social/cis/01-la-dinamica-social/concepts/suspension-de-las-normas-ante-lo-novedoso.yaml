@@ -1,0 +1,64 @@
+id: cis-01/suspension-de-las-normas-ante-lo-novedoso
+section: cis-01/3.1
+order: 2
+name: Suspensión de las normas ante lo novedoso
+definition: Paso de la conducta social rutinizada, que sigue normas y es predecible, a una conducta desordenada e impredecible cuando una emergencia o situación novedosa deja en suspenso las normas que regían antes.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 193ed4d0520092bd17692229ca5c154776c3a6b0997e4f7bfbb39cb5d87a4d3c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/suspension-de-las-normas-ante-lo-novedoso/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 193ed4d0520092bd17692229ca5c154776c3a6b0997e4f7bfbb39cb5d87a4d3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué sucede con el comportamiento de las personas ante una emergencia o una situación novedosa?
+          options:
+              - text: Las normas que regían antes quedan suspendidas.
+                correct: true
+                explanation: El material afirma que, ante una emergencia o situación novedosa, las normas anteriores quedarían suspendidas.
+              - text: El comportamiento deja de ser ordenado y predecible.
+                correct: true
+                explanation: Al suspenderse las normas, el comportamiento deja de ser ordenado y predecible.
+              - text: Las personas se ajustan con más rigor a las normas habituales.
+                correct: false
+                explanation: El ajuste a las normas es propio de las conductas rutinizadas, no de las situaciones de emergencia.
+              - text: El comportamiento se vuelve más previsible porque todos actúan igual.
+                correct: false
+                explanation: "El material señala lo contrario: el comportamiento deja de ser predecible."
+    - id: cis-01/suspension-de-las-normas-ante-lo-novedoso/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 3b7563b478d6707feaf349f2d6e840ebb6b6f3844931d7c13f8e6b49c8c977a4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo describe el material la mayoría de las conductas sociales en circunstancias habituales?
+          options:
+              - text: Están rutinizadas y siguen un curso normal de acción.
+                correct: true
+                explanation: El material afirma que la mayoría de las conductas sociales están rutinizadas y siguen un curso normal de acción.
+              - text: Son espontáneas y no siguen ninguna norma.
+                correct: false
+                explanation: La espontaneidad sin normas es propia de la conducta colectiva, no de la mayoría de conductas sociales.
+              - text: Dependen siempre de un líder que indica qué hacer.
+                correct: false
+                explanation: El material relaciona a los líderes-guía con emergencias, no con la conducta habitual.
+              - text: Son impredecibles porque cada situación es distinta.
+                correct: false
+                explanation: En la conducta rutinizada, las normas definen la conducta esperada en cada momento, por lo que es predecible.

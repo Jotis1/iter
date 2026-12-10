@@ -1,0 +1,61 @@
+id: cis-01/caracter-intergrupal-y-multiple-de-la-discriminacion
+section: cis-01/2.7
+order: 2
+name: Carácter intergrupal y múltiple de la discriminación
+definition: La discriminación se basa en las relaciones entre grupos sociales y nace de la opinión que un grupo tiene sobre otro; una misma persona puede sufrirla por varias causas a la vez.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 7fbfb8daacdecaba72a8bdc915343fccd4228ffd2d05d4c9c5209f0902c150b0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/caracter-intergrupal-y-multiple-de-la-discriminacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 7fbfb8daacdecaba72a8bdc915343fccd4228ffd2d05d4c9c5209f0902c150b0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿dónde tiene sus raíces la discriminación?
+          options:
+              - text: En la opinión que un grupo social tiene sobre otro.
+                correct: true
+                explanation: "Es lo que afirma el material: la discriminación tiene sus raíces en la opinión que un grupo tiene sobre otro."
+              - text: En rasgos biológicos innatos de las personas discriminadas.
+                correct: false
+                explanation: El material no sitúa el origen en características de quien sufre la discriminación, sino en la opinión que un grupo tiene sobre otro.
+              - text: En la conducta previa de las personas que la sufren.
+                correct: false
+                explanation: "El material no la explica por lo que hayan hecho las personas discriminadas: su raíz está en la opinión que un grupo tiene sobre otro."
+              - text: Exclusivamente en las leyes de cada país.
+                correct: false
+                explanation: El material no menciona las leyes como raíz de la discriminación, sino la opinión que un grupo tiene sobre otro.
+    - id: cis-01/caracter-intergrupal-y-multiple-de-la-discriminacion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: b28bfa515d14684a409fec0cbd32f72e16b7d80c4f36eb998f15d3fcc4525922
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una mujer africana que vive en otro país puede sufrir discriminación. Según el material, ¿qué afirmación es correcta?
+          options:
+              - text: "Puede ser discriminada por más de una causa a la vez: por ser negra, extranjera y mujer."
+                correct: true
+                explanation: El material usa este mismo caso para mostrar que una persona puede sufrir discriminación por varias causas.
+              - text: Solo puede sufrir un tipo de discriminación, el que resulte más evidente.
+                correct: false
+                explanation: "El material afirma lo contrario: se puede sufrir discriminación por más de una causa."
+              - text: Su caso solo se considera discriminación racial, no de otro tipo.
+                correct: false
+                explanation: El ejemplo del material combina el color de piel, la condición de extranjera y el hecho de ser mujer.

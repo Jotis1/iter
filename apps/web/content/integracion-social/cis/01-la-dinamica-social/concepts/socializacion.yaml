@@ -1,0 +1,64 @@
+id: cis-01/socializacion
+section: cis-01/1.1
+order: 1
+name: Socialización
+definition: Proceso de adaptación de una persona a un grupo, cuyas características asume. Gracias a él, el individuo deja de ser un ser aislado y se convierte en un ser social. Su objetivo es la convivencia de la comunidad y su desarrollo.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 25b797f7be28db140afd2f86fa0984c658b25398ebb46fa54f3f6212a06203ef
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/socializacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 25b797f7be28db140afd2f86fa0984c658b25398ebb46fa54f3f6212a06203ef
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué describe mejor el proceso de socialización?
+          options:
+              - text: El paso de ser un individuo aislado a ser un ser social, a través de las distintas organizaciones sociales por las que pasa la persona.
+                correct: true
+                explanation: "Correcto: así define el material la socialización."
+              - text: El conjunto de cambios biológicos y cuantitativos que experimenta la persona a lo largo de su vida.
+                correct: false
+                explanation: "Incorrecto: eso describe el crecimiento, no la socialización, que es un proceso de integración social."
+              - text: Un proceso que ocurre solo dentro de la familia y termina al acabar la infancia.
+                correct: false
+                explanation: "Incorrecto: la socialización se produce en el paso por distintas organizaciones sociales, no solo en la familia."
+              - text: La separación progresiva del individuo respecto de los grupos para afirmar su independencia.
+                correct: false
+                explanation: "Incorrecto: es justo lo contrario, porque la persona se adapta a un grupo y asume sus características."
+    - id: cis-01/socializacion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 242039f404fd6b348e57e7fee5543d17735894d42e77312e6491653d7aa7a00e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el objetivo de la socialización según el material?
+          options:
+              - text: La convivencia de la comunidad y su desarrollo.
+                correct: true
+                explanation: "Correcto: el material señala ese objetivo de forma explícita."
+              - text: Lograr que cada persona se haga autosuficiente y no necesite al grupo.
+                correct: false
+                explanation: "Incorrecto: la socialización busca la convivencia, no que la persona se aleje del grupo."
+              - text: Garantizar la maduración biológica del organismo.
+                correct: false
+                explanation: "Incorrecto: la maduración es un cambio biológico y no es el objetivo de la socialización."
+              - text: Imponer la convivencia, que el individuo solo puede aceptar de forma activa.
+                correct: false
+                explanation: "Incorrecto: el material indica que el individuo acepta la convivencia de forma activa o pasiva."

@@ -1,0 +1,64 @@
+id: cis-01/conducta-colectiva
+section: cis-01/3.1
+order: 1
+name: Conducta colectiva
+definition: Acción voluntaria dirigida a una meta que un grupo, generalmente transitorio y sin organización formal, realiza de forma relativamente espontánea ante un estímulo común en una situación ambigua, y en la que las normas sociales predominantes dejan de regir la conducta individual.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: b57441807beb10ca37df12c652380ad89a61979b415833992e78aa2246149bc6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/conducta-colectiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: b57441807beb10ca37df12c652380ad89a61979b415833992e78aa2246149bc6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos caracterizan al grupo y a la situación en la conducta colectiva?
+          options:
+              - text: Un grupo generalmente transitorio y sin organización formal.
+                correct: true
+                explanation: El material describe al grupo como generalmente transitorio y carente de organización formal.
+              - text: Una situación indefinida o ambigua ante un estímulo común.
+                correct: true
+                explanation: La conducta colectiva surge ante un estímulo común en una situación indefinida o ambigua.
+              - text: Una reacción convencional y ajustada a lo esperado socialmente.
+                correct: false
+                explanation: Según el material, el grupo reacciona de forma no convencional.
+              - text: Un grupo estable con estructura jerárquica y normas propias definidas.
+                correct: false
+                explanation: "Es lo contrario de lo que se describe: el grupo es transitorio y carece de organización formal."
+    - id: cis-01/conducta-colectiva/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: d6079d17026f1bb4cc69e3495b0240424f8617e08e690c53e4577caac899aad2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la conducta colectiva, ¿qué ocurre con las normas y valores predominantes de la sociedad?
+          options:
+              - text: Dejan de actuar sobre la conducta individual.
+                correct: true
+                explanation: La definición indica que, en la conducta colectiva, las normas y valores predominantes dejan de actuar sobre la conducta individual.
+              - text: Se refuerzan, porque el grupo vigila más a cada miembro.
+                correct: false
+                explanation: "El material no habla de refuerzo: afirma que esas normas dejan de actuar sobre la conducta individual."
+              - text: Se sustituyen por un reglamento formal que el grupo aprueba.
+                correct: false
+                explanation: El grupo carece de organización formal, por lo que no aprueba reglamentos.
+              - text: Siguen guiando la conducta igual que en las situaciones rutinarias.
+                correct: false
+                explanation: Precisamente lo que distingue a la conducta colectiva es que esas normas dejan de actuar.

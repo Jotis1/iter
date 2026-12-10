@@ -1,0 +1,64 @@
+id: cis-01/prejuicio-social
+section: cis-01/2.6
+order: 1
+name: Prejuicio social
+definition: Actitud desfavorable, intolerante, injusta e irracional hacia un grupo social concreto. Es un fenómeno intergrupal y puede ir unido a conductas hostiles.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: caffd4eb452ada73dcdcfe18c58a2afd8dd2309dac74fa1ae5a924ef50110298
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/prejuicio-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: caffd4eb452ada73dcdcfe18c58a2afd8dd2309dac74fa1ae5a924ef50110298
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente el prejuicio social, según el material?
+          options:
+              - text: Es una actitud desfavorable e intolerante hacia un grupo social determinado.
+                correct: true
+                explanation: Correcta. El material define el prejuicio social como una actitud desfavorable, intolerante, injusta e irracional hacia un grupo social.
+              - text: Es una valoración irracional e injusta, no basada en razones válidas.
+                correct: true
+                explanation: Correcta. La definición dice expresamente que el prejuicio es injusto e irracional.
+              - text: Es una conducta de trato desigual que priva a un grupo de sus derechos.
+                correct: false
+                explanation: Incorrecta. El material define el prejuicio como una actitud, no como una conducta. La privación de derechos corresponde a otro fenómeno.
+              - text: Es una opinión neutra sobre un grupo, basada en datos objetivos.
+                correct: false
+                explanation: "Incorrecta. El prejuicio no es neutro: es una actitud desfavorable e irracional."
+    - id: cis-01/prejuicio-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: d1fe96f10782efa8ea277604ad068444cb9301280610fdd1c709cc8ab94806c1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué relación tiene el prejuicio con el comportamiento hacia el grupo afectado?
+          options:
+              - text: Es una orientación desfavorable hacia un grupo que puede ir unida a conductas hostiles.
+                correct: true
+                explanation: Correcta. El material dice que el prejuicio es una orientación desfavorable hacia un grupo que puede asociarse a conductas hostiles.
+              - text: Nunca tiene relación con conductas hostiles, porque se queda solo en el pensamiento.
+                correct: false
+                explanation: Incorrecta. El material indica que el prejuicio puede asociarse a conductas hostiles.
+              - text: Es una orientación favorable que protege al grupo afectado.
+                correct: false
+                explanation: Incorrecta. El prejuicio es una orientación desfavorable, no favorable.
+              - text: Siempre lleva a la agresión física contra el grupo.
+                correct: false
+                explanation: Incorrecta. El material dice que puede asociarse a conductas hostiles, no que lleve siempre a la agresión.

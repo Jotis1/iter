@@ -1,0 +1,58 @@
+id: cis-01/pluralidad-y-diversidad-de-miembros
+section: cis-01/4
+order: 3
+name: Pluralidad y diversidad de miembros
+definition: Condición por la que la red comunitaria admite, y no puede excluir, a grupos, personas u organizaciones de distintos sectores y localidades. Esa diversidad de perspectivas hace que se complementen en torno a un fin común.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: 3ba369693f2f34e54804da0d6a95336e5fa0001ba395448d2c015c91a4b7d920
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/pluralidad-y-diversidad-de-miembros/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 3ba369693f2f34e54804da0d6a95336e5fa0001ba395448d2c015c91a4b7d920
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una red comunitaria de un barrio recibe la solicitud de un club deportivo y de una asociación cultural de otra localidad que quieren unirse. Según el principio de pluralidad, ¿cómo debe actuar la red?
+          options:
+              - text: Admitirlos, porque la red no puede excluir a grupos de distintos sectores o de otras localidades.
+                correct: true
+                explanation: Correcto. Las redes comunitarias admiten, y no pueden excluir, a grupos de diferentes sectores de la comunidad o de otras localidades.
+              - text: Rechazar a la asociación cultural por proceder de otra localidad.
+                correct: false
+                explanation: Incorrecto. La procedencia de otra localidad no justifica la exclusión; el material la menciona expresamente como admisible.
+              - text: Admitir solo a quienes trabajen en la misma área que la red.
+                correct: false
+                explanation: Incorrecto. La red integra a miembros que actúan en áreas y desde perspectivas distintas.
+    - id: cis-01/pluralidad-y-diversidad-de-miembros/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: a624c05fad662b56a32c3ba461d35532051792251e046da62e019b6ecedf51c9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aporta a una red comunitaria la participación de miembros que actúan desde áreas distintas, como la cultura, el deporte o la educación?
+          options:
+              - text: La complementariedad de esas dimensiones, orientadas hacia un fin común.
+                correct: true
+                explanation: Correcto. La diversidad de áreas y perspectivas es lo que determina que se complementen en torno a un objetivo compartido.
+              - text: La fragmentación de la red en grupos que persiguen fines distintos.
+                correct: false
+                explanation: Incorrecto. Según el material, la diversidad no fragmenta la red, sino que se orienta hacia un fin común.
+              - text: La necesidad de crear una jerarquía que imponga un único punto de vista.
+                correct: false
+                explanation: Incorrecto. Las redes comunitarias son horizontales y no imponen valores; la diversidad se integra por complementariedad.

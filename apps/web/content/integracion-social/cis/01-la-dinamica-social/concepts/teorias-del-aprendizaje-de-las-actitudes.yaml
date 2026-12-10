@@ -1,0 +1,61 @@
+id: cis-01/teorias-del-aprendizaje-de-las-actitudes
+section: cis-01/2.3
+order: 3
+name: Teorías del aprendizaje de las actitudes
+definition: "Teorías según las cuales las actitudes se aprenden como cualquier otra cosa: junto con la información se aprenden los sentimientos, pensamientos y acciones relacionados, y ese aprendizaje dura mientras recibimos refuerzos. Ven a la persona como un ser fundamentalmente pasivo."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 150dbbc9e83ffef8535f86650c822e8b03c63c96c5ef4fbb819ba9a52ea89509
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/teorias-del-aprendizaje-de-las-actitudes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 5f2af88a4ed93f7fbeb029b9b45640340039a259a100b13182c8448fd05b019d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según las teorías del aprendizaje, ¿qué hace que una actitud aprendida se mantenga?
+          options:
+              - text: Recibir recompensas o refuerzos por ella.
+                correct: true
+                explanation: Estas teorías afirman que el aprendizaje dura en la medida en que somos recompensados o reforzados.
+              - text: Reducir el malestar causado por dos ideas contradictorias.
+                correct: false
+                explanation: Esa explicación pertenece a la teoría de la disonancia cognitiva, no a las teorías del aprendizaje.
+              - text: Que tengamos una predisposición innata hacia esa actitud.
+                correct: false
+                explanation: Las actitudes son aprendidas; estas teorías no hablan de predisposiciones innatas.
+              - text: Deducir lo que sentimos observando nuestra propia conducta.
+                correct: false
+                explanation: Esto corresponde al análisis atributivo, no a las teorías del aprendizaje.
+    - id: cis-01/teorias-del-aprendizaje-de-las-actitudes/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: c639db20adfad912d936b98790c75c502befa830e08059bd04bf0c12651b71b9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo conciben a la persona las teorías del aprendizaje de las actitudes?
+          options:
+              - text: Como un ser fundamentalmente pasivo, cuyo aprendizaje depende de los elementos positivos y negativos aprendidos antes.
+                correct: true
+                explanation: El material describe así la visión de la persona que tienen estas teorías.
+              - text: Como un ser activo que cambia sus pensamientos o acciones para ser coherente.
+                correct: false
+                explanation: Esa idea corresponde a las teorías de la consistencia cognitiva.
+              - text: Como un ser cuyas actitudes no dependen de ninguna experiencia anterior.
+                correct: false
+                explanation: "Es falso: para estas teorías el aprendizaje depende del número y la fuerza de lo aprendido antes."

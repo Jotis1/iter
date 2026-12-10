@@ -1,0 +1,61 @@
+id: cis-01/factores-de-kelley-en-la-formacion-de-las-atribuciones
+section: cis-01/2.2
+order: 5
+name: Factores de Kelley en la formación de las atribuciones
+definition: "Ampliación de la teoría de Heider propuesta por Kelley, que identifica tres tipos de información que influyen en cómo se forman las atribuciones: consistencia, distinción y consenso."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 809714adc3a62ba56216e71c79c2cb41d1678e21b794096be7100f30cc3b5e7b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/factores-de-kelley-en-la-formacion-de-las-atribuciones/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 1348003144a8b72f9c45bef2cf4b3b814ed37992f9e4abc482721ebde77b99f1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según Kelley, ¿a qué se refiere la consistencia de la información?
+          options:
+              - text: Al grado en que la persona adopta el mismo comportamiento ante un evento en diferentes ocasiones.
+                correct: true
+                explanation: "Correcto: la consistencia mide si la conducta ante un mismo evento se repite en distintas oportunidades."
+              - text: Al grado en que otras personas adoptan el mismo comportamiento ante el mismo evento.
+                correct: false
+                explanation: "Incorrecto: eso define la información consensuada, no la consistencia."
+              - text: Al grado en que la persona adopta comportamientos diversos ante eventos diversos.
+                correct: false
+                explanation: "Incorrecto: eso corresponde a la distinción de la información."
+    - id: cis-01/factores-de-kelley-en-la-formacion-de-las-atribuciones/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 711a02674fe580decfe5c2b2ec9e5b43bb93e29f8f19e66a1bce6042ddaf32a7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un observador comprueba si otras personas reaccionan igual que el individuo observado ante la misma situación. ¿Qué factor de Kelley está teniendo en cuenta?
+          options:
+              - text: La información consensuada.
+                correct: true
+                explanation: "Correcto: el consenso es el grado en que otros agentes adoptan el mismo comportamiento ante el mismo evento."
+              - text: La consistencia de la información.
+                correct: false
+                explanation: "Incorrecto: la consistencia compara la conducta de la misma persona ante un evento en distintas ocasiones, no la de otras personas."
+              - text: La distinción de la información.
+                correct: false
+                explanation: "Incorrecto: la distinción se refiere a si la persona se comporta de forma diferente ante eventos diferentes."
+              - text: La atribución disposicional.
+                correct: false
+                explanation: "Incorrecto: es un tipo de atribución descrito por Heider, no uno de los factores de información añadidos por Kelley."

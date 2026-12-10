@@ -1,0 +1,61 @@
+id: cis-01/discriminacion-laboral
+section: cis-01/2.7
+order: 3
+name: Discriminación laboral
+definition: Trato desigual en el ámbito del empleo, favorecido por el alto desempleo. Se manifiesta, por ejemplo, en que se considera mayores a quienes superan los 45 años, las mujeres reciben menores sueldos, no se contrata a jóvenes sin experiencia y, para bajar los costes, se emplea a personas trabajadoras sin contrato.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 778832d8fd1651f089bf8966fc177bef20dbacd9897af900942c8ecb418c90c6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/discriminacion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: ddfc29e20136c9c702797e36887646a15ce62a94744ab49afad600cd4c2526f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes situaciones recoge el material como ejemplos de discriminación laboral?
+          options:
+              - text: Considerar mayores a quienes superan los 45 años.
+                correct: true
+                explanation: El material señala que las personas que superan los 45 años se consideran mayores en el mercado laboral.
+              - text: Que las mujeres reciban menores sueldos.
+                correct: true
+                explanation: Es uno de los ejemplos que el material da de discriminación laboral.
+              - text: No contratar a jóvenes que no tienen experiencia.
+                correct: true
+                explanation: El material incluye este caso entre las formas de discriminación laboral.
+              - text: Ofrecer formación a los jóvenes para que ganen experiencia.
+                correct: false
+                explanation: No es un ejemplo de trato injusto; el material menciona que a los jóvenes sin experiencia no se les contrata.
+    - id: cis-01/discriminacion-laboral/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 9da842a20cc1ca1224082098b62762203b9700ce0e425c198f35e0c0cad7a3e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué contexto favorece la discriminación laboral?
+          options:
+              - text: La crisis económica, que genera un alto índice de desempleo e inestabilidad laboral.
+                correct: true
+                explanation: El material relaciona la discriminación laboral con el alto desempleo causado por la crisis económica.
+              - text: La escasez de personas que buscan empleo.
+                correct: false
+                explanation: "El material describe lo contrario: una gran demanda de empleo que permite a los empleadores tomarse ciertas licencias."
+              - text: La estabilidad del mercado de trabajo.
+                correct: false
+                explanation: El material habla de inestabilidad laboral, no de estabilidad, como contexto de esta discriminación.

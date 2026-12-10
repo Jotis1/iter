@@ -1,0 +1,64 @@
+id: cis-01/la-red-como-parte-del-tejido-social-y-ambito-de-participacion
+section: cis-01/4.1
+order: 5
+name: La red como parte del tejido social y ámbito de participación
+definition: Las redes comunitarias forman parte específica del tejido social, que sustentan y que a la vez las sustenta, y son ámbitos que promueven y canalizan la participación.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 546a2e4f8b80f0b4f61f9639a11831347fc1d43029c2205c15d11160dbacf8df
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/la-red-como-parte-del-tejido-social-y-ambito-de-participacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 546a2e4f8b80f0b4f61f9639a11831347fc1d43029c2205c15d11160dbacf8df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué relación mantienen las redes comunitarias con el tejido social?
+          options:
+              - text: Lo sustentan.
+                correct: true
+                explanation: Correcta. El material afirma que las redes sustentan el tejido social del que forman parte.
+              - text: Son sustentadas por él.
+                correct: true
+                explanation: "Correcta. La relación es recíproca: el tejido social también sustenta a las redes."
+              - text: Son ajenas a él y funcionan de forma aislada.
+                correct: false
+                explanation: Incorrecta. El material las define como parte específica del tejido social.
+              - text: Lo sustituyen por completo.
+                correct: false
+                explanation: Incorrecta. Las redes forman parte del tejido social; no lo reemplazan.
+    - id: cis-01/la-red-como-parte-del-tejido-social-y-ambito-de-participacion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 36b0f0a5d3877cd566a7ca99ece6ab2e56587befa8360d07e8c74216373d8aa8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué papel cumplen las redes comunitarias respecto a la participación?
+          options:
+              - text: La promueven.
+                correct: true
+                explanation: Correcta. El material describe las redes como ámbitos de participación que la promueven.
+              - text: La canalizan.
+                correct: true
+                explanation: Correcta. Además de promoverla, las redes canalizan la participación.
+              - text: La reservan a quienes dirigen la red.
+                correct: false
+                explanation: Incorrecta. El material las presenta como ámbitos de participación, sin limitarla a quienes dirigen.
+              - text: La sustituyen por decisiones impuestas.
+                correct: false
+                explanation: Incorrecta. Las redes se basan en la cooperación y no en la coacción; no imponen decisiones en lugar de la participación.

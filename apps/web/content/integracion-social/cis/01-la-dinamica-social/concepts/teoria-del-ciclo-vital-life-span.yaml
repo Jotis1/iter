@@ -1,0 +1,64 @@
+id: cis-01/teoria-del-ciclo-vital-life-span
+section: cis-01/1.1
+order: 5
+name: Teoría del ciclo vital (life-span)
+definition: Teoría del desarrollo humano según la cual el desarrollo dura toda la vida y no acaba en la edad adulta. Se relaciona con la socialización porque esta acompaña a la persona en las distintas fases hacia la vida adulta.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 47b72fdb7bcfdb0f95090614593a4dc4227f5ca14135397e15c7bae63aac1831
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/teoria-del-ciclo-vital-life-span/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 47b72fdb7bcfdb0f95090614593a4dc4227f5ca14135397e15c7bae63aac1831
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué sostiene la teoría del life-span o del ciclo vital?
+          options:
+              - text: Que el desarrollo del individuo se produce a lo largo de toda la vida.
+                correct: true
+                explanation: "Correcto: es la idea principal de esta teoría."
+              - text: Que el desarrollo termina al alcanzar la edad adulta.
+                correct: false
+                explanation: "Incorrecto: esa es la visión tradicional que la teoría supera; en la edad adulta y después sigue habiendo muchos cambios."
+              - text: Que solo la infancia es una etapa de desarrollo.
+                correct: false
+                explanation: "Incorrecto: la teoría extiende el desarrollo a todas las etapas de la vida."
+              - text: Que a partir de la edad adulta la persona ya no cambia.
+                correct: false
+                explanation: "Incorrecto: el material destaca que en la edad adulta y las etapas posteriores se siguen produciendo numerosos cambios."
+    - id: cis-01/teoria-del-ciclo-vital-life-span/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: cb5be54b8cf23fcde2a83677ecfa2e4c05b56109a6f6003e6e7724200d41381e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué el material relaciona la socialización con el ciclo vital?
+          options:
+              - text: Porque, por la socialización, las personas pasan por distintas fases hacia la vida adulta.
+                correct: true
+                explanation: "Correcto: el material explica así la conexión entre ambos elementos."
+              - text: Porque la socialización solo se produce en la vejez.
+                correct: false
+                explanation: "Incorrecto: la socialización acompaña a la persona en las distintas fases hacia la vida adulta."
+              - text: Porque el ciclo vital depende solo de factores biológicos, sin influencia social.
+                correct: false
+                explanation: "Incorrecto: el material subraya que el desarrollo depende de la interacción con otras personas."
+              - text: Porque ambos conceptos significan exactamente lo mismo.
+                correct: false
+                explanation: "Incorrecto: son dos elementos distintos que están conectados, no sinónimos."

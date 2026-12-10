@@ -1,0 +1,61 @@
+id: cis-01/atribucion-interna-o-disposicional
+section: cis-01/2.2
+order: 3
+name: Atribución interna o disposicional
+definition: Tipo de atribución en el que la causa de la conducta se sitúa en un factor, agente o fuerza interior de la persona, que está bajo su propio control, por lo que la persona se siente responsable de lo que hace.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: dc3067486ead73eae411fb7c94c7a2f19f4ede8764118f34fce67c641ac2ae69
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/atribucion-interna-o-disposicional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: dc3067486ead73eae411fb7c94c7a2f19f4ede8764118f34fce67c641ac2ae69
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una atribución interna o disposicional, ¿dónde se sitúa la causa de la conducta?
+          options:
+              - text: En un factor, agente o fuerza interior de la persona.
+                correct: true
+                explanation: "Correcto: en la atribución interna la causalidad se asigna a algo interior a la persona."
+              - text: En factores que están dentro del propio control de la persona.
+                correct: true
+                explanation: "Correcto: el material señala que los factores interiores caen dentro del propio control del individuo."
+              - text: En una fuerza exterior que la persona no puede controlar.
+                correct: false
+                explanation: "Incorrecto: eso describe la atribución externa o circunstancial."
+              - text: En el tiempo o en la situación del momento.
+                correct: false
+                explanation: "Incorrecto: el tiempo y la situación son ejemplos de causas externas."
+    - id: cis-01/atribucion-interna-o-disposicional/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 505f0d3c4cf65fc77213086dd752e324d9cc218c8377d507c35d3df6b619d6ef
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se siente la persona cuando su conducta se explica mediante una atribución interna?
+          options:
+              - text: Responsable, porque su comportamiento no está determinado por influencias fuera de su control.
+                correct: true
+                explanation: "Correcto: al no estar su conducta determinada por factores ajenos, el individuo se siente responsable."
+              - text: No responsable, porque percibe que no tenía ninguna opción.
+                correct: false
+                explanation: "Incorrecto: sentirse sin opciones y no responsable corresponde a la atribución externa."
+              - text: Indiferente, porque la causa siempre es la suerte.
+                correct: false
+                explanation: "Incorrecto: la suerte es una causa externa, y en la atribución interna la persona sí se siente responsable."

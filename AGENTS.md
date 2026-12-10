@@ -14,6 +14,7 @@ bun run --cwd apps/web dev         # arranca la app (http://localhost:3000)
 bun run build                      # construye la app
 bun run test                       # tests unitarios de todos los workspaces
 bun run --cwd apps/web test:e2e    # tests de navegador (Playwright), con el Postgres arrancado
+bun run --cwd apps/web test:db     # tests de la carga del contenido, con el Postgres arrancado
 bun run typecheck                  # comprueba los tipos
 bun run lint                       # Biome: lint y formato
 ```
@@ -31,12 +32,40 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 
 ## Estructura
 
-| Carpeta     | Contenido                                               |
-| ----------- | ------------------------------------------------------- |
-| `apps/web`  | La app Next.js de iter.jotis.me                         |
-| `packages/` | Lo que comparten la app y el pipeline (aún vacío)       |
-| `scripts/`  | Comprobaciones del repo y herramientas del CI           |
-| `openspec/` | Specs y cambios                                         |
+| Carpeta            | Contenido                                                         |
+| ------------------ | ----------------------------------------------------------------- |
+| `apps/web`         | La app Next.js de iter.jotis.me                                   |
+| `apps/web/content` | El contenido de los cursos, en Markdown y YAML                    |
+| `packages/content` | El modelo de contenido: esquemas, tipos de actividad y validación |
+| `scripts/`         | Comprobaciones del repo y herramientas del CI                     |
+| `openspec/`        | Specs y cambios                                                   |
+
+## Contenido
+
+- El contenido vive en `apps/web/content/`; su formato está en [su README](apps/web/content/README.md) y los esquemas, en `packages/content`.
+- **Fusionar es publicar.** El último paso de `vercel-build` (`scripts/sync-content.ts`) valida la carpeta y carga lo que está en `reviewed`, en una transacción. Si algo no valida, el despliegue falla sin tocar la base de datos.
+- Lo que está en `draft` nunca se carga. Lo que se quita o vuelve a `draft` queda retirado (`retiredAt`), no se borra.
+- Un agente no pasa nada a `reviewed` a mano: eso lo hace el verificador del pipeline.
+- Un tipo de actividad nuevo es una carpeta en `packages/content/src/activities/` y una línea en su `index.ts`; nada más cambia.
+- El material original nunca entra en el repo: se cita por archivo, página y SHA-256 de la cita.
+
+### Ingesta de una unidad
+
+```sh
+bun run ingest --course integracion-social --module cis --unit 1 --pdf "CIS_01_Contenidos_VI.pdf"
+bun run ingest --help              # todas las opciones
+```
+
+- **Qué hace:** lee el PDF, pide a Claude Code la estructura y el contenido de cada apartado, comprueba cada cita contra el texto del PDF, pasa cada apartado por un verificador con el contexto limpio y un reintento, escribe los archivos en `apps/web/content/<curso>/<módulo>/` y muestra el informe en español.
+- **Qué necesita en local:**
+  - `ITER_SOURCES_DIR` en `scripts/ingest/.env` (copia `scripts/ingest/.env.example`): la carpeta del material, fuera del repo. Si está dentro, se niega.
+  - Claude Code instalado y con sesión iniciada. Cada llamada es `claude -p` con Opus, solo la herramienta Read, sin servidores MCP ni ajustes del usuario, en una carpeta temporal con una copia del PDF.
+- **Opciones:**
+  - `--replace`: sin ella, una unidad que ya existe no se toca.
+  - `--concurrency <n>`: apartados a la vez (2 por defecto).
+  - `--report <archivo>`: guarda también el informe, para pegarlo en la PR.
+- **Después:** el informe va en la descripción de la PR, con lo rechazado primero. Lo que el verificador rechazó dos veces queda en `draft` y no se publica.
+- Solo lo lanza el responsable, en su máquina: ni la CI ni un agente en la nube tienen el material.
 
 ## Cómo se trabaja
 

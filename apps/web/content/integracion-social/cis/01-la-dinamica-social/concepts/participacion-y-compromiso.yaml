@@ -1,0 +1,61 @@
+id: cis-01/participacion-y-compromiso
+section: cis-01/4
+order: 6
+name: Participación y compromiso
+definition: Exigencia de que quienes forman parte de una red comunitaria se impliquen en su organización y asuman responsabilidades para alcanzar los objetivos propuestos. Se relaciona con la condición de que todos los miembros puedan intervenir.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: fabf6a28d8d8966e060d25cf80f01e9f17c67de35ba6137ea82232ad9221fa21
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/participacion-y-compromiso/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: fabf6a28d8d8966e060d25cf80f01e9f17c67de35ba6137ea82232ad9221fa21
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona se inscribe en una red comunitaria pero no asume ninguna tarea ni se implica en su organización. Según el material, ¿qué ocurre?
+          options:
+              - text: No puede considerarse realmente parte de la red, porque pertenecer exige involucrarse y asumir responsabilidades.
+                correct: true
+                explanation: Correcto. No es posible ser parte de la red sin implicarse en su organización y cumplir responsabilidades.
+              - text: Forma parte de la red igualmente, porque basta con estar inscrita.
+                correct: false
+                explanation: Incorrecto. La pertenencia a la red exige participación y compromiso, no solo inscripción.
+              - text: Su papel es aceptable si otro miembro asume sus responsabilidades.
+                correct: false
+                explanation: Incorrecto. Cada integrante debe involucrarse y cumplir ciertas responsabilidades para responder a los objetivos.
+    - id: cis-01/participacion-y-compromiso/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: fabf6a28d8d8966e060d25cf80f01e9f17c67de35ba6137ea82232ad9221fa21
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el concepto de participación y compromiso, ¿qué se requiere para formar parte de una red comunitaria?
+          options:
+              - text: Implicarse en el proceso de organización de la red y asumir ciertas responsabilidades orientadas a cumplir los objetivos propuestos.
+                correct: true
+                explanation: Correcto. El material indica que no es posible ser parte de la red sin involucrarse en su organización, cumpliendo responsabilidades que permitan responder a los objetivos.
+              - text: Compartir los objetivos de la red, aunque no se participe en su organización ni se asuman tareas concretas.
+                correct: false
+                explanation: "Incorrecto. Compartir los objetivos no basta: formar parte de la red exige involucrarse en su organización y cumplir responsabilidades."
+              - text: Delegar la organización en los miembros más experimentados y limitarse a recibir los beneficios de la red.
+                correct: false
+                explanation: Incorrecto. El concepto exige que cada miembro se implique en la organización; no contempla una pertenencia pasiva.
+              - text: Asumir responsabilidades solo cuando la red lo exija formalmente, sin necesidad de implicarse en su organización.
+                correct: false
+                explanation: Incorrecto. Según el material, la implicación en el proceso de organización es una condición para ser parte de la red, no algo opcional.

@@ -1,0 +1,64 @@
+id: cis-01/estructura-social
+section: cis-01/3
+order: 1
+name: Estructura social
+definition: Distribución de los individuos dentro de un grupo social, es decir, la disposición ordenada de sus partes. Está compuesta por los estratos sociales, las clases sociales y las instituciones sociales.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: 6bc74f601e5768abb55255ef9ae1f56c656f2b1d8f8950845a05644f501c368a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/estructura-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 6bc74f601e5768abb55255ef9ae1f56c656f2b1d8f8950845a05644f501c368a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué elementos componen la estructura social según el material?
+          options:
+              - text: Los estratos sociales
+                correct: true
+                explanation: Correcta. El material los señala como uno de los componentes de la estructura social.
+              - text: Las clases sociales
+                correct: true
+                explanation: Correcta. Las clases sociales forman parte de la estructura social junto con los estratos y las instituciones.
+              - text: Las instituciones sociales
+                correct: true
+                explanation: Correcta. Las instituciones sociales son el tercer componente de la estructura social que menciona el material.
+              - text: Los movimientos sociales
+                correct: false
+                explanation: Incorrecta. Los movimientos sociales son uno de los procesos que intervienen en la dinámica social, no un componente de la estructura.
+    - id: cis-01/estructura-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 6bc74f601e5768abb55255ef9ae1f56c656f2b1d8f8950845a05644f501c368a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué idea expresa el concepto de estructura social?
+          options:
+              - text: La disposición ordenada de las partes de un todo, aplicada a cómo se distribuyen los individuos dentro de un grupo social
+                correct: true
+                explanation: Correcta. Estructura significa ordenamiento, y la estructura social es la distribución de los individuos dentro de un grupo social.
+              - text: La evolución y el desarrollo de la sociedad a lo largo del tiempo
+                correct: false
+                explanation: Incorrecta. Esa es la definición de dinámica social, no de estructura social.
+              - text: El cambio que una minoría consigue introducir en las normas de la mayoría
+                correct: false
+                explanation: Incorrecta. La influencia de las minorías es un proceso de cambio, mientras que la estructura describe la organización de la sociedad.
+              - text: El conjunto de procesos de innovación que transforman un grupo
+                correct: false
+                explanation: Incorrecta. La innovación es un proceso de la dinámica social, no lo que define a la estructura.

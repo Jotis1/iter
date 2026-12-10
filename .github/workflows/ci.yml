@@ -132,6 +132,12 @@ jobs:
               with:
                   bun-version-file: package.json
             - run: bun install --frozen-lockfile
+            # The loading of the content (sync-content) against this same Postgres, in a database of its own
+            - name: Carga del contenido
+              run: bun run test:db
+              working-directory: apps/web
+              env:
+                  SYNC_DATABASE_URL: postgres://iter:iter@localhost:5432/iter_sync
             - name: Chromium de Playwright
               run: bunx playwright install --with-deps chromium
               working-directory: apps/web

@@ -1,0 +1,64 @@
+id: cis-01/socializacion-de-genero
+section: cis-01/2.8
+order: 5
+name: Socialización de género
+definition: Proceso por el que se aprenden e interiorizan los roles y estereotipos de género. Tiene una vertiente colectiva, en la que las personas se adaptan a lo que la sociedad espera de ellas, y otra individual, en la que cada persona los asume como propios.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: d2edacdddc60ea5ec763f48ef265e134aaf005451486d21b4665c3e1524b8cf5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/socializacion-de-genero/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: d2edacdddc60ea5ec763f48ef265e134aaf005451486d21b4665c3e1524b8cf5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una joven deja de practicar un deporte porque su entorno lo considera «de chicos» y, con el tiempo, ella misma llega a pensar que no es adecuado para ella. ¿Qué vertientes de la socialización de género aparecen en este caso?
+          options:
+              - text: La vertiente colectiva, porque se adapta a lo que el resto de la sociedad espera de ella.
+                correct: true
+                explanation: La vertiente colectiva consiste en adaptarse a las expectativas que la sociedad tiene sobre la persona.
+              - text: La vertiente individual, porque acaba asumiendo como propio ese rol.
+                correct: true
+                explanation: La vertiente individual consiste en que cada persona asume como propios los roles y estereotipos.
+              - text: Una vertiente biológica, porque el gusto por cada deporte depende del sexo.
+                correct: false
+                explanation: "El material no habla de ninguna vertiente biológica: los roles de género son una construcción cultural."
+              - text: Una vertiente jurídica, porque una ley le prohíbe practicar ese deporte.
+                correct: false
+                explanation: La socialización de género no tiene una vertiente jurídica; sus dos vertientes son la colectiva y la individual.
+    - id: cis-01/socializacion-de-genero/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ede44cdefc481f8a48c666f0b55a9088759fcc4380f81ca90c3f3826b59b971d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué ocurre durante la socialización respecto al género?
+          options:
+              - text: Aprendemos qué comportamientos se consideran apropiados o no según nuestro género.
+                correct: true
+                explanation: El material afirma que en la socialización aprendemos esos comportamientos.
+              - text: Ajustarnos a esos comportamientos favorece nuestra inserción en la sociedad, y no hacerlo puede provocar reacciones adversas.
+                correct: true
+                explanation: El material señala estas dos consecuencias de lo aprendido en la socialización.
+              - text: Los comportamientos de género aparecen de forma innata, sin necesidad de aprenderlos.
+                correct: false
+                explanation: El material dice que se aprenden en la socialización, no que sean innatos.
+              - text: Cada persona elige libremente sus comportamientos sin que influyan las expectativas sociales.
+                correct: false
+                explanation: El material destaca que la sociedad considera unos comportamientos apropiados y otros no, y que eso condiciona la inserción social.

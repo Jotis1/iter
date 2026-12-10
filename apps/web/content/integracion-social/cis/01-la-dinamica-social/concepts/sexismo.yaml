@@ -1,0 +1,66 @@
+id: cis-01/sexismo
+section: cis-01/2.8
+order: 2
+name: Sexismo
+definition: Discriminación de las personas según su género sexual. Una de sus formas es creer que un sexo es superior al otro, y el sexo considerado superior puede ser tanto el masculino como el femenino.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 19a1a0f5ec27cfbc6f235a3c926e5e9c462e03084d999a0aec26ec0998e5440a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/sexismo/test-1
+      type: test
+      status: draft
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 511511b6f1b98016ee3aaff1727c65ee1a4def86c5218fe18400bc602666b01b
+      review:
+          verdict: rejected
+          reasons:
+              - Las dos opciones correctas copian casi literalmente la frase de la autoevaluación de la página 21 («El sexismo es la discriminación... un sexo es superior al otro»).
+              - La cita está cortada a media frase, en «superior al otro».
+      data:
+          question: ¿Cuáles de las siguientes afirmaciones describen correctamente el sexismo?
+          options:
+              - text: Es la discriminación de las personas según su género sexual.
+                correct: true
+                explanation: Es la definición de sexismo que da el material.
+              - text: Una de sus formas es creer que un sexo es superior al otro.
+                correct: true
+                explanation: El material lo presenta como una forma de sexismo.
+              - text: Es el reparto natural de tareas entre hombres y mujeres según su biología.
+                correct: false
+                explanation: El reparto de tareas según el género es una construcción cultural, no natural, y no define el sexismo.
+              - text: Es el reconocimiento de que mujeres y hombres tienen necesidades diferentes.
+                correct: false
+                explanation: Eso corresponde a la equidad de género, que busca corregir el desequilibrio, no discriminar.
+    - id: cis-01/sexismo/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 87ff391dc9314b858fe397017aad5c1411d99c1a3a71c80149145225f8483893
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas creencias son una forma de sexismo?
+          options:
+              - text: Creer que los hombres son superiores a las mujeres.
+                correct: true
+                explanation: Creer que un sexo es superior al otro es una forma de sexismo, y puede referirse al sexo masculino.
+              - text: Creer que las mujeres son superiores a los hombres.
+                correct: true
+                explanation: El material indica que esa creencia también es sexismo cuando se considera superior el sexo femenino.
+              - text: Pensar que las diferencias entre los sexos deben identificarse para corregir desequilibrios.
+                correct: false
+                explanation: Esto es lo que plantea la equidad de género, que busca la igualdad real y no la superioridad de un sexo.
+              - text: Defender medidas temporales que faciliten el acceso de las mujeres a la formación.
+                correct: false
+                explanation: Son acciones positivas para corregir discriminaciones, no una creencia en la superioridad de un sexo.

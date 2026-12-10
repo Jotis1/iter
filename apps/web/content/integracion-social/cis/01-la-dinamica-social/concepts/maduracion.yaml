@@ -1,0 +1,64 @@
+id: cis-01/maduracion
+section: cis-01/1
+order: 2
+name: Maduración
+definition: "Conjunto de cambios biológicos y cualitativos que se producen en una persona a lo largo de su vida: cambios celulares, químicos, morfológicos y de conducta que dependen de su momento biológico."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 5905af277ff643a13c367525e8e503cd5dbecb5ddbe371a4caec3b81c662164c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/maduracion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 5905af277ff643a13c367525e8e503cd5dbecb5ddbe371a4caec3b81c662164c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué diferencia principal hay entre la maduración y el crecimiento?
+          options:
+              - text: La maduración se refiere a cambios biológicos cualitativos y el crecimiento, a cambios biológicos cuantitativos.
+                correct: true
+                explanation: Los dos son cambios biológicos, pero la maduración es cualitativa y el crecimiento es cuantitativo.
+              - text: La maduración se refiere a cambios psíquicos y el crecimiento, a cambios biológicos.
+                correct: false
+                explanation: Los cambios psíquicos son propios del desarrollo. La maduración también es un cambio de tipo biológico.
+              - text: La maduración termina en la adolescencia, mientras que el crecimiento dura toda la vida.
+                correct: false
+                explanation: El material indica que la maduración también se produce en la persona a lo largo de su vida.
+              - text: La maduración se refiere a cambios cuantitativos y el crecimiento, a cambios cualitativos.
+                correct: false
+                explanation: "Es al revés: la maduración es cualitativa y el crecimiento es cuantitativo."
+    - id: cis-01/maduracion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: dfb697003d40e23d343b417bf908bc18bd1d3a21bc799ff46e95a27cb7ec37c4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué cambios forman parte de la maduración según el material? Marca todas las respuestas correctas.
+          options:
+              - text: Cambios celulares y de composición química.
+                correct: true
+                explanation: El material relaciona la maduración con cambios celulares y de composición química.
+              - text: Cambios morfológicos.
+                correct: true
+                explanation: Los cambios morfológicos aparecen expresamente entre los cambios relacionados con la maduración.
+              - text: Cambios de conducta determinados por el momento biológico de la persona.
+                correct: true
+                explanation: La maduración también incluye los cambios de conducta que dependen del momento biológico en que está la persona.
+              - text: Cambios de conducta que se deben solo a lo que la persona aprende de su entorno.
+                correct: false
+                explanation: Los cambios de conducta propios de la maduración dependen del momento biológico, no solo de lo que se aprende del entorno.

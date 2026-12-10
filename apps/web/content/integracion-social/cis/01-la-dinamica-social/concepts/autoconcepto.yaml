@@ -1,0 +1,64 @@
+id: cis-01/autoconcepto
+section: cis-01/1.4
+order: 1
+name: Autoconcepto
+definition: Imagen mental que una persona se hace de sí misma, con las virtudes y los defectos que es capaz de reconocerse, tanto físicos como psíquicos. Es uno de los principales resultados del proceso socializador y educativo.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: e542fd2291cd1cb827e5879c363aa5f521a447e9fe4e9ccc4e4474a6186cd135
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/autoconcepto/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: e542fd2291cd1cb827e5879c363aa5f521a447e9fe4e9ccc4e4474a6186cd135
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de las siguientes descripciones corresponde al autoconcepto?
+          options:
+              - text: La imagen mental que una persona tiene de sí misma, con las virtudes y los defectos que se reconoce, en lo físico y en lo psíquico.
+                correct: true
+                explanation: "Es la definición que da el material: incluye virtudes y defectos, tanto físicos como psíquicos."
+              - text: La imagen que los demás tienen de una persona, al margen de lo que ella piense de sí misma.
+                correct: false
+                explanation: La opinión de los otros influye en el autoconcepto, pero el autoconcepto es la imagen que la persona se hace de sí misma.
+              - text: La valoración de las cualidades positivas de uno mismo, sin incluir los defectos.
+                correct: false
+                explanation: El autoconcepto incluye tanto las virtudes como los defectos que la persona es capaz de reconocerse.
+              - text: La percepción que una persona tiene únicamente de su aspecto físico.
+                correct: false
+                explanation: El autoconcepto abarca tanto lo físico como lo psíquico.
+    - id: cis-01/autoconcepto/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 93d76f80d584bc28e24ce39bd0863de19856582021cbe67d56fddccc5d06bda9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿por qué es importante tener un autoconcepto positivo?
+          options:
+              - text: Porque favorece una adaptación adecuada de la persona.
+                correct: true
+                explanation: El material señala la conveniente adaptación del sujeto como uno de los motivos.
+              - text: Porque contribuye a la felicidad personal.
+                correct: true
+                explanation: La felicidad personal es otro de los motivos que recoge el material.
+              - text: Porque permite un funcionamiento eficaz.
+                correct: true
+                explanation: El funcionamiento eficaz también aparece entre las razones que da el material.
+              - text: Porque evita que la opinión de los demás influya en la persona.
+                correct: false
+                explanation: El material no dice esto. Al contrario, explica que el autoconcepto se forma en gran parte a partir de lo que comunican los demás.

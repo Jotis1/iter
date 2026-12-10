@@ -1,0 +1,64 @@
+id: cis-01/la-red-como-estrategia-y-metodologia-para-la-accion
+section: cis-01/4.1
+order: 2
+name: La red como estrategia y metodología para la acción
+definition: Desde la perspectiva institucional o de los movimientos organizados, la red comunitaria puede entenderse como una estrategia de acción social y como una metodología que permite mantener, ampliar o crear alternativas deseables para los miembros de una organización social.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: ae8bc2bfa5241e755436c39a78c589707bc515efcaf206817c80802e66f387ab
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/la-red-como-estrategia-y-metodologia-para-la-accion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: ae8bc2bfa5241e755436c39a78c589707bc515efcaf206817c80802e66f387ab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Desde la perspectiva institucional o de los movimientos organizados, ¿cómo puede considerarse una red comunitaria?
+          options:
+              - text: Como una estrategia de acción social.
+                correct: true
+                explanation: Correcta. El material afirma que, desde esa perspectiva, la red puede considerarse una estrategia de acción social.
+              - text: Como un órgano de control al servicio de la administración.
+                correct: false
+                explanation: Incorrecta. El material no presenta la red como un órgano de control, sino como una estrategia de acción social.
+              - text: Como una multitud transitoria sin objetivos definidos.
+                correct: false
+                explanation: Incorrecta. Eso describe a las multitudes, no a las redes comunitarias, que tienen fines propios.
+              - text: Como un sistema de mando jerárquico.
+                correct: false
+                explanation: Incorrecta. El material presenta la red como estrategia de acción social y no como un sistema de mando.
+    - id: cis-01/la-red-como-estrategia-y-metodologia-para-la-accion/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 92ddae8b342fd6410c946691d13113692404e1c43bc17364ec1794420a7b0eed
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Si se entiende la red comunitaria como una metodología para la acción, ¿qué permite hacer a los miembros de una organización social?
+          options:
+              - text: Mantener alternativas que les resultan deseables.
+                correct: true
+                explanation: Correcta. Según el material, esta metodología permite mantener alternativas deseables para los miembros.
+              - text: Ampliar o crear nuevas alternativas deseables.
+                correct: true
+                explanation: Correcta. El material indica que la red permite también ampliar o crear alternativas deseables.
+              - text: Imponer a todos los miembros una única forma de actuar.
+                correct: false
+                explanation: Incorrecta. La red se orienta a abrir alternativas, no a imponer una sola forma de actuar.
+              - text: Sustituir la participación de los miembros por las decisiones de especialistas.
+                correct: false
+                explanation: Incorrecta. El material no plantea esa sustitución; la metodología está al servicio de los propios miembros.

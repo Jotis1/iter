@@ -1,0 +1,67 @@
+id: cis-01/socializacion-terciaria
+section: cis-01/1.2
+order: 3
+name: Socialización terciaria
+definition: "Socialización que comienza en la vejez con una crisis personal: el mundo social de la persona se reduce y se vuelve monótono, y tiene que abandonar comportamientos aprendidos y grupos a los que pertenecía."
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: ddd04bf3bd42a1a77f8a010162b92cb4c8ac6594e4b512337ab9fb542c308556
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/socializacion-terciaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 1f75564583ab96e197d987e0cf1865b62ce002f79a429ea11b5e02ad35ac1f5d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿qué cambios vive una persona durante la socialización terciaria? Señala todas las opciones correctas.
+          options:
+              - text: Tiene que renunciar a conductas que había adquirido a lo largo de su vida.
+                correct: true
+                explanation: Correcta. El material explica que en esta etapa la persona se ve obligada a abandonar comportamientos que había aprendido.
+              - text: Se aparta de grupos de los que antes formaba parte.
+                correct: true
+                explanation: Correcta. Según el material, la persona tiene que dejar grupos a los que había pertenecido.
+              - text: Cambian los criterios con los que interpreta lo que le rodea.
+                correct: true
+                explanation: Correcta. El material señala que la persona ya no ve las cosas con los mismos criterios que antes.
+              - text: Descubre por primera vez contextos distintos del familiar, con normas colectivas y relaciones jerárquicas.
+                correct: false
+                explanation: Incorrecta. Este rasgo corresponde a la socialización secundaria, en la que la persona descubre que hay más contextos que el familiar.
+              - text: Aprende normas de forma personalizada y flexible, en un entorno con fuerte carga afectiva.
+                correct: false
+                explanation: Incorrecta. Así describe el material la socialización primaria, muy vinculada a la familia.
+    - id: cis-01/socializacion-terciaria/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 36b37970c1600f8fe8cd52cf8f507d555e5825803805dc8280ea4d8afd10840c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué le ocurre a la persona durante la socialización terciaria?
+          options:
+              - text: Se ve obligada a abandonar comportamientos que había aprendido.
+                correct: true
+                explanation: Correcta. El material señala que la persona tiene que abandonar comportamientos aprendidos.
+              - text: Deja grupos a los que había pertenecido.
+                correct: true
+                explanation: Correcta. Según el material, la persona se ve obligada a dejar grupos de los que formaba parte.
+              - text: Su mundo social se vuelve más variado y estimulante.
+                correct: false
+                explanation: Incorrecta. El material indica que su mundo social se restringe y se vuelve monótono.
+              - text: Se incorpora a nuevos grupos con reglas jerárquicas.
+                correct: false
+                explanation: Incorrecta. Incorporarse a contextos con reglas y jerarquía describe la socialización secundaria.

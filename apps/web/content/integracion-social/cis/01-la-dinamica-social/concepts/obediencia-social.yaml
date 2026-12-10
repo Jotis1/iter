@@ -1,0 +1,64 @@
+id: cis-01/obediencia-social
+section: cis-01/2.1.1
+order: 5
+name: Obediencia social
+definition: Forma de influencia social en la que la persona modifica su conducta para someterse a las órdenes directas de una autoridad legítima (Moscovici).
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 59b484798a5d8705f7e7aea5e3c8c7bfefd49531ad48a533c4f9f0e9c137006c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/obediencia-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 59b484798a5d8705f7e7aea5e3c8c7bfefd49531ad48a533c4f9f0e9c137006c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgo distingue la obediencia social de otras formas de influencia como el conformismo?
+          options:
+              - text: La persona cambia su conducta para someterse a órdenes directas de una autoridad legítima.
+                correct: true
+                explanation: "Correcta. Así define Moscovici la obediencia: el origen de la influencia es una autoridad legítima que da órdenes directas."
+              - text: La persona cambia sus creencias por la presión de la mayoría del grupo.
+                correct: false
+                explanation: Incorrecta. Eso describe el conformismo, donde la presión procede del grupo y no de órdenes de una autoridad.
+              - text: Dos partes sin norma previa se influyen mutuamente hasta crear una norma.
+                correct: false
+                explanation: Incorrecta. Eso describe la normalización.
+              - text: La persona imita a alguien a quien desea parecerse.
+                correct: false
+                explanation: Incorrecta. Eso corresponde a la identificación como causa de conformidad según Aronson.
+    - id: cis-01/obediencia-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 59b484798a5d8705f7e7aea5e3c8c7bfefd49531ad48a533c4f9f0e9c137006c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué situación describe un caso de obediencia social?
+          options:
+              - text: Una persona cambia su conducta para cumplir las órdenes directas que le da una autoridad legítima.
+                correct: true
+                explanation: Correcta. La obediencia es la forma de influencia social en la que el individuo modifica su conducta para someterse a las órdenes directas de una autoridad legítima.
+              - text: Una persona modifica sus creencias por la presión del grupo para ajustarse a la norma del colectivo.
+                correct: false
+                explanation: "Incorrecta. Esto describe el conformismo: la presión procede del grupo, no hay órdenes directas de una autoridad legítima."
+              - text: Dos personas sin un juicio previo se influyen entre sí hasta llegar a una norma común.
+                correct: false
+                explanation: Incorrecta. Esto describe la normalización, un proceso de influencia recíproca sin órdenes de una autoridad.
+              - text: Una persona imita lo que hacen sus compañeros aunque ninguno de ellos tenga autoridad sobre ella.
+                correct: false
+                explanation: Incorrecta. En la obediencia la conducta se modifica para someterse a órdenes directas de una autoridad legítima, no por imitar a iguales.

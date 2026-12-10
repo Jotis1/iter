@@ -1,0 +1,64 @@
+id: cis-01/comportamiento-en-multitud-y-lideres-guia
+section: cis-01/3.1
+order: 5
+name: Comportamiento en multitud y líderes-guía
+definition: Tendencia de las personas en multitud a ser volubles, espontáneas, emocionales y sugestionables, y a actuar de forma distinta a como lo harían solas, lo que da importancia a los líderes-guía para frenar la conducta caótica en emergencias.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 15403a6b513a3c48e691e07596b7fc0e34229fceab02e3cdd4253f6a3e56d666
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/comportamiento-en-multitud-y-lideres-guia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 4e787a66ed6a7dabc4d7c5d0a2ccc046b0bd22ee363d2dcbb97ea054e6ddcf60
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo tienden a comportarse las personas cuando forman parte de una multitud?
+          options:
+              - text: Son fácilmente sugestionables y emocionales.
+                correct: true
+                explanation: El material describe a las personas en multitud como emocionales y fácilmente sugestionables.
+              - text: Se comportan de forma distinta a como lo harían estando aisladas.
+                correct: true
+                explanation: Según el material, en multitud las personas actúan de manera distinta a como lo harían solas.
+              - text: Mantienen exactamente el mismo comportamiento que cuando están solas.
+                correct: false
+                explanation: "El material afirma lo contrario: el comportamiento cambia respecto al que tendrían aisladas."
+              - text: Se vuelven más reflexivas y estables en sus decisiones.
+                correct: false
+                explanation: El material las describe como volubles y altamente espontáneas, no como reflexivas y estables.
+    - id: cis-01/comportamiento-en-multitud-y-lideres-guia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 15403a6b513a3c48e691e07596b7fc0e34229fceab02e3cdd4253f6a3e56d666
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una emergencia o evacuación, ¿qué papel atribuye el material a los líderes-guía?
+          options:
+              - text: Cortar o desacelerar el proceso de conducta desordenada y caótica.
+                correct: true
+                explanation: El material destaca la importancia de los líderes-guía para cortar o desacelerar la conducta desordenada y caótica.
+              - text: Aumentar la espontaneidad del grupo para que reaccione más rápido.
+                correct: false
+                explanation: El papel de los líderes-guía es frenar la conducta caótica, no aumentar la espontaneidad.
+              - text: Imponer las normas formales de una organización permanente.
+                correct: false
+                explanation: Las multitudes carecen de organización formal y no son permanentes; el material no les asigna esa función.
+              - text: Eliminar el anonimato identificando a cada persona.
+                correct: false
+                explanation: El material no atribuye esa función a los líderes-guía.

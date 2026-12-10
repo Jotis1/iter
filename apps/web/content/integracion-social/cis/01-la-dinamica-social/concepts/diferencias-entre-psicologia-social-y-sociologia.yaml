@@ -1,0 +1,64 @@
+id: cis-01/diferencias-entre-psicologia-social-y-sociologia
+section: cis-01/2
+order: 3
+name: Diferencias entre psicología social y sociología
+definition: La psicología social estudia cómo el entorno influye en la conducta del ser humano y los procesos sociales que determinan comportamientos individuales; la sociología estudia la sociedad y los factores individuales que pueden determinar la vida social.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: e18ee20d5b2dd8475d76f3d6494c1913f20e51aaf7f798a101d1772fb86b54e2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/diferencias-entre-psicologia-social-y-sociologia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: e88fd5d293ed1020c03772aeaf78db09f106e139dc305a54316c7be12bff6114
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una investigadora quiere saber cómo las presiones de su barrio influyen en la conducta de cada adolescente. ¿Qué enfoque se ajusta mejor a esa pregunta?
+          options:
+              - text: La psicología social, porque estudia los procesos sociales que determinan comportamientos individuales.
+                correct: true
+                explanation: Según la tabla comparativa, ese es precisamente el interés de la psicología social.
+              - text: La sociología, porque se centra en los procesos que determinan el comportamiento de cada individuo.
+                correct: false
+                explanation: El material atribuye ese interés a la psicología social, no a la sociología.
+              - text: Ninguna, porque ambas disciplinas estudian solo grupos y nunca la conducta individual.
+                correct: false
+                explanation: La psicología social sí se ocupa del comportamiento individual en relación con el entorno.
+              - text: La sociología, porque solo ella estudia la influencia del entorno en la conducta.
+                correct: false
+                explanation: El estudio de cómo el entorno influye en la conducta humana corresponde a la psicología social.
+    - id: cis-01/diferencias-entre-psicologia-social-y-sociologia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: a0bacd0a61be70ad4cc1aece4d881b65da12b8ecd79c0c159b78e9835c88b8b9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la tabla comparativa del material, ¿por qué se interesa la sociología?
+          options:
+              - text: Por los factores individuales que de alguna manera podrían determinar la vida social.
+                correct: true
+                explanation: Es lo que la tabla señala como interés propio de la sociología.
+              - text: Por los procesos sociales que determinan los comportamientos individuales.
+                correct: false
+                explanation: Ese es el interés que la tabla atribuye a la psicología social.
+              - text: Por los cambios biológicos y cuantitativos de la persona a lo largo de la vida.
+                correct: false
+                explanation: Esto corresponde al crecimiento, no al objeto de estudio de la sociología.
+              - text: Únicamente por el funcionamiento mental de cada individuo aislado.
+                correct: false
+                explanation: La sociología se ocupa de la sociedad, la acción social y los grupos, no del individuo aislado.

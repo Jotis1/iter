@@ -1,0 +1,64 @@
+id: cis-01/instinto-gregario
+section: cis-01/1.1
+order: 2
+name: Instinto gregario
+definition: Tendencia de los seres humanos a vivir en relación con los demás. Es un rasgo constitutivo de la especie, como muestran la preferencia por los estímulos sociales desde el nacimiento y la necesidad de los otros para cubrir las necesidades físicas y afectivas.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 94cecaa367ee09d4c8da30f827acb223e881812e09eaa8d4691aa7f8adeb51df
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/instinto-gregario/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 94cecaa367ee09d4c8da30f827acb223e881812e09eaa8d4691aa7f8adeb51df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué hechos muestran que la tendencia a vivir con los demás es propia de la especie humana?
+          options:
+              - text: La preferencia por los estímulos sociales desde el nacimiento.
+                correct: true
+                explanation: "Correcto: el material cita este hecho como argumento."
+              - text: La necesidad de los otros para satisfacer las necesidades básicas físicas y de afecto.
+                correct: true
+                explanation: "Correcto: el material explica que necesitamos a los demás tanto para lo físico como para lo afectivo."
+              - text: Que esta tendencia aparece por primera vez en la adolescencia, al entrar en el grupo de iguales.
+                correct: false
+                explanation: "Incorrecto: la preferencia por los estímulos sociales se da desde el nacimiento."
+              - text: Que los demás solo son necesarios para cubrir las necesidades físicas.
+                correct: false
+                explanation: "Incorrecto: el material incluye también las necesidades de afecto."
+    - id: cis-01/instinto-gregario/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 94cecaa367ee09d4c8da30f827acb223e881812e09eaa8d4691aa7f8adeb51df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo considera el material la tendencia humana a vivir en relación con los demás?
+          options:
+              - text: Como un elemento constitutivo de nuestra especie.
+                correct: true
+                explanation: "Correcto: el material la presenta como algo propio de la especie humana."
+              - text: Como un hábito que se aprende solo en la escuela.
+                correct: false
+                explanation: "Incorrecto: se manifiesta desde el nacimiento, antes de la escolarización."
+              - text: Como un rasgo exclusivo de algunas culturas concretas.
+                correct: false
+                explanation: "Incorrecto: el material la considera común a la especie, no propia de ciertas culturas."
+              - text: Como una conducta que solo aparece en la vida adulta.
+                correct: false
+                explanation: "Incorrecto: la preferencia por los estímulos sociales existe desde el nacimiento."

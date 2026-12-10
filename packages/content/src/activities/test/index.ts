@@ -1,0 +1,60 @@
+import { z } from "zod";
+import type { ActivityProblem, ActivityType } from "../contract";
+
+const optionSchema = z.strictObject({
+	text: z.string().min(1),
+	correct: z.boolean(),
+	explanation: z.string().min(1),
+});
+
+const testSchema = z.strictObject({
+	question: z.string().min(1),
+	options: z.array(optionSchema).min(3).max(5),
+});
+
+/** Data of a `test` activity: a question with 3 to 5 options, one or more of them correct, each with its explanation. */
+export type TestData = z.infer<typeof testSchema>;
+
+function validate(data: TestData): ActivityProblem[] {
+	const problems: ActivityProblem[] = [];
+	if (!data.options.some((o) => o.correct))
+		problems.push({ field: "options", message: "ninguna opción está marcada como correcta" });
+	const seen = new Map<string, number>();
+	data.options.forEach((option, i) => {
+		const key = option.text.trim().toLowerCase();
+		const first = seen.get(key);
+		if (first === undefined) seen.set(key, i);
+		else
+			problems.push({
+				field: `options.${i}.text`,
+				message: `repite el texto de la opción ${first + 1}`,
+			});
+	});
+	return problems;
+}
+
+const generation = `Escribe preguntas de tipo test sobre el concepto.
+- Una pregunta clara, que se pueda responder sin tener el texto de la lección delante.
+- Entre 3 y 5 opciones. Una o varias correctas; marca cada una con "correct".
+- Cada opción lleva una explicación breve de por qué es correcta o no, según el material.
+- Las incorrectas tienen que ser plausibles para quien no domina el concepto, pero claramente falsas según el material.
+- La pregunta evalúa el concepto del que cuelga, no un detalle suelto del texto.
+- No copies ni parafrasees de cerca las autoevaluaciones del material: úsalas solo como referencia de nivel.`;
+
+const rubric = `Aprueba el test solo si se cumple todo:
+1. Cada opción marcada como correcta lo es según el material.
+2. Cada opción incorrecta es plausible y a la vez claramente falsa según el material.
+3. La pregunta evalúa el concepto del que cuelga.
+4. Ni la pregunta ni las opciones copian literalmente una autoevaluación del material.
+5. Las explicaciones son correctas según el material.
+Si algo falla, recházalo y di qué falla en los motivos.`;
+
+/** The `test` activity type: a multiple-choice question with one or more correct options. */
+export const testActivity: ActivityType<TestData> = {
+	id: "test",
+	name: "test",
+	schema: testSchema,
+	generation,
+	validate,
+	rubric,
+};

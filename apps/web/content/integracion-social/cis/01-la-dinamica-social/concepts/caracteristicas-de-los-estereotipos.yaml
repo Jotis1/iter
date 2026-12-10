@@ -1,0 +1,64 @@
+id: cis-01/caracteristicas-de-los-estereotipos
+section: cis-01/2.5
+order: 3
+name: Características de los estereotipos
+definition: Los estereotipos surgen de una situación social y se mantienen mientras nada estimule el cambio, aunque pueden extinguirse. Homogeneizan al sujeto con su grupo, pueden ser positivos o negativos y dividen el entorno en endogrupo y exogrupo.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: c36ca888edef5c0698b173d0a18bbff8f28fb2bd8762f924fde36bc9adc52373
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/caracteristicas-de-los-estereotipos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 8f5cd5e27325f77266190bbc3e98066d1c30fb32e5673958638b8fb2eaa7420e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo reparte un estereotipo las características entre el propio grupo y los demás?
+          options:
+              - text: Aplica las características positivas al endogrupo y las negativas al exogrupo.
+                correct: true
+                explanation: El material indica que el estereotipo divide el entorno en endogrupo y exogrupo con este reparto.
+              - text: Aplica las características negativas al endogrupo para favorecer la autocrítica.
+                correct: false
+                explanation: "Es al contrario: al propio grupo se le aplican las características positivas."
+              - text: Atribuye las mismas características a todos los grupos, sin distinguir entre ellos.
+                correct: false
+                explanation: "El estereotipo divide el entorno en dos: endogrupo y exogrupo."
+              - text: Solo atribuye características al exogrupo y deja al endogrupo sin valorar.
+                correct: false
+                explanation: El material señala que también se aplican características al endogrupo, en este caso positivas.
+    - id: cis-01/caracteristicas-de-los-estereotipos/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: fd0d428b8398017cbec7fc2de282e242aaaec5a08bf87da2bafb17f6742ad9b4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el material, ¿de qué surgen los estereotipos negativos?
+          options:
+              - text: De situaciones de conflicto que crean barreras de comunicación.
+                correct: true
+                explanation: Es lo que afirma el material sobre el origen de los estereotipos negativos.
+              - text: De la observación directa y de la propia experiencia con el grupo.
+                correct: false
+                explanation: El material relaciona la formación de estereotipos con la falta de interés por basar la opinión en la observación directa o en la propia experiencia.
+              - text: De la herencia biológica de cada persona.
+                correct: false
+                explanation: "Los estereotipos no son innatos: se adquieren y se aprenden en la interacción social."
+              - text: De situaciones de cooperación entre grupos que comparten objetivos comunes.
+                correct: false
+                explanation: El material vincula los estereotipos negativos con el conflicto y las barreras de comunicación, no con la cooperación entre grupos.

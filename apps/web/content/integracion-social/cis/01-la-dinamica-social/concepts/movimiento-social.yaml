@@ -1,0 +1,64 @@
+id: cis-01/movimiento-social
+section: cis-01/3.3
+order: 1
+name: Movimiento social
+definition: Esfuerzo de un número amplio de personas para solucionar de forma colectiva un problema común. Es una forma de comportamiento colectivo espontáneo que busca promover o frenar el cambio en el orden social.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 6f189daf45901c16008dcb4042bc0f4bd6f7babd9c261211b38195f80fa3490e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/movimiento-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 6f189daf45901c16008dcb4042bc0f4bd6f7babd9c261211b38195f80fa3490e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según Toch, ¿qué define a un movimiento social?
+          options:
+              - text: El esfuerzo de muchas personas para resolver de forma colectiva un problema que saben que comparten.
+                correct: true
+                explanation: Esa es la definición de Toch que recoge el material.
+              - text: La acción de un líder con autoridad que impone cambios al grupo.
+                correct: false
+                explanation: Eso describe la innovación desde arriba, no un movimiento social. El movimiento se basa en el esfuerzo colectivo de muchas personas.
+              - text: La reunión ocasional de personas que reaccionan sin ningún objetivo común.
+                correct: false
+                explanation: El movimiento social persigue solucionar un problema común que sus miembros conocen. No es una reacción sin finalidad.
+              - text: El trabajo de un grupo reducido de especialistas que resuelve un problema técnico.
+                correct: false
+                explanation: Según Toch, en un movimiento social participa un número amplio de personas, no un grupo reducido de especialistas.
+    - id: cis-01/movimiento-social/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: b802d9dd45ec95c73dd8682a24e3c1afaa594f58cdd0f2d998084ebb3458b860
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué características comparten todos los movimientos sociales, sean religiosos, seculares, revolucionarios o reaccionarios?
+          options:
+              - text: Un sistema de valores compartido y un sentido de comunidad.
+                correct: true
+                explanation: El material incluye ambos rasgos entre las características más destacadas de todos los movimientos.
+              - text: Normas para la acción y una estructura organizacional.
+                correct: true
+                explanation: El material también menciona estas dos características comunes.
+              - text: La orientación hacia objetivos definidos y la intención de influir en el orden social.
+                correct: true
+                explanation: Según el material, todos buscan influir en el orden social y tienen objetivos definidos.
+              - text: La ausencia de objetivos y de planes, porque no pretenden durar en el tiempo.
+                correct: false
+                explanation: "Es al revés: los movimientos sociales están orientados hacia objetivos definidos."

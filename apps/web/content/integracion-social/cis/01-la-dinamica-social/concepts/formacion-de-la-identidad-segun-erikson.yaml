@@ -1,0 +1,64 @@
+id: cis-01/formacion-de-la-identidad-segun-erikson
+section: cis-01/2.4
+order: 2
+name: Formación de la identidad según Erikson
+definition: Para Erikson, la identidad se forma mediante un proceso de reflexión y observación simultáneas, en todos los niveles del funcionamiento mental. En él, la persona se juzga a sí misma a partir de cómo percibe que la juzgan los demás y comparándose con ellos.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: eed7292f7906f158f8910e6a344c7d9ac799d5fae929d395f7f772e6a43cb3ae
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/formacion-de-la-identidad-segun-erikson/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: eed7292f7906f158f8910e6a344c7d9ac799d5fae929d395f7f772e6a43cb3ae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según Erikson, ¿qué tipo de proceso emplea la formación de la identidad?
+          options:
+              - text: Un proceso de reflexión y observación simultáneas que tiene lugar en todos los niveles del funcionamiento mental.
+                correct: true
+                explanation: Correcta. Así describe Erikson la formación de la identidad.
+              - text: Un proceso de observación de los demás que solo después da paso a la reflexión sobre uno mismo.
+                correct: false
+                explanation: Incorrecta. Erikson habla de reflexión y observación simultáneas, no de dos fases sucesivas.
+              - text: Un proceso limitado al nivel consciente y racional de la mente.
+                correct: false
+                explanation: Incorrecta. Según Erikson, el proceso tiene lugar en todos los niveles del funcionamiento mental.
+              - text: Un proceso de imitación pasiva de las figuras de autoridad.
+                correct: false
+                explanation: Incorrecta. Erikson no lo describe como imitación pasiva, sino como reflexión y observación simultáneas.
+    - id: cis-01/formacion-de-la-identidad-segun-erikson/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 6b5f5dd04dd285d35124ac4fa8b39f6052b00e9e84684b270d06250b0478b630
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el proceso descrito por Erikson, ¿a partir de qué se juzga el individuo a sí mismo?
+          options:
+              - text: De lo que percibe como la manera en que los otros lo juzgan a él.
+                correct: true
+                explanation: Correcta. Erikson señala que el individuo se juzga a la luz de cómo percibe que los otros lo juzgan.
+              - text: Solo de sus propios criterios, sin tener en cuenta a los demás.
+                correct: false
+                explanation: "Incorrecta. La mirada de los otros es central: el individuo se juzga comparándose con ellos."
+              - text: De las normas legales vigentes en su sociedad.
+                correct: false
+                explanation: Incorrecta. Erikson no se refiere a normas legales, sino a la percepción del juicio de los demás.
+              - text: De sus resultados escolares, únicamente.
+                correct: false
+                explanation: Incorrecta. El proceso se basa en cómo cree que lo juzgan los otros, no en un único tipo de resultado.

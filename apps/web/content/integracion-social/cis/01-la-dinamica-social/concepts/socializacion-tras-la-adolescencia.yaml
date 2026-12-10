@@ -1,0 +1,39 @@
+id: cis-01/socializacion-tras-la-adolescencia
+section: cis-01/1.3
+order: 5
+name: Socialización tras la adolescencia
+definition: Etapa en la que la persona establece relaciones nuevas y maduras, afianza sus roles, gana independencia y forma un sistema propio de valores éticos. En ella influyen las asociaciones y organizaciones y los medios de comunicación.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: d039ea2774fe814e22dd9c20b837a0b3a339ef890fd91c2df2537142ada2358e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/socializacion-tras-la-adolescencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: d039ea2774fe814e22dd9c20b837a0b3a339ef890fd91c2df2537142ada2358e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza la socialización de la persona tras la adolescencia?
+          options:
+              - text: Establece relaciones nuevas y maduras y afianza sus roles.
+                correct: true
+                explanation: Correcta. El material describe esta etapa por relaciones maduras y roles afianzados.
+              - text: Adquiere independencia conductual y económica.
+                correct: true
+                explanation: Correcta. La independencia conductual y económica es propia de esta etapa.
+              - text: Desarrolla un sistema propio de valores éticos que guía su comportamiento.
+                correct: true
+                explanation: Correcta. El material menciona expresamente este sistema propio de valores.
+              - text: Busca la autoafirmación a través de la autoafirmación grupal.
+                correct: false
+                explanation: Incorrecta. Este rasgo corresponde a la adolescencia, no a la etapa posterior.

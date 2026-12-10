@@ -1,0 +1,64 @@
+id: cis-01/sociedad-patriarcal
+section: cis-01/2.8
+order: 3
+name: Sociedad patriarcal
+definition: Sociedad en la que los puestos clave de poder están, exclusiva o mayoritariamente, en manos de los hombres, y en la que la mujer se encuentra en una situación de dominación e incluso de explotación.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 05eaa3df18edfbb4ae9bf5996bc512908584ddeb413c2911e4d8a807db2525b8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/sociedad-patriarcal/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 05eaa3df18edfbb4ae9bf5996bc512908584ddeb413c2911e4d8a807db2525b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a una sociedad patriarcal?
+          options:
+              - text: El poder está en manos de los hombres y la mujer se encuentra en una situación de dominación.
+                correct: true
+                explanation: "El material define así las sociedades patriarcales: el poder lo tienen los hombres y la mujer está en situación de dominación e incluso de explotación."
+              - text: Las mujeres ocupan la mayoría de los cargos políticos y económicos.
+                correct: false
+                explanation: "Ocurre lo contrario: según el material, los puestos clave en el ámbito político, económico, cultural y otros están, exclusiva o mayoritariamente, en manos de los hombres."
+              - text: Hombres y mujeres se reparten por igual los puestos de poder.
+                correct: false
+                explanation: Una sociedad patriarcal se define por la concentración del poder en los hombres, no por un reparto equilibrado de los puestos de poder.
+              - text: Las mujeres conservan su independencia respecto de los hombres, aunque no ocupen los puestos clave.
+                correct: false
+                explanation: "Es falso: el material explica que en estas sociedades el reparto de papeles según el sexo mantiene la hegemonía de los hombres y conserva la dependencia de las mujeres respecto de ellos."
+    - id: cis-01/sociedad-patriarcal/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 55e972aa31a4aee54a89ad0dea0c6933b331d20a75f2b834457acd6d0655362a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una sociedad patriarcal, ¿qué efecto tiene asignar a hombres y mujeres papeles distintos según su sexo?
+          options:
+              - text: Permite mantener la hegemonía de los hombres en los órganos de poder.
+                correct: true
+                explanation: El material explica que repartir papeles según el sexo mantiene el dominio masculino en el poder.
+              - text: Garantiza que mujeres y hombres accedan por igual a los bienes y a la toma de decisiones.
+                correct: false
+                explanation: Ese es el objetivo de la equidad de género, no el efecto del reparto patriarcal de papeles.
+              - text: Corrige el desequilibrio existente entre los sexos.
+                correct: false
+                explanation: El reparto de papeles según el sexo mantiene el desequilibrio, no lo corrige.
+              - text: Responde a diferencias biológicas que hacen inevitable ese reparto.
+                correct: false
+                explanation: El material afirma que la distinción de funciones según el género es una construcción cultural, no un hecho biológico.

@@ -1,0 +1,64 @@
+id: cis-01/desarrollo
+section: cis-01/1
+order: 3
+name: Desarrollo
+definition: Conjunto de cambios de carácter psíquico que hacen que una persona sienta, piense y se comporte de una manera concreta.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: dc22d302c819582e8fb0fe69ccf2d0a0de1988c8b4df3087d4e88ef10a7f335f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/desarrollo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: dc22d302c819582e8fb0fe69ccf2d0a0de1988c8b4df3087d4e88ef10a7f335f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué tipo de cambios forman el desarrollo, según el material?
+          options:
+              - text: Cambios de carácter psíquico.
+                correct: true
+                explanation: El desarrollo se define como el conjunto de cambios de carácter psíquico de la persona.
+              - text: Cambios biológicos cuantitativos.
+                correct: false
+                explanation: Los cambios biológicos cuantitativos corresponden al crecimiento.
+              - text: Cambios biológicos cualitativos.
+                correct: false
+                explanation: Los cambios biológicos cualitativos corresponden a la maduración.
+              - text: Cambios celulares y de composición química.
+                correct: false
+                explanation: Los cambios celulares y químicos se relacionan con la maduración, no con el desarrollo.
+    - id: cis-01/desarrollo/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: dc22d302c819582e8fb0fe69ccf2d0a0de1988c8b4df3087d4e88ef10a7f335f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la definición de desarrollo, ¿en qué aspectos de la persona influyen los cambios psíquicos que lo forman? Marca todas las respuestas correctas.
+          options:
+              - text: En su forma de sentir.
+                correct: true
+                explanation: Los cambios del desarrollo hacen que la persona sienta de una manera concreta.
+              - text: En su forma de pensar.
+                correct: true
+                explanation: Los cambios del desarrollo hacen que la persona piense de una manera concreta.
+              - text: En su forma de comportarse.
+                correct: true
+                explanation: Los cambios del desarrollo hacen que la persona se comporte de una manera concreta.
+              - text: En su talla y su peso corporal.
+                correct: false
+                explanation: La talla y el peso son cambios biológicos cuantitativos, propios del crecimiento y no del desarrollo.

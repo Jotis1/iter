@@ -1,0 +1,64 @@
+id: cis-01/minoria
+section: cis-01/3.2
+order: 1
+name: Minoría
+definition: Grupo con menos miembros que el resto de la población de un país. Comparte creencias, costumbres, cultura y actitudes distintas de las de la mayoría, se organiza en torno a una identidad propia y muestra en público esa diferencia para que se reconozca.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 24
+    quote_sha256: 3d72799c335daa943520c671431e4d22235b1c444940a5614772d3367de70684
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/minoria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: c5ae4a651d2c4b66cf40ad5e7ca5525b036a363eb80bc75e0f87a3515e48045f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos forman parte del significado general del término minoría?
+          options:
+              - text: Es un grupo con menos miembros que el resto de la población de un país.
+                correct: true
+                explanation: Correcta. El término se refiere a un grupo numéricamente inferior al resto de la población.
+              - text: Se organiza en torno a una identidad diferente de la del conjunto de la sociedad.
+                correct: true
+                explanation: Correcta. Lo que define a la minoría es una identidad propia, distinta de la de la sociedad en su conjunto.
+              - text: Es un grupo que tiene más prestigio o autoridad que la mayoría.
+                correct: false
+                explanation: Incorrecta. El material define la minoría por su tamaño y su identidad diferenciada, no por tener prestigio o autoridad.
+              - text: Es un grupo que oculta sus diferencias para no llamar la atención de la mayoría.
+                correct: false
+                explanation: Incorrecta. Según el material, la minoría muestra su diferencia en público y pide que se reconozca.
+    - id: cis-01/minoria/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 426b409a6501861454175cdcf9d999fda4dc199faca35d78cd6ff174ed6cd391
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos criterios pueden servir para definir un grupo minoritario?
+          options:
+              - text: Su lengua.
+                correct: true
+                explanation: Correcta. La lengua aparece entre los criterios para definir un grupo minoritario.
+              - text: Su religión.
+                correct: true
+                explanation: Correcta. La religión es uno de los criterios que recoge el material.
+              - text: Sus tradiciones.
+                correct: true
+                explanation: Correcta. Las tradiciones también figuran entre los criterios.
+              - text: El nivel de estudios de sus miembros.
+                correct: false
+                explanation: Incorrecta. El nivel de estudios no está entre los criterios. Los que se citan son la lengua, la cultura, las tradiciones y la religión.

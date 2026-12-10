@@ -1,0 +1,64 @@
+id: cis-01/fines-propios-y-consistencia-interna
+section: cis-01/4.1
+order: 4
+name: Fines propios y consistencia interna
+definition: Las redes comunitarias tienen fines propios que van más allá de los de cada persona que las integra, y desarrollan su consistencia interna a medida que actúan.
+status: reviewed
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: b59258064bd20a17612519501d15f393a71d75bb718d68cbe5c65a0b7da12139
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-01/fines-propios-y-consistencia-interna/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: b59258064bd20a17612519501d15f393a71d75bb718d68cbe5c65a0b7da12139
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué relación hay entre los fines de una red comunitaria y los de las personas que la integran?
+          options:
+              - text: La red tiene fines propios que van más allá de los de sus integrantes.
+                correct: true
+                explanation: Correcta. El material afirma que las redes tienen fines propios que trascienden los de quienes las integran.
+              - text: "La red no tiene fines propios: solo suma los intereses individuales de sus miembros."
+                correct: false
+                explanation: Incorrecta. El material señala que la red tiene fines propios, que trascienden los individuales.
+              - text: Los fines de la red los decide en exclusiva el miembro con más influencia.
+                correct: false
+                explanation: Incorrecta. Nada en el material indica que los fines dependan de un único miembro.
+              - text: Los fines de la red coinciden siempre con los de una institución externa.
+                correct: false
+                explanation: Incorrecta. El material habla de fines propios de la red, no de fines de una institución ajena.
+    - id: cis-01/fines-propios-y-consistencia-interna/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 272ca0c849b84bce6886586ac1f1a2d83039881c2201040c93435bfc3a5093ea
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo desarrolla una red comunitaria su consistencia interna?
+          options:
+              - text: A medida que actúa.
+                correct: true
+                explanation: Correcta. El material indica que las redes desarrollan formas de consistencia interna en la misma medida en que actúan.
+              - text: Antes de empezar a actuar, mediante unos estatutos rígidos.
+                correct: false
+                explanation: Incorrecta. Las redes carecen de estructuras rígidas y su consistencia se construye con la acción.
+              - text: Gracias a la presión de una autoridad externa.
+                correct: false
+                explanation: Incorrecta. El material vincula la consistencia a la propia actuación de la red, no a presiones externas.
+              - text: Nunca la desarrollan, porque cambian constantemente.
+                correct: false
+                explanation: Incorrecta. Aunque son dinámicas, el material afirma que sí desarrollan consistencia interna al actuar.

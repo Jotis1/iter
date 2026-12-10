@@ -1,0 +1,63 @@
+id: cis-01/contextos-de-la-influencia
+section: cis-01/3.4
+order: 3
+name: Contextos de la influencia
+definition: Situaciones distintas en las que puede darse la influencia. En una de ellas, el diálogo, la persona que recibe la influencia participa defendiendo su propia posición y conversa al mismo tiempo con el agente que intenta influir.
+status: draft
+source:
+    file: CIS_01_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: 1f59630f30b35e98e0003cb4b5ef923db1ec9a196af32e1f8b5160fa10bddc6a
+review:
+    verdict: rejected
+    reasons:
+        - "La definición cambia el material: el PDF dice que el blanco participa «imponiendo» su propia posición, no «defendiendo»."
+        - La definición se queda en «situaciones distintas» y solo describe el contexto de diálogo. No dice qué distingue unos contextos de otros (si la influencia va en un sentido o en los dos) ni menciona la comunicación dirigida a una audiencia ni la comunicación de masas, así que no se entiende sin leer el resto.
+activities:
+    - id: cis-01/contextos-de-la-influencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 8c40fa0edfa5357ae56f750a34111d7fc3651f5784c199256b28bdc0a3a0b1a4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a la comunicación de masas como contexto de influencia?
+          options:
+              - text: No existe contacto directo entre el comunicador y la audiencia
+                correct: true
+                explanation: El material señala la falta de contacto directo como rasgo de la comunicación de masas.
+              - text: La influencia es unidireccional
+                correct: true
+                explanation: El material la describe como unidireccional, igual que la comunicación dirigida a una audiencia.
+              - text: El blanco solo puede influir aceptando o rechazando el medio de comunicación
+                correct: true
+                explanation: Es la única vía de influencia que el material atribuye a la audiencia en este contexto.
+              - text: El blanco dialoga con el agente influyente y defiende su propia posición
+                correct: false
+                explanation: Eso describe el contexto de diálogo, no la comunicación de masas.
+    - id: cis-01/contextos-de-la-influencia/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: e9c19b1cdf7ff2882955c18d770632459f87374cf07e59d45d64020495a799fa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una reunión, una vecina escucha la propuesta de un técnico, defiende su propia postura y conversa con él sobre ella. ¿Qué contexto de influencia describe esta situación?
+          options:
+              - text: Un contexto en el que el blanco participa con su propia posición y dialoga con el agente influyente
+                correct: true
+                explanation: La vecina defiende su postura y conversa con el técnico, como describe el material para este contexto.
+              - text: La comunicación de masas
+                correct: false
+                explanation: En la comunicación de masas no hay contacto directo entre comunicador y audiencia, y aquí sí lo hay.
+              - text: Una comunicación unidireccional dirigida a una audiencia
+                correct: false
+                explanation: En este caso hay diálogo, así que la influencia no es unidireccional.
