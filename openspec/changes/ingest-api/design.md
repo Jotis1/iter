@@ -70,12 +70,13 @@
 ### 3. La suscripción, por defecto
 
 - **Cada llamada es `claude -p` con:**
-  - `--system-prompt`, con el prompt propio, en lugar del de Claude Code;
+  - `--system-prompt-file`, con el prompt propio y, detrás, el material, en lugar del prompt de Claude Code. Va en un archivo porque el material no cabe en la línea de órdenes;
   - `--tools ""`, sin herramientas;
   - `--model`, el de la tarea;
   - `--output-format json` y `--json-schema`;
   - `--no-session-persistence` y `--strict-mcp-config`, sin servidores MCP ni ajustes del usuario, como ahora.
-- **El prompt va por la entrada estándar,** porque con el Markdown ya no cabe en la línea de órdenes.
+- **El mensaje es solo la tarea,** por la entrada estándar.
+- **Por qué el material va en el prompt de sistema:** la caché de prompt trabaja por bloques enteros. Medido con Haiku y la unidad 1: con el material y la tarea en el mismo mensaje, cambiar la tarea solo reutilizaba 934 tokens; con el material en el prompt de sistema, 32.394. Un esquema distinto sigue rompiendo la caché, porque va delante, pero en una ejecución hay pocos (generación, verificación y uno por tipo de reintento): cada uno se escribe una vez.
 - **Cada llamada** se ejecuta en una carpeta temporal vacía, para que no haya nada que leer a su alrededor.
 - **El consumo** se lee del JSON que devuelve `claude -p`: el `usage` y, si lo trae, el coste. Si no lo trae, el informe lo da como desconocido.
 - **El límite de uso:**

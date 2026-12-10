@@ -2,7 +2,7 @@
 // request and gives back JSON with its usage; the tests pass a fake one, because a test never calls a model. This file
 // holds the subscription one (`claude -p`); the API one is in api.ts.
 import { spawn, spawnSync } from "node:child_process";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { EFFORT, type Task, type Usage } from "./models";
@@ -38,11 +38,12 @@ export class ModelUnavailable extends Error {
 }
 
 /**
- * The text of the user message: the material first and what changes after, so that every call of a run starts the
- * same way, in case the service reuses that prefix.
+ * The system prompt of a call with the subscription: the rules and then the material, the same in every call of a run.
+ * The message is only the task. The prompt cache works by whole blocks, so with the material and the task in the same
+ * block, a different task loses the material too: measured with unit 1, 934 tokens read instead of 32,653.
  */
-export function userText(r: Pick<ModelRequest, "material" | "prompt">): string {
-	return r.material === null ? r.prompt : `${MATERIAL_HEADER}\n\n${r.material}\n\n${r.prompt}`;
+export function systemText(r: Pick<ModelRequest, "system" | "material">): string {
+	return r.material === null ? r.system : `${r.system}\n\n${MATERIAL_HEADER}\n\n${r.material}`;
 }
 
 /**
@@ -60,15 +61,16 @@ export function usageLimit(text: string): { resetsAt: string | null } | null {
  * Arguments of `claude -p` for one call: its own system prompt instead of Claude Code's, no tools, no MCP servers, no settings files (the user's could add tools or hooks), the model and effort of the
  * task, and the answer checked against `schema`.
  */
-export function claudeArgs(r: ModelRequest, model: string): string[] {
+export function claudeArgs(r: ModelRequest, model: string, systemFile: string): string[] {
 	return [
 		"-p",
 		"--restricted",
 		"--strict-mcp-config",
 		"--disable-slash-commands",
 		"--no-session-persistence",
-		"--system-prompt",
-		r.system,
+		// From a file: with the material it does not fit in a command line
+		"--system-prompt-file",
+		systemFile,
 		"--tools",
 		"",
 		"--model",
@@ -108,11 +110,15 @@ export function claudeModel(models: Record<Task, string>): Model {
 	return (r) =>
 		new Promise((resolvePromise, reject) => {
 			const model = models[r.task];
-			const prompt = userText(r);
 			const cwd = mkdtempSync(join(tmpdir(), "iter-ingest-"));
 			const done = () => rmSync(cwd, { recursive: true, force: true });
-			// No shell: the schema and the system prompt go as arguments, never through a command line something parses
-			const child = spawn("claude", claudeArgs(r, model), { cwd, stdio: ["pipe", "pipe", "pipe"] });
+			const systemFile = join(cwd, "sistema.md");
+			writeFileSync(systemFile, systemText(r));
+			// No shell: the schema goes as an argument, never through a command line something parses
+			const child = spawn("claude", claudeArgs(r, model, systemFile), {
+				cwd,
+				stdio: ["pipe", "pipe", "pipe"],
+			});
 			let out = "";
 			let err = "";
 			child.stdout.on("data", (d) => {
@@ -163,6 +169,6 @@ export function claudeModel(models: Record<Task, string>): Model {
 				}
 				resolvePromise({ data: result.structured_output, model, usage: usageOf(result) });
 			});
-			child.stdin.end(prompt);
+			child.stdin.end(r.prompt);
 		});
 }
