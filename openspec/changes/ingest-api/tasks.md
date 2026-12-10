@@ -81,6 +81,17 @@
   Anotar aquí el umbral de la comprobación y el consumo real. Verificar: el informe de la medida.
 
   Medida de la conversión con Sonnet (2026-12-10): 31 páginas en 4 llamadas, 1 minuto, unos 1,21 $ a precios de la API. Se descartó: `pdftotext` da las mismas palabras sin modelo (design, decisión 1).
+
+  Medida de `--add-activities --sections 1.1` (5 conceptos, 10 actividades que añadir), con la suscripción:
+
+  | Generación + verificación | Aprobadas | Descartadas | Coste equivalente | Tiempo |
+  | --- | --- | --- | --- | --- |
+  | Opus + Opus (material de unpdf) | 7 | 3 | 1,59 $ | 3 min 22 s |
+  | Sonnet + Sonnet (material de unpdf) | 5 | 5 | 0,64 $ | 1 min 59 s |
+  | Sonnet + Haiku (material de pdftotext) | 10 | 0 | 0,32 $ | 1 min 57 s |
+  | Sonnet + Sonnet (material de pdftotext) | 8 | 0 | 0,91 $ | 3 min 9 s |
+
+  Cada llamada escribe unos 37.000 tokens en caché y casi no lee nada de la anterior.
 - [ ] 8.3 PR con el informe de la medida y «CI» en verde. La fusión la hace el responsable, o el agente con su permiso expreso para esta PR.
 
 ## Workflow follow-up
