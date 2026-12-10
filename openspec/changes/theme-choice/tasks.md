@@ -18,7 +18,7 @@
 
 - [x] 4.1 En `AGENTS.md`, una línea sobre el tema: la clave, dónde está el control y que lo aplica `theme-init.js` antes de pintar. En la memoria de pendientes, la propuesta a Regula de un selector de tema compartido. Verificar: `check:dev` en verde. Además, `apps/web/AGENTS.md` lo reescribe `next dev` con sus rayas, así que la comprobación de tipografía (LNG-005) lo deja fuera, como lo generado.
 - [x] 4.2 Pasar en local `lint`, `typecheck`, `test`, `test:db`, `test:e2e`, `check:dev`, `check:ci`, `check:weight`, `check:audit`, `test:lighthouse` y `openspec validate --strict`; subir la rama y abrir la PR con «CI» en verde. Verificar: enlace a la PR con los checks en verde. Resultado: https://github.com/Jotis1/iter/pull/8, con «CI» en verde.
-- [ ] 4.3 Comprobar en local, con la sesión de `localhost`, que el tema se elige desde el desplegable, que se recuerda al recargar y que «Sistema» sigue al sistema. Verificar: nota en la PR.
+- [x] 4.3 Comprobar en local, con la sesión de `localhost`, que el tema se elige desde el desplegable, que se recuerda al recargar y que «Sistema» sigue al sistema. Verificar: nota en la PR. Resultado: el responsable lo probó en local y funciona.
 
 ## Workflow follow-up
 
