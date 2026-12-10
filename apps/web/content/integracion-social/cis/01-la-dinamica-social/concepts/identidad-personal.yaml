@@ -62,3 +62,37 @@ activities:
               - text: Mediante un proceso sencillo y libre de contradicciones.
                 correct: false
                 explanation: Incorrecta. Es un proceso complejo en el que aparecen muchas contradicciones.
+    - id: cis-01/identidad-personal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: d40e862bc1e24dbde7e272d8ad88919e7176e353a7b3c821688f1f9e3755af6d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La idea que una persona tiene de cómo le gustaría que la vieran los demás le sirve de referencia para construir su identidad individual.
+          correct: true
+          explanation: Verdadera. Las percepciones sobre cómo le ven a uno y cómo le gustaría que le vieran son una referencia en la construcción de la identidad individual.
+    - id: cis-01/identidad-personal/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 63548e746ceb2e6e8e64f6553725da0bcd9dc84e4e00f7e4ed3f79393accc514
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Mientras una persona construye su identidad individual, aparecen muchas {{1}} que guardan una estrecha relación con el {{2}} de esa persona y con la identidad colectiva que pueda llegar a desarrollar.
+          gaps:
+              - contradicciones
+              - contexto
+          distractors:
+              - certezas
+              - temperamento
+              - patrimonio genético
+          explanation: En la construcción de la identidad individual aparecen muchas contradicciones, que tienen mucho que ver con el contexto y la realidad en que se vive, y por tanto con la percepción de identidad colectiva. El material no las vincula con rasgos propios como el temperamento o la herencia genética.

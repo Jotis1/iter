@@ -62,3 +62,37 @@ activities:
               - text: De situaciones de cooperación entre grupos que comparten objetivos comunes.
                 correct: false
                 explanation: El material vincula los estereotipos negativos con el conflicto y las barreras de comunicación, no con la cooperación entre grupos.
+    - id: cis-01/caracteristicas-de-los-estereotipos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 7484f271abfa43b4d2b80244d385de28dad88b11d15d7473d1c88eecb1b4af39
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una vez que un estereotipo se ha formado, permanece para siempre, aunque aparezcan factores que estimulen un cambio.
+          correct: false
+          explanation: "Es falso: los estereotipos pueden extinguirse con el tiempo y suelen permanecer solo mientras nada provoque o estimule el cambio."
+    - id: cis-01/caracteristicas-de-los-estereotipos/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: b69d09b2facbaecb803928f7d31afe6f7d3f0f17c6a7d2d2acb7b2455daf01b0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al aplicar un estereotipo a alguien, se deja de lado su carácter {{1}}, porque se le {{2}} con el resto de su grupo.
+          gaps:
+              - individual
+              - homogeneiza
+          distractors:
+              - colectivo
+              - diferencia
+              - enfrenta
+          explanation: Una característica del estereotipo es que priva al sujeto de su carácter individual y lo iguala con el grupo.

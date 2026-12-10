@@ -62,3 +62,37 @@ activities:
               - text: Cambios de conducta que se deben solo a lo que la persona aprende de su entorno.
                 correct: false
                 explanation: Los cambios de conducta propios de la maduración dependen del momento biológico, no solo de lo que se aprende del entorno.
+    - id: cis-01/maduracion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: dfb697003d40e23d343b417bf908bc18bd1d3a21bc799ff46e95a27cb7ec37c4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La maduración consiste únicamente en cambios visibles en la forma del cuerpo, sin relación con lo que ocurre en las células.
+          correct: false
+          explanation: "Es falsa: además de los cambios morfológicos, la maduración se relaciona con cambios celulares, de composición química y de conducta."
+    - id: cis-01/maduracion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: dfb697003d40e23d343b417bf908bc18bd1d3a21bc799ff46e95a27cb7ec37c4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando una persona empieza a comportarse de otra manera porque ha llegado a un determinado momento {{1}}, ese cambio de conducta se relaciona con el proceso llamado {{2}}.
+          gaps:
+              - biológico
+              - maduración
+          distractors:
+              - psíquico
+              - social
+              - crecimiento
+          explanation: La maduración abarca cambios biológicos y cualitativos, entre ellos cambios de conducta determinados por el momento biológico de la persona. El crecimiento, en cambio, se refiere a cambios biológicos de tipo cuantitativo.

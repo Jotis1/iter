@@ -65,3 +65,36 @@ activities:
               - text: Las actitudes que una persona adopta del grupo con el que simpatiza.
                 correct: false
                 explanation: "Incorrecto: eso se refiere a las actitudes; la teoría de Heider trata de las explicaciones causales de la conducta."
+    - id: cis-01/teoria-de-la-atribucion-de-heider/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 278386ae250b027fae7a246ca7aae63c575c62799feb3331c538f31b98d53c75
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según la teoría de Heider, tendemos a explicar la conducta de los demás solo por su forma de ser, sin contemplar la situación en la que actúan.
+          correct: false
+          explanation: "Falso: Heider plantea dos causas posibles, una interna, como los rasgos de personalidad, y otra externa, como la suerte, la situación o las acciones de terceras personas."
+    - id: cis-01/teoria-de-la-atribucion-de-heider/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 278386ae250b027fae7a246ca7aae63c575c62799feb3331c538f31b98d53c75
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Siguiendo a Heider, si explicamos el éxito de alguien por su inteligencia recurrimos a una causa {{1}}, pero si lo explicamos por un golpe de suerte recurrimos a una causa {{2}}.
+          gaps:
+              - interna
+              - externa
+          distractors:
+              - consensuada
+              - consciente
+          explanation: En la teoría de Heider, la inteligencia es un ejemplo de causa interna y la suerte es un ejemplo de causa externa.

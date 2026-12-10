@@ -59,3 +59,37 @@ activities:
               - text: "No la contradice: la hiperdependencia defiende que cada parte actúe de forma independiente."
                 correct: false
                 explanation: "Incorrecto. La hiperdependencia afirma lo contrario: no debe haber independencia excluyente en las relaciones en red."
+    - id: cis-01/hiperdependencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 1c4b3f9a32b46aa23e949d26b5e898d74c21983dcd7718ce9a7e44dcf3140e5c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Como en una red comunitaria ninguna parte es imprescindible, la hiperdependencia concluye que algunas de sus partes tampoco son necesarias.
+          correct: false
+          explanation: "Es falsa. Que ninguna parte sea imprescindible para el funcionamiento no significa que sobre: el material afirma que todas las partes de la red son necesarias."
+    - id: cis-01/hiperdependencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 3be4ef86173cf36316ad4e34a794321e635fab23779e13e1d6e4a09be580aba3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Que cada participación sea importante, pero no {{1}}, no autoriza a actuar por libre: entre todos los actores de la red debe haber {{2}}."
+          gaps:
+              - indispensable
+              - interdependencia
+          distractors:
+              - jerarquía
+              - independencia
+              - competencia
+          explanation: En la hiperdependencia ninguna parte es imprescindible, pero todas son necesarias, por lo que se pide una franca interdependencia entre todos los actores.

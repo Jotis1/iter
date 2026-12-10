@@ -62,3 +62,37 @@ activities:
               - text: Solo puede darse entre grupos, nunca entre dos personas.
                 correct: false
                 explanation: Incorrecta. Puede darse entre dos personas y/o grupos.
+    - id: cis-01/normalizacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 8ddc162549eb9b80779df70a21058c07d03f99bb6772dbd07d580a548d93b197
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Si un grupo que ya tiene una norma sobre la forma de vestir presiona a un recién llegado hasta que la acepta, se trata de un caso de normalización.
+          correct: false
+          explanation: Es falsa. La normalización se da cuando ninguna de las partes tiene un juicio o norma previa, ni un marco de referencia. Aquí el grupo ya tiene una norma y presiona para que se acepte, lo que corresponde al conformismo.
+    - id: cis-01/normalizacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 8ddc162549eb9b80779df70a21058c07d03f99bb6772dbd07d580a548d93b197
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Dos equipos afrontan un asunto nuevo sin ningún juicio formado ni {{1}} que los oriente, y cada uno va influyendo en el otro: están viviendo un proceso de {{2}}."
+          gaps:
+              - marco de referencia
+              - normalización
+          distractors:
+              - obediencia
+              - complacencia
+              - estatus superior
+          explanation: La normalización es una influencia recíproca entre personas o grupos que no tienen un juicio o norma previa, ni un marco de referencia que los oriente.

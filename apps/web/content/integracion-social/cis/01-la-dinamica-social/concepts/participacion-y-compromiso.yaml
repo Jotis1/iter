@@ -59,3 +59,37 @@ activities:
               - text: Asumir responsabilidades solo cuando la red lo exija formalmente, sin necesidad de implicarse en su organización.
                 correct: false
                 explanation: Incorrecto. Según el material, la implicación en el proceso de organización es una condición para ser parte de la red, no algo opcional.
+    - id: cis-01/participacion-y-compromiso/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 2c1778de11d1ff917b35e557d760d6e24c2fc03b1bf20c61c6ef12e47d4fd8cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las responsabilidades que asume cada integrante de una red comunitaria están al servicio de los objetivos que la red se ha propuesto.
+          correct: true
+          explanation: Es verdadera. Cada miembro se involucra en la organización cumpliendo responsabilidades que permiten dar respuesta a los objetivos propuestos.
+    - id: cis-01/participacion-y-compromiso/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: fabf6a28d8d8966e060d25cf80f01e9f17c67de35ba6137ea82232ad9221fa21
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ser parte de una red comunitaria exige {{1}} en el proceso de {{2}} de la propia red.
+          gaps:
+              - involucrarse
+              - organización
+          distractors:
+              - inscribirse
+              - financiación
+              - observación
+          explanation: No es posible ser parte de la red sin involucrarse en su proceso de organización y cumplir ciertas responsabilidades.

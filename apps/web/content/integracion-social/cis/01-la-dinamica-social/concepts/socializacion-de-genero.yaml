@@ -62,3 +62,37 @@ activities:
               - text: Cada persona elige libremente sus comportamientos sin que influyan las expectativas sociales.
                 correct: false
                 explanation: El material destaca que la sociedad considera unos comportamientos apropiados y otros no, y que eso condiciona la inserción social.
+    - id: cis-01/socializacion-de-genero/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: d4e8d3515685379e2a6cd79c9ed835c804a61987829d4b2308275f2e0c4f9668
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La vertiente individual de la socialización de género consiste en que cada persona rechaza los roles y estereotipos que la sociedad espera de ella.
+          correct: false
+          explanation: "Es falsa: en la vertiente individual ocurre lo contrario, cada persona asume como propios esos roles y estereotipos."
+    - id: cis-01/socializacion-de-genero/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 6ef1cc764e1d2f0cedb52097ae62fabd42846af9301e69d84265831bb040964b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al socializarnos, no solo conocemos los {{1}} de género, que coinciden con los propios roles, sino que además los {{2}}.
+          gaps:
+              - estereotipos
+              - interiorizamos
+          distractors:
+              - heredamos
+              - derechos
+              - cromosomas
+          explanation: El material afirma que esos mismos roles son los estereotipos de género, que se aprenden e interiorizan a través de la socialización.

@@ -61,3 +61,37 @@ activities:
               - text: Una comunicación unidireccional dirigida a una audiencia
                 correct: false
                 explanation: En este caso hay diálogo, así que la influencia no es unidireccional.
+    - id: cis-01/contextos-de-la-influencia/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 8c40fa0edfa5357ae56f750a34111d7fc3651f5784c199256b28bdc0a3a0b1a4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada situación con el contexto de influencia que representa.
+          pairs:
+              - left: Dos personas debaten una propuesta y cada una defiende su postura ante la otra
+                right: Contexto de diálogo con el agente influyente
+              - left: Un técnico da una charla ante el público reunido en una sala, que solo escucha
+                right: Comunicación dirigida a una audiencia
+              - left: Una campaña se emite por televisión a personas sin contacto directo con quien comunica
+                right: Comunicación de masas
+          explanation: En el diálogo el blanco participa con su propia posición; ante una audiencia el influjo es unidireccional; en la comunicación de masas, además, no existe contacto directo entre comunicador y audiencia.
+    - id: cis-01/contextos-de-la-influencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: bfe706501f5400959852de79279588f5f87421210c46f57835c51558123e690b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando la comunicación se dirige a una audiencia, quienes la reciben tienen la misma capacidad de influir en el agente que cuando dialogan con él.
+          correct: false
+          explanation: "Es falsa: ante una audiencia el influjo es unidireccional, por lo que la posibilidad de influir en el agente es menor que cuando hay diálogo."

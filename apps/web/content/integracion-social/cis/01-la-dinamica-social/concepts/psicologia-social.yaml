@@ -62,3 +62,37 @@ activities:
               - text: El análisis estadístico de clases sociales.
                 correct: false
                 explanation: El material no menciona esta área entre las de mayor crecimiento de la psicología social.
+    - id: cis-01/psicologia-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: be9de98be7f5fed75c7fef0b4fe3429dfd4c44f5ae58ce1340e6f9eef1afee85
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La psicología social parte de la idea de que existen procesos {{1}} que influyen de forma decisiva en cómo funciona la sociedad y en cómo se produce la {{2}} social.
+          gaps:
+              - psicológicos
+              - interacción
+          distractors:
+              - biológicos
+              - estratificación
+              - económicos
+          explanation: El supuesto de partida de esta rama es que hay procesos psicológicos que determinan el funcionamiento de la sociedad y la forma en la que tiene lugar la interacción social.
+    - id: cis-01/psicologia-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 4e226786896db06c1d13500a0722006f9d56e6830ffc2792ff0589d3d446b77a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La psicología social tiene intereses aplicados y ha hecho aportaciones a campos como la psicología de la salud y la psicología legal.
+          correct: true
+          explanation: "Es verdadero: los psicólogos sociales han mantenido sus intereses aplicados, con contribuciones a la psicología de la salud, la medioambiental y la legal."

@@ -62,3 +62,37 @@ activities:
               - text: A lo que hace la mayoría de la gente parecida a nosotros
                 correct: false
                 explanation: Eso describe el principio de validación social.
+    - id: cis-01/principios-de-la-influencia/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 75c738381019d7c73857fa7b1000e7f4254909a88bb4a1cb60ec131dfa2ebd37
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada principio de la influencia con la situación que lo ejemplifica.
+          pairs:
+              - left: Reciprocidad
+                right: Una persona ayuda a un vecino porque antes él la trató con la misma amabilidad
+              - left: Simpatía
+                right: Alguien acepta colaborar porque se lo pide una persona a la que aprecia mucho
+              - left: Coherencia
+                right: Un voluntario acude a una actividad porque ya se había comprometido a participar
+          explanation: La reciprocidad consiste en responder según el trato recibido; la simpatía, en hacer lo que desea quien nos gusta o queremos; la coherencia, en ser congruentes con los compromisos adquiridos.
+    - id: cis-01/principios-de-la-influencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 7a4f18884577ff22599ec3d80a29c017d723798ceae9262797b22e7f7881d3f8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según el principio de validación social, tendemos a actuar como lo hace la gente que nos rodea y valoramos positivamente la actitud de quienes se nos parecen.
+          correct: true
+          explanation: "Es verdadera: la validación social es la tendencia a actuar como la gente que nos rodea, porque evaluamos como positiva la actitud de las personas similares a nosotros."

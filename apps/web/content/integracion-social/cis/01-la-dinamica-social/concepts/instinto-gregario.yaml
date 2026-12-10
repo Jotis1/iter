@@ -62,3 +62,36 @@ activities:
               - text: Como una conducta que solo aparece en la vida adulta.
                 correct: false
                 explanation: "Incorrecto: la preferencia por los estímulos sociales existe desde el nacimiento."
+    - id: cis-01/instinto-gregario/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 79941aef0b71a3ada7afc0dbeed53b69289f6319ab66b3e69044c5f7f60465c6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los seres humanos tienden por su propia naturaleza a vivir aislados, y solo se relacionan con otras personas cuando la sociedad les obliga.
+          correct: false
+          explanation: "Falso: el material señala lo contrario, que las personas tenemos tendencia a vivir en relación con los demás y que es un elemento constitutivo de la especie."
+    - id: cis-01/instinto-gregario/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 79941aef0b71a3ada7afc0dbeed53b69289f6319ab66b3e69044c5f7f60465c6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A la inclinación humana a convivir y relacionarse con otras personas a veces se la denomina instinto {{1}}.
+          gaps:
+              - gregario
+          distractors:
+              - territorial
+              - competitivo
+              - reproductor
+          explanation: El material indica que la tendencia a vivir en relación con los demás se ha llamado en algunos casos instinto gregario.

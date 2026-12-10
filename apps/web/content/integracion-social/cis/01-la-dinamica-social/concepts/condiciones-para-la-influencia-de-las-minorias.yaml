@@ -59,3 +59,37 @@ activities:
               - text: Las tendencias paralelas a las de la mayoría.
                 correct: false
                 explanation: Incorrecta. Mantener tendencias paralelas a las de la mayoría es también una condición para influir.
+    - id: cis-01/condiciones-para-la-influencia-de-las-minorias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: eb25171f6c0dfce3c17cd8460dd1719e2726ab670eddb7b82a699b3719ac1a07
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una minoría que quiere influir puede mantener con firmeza su posición y, al mismo tiempo, evitar el dogmatismo.
+          correct: true
+          explanation: "Es verdadera. Se le pide a la vez ser consistente y cohesionada, y evitar las posturas rígidas o dogmáticas: ser constante no equivale a ser dogmático."
+    - id: cis-01/condiciones-para-la-influencia-de-las-minorias/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: a0c3f0e8c35f5771a37e17e1e30c10e8e77e9d48767125a370eb949cfff0e3f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para ganar influencia, a una minoría le conviene que sus tendencias vayan {{1}} a las que en ese momento sigue la {{2}}.
+          gaps:
+              - en paralelo
+              - mayoría
+          distractors:
+              - en sentido contrario
+              - autoridad
+              - de forma ajena
+          explanation: Una de las tres condiciones para influir es mantener tendencias paralelas a las que tiene la mayoría en ese momento.

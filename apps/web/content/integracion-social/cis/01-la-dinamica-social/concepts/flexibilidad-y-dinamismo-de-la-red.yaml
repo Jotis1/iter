@@ -62,3 +62,36 @@ activities:
               - text: Del tiempo que la red lleva funcionando.
                 correct: false
                 explanation: Incorrecta. La antigüedad no aparece como factor; lo determinante son los contenidos intercambiados.
+    - id: cis-01/flexibilidad-y-dinamismo-de-la-red/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 6dc69db8a0a024bffe59547fba94ffb8518e36f720e193da61c144d1f9fcf119
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Como las redes comunitarias son flexibles y carecen de estructuras rígidas, las interacciones entre sus miembros no tienen ningún grado de estructuración.
+          correct: false
+          explanation: "Falsa. Que no haya estructuras rígidas no significa que no haya ninguna estructura: las interacciones están más o menos estructuradas según los contenidos que se intercambian."
+    - id: cis-01/flexibilidad-y-dinamismo-de-la-red/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 41a4bf33b4a58fc975c129a2c9f724f3821ccc27de94e37e80e5d28a2faae38d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los contactos que dan vida a una red comunitaria no siguen un guion fijado de antemano, ya que la red es un conjunto de interacciones {{1}}.
+          gaps:
+              - espontáneas
+          distractors:
+              - programadas
+              - jerárquicas
+              - obligatorias
+          explanation: Las redes comunitarias son conjuntos de interacciones espontáneas, lo que encaja con su flexibilidad y con la ausencia de estructuras rígidas.

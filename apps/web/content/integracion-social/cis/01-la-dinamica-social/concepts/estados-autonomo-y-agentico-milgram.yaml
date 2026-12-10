@@ -66,3 +66,38 @@ activities:
               - text: Se siente plenamente responsable de sus actos.
                 correct: false
                 explanation: Incorrecta. Sentirse responsable de los propios actos es propio del estado autónomo.
+    - id: cis-01/estados-autonomo-y-agentico-milgram/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 5082e2b524015977e101caa4eacaeebb0e7ac7acc3bfce821c26afbd475d5977
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el estado agéntico que describe Milgram, quienes ocupan los niveles más altos de la jerarquía representan la autoridad para la persona.
+          correct: true
+          explanation: Es verdadera. En este estado la persona se siente parte de una estructura jerárquica cuyos niveles superiores representan la autoridad, y se guía por las órdenes de sus superiores.
+    - id: cis-01/estados-autonomo-y-agentico-milgram/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: f02a07a37963edfb7366b4c685a47e46cac67352930193861bf07cf4ae7d953d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Según Milgram, a diferencia de lo que ocurre en el estado agéntico, en el estado {{1}} la persona se siente {{2}} de lo que hace y se orienta por su propia {{3}}.
+          gaps:
+              - autónomo
+              - responsable
+              - conciencia
+          distractors:
+              - heterónomo
+              - jerarquía
+              - recompensa
+          explanation: En el estado autónomo la persona se siente responsable de sus actos y usa como guía su propia conciencia, no una autoridad externa. En el estado agéntico, en cambio, se guía por las órdenes de sus superiores.

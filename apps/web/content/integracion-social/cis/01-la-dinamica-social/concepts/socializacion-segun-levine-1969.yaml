@@ -62,3 +62,37 @@ activities:
               - text: Porque la persona socializada no experimenta ningún cambio.
                 correct: false
                 explanation: "Incorrecto: según Levine, la persona socializada aprende y experimenta diferentes cambios."
+    - id: cis-01/socializacion-segun-levine-1969/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 49dfe34c3ea70be7ca6466e85310cffbc8169a5f4422b1d593a26feb1931c80a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para Levine (1969), la socialización es un proceso esencialmente individual, que cada persona lleva a cabo sin necesidad de interactuar con otras.
+          correct: false
+          explanation: "Falso: Levine entiende que la socialización es de naturaleza esencialmente interactiva."
+    - id: cis-01/socializacion-segun-levine-1969/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 964bda2b418a6ad5b451f9ebface4334ffe0f91e318a6278dfc29e55532ef93b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el planteamiento de Levine, la persona experimenta cambios debido al papel {{1}} de la socialización, entendida como un proceso de {{2}} a la sociedad.
+          gaps:
+              - moldeador
+              - adaptación
+          distractors:
+              - hereditario
+              - oposición
+              - pasajero
+          explanation: Levine señala que la persona socializada cambia en función del papel moldeador del proceso, que es un proceso de adaptación a la sociedad.

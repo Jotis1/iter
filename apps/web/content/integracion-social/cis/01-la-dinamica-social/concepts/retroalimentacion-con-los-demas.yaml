@@ -61,3 +61,37 @@ activities:
               - text: Su autoconcepto sería más positivo y estable.
                 correct: false
                 explanation: El material no establece esa relación. Destaca la necesidad de la comunicación con los demás.
+    - id: cis-01/retroalimentacion-con-los-demas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 3de4cca9e6b5f28207b18f9d77592b8d8d3e77594509c0a3d388145c7e343972
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Si alguien comenta con otra persona algo que ha vivido, el significado que esta le da puede ayudarle a replantear sus propios pensamientos.
+          correct: true
+          explanation: "Es verdadera: el significado que otros dan a lo vivido o sentido ayuda a replantear las propias ideas y a construir de nuevo el propio punto de vista."
+    - id: cis-01/retroalimentacion-con-los-demas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: f32dcd8d89554871d2e2938a8f67fd9b8cc251c173c4d5e6d165becb0fb414ae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La conversación continua con otras personas actúa como un pensamiento {{1}}, también llamado {{2}}, en el que se intercambian vivencias y opiniones.
+          gaps:
+              - hablado
+              - retroalimentación
+          distractors:
+              - silencioso
+              - autobservación
+              - egocéntrico
+          explanation: El material explica que la conversación constante con los demás se convierte en un pensamiento hablado, o retroalimentación, en el que se comparten puntos de vista y experiencias.

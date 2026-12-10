@@ -62,3 +62,36 @@ activities:
               - text: La influencia no intencionada es la única que puede cambiar actitudes
                 correct: false
                 explanation: La persuasión, que es intencional, tiene como objetivo precisamente cambiar actitudes.
+    - id: cis-01/persuasion-o-cambio-de-actitudes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 3c3245a661487c75c167fcc715949be21237920b2b544cc63d129a850363b9d7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un intento de persuasión puede buscar el cambio de conducta tanto de una persona concreta como de un grupo.
+          correct: true
+          explanation: "Es verdadera: la intención de influir se dirige a conseguir un cambio en la conducta de los otros, que pueden ser individuos o grupos."
+    - id: cis-01/persuasion-o-cambio-de-actitudes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 5a6aaa06e4ec83766daa999744059dff081ab728c477a6f95dc631dc99858fbe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien quiere persuadir a otras personas puede dirigirse a ellas de forma {{1}} o hacerles llegar su mensaje por medio de los {{2}}.
+          gaps:
+              - personal
+              - medios de comunicación
+          distractors:
+              - involuntaria
+              - símbolos de autoridad
+          explanation: "El material señala dos vías para los intentos de influencia: la forma personal y los medios de comunicación."

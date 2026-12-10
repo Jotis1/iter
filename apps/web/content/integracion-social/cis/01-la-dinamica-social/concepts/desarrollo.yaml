@@ -62,3 +62,37 @@ activities:
               - text: En su talla y su peso corporal.
                 correct: false
                 explanation: La talla y el peso son cambios biológicos cuantitativos, propios del crecimiento y no del desarrollo.
+    - id: cis-01/desarrollo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: ed60088869ccd015e7e77eaf946218224135b53ac59bcef138798f42668ad754
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona que pasa a pensar de otra manera ha experimentado un cambio propio del desarrollo, aunque su talla y su peso sigan igual.
+          correct: true
+          explanation: "Es verdadera: el desarrollo está formado por cambios de carácter psíquico, como los que afectan a la forma de pensar, y no se mide por la talla o el peso."
+    - id: cis-01/desarrollo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: ed60088869ccd015e7e77eaf946218224135b53ac59bcef138798f42668ad754
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando alguien empieza a vivir y entender las cosas de otro modo, experimenta cambios de tipo {{1}}, que forman parte de su {{2}}.
+          gaps:
+              - psíquico
+              - desarrollo
+          distractors:
+              - químico
+              - crecimiento
+              - celular
+          explanation: El desarrollo es el conjunto de cambios psíquicos que influyen en cómo una persona siente, piensa y se comporta.

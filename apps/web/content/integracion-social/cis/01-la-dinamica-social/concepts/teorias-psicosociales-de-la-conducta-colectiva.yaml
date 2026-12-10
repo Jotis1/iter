@@ -62,3 +62,37 @@ activities:
               - text: Porque las multitudes eliminan cualquier tipo de influencia entre sus miembros
                 correct: false
                 explanation: "Incorrecto: estas teorías afirman lo contrario: la interacción en la multitud genera presión e influencia."
+    - id: cis-01/teorias-psicosociales-de-la-conducta-colectiva/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 0f40fb824fc106d9d4111595ea7e27014976f4fce5d6a829eb3cd5e0424e536b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según las teorías psicosociales, que los miembros de una multitud no se opongan a una conducta no demuestra que todos estén de acuerdo con ella.
+          correct: true
+          explanation: "Es verdadera: las presiones del grupo, como el temor al ridículo o el miedo físico, pueden hacer que alguien no se oponga aunque no esté de acuerdo."
+    - id: cis-01/teorias-psicosociales-de-la-conducta-colectiva/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 045f3367357de6ce4cb2fa09609926c491a4da92ef5b41e3eaa7acddfb94c588
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada situación vivida dentro de una multitud con la forma de presión que representa.
+          pairs:
+              - left: Calla porque cree que los demás se burlarán de él si se niega
+                right: Temor al ridículo
+              - left: Sigue al grupo porque siente que pueden obligarlo a participar, quiera o no
+                right: Temor a la coacción
+              - left: No protesta porque cree que puede acabar golpeado o herido
+                right: Miedo físico
+          explanation: Las tres son presiones hacia la conformidad que, según las teorías psicosociales, llevan a no oponerse a la conducta de la multitud.

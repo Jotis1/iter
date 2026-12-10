@@ -59,3 +59,37 @@ activities:
               - text: Como un ser cuyas actitudes no dependen de ninguna experiencia anterior.
                 correct: false
                 explanation: "Es falso: para estas teorías el aprendizaje depende del número y la fuerza de lo aprendido antes."
+    - id: cis-01/teorias-del-aprendizaje-de-las-actitudes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 4d1a9e0ec029977686d9981c19f9c91d5b9bb53deab74fc82fb2438e6c7fcf19
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según las teorías del aprendizaje, al adquirir información nueva sobre algo también aprendemos sentimientos y formas de actuar relacionados con ello.
+          correct: true
+          explanation: "Es verdadero: para estas teorías, junto con la información nueva se aprenden los sentimientos, los pensamientos y las acciones que están en relación con ella."
+    - id: cis-01/teorias-del-aprendizaje-de-las-actitudes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: c277773fb496dbddcc0ccc367457e55fbc0a598de3f2ab6c9d7fa6d9d834bfa9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para las teorías del aprendizaje, lo que una persona llega a aprender está condicionado por el {{1}} y por la {{2}} de los elementos positivos y negativos que ya había aprendido.
+          gaps:
+              - número
+              - fuerza
+          distractors:
+              - orden
+              - novedad
+              - origen
+          explanation: Estas teorías sostienen que el aprendizaje depende del número y de la fuerza de los elementos positivos y negativos previamente aprendidos.

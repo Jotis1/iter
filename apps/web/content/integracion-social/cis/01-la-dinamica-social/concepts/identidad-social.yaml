@@ -62,3 +62,37 @@ activities:
               - text: De la imitación de la conducta de otros participantes de una multitud
                 correct: false
                 explanation: "Incorrecto: la imitación como vía de difusión de la conducta corresponde al contagio."
+    - id: cis-01/identidad-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: a06e2a3f85ee9ea80d87f67663a24a26ce85cb66a5ed3c27b2d7507befe3f536
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una misma persona puede actuar guiada por identificaciones sociales distintas según la situación en la que se encuentre.
+          correct: true
+          explanation: "Es verdadera: en cada situación social se ponen en juego distintas identificaciones, según qué categorías sociales resulten más significativas."
+    - id: cis-01/identidad-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: a06e2a3f85ee9ea80d87f67663a24a26ce85cb66a5ed3c27b2d7507befe3f536
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una persona puede pertenecer a la vez a varios grupos, y la identificación que pesa en cada momento depende de qué {{1}} sociales resulten más {{2}} en esa situación.
+          gaps:
+              - categorías
+              - significativas
+          distractors:
+              - jerarquías
+              - anónimas
+              - homogéneas
+          explanation: Las identificaciones sociales se ponen en juego según vayan resultando más significativas las distintas categorías sociales a las que se pertenece.

@@ -62,3 +62,37 @@ activities:
               - text: De sus resultados escolares, únicamente.
                 correct: false
                 explanation: Incorrecta. El proceso se basa en cómo cree que lo juzgan los otros, no en un único tipo de resultado.
+    - id: cis-01/formacion-de-la-identidad-segun-erikson/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 051a921c51f7d05b01ae7b5ca64a5dd69ddd0ab4722552ab3c0a299916b5d9d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "Según Erikson, la persona no se limita a recibir el juicio ajeno: también juzga la manera en que los demás la juzgan, de acuerdo con cómo se percibe al compararse con ellos."
+          correct: true
+          explanation: Verdadera. Para Erikson, el individuo juzga cómo lo juzgan los otros a la luz del modo en que se percibe en comparación con ellos y con tipos que han llegado a ser importantes para él.
+    - id: cis-01/formacion-de-la-identidad-segun-erikson/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 32c8e541ff70403e4e08e34e036c6f88c5467848453799e00383fc51dc478003
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el planteamiento de Erikson, cuando alguien se juzga según cree que lo ven, se {{1}} con los demás y recurre a una {{2}} que es significativa para ellos.
+          gaps:
+              - compara
+              - tipología
+          distractors:
+              - confunde
+              - jerarquía
+              - enfrenta
+          explanation: Erikson señala que el individuo se juzga comparándose con los otros y en los términos de una tipología significativa para estos últimos.

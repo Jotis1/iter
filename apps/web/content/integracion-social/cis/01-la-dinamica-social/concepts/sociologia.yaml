@@ -62,3 +62,37 @@ activities:
               - text: Un conjunto de procesos psicológicos que explican la conducta individual.
                 correct: false
                 explanation: Esto se acerca al enfoque de la psicología social, no a la definición de grupo social.
+    - id: cis-01/sociologia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 322a13e9f6c1315a403a1ef75d1b478c07904ceef73464ba3fabe82c94b3d9bb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El objeto principal de la sociología es el funcionamiento mental de cada persona, y los grupos sociales solo le interesan de forma secundaria.
+          correct: false
+          explanation: "Es falso: la sociología es la ciencia que se dedica al estudio de los grupos sociales. El funcionamiento mental es un aspecto que analiza la psicología social."
+    - id: cis-01/sociologia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 1a2687cb33aab1ddd9fbd1e652e8229a3dd4146a3e4098aad7f4e4841f14cfe3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La sociología aborda de manera {{1}} el estudio de la sociedad, de la {{2}} social y de los grupos que la integran.
+          gaps:
+              - sistemática
+              - acción
+          distractors:
+              - intuitiva
+              - cognición
+              - ocasional
+          explanation: La sociología es el estudio sistemático de la sociedad, la acción social y los grupos que la conforman.

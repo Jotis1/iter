@@ -62,3 +62,39 @@ activities:
               - text: Con ninguno, porque los cambios cuantitativos no forman parte del desarrollo humano.
                 correct: false
                 explanation: Los cambios biológicos cuantitativos son precisamente el crecimiento, uno de los elementos que hay que conocer del desarrollo humano.
+    - id: cis-01/crecimiento/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: e9c99c1aa7bdf3d41448d5564605e3571673150e47a427a9bfff518bbc7b1fb3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Medir cuánto aumenta el cuerpo de una persona es una forma de observar su crecimiento, porque este consiste en cambios de cantidad.
+          correct: true
+          explanation: "Es verdadera: el crecimiento reúne los cambios biológicos de tipo cuantitativo, es decir, los que se refieren a la cantidad."
+    - id: cis-01/crecimiento/matching-1
+      type: matching
+      status: draft
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: e9c99c1aa7bdf3d41448d5564605e3571673150e47a427a9bfff518bbc7b1fb3
+      review:
+          verdict: rejected
+          reasons:
+              - "La pregunta «¿De qué tipo son los cambios del crecimiento?» admite también «Cuantitativos»: el material dice «cambios de tipo biológico y cuantitativos»."
+              - Un elemento de la izquierda encaja con dos de la derecha. Conviene que la primera pregunta apunte solo al carácter biológico.
+      data:
+          instruction: Relaciona cada pregunta sobre el crecimiento del ser humano con su respuesta.
+          pairs:
+              - left: ¿De qué tipo son los cambios del crecimiento?
+                right: De tipo biológico
+              - left: ¿Son cambios de cantidad o de cualidad?
+                right: Cuantitativos, es decir, de cantidad
+              - left: ¿Durante qué periodo se producen?
+                right: A lo largo de la vida de la persona
+          explanation: El crecimiento es el conjunto de cambios de tipo biológico y cuantitativos que se producen en la persona a lo largo de su vida.

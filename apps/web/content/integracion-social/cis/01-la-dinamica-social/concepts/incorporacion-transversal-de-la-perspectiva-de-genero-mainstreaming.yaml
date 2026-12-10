@@ -62,3 +62,38 @@ activities:
               - text: Únicamente en las políticas de empleo.
                 correct: false
                 explanation: El material habla de todas las políticas de las instituciones públicas, no solo de las de empleo.
+    - id: cis-01/incorporacion-transversal-de-la-perspectiva-de-genero-mainstreaming/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 7a9f2d5482e6821c7e5faf5d4b46f31f028c45585b31d71834d759c65fb9d201
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un ayuntamiento que, al preparar su plan general de transporte, analiza cómo puede afectar a la situación de las mujeres y a la de los hombres está aplicando la incorporación transversal de la perspectiva de género.
+          correct: true
+          explanation: "Es verdadera: el mainstreaming consiste en atender, dentro de las políticas generales, a sus posibles efectos sobre las distintas situaciones de mujeres y hombres."
+    - id: cis-01/incorporacion-transversal-de-la-perspectiva-de-genero-mainstreaming/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 7a9f2d5482e6821c7e5faf5d4b46f31f028c45585b31d71834d759c65fb9d201
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El mainstreaming busca que la atención al género esté presente de manera activa y {{1}} en las políticas {{2}}, valorando los posibles {{3}} de estas sobre la situación de mujeres y hombres.
+          gaps:
+              - visible
+              - generales
+              - efectos
+          distractors:
+              - discreta
+              - sectoriales
+              - costes
+          explanation: El material señala que la atención se introduce de forma activa y visible, en las acciones y políticas generales, y que se dirige a sus posibles efectos sobre mujeres y hombres.

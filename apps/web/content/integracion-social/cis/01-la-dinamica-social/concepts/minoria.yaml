@@ -62,3 +62,35 @@ activities:
               - text: El nivel de estudios de sus miembros.
                 correct: false
                 explanation: Incorrecta. El nivel de estudios no está entre los criterios. Los que se citan son la lengua, la cultura, las tradiciones y la religión.
+    - id: cis-01/minoria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 3d72799c335daa943520c671431e4d22235b1c444940a5614772d3367de70684
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una minoría, cada miembro tiene sus propias creencias y costumbres, sin que sean rasgos compartidos por el grupo.
+          correct: false
+          explanation: Es falsa. Las creencias, costumbres, cultura y actitudes de una minoría son comunes a todos sus miembros, y eso es lo que los identifica frente al resto de la sociedad.
+    - id: cis-01/minoria/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 94dd1ea5e0c12a08359e6cca108f2dcc42489dc75219e3d3d138c475f420f670
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Como una minoría se muestra distinta del resto, no es raro que la mayoría la perciba como una {{1}}.
+          gaps:
+              - amenaza
+          distractors:
+              - autoridad
+              - oportunidad
+          explanation: Según el material, al mostrarse diferentes, las minorías pueden ser consideradas por la mayoría, en numerosas ocasiones, como una amenaza.

@@ -59,3 +59,37 @@ activities:
               - text: Solo podrá distinguir al individuo si antes elimina por completo todos sus estereotipos.
                 correct: false
                 explanation: "El material habla de coexistencia: la tendencia y la capacidad de prescindir conviven en la misma persona."
+    - id: cis-01/adquisicion-y-uso-de-los-estereotipos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 46c047c28fad94c7c8f3da3f2475494c13da512122e9cf398887ca33a523afc6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El uso de estereotipos responde, en parte, a las inestabilidades que pueden surgir de la manera de percibir el mundo.
+          correct: true
+          explanation: "Es verdadero: según el material, los estereotipos resultan de esas inestabilidades derivadas de la percepción del mundo y les dan respuesta."
+    - id: cis-01/adquisicion-y-uso-de-los-estereotipos/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 2f85cba7114a904e80d72da4d85c0d00ee66fda8039b5b4790e000802c9bdfeb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la vida social, los estereotipos los utilizan {{1}}, y la tendencia a construirlos se vincula con las etapas {{2}} del desarrollo humano.
+          gaps:
+              - todas las personas
+              - iniciales
+          distractors:
+              - solo quienes tienen prejuicios
+              - solo quienes están poco informados
+              - adultas
+          explanation: Según el material, todos los sujetos crean y utilizan estereotipos, no solo quienes tienen prejuicios o carecen de información. Además, su creación tiene que ver con las primeras etapas del desarrollo, no con la edad adulta.

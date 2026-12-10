@@ -62,3 +62,37 @@ activities:
               - text: Comienza con una emoción hacia la persona y termina cuando esa emoción desaparece.
                 correct: false
                 explanation: "Incorrecto: el punto de partida es la observación de una conducta, no una emoción."
+    - id: cis-01/proceso-de-atribucion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 06c52d742b8f2fbea65d6e64ea4864eb9ca70fbd2c272a11333cbf1bfcd05412
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al atribuir, partimos de la {{1}} de lo que hace una persona para inferir cómo es y qué pretende, siguiendo una tendencia más o menos {{2}} a explicar sus actos.
+          gaps:
+              - observación
+              - automática
+          distractors:
+              - imitación
+              - excepcional
+              - narración
+          explanation: La atribución se basa en la observación de la conducta y es una tendencia más o menos automática de buscar explicaciones para las acciones ajenas.
+    - id: cis-01/proceso-de-atribucion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: be1cb30f273a69b8f60bd5d319a00c08d284e466c080889fcdc27a7d3da34da4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando se clasifica la atribución según la intención del observador, se llama externa a la que ocurre sin que este pretendiera buscar una causa o explicación.
+          correct: true
+          explanation: "Verdadero: en esta clasificación, la atribución es interna si el observador decide conscientemente realizar el proceso, y externa si no pretendía buscar una causa o explicación."

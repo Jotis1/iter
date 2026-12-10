@@ -56,3 +56,37 @@ activities:
               - text: Responsable solo cuando la causa es su propia motivación.
                 correct: false
                 explanation: "Incorrecto: la motivación es una causa interna, por lo que no se trataría de una atribución externa."
+    - id: cis-01/atribucion-externa-o-circunstancial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 5f095206aadd4455d0f48218c65b69a2c55c849fd5561d393e838883daf9e514
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Si alguien explica que llegó tarde porque una fuerte tormenta cortó la carretera, está haciendo una atribución interna, ya que fue esa persona quien se retrasó.
+          correct: false
+          explanation: "Falso: la causa señalada es una fuerza exterior a la persona y fuera de su control, por lo que se trata de una atribución externa o circunstancial. Lo decisivo es dónde se sitúa la causa, no quién realiza la conducta."
+    - id: cis-01/atribucion-externa-o-circunstancial/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 5f095206aadd4455d0f48218c65b69a2c55c849fd5561d393e838883daf9e514
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando se señala como causa de una conducta una fuerza {{1}} a la persona, se habla de atribución externa o {{2}}.
+          gaps:
+              - exterior
+              - circunstancial
+          distractors:
+              - interior
+              - disposicional
+              - consensuada
+          explanation: La atribución externa, llamada también circunstancial, asigna la causalidad a un factor, agente o fuerza exterior.

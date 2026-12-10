@@ -59,3 +59,39 @@ activities:
               - text: A las mismas causas que si lo hubiera conseguido alguien de nuestro grupo.
                 correct: false
                 explanation: Incorrecta. La teoría señala que explicamos de forma distinta la conducta favorable según el grupo de quien la realiza.
+    - id: cis-01/teoria-de-la-categorizacion-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 84a8414aef761fa51774539af59b8fdfe9cbe3731a5e8ec1d1e27371c91af9c3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Según la teoría de la categorización social, relaciona cada aspecto de la explicación de una conducta favorable con el tipo de causa que solemos atribuirle.
+          pairs:
+              - left: Origen de la causa cuando alguien de nuestro grupo hace algo favorable
+                right: Causa interna
+              - left: Permanencia de la causa cuando alguien de nuestro grupo hace algo favorable
+                right: Causa estable
+              - left: Origen de la causa cuando alguien de otro grupo hace algo favorable
+                right: Causa externa
+              - left: Permanencia de la causa cuando alguien de otro grupo hace algo favorable
+                right: Causa inestable
+          explanation: "Clasificar a las personas en endogrupo y exogrupo influye en cómo explicamos sus conductas favorables: en el endogrupo las atribuimos a causas internas y estables, y en el exogrupo a causas externas e inestables."
+    - id: cis-01/teoria-de-la-categorizacion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: a5e5793ede0b172fdbd5f221cb2321c7d9538f029ebd80508e2779edd78f767c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según la teoría de la categorización social, la raza es la única variable por la que distinguimos entre nuestro grupo y otros grupos.
+          correct: false
+          explanation: Falsa. El material explica que esta distinción se debe a múltiples variables, como la raza, el sexo o la edad.

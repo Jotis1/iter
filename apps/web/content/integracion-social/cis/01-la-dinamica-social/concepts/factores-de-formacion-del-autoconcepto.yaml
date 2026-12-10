@@ -62,3 +62,35 @@ activities:
               - text: El sexo, la raza y la clase social.
                 correct: false
                 explanation: Estos elementos se sitúan como cuarta fuente.
+    - id: cis-01/factores-de-formacion-del-autoconcepto/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 1ad7374cf8e02bc61f434e3f8f8d60786a60d1bf43baeb914fe74a5816875d49
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Según plantean algunos autores, ordena las fuentes de formación de la autoestima, desde la primera hasta la cuarta.
+          items:
+              - La familia
+              - La opinión de los compañeros y de las personas importantes para el niño o la niña
+              - La autobservación
+              - El sexo, la raza y la clase social
+          explanation: Para estos autores, la primera fuente es la familia y la segunda es la opinión de los compañeros y de las personas importantes para el niño o la niña. La tercera es la autobservación y la cuarta, el sexo, la raza y la clase social.
+    - id: cis-01/factores-de-formacion-del-autoconcepto/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: de1bb8355cc8df53dbeeb89cb561603c83134b79b3c9c69ddd39f78e42e2f0ee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La mayoría de las valoraciones del autoconcepto nacen de la propia persona, sin que importe lo que otros le transmiten como valioso.
+          correct: false
+          explanation: "Es falsa: todas o casi todas las valoraciones del autoconcepto se forman a partir de lo que otras personas comunican que es valorable y digno de estima."

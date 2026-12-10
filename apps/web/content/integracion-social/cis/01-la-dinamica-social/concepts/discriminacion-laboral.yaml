@@ -59,3 +59,37 @@ activities:
               - text: La estabilidad del mercado de trabajo.
                 correct: false
                 explanation: El material habla de inestabilidad laboral, no de estabilidad, como contexto de esta discriminación.
+    - id: cis-01/discriminacion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: ddfc29e20136c9c702797e36887646a15ce62a94744ab49afad600cd4c2526f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el ámbito del empleo, el sexo es el único motivo por el que una persona puede recibir un trato desigual.
+          correct: false
+          explanation: "Es falsa: además del menor sueldo de las mujeres, el material señala la edad, al considerar mayores a quienes superan los 45 años, y la falta de experiencia de los jóvenes."
+    - id: cis-01/discriminacion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 3deeff82764dc88c8365bad6642f62f0c0655038ad0a0502967d4faf5345d285
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Otra práctica injusta en el empleo aparece cuando, con el fin de abaratar {{1}}, se hace trabajar a personas sin {{2}}.
+          gaps:
+              - costes
+              - contrato
+          distractors:
+              - plazos
+              - titulación
+              - vacaciones
+          explanation: El material señala que, para bajar los costes, se emplea a personas trabajadoras sin contrato.

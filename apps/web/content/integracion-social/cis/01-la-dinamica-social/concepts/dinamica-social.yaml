@@ -65,3 +65,37 @@ activities:
               - text: Los estratos sociales
                 correct: false
                 explanation: Incorrecta. Los estratos sociales forman parte de la estructura social, no de los procesos de cambio.
+    - id: cis-01/dinamica-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 2a2d691f81e344bc4acd3ce2cfeeaa4d3489a60d576165a9319af3d14404f2de
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las transformaciones que se producen en un grupo solo pueden venir impuestas desde arriba, por los líderes o las personas con autoridad.
+          correct: false
+          explanation: Falsa. Las transformaciones pueden provenir desde arriba, impuestas por los líderes, pero también desde abajo, como resultado de la acción de una minoría.
+    - id: cis-01/dinamica-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 7e48a1300efa26ea05d36213eeaa76148710753e92ec3f4e8687df4f250f849d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la dinámica social, la {{1}} es un proceso que presupone un {{2}}, y la evolución de la sociedad descansa sobre el resultado de este. Cuando el proceso surge desde abajo, es obra de una minoría.
+          gaps:
+              - innovación
+              - conflicto
+          distractors:
+              - normalización
+              - conformidad
+              - consenso
+          explanation: La innovación presupone un conflicto, y sobre el resultado de su solución descansa la evolución de la sociedad. La innovación desde abajo resulta de la acción de una minoría. La normalización y la conformidad son otros procesos de influencia social.

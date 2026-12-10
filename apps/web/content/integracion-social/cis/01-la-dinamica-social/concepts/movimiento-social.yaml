@@ -62,3 +62,37 @@ activities:
               - text: La ausencia de objetivos y de planes, porque no pretenden durar en el tiempo.
                 correct: false
                 explanation: "Es al revés: los movimientos sociales están orientados hacia objetivos definidos."
+    - id: cis-01/movimiento-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 6758fb4379f7b0c26a6dd5112c7582e9f7cb3349e28f1da8bb236fd62783c469
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "Los movimientos sociales solo pueden buscar que la sociedad cambie: un esfuerzo colectivo para resistir un cambio queda fuera de este concepto."
+          correct: false
+          explanation: "Es falso: un movimiento social puede pretender promover o resistir el cambio. Además, frente a los movimientos que impulsan cambios suele existir un movimiento conservador que se resiste a ellos."
+    - id: cis-01/movimiento-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 8815bf0d755a72392ff09f0265c3b01b31e0be68ed65bc9a1dd81f1b88d32612
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para Toch, un movimiento social nace de manera {{1}} y se orienta a transformar la forma de pensar, de comportarse y las {{2}} sociales.
+          gaps:
+              - espontánea
+              - relaciones
+          distractors:
+              - planificada
+              - jerarquías
+              - obligatoria
+          explanation: Según la idea de Toch, los movimientos sociales se generan de forma espontánea y buscan un cambio social en aspectos como el pensamiento, el comportamiento y las relaciones sociales.

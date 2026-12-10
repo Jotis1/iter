@@ -62,3 +62,37 @@ activities:
               - text: Eliminar el anonimato identificando a cada persona.
                 correct: false
                 explanation: El material no atribuye esa función a los líderes-guía.
+    - id: cis-01/comportamiento-en-multitud-y-lideres-guia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 4e787a66ed6a7dabc4d7c5d0a2ccc046b0bd22ee363d2dcbb97ea054e6ddcf60
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A diferencia de lo que haría estando aislada, una persona que forma parte de una multitud puede actuar de manera muy {{1}} y resultar fácilmente {{2}}.
+          gaps:
+              - espontánea
+              - sugestionable
+          distractors:
+              - previsible
+              - identificable
+              - ordenada
+          explanation: Según el material, las personas en multitud pueden ser altamente espontáneas y fácilmente sugestionables, por lo que en emergencias y evacuaciones es importante el papel de los líderes-guía. No encajan las otras opciones porque la multitud se asocia con la falta de predictibilidad, el anonimato y la conducta desordenada.
+    - id: cis-01/comportamiento-en-multitud-y-lideres-guia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 15403a6b513a3c48e691e07596b7fc0e34229fceab02e3cdd4253f6a3e56d666
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una evacuación, los líderes-guía apenas tienen utilidad, porque la conducta caótica de una multitud no se puede frenar una vez iniciada.
+          correct: false
+          explanation: "Es falsa: el material destaca la importancia de los líderes-guía en emergencias y evacuaciones precisamente para cortar o desacelerar la conducta desordenada y caótica."

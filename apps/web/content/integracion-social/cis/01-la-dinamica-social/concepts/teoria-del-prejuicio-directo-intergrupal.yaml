@@ -62,3 +62,36 @@ activities:
               - text: Las tareas cooperativas aumentaron la violencia entre los grupos.
                 correct: false
                 explanation: Incorrecta. Las tareas cooperativas sirvieron para reducir el prejuicio y la violencia.
+    - id: cis-01/teoria-del-prejuicio-directo-intergrupal/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: c80d51e25d7290a3fe26926af8bfa2f895d0f0ea5e13580fb24367d3edff158d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena en el tiempo lo que sucedió en el experimento de Sherif en un campamento.
+          items:
+              - Los grupos juegan al mismo juego
+              - Se introduce la competición entre los grupos
+              - La violencia va en aumento
+              - Se proponen tareas cooperativas
+              - Surgen algunas amistades entre grupos
+          explanation: Primero cada grupo jugaba al mismo juego, después la competición generó cada vez más violencia y, por último, las tareas cooperativas buscaron reducirla, con lo que surgieron algunas amistades.
+    - id: cis-01/teoria-del-prejuicio-directo-intergrupal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 814962bab367d19768d05797c9ef6b865f4cf695af53611c9ef7c402ab530de4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según la teoría del prejuicio directo intergrupal, cuanto más se alarga la competición entre dos grupos, más se suaviza la imagen negativa que tienen del rival.
+          correct: false
+          explanation: "Falsa. Ocurre lo contrario: al prolongarse la competición, la situación se recrudece por la percepción negativa del grupo rival."

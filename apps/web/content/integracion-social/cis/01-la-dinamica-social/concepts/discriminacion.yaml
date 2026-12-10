@@ -64,3 +64,43 @@ activities:
               - text: En reconocer que el grupo tiene costumbres distintas a las de la mayoría.
                 correct: false
                 explanation: Reconocer diferencias no supone quitar derechos. Según el material, discriminar es privar al grupo de derechos que otros sí disfrutan.
+    - id: cis-01/discriminacion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: f2b37818d5adc1083c8d4da14f778a9ba47847cdc60a53e7e1a2739331862e03
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada fenómeno con el plano en el que se sitúa.
+          pairs:
+              - left: Estereotipo
+                right: Creencia
+              - left: Prejuicio
+                right: Actitud
+              - left: Discriminación
+                right: Comportamiento
+          explanation: "El material distingue los tres planos: el estereotipo es una creencia que puede llevar al prejuicio, que es una actitud, y puede producir discriminación, que es un comportamiento."
+    - id: cis-01/discriminacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 34edef132cdf8206f452e52d59a3566f0f4edc9ffff4a8031bc03c8eccadb37a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para hablar de discriminación, la conducta contra un grupo humano concreto tiene que ser {{1}} injusta y {{2}}.
+          gaps:
+              - sistemáticamente
+              - desigual
+          distractors:
+              - ocasionalmente
+              - equitativa
+              - involuntariamente
+          explanation: "El material la define como una conducta sistemáticamente injusta y desigual: no es algo ocasional ni un trato equitativo."

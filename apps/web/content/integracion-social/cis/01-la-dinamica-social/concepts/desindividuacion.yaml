@@ -62,3 +62,37 @@ activities:
               - text: Actúa solo según actitudes que ya tenía antes de unirse a la multitud
                 correct: false
                 explanation: "Incorrecto: actuar según predisposiciones previas compartidas es lo que plantea la convergencia."
+    - id: cis-01/desindividuacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 8eeeb1fca9e6af53afcdd44f89664ef340b7c44ac8fd23889457a80a7d10ff91
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En un estado de desindividuación, cuanto más grande es el grupo, más se contiene la persona, porque hay más gente que puede juzgarla.
+          correct: false
+          explanation: "Es falsa: la magnitud del grupo, junto con factores como el anonimato, refuerza la conducta en lugar de frenarla."
+    - id: cis-01/desindividuacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 8eeeb1fca9e6af53afcdd44f89664ef340b7c44ac8fd23889457a80a7d10ff91
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien se desindividúa dentro de una multitud se preocupa menos por cómo lo evalúan los demás, y en esa conducta influyen el {{1}} y la {{2}} de la responsabilidad.
+          gaps:
+              - anonimato
+              - difusión
+          distractors:
+              - protagonismo
+              - asunción
+              - concentración
+          explanation: Según el material, la conducta en la desindividuación se ve reforzada, entre otros factores, por el anonimato y la difusión de la responsabilidad. El protagonismo se opone al anonimato, y asumir o concentrar la responsabilidad es lo contrario de que se difunda.

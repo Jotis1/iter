@@ -62,3 +62,37 @@ activities:
               - text: Únicamente cuando el grupo lo decide por votación.
                 correct: false
                 explanation: Incorrecta. El material no vincula la creación de normas a una votación, sino a la convivencia y la presión de la mayoría.
+    - id: cis-01/normas-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: be5d7a58f4390ecf440e594acf681a2b66a37f63984b1fe68929a54cb7e2ced9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una vez que un grupo ha establecido sus normas, una minoría no tiene ninguna posibilidad de cambiarlas.
+          correct: false
+          explanation: Es falsa. Aunque las personas se muestran sugestionables ante quienes tienen autoridad, ciertas minorías pueden innovar o cambiar las normas socialmente establecidas.
+    - id: cis-01/normas-sociales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 43899e36638bd6428097a242351e0dffcb9fc7b908269ee164842e240dc44aaa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Por lo general, las normas de un grupo se relacionan con los {{1}} sociales, de modo que expresan {{2}} sobre determinadas conductas y creencias.
+          gaps:
+              - valores
+              - evaluaciones
+          distractors:
+              - roles
+              - órdenes
+              - estímulos
+          explanation: Las normas suelen estar vinculadas a los valores sociales y expresan evaluaciones sobre ciertas conductas y creencias basadas en esos valores.

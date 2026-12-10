@@ -62,3 +62,37 @@ activities:
               - text: Conocer sus diferencias, sin tener en cuenta cómo influyen unos en otros.
                 correct: false
                 explanation: Conocer las diferencias es necesario, pero el material insiste en que lo realmente relevante es la relación entre ellos.
+    - id: cis-01/relacion-entre-crecimiento-maduracion-y-aprendizaje/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 8b995741a271b4c7031049b990ace0c1b857717177d96ea94af206431950a885
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El aprendizaje puede sustituir a la maduración, de modo que una persona que aprende lo suficiente puede desarrollarse correctamente sin madurar.
+          correct: false
+          explanation: "Es falsa: la maduración y el crecimiento son imprescindibles, y el aprendizaje se añade a ellos, no los reemplaza."
+    - id: cis-01/relacion-entre-crecimiento-maduracion-y-aprendizaje/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 8b995741a271b4c7031049b990ace0c1b857717177d96ea94af206431950a885
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Un desarrollo correcto no depende solo del crecimiento: requiere también {{1}}, que consiste en cambios biológicos de tipo cualitativo. A estos dos procesos se suma un elemento fundamental: {{2}}."
+          gaps:
+              - maduración
+              - aprendizaje
+          distractors:
+              - socialización
+              - herencia
+              - adaptación
+          explanation: La maduración reúne los cambios biológicos y cualitativos, mientras que el crecimiento reúne los biológicos y cuantitativos. Para que la persona se desarrolle correctamente se necesitan ambos y, además, el aprendizaje.

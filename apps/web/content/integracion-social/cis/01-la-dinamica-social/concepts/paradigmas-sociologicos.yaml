@@ -62,3 +62,37 @@ activities:
               - text: El método cuantitativo.
                 correct: false
                 explanation: El método cuantitativo es un método de estudio, no un paradigma sociológico.
+    - id: cis-01/paradigmas-sociologicos/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: e8fc8dfdbe5c85a80530d2235274710dae1aece8fe905a6a2a40babd032e6e8b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada paradigma sociológico con la idea que lo identifica.
+          pairs:
+              - left: Funcionalismo
+                right: Las instituciones sociales sirven para satisfacer necesidades de la sociedad
+              - left: Marxismo
+                right: Se conoce como la teoría del conflicto
+              - left: Interaccionismo simbólico
+                right: Destaca la dimensión simbólica de la acción social
+          explanation: "Cada paradigma pone el acento en un aspecto: el funcionalismo en las necesidades sociales, el marxismo en el conflicto y el interaccionismo simbólico en el carácter simbólico de la acción."
+    - id: cis-01/paradigmas-sociologicos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: f32eabead51f9ba1e682ab772d57dfcc1611c53fdc8ca6ac62401ec1072c24b1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La sociología cuenta con un único paradigma principal, el funcionalismo, que es compartido por todos sus estudios.
+          correct: false
+          explanation: "Es falso: hay varios paradigmas sociológicos destacados, como el funcionalismo, el marxismo, el interaccionismo simbólico, el estructuralismo y la teoría de sistemas."

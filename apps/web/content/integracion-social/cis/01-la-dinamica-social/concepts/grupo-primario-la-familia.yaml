@@ -62,3 +62,37 @@ activities:
               - text: Un sistema propio de valores éticos e independencia económica.
                 correct: false
                 explanation: Incorrecta. Según el material, esto se adquiere tras la adolescencia, no en el grupo primario.
+    - id: cis-01/grupo-primario-la-familia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 772ea31bcc05692639a5ba14f53a89e2bd800034fcc8ac08e1971f74a3f14582
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La familia muestra al niño o la niña ciertos comportamientos, actitudes y valores, y además se los {{1}}. Estos se incorporan poco a poco mediante la {{2}} de roles y status.
+          gaps:
+              - exige
+              - internalización
+          distractors:
+              - prohíbe
+              - invención
+              - supresión
+          explanation: El grupo primario no solo exhibe comportamientos, actitudes y valores, también los exige, y se incorporan a través de la internalización de roles y status.
+    - id: cis-01/grupo-primario-la-familia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 3c6ed73b3b5e3a956cb649ffcee1fe614f45ec223593f746a3aaee3c31fd82d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el grupo primario el niño o la niña todavía no se encuentra con reglas ni conflictos, ya que estos aparecen por primera vez al llegar a la escuela.
+          correct: false
+          explanation: Falsa. Es en el grupo primario donde descubre y explora la existencia de reglas y cómo se aplican, y donde surgen los primeros conflictos.

@@ -62,3 +62,37 @@ activities:
               - text: Calculando cuántas recompensas ha recibido por mantener esa actitud.
                 correct: false
                 explanation: El papel de las recompensas es propio de las teorías del aprendizaje.
+    - id: cis-01/formacion-y-cambio-de-actitudes/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 5a72b8a2f0a6d65cf78851e0fa6a673162e9882f9696109dce215f1c458eaca3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: En una campaña para promover la donación de sangre, relaciona cada decisión o dato con el factor de la comunicación persuasiva que representa.
+          pairs:
+              - left: El mensaje lo transmite una médica de un hospital
+                right: Fuente del mensaje
+              - left: Se explica con un tono cercano y mediante una historia
+                right: Modo de expresar el mensaje
+              - left: Quienes lo reciben son jóvenes que nunca han donado
+                right: Características de la audiencia
+          explanation: La eficacia de la comunicación persuasiva depende, entre otros factores, de quién emite el mensaje, cómo se expresa y a quién se dirige.
+    - id: cis-01/formacion-y-cambio-de-actitudes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 9b275aab5d524227325710aad397e1165e65d12c5727e08674cd1cc0779e28d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Desde el análisis atributivo, alguien que advierte que dedica cada semana su tiempo libre a un comedor social puede concluir, a partir de esa conducta, que la solidaridad le importa.
+          correct: true
+          explanation: "Es verdadero: según este análisis, las personas observan sus propios comportamientos y atribuyen lo que sienten a lo que hacen."

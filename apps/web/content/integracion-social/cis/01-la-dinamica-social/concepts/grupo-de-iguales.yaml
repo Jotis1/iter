@@ -62,3 +62,37 @@ activities:
               - text: La persona deja de necesitar agentes de socialización.
                 correct: false
                 explanation: Incorrecta. La socialización continúa después, con asociaciones, organizaciones y medios de comunicación.
+    - id: cis-01/grupo-de-iguales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: c93890ba2a5731e36d53bfa1eb3377a9e3941d5e891bcfd7db8241cd503730ce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los grupos de iguales no empiezan a actuar como agentes socializadores hasta que la persona llega a la adolescencia.
+          correct: false
+          explanation: Falsa. Los grupos de iguales aparecen ya durante la etapa escolar. En la adolescencia lo que ocurre es que ganan peso frente a la familia.
+    - id: cis-01/grupo-de-iguales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: f7e07d292fcea93b135fba544c6d7ffc6d0c31279e1e91af226d3a92e062c84f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la adolescencia, la persona trata de lograr su {{1}} apoyándose en la que consigue de forma {{2}}.
+          gaps:
+              - autoafirmación
+              - grupal
+          distractors:
+              - dependencia
+              - individual
+              - familiar
+          explanation: En esta etapa, en la que los iguales ganan protagonismo, la persona busca su autoafirmación a través de la autoafirmación grupal.
