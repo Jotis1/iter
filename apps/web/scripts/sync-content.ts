@@ -19,7 +19,8 @@ try {
 	const report = await syncContent(prisma, join(import.meta.dirname, "..", "content"));
 	console.log(`Contenido cargado:\n${describeReport(report)}`);
 } catch (error) {
-	console.error(error instanceof Error ? error.message : error);
+	// A refused connection comes as an AggregateError with an empty message: then the whole error says more
+	console.error(error instanceof Error && error.message ? error.message : error);
 	process.exitCode = 1;
 } finally {
 	await prisma.$disconnect();
