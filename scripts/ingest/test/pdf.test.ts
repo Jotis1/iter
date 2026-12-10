@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { checkQuote, pageTexts } from "../src/pdf";
+import { checkPage, checkQuote, pageTexts } from "../src/pdf";
 import { makePdf } from "./make-pdf";
 
 const pdf = makePdf([
@@ -51,5 +51,34 @@ describe("checkQuote", () => {
 
 	it("rejects a quote too short to mean anything", async () => {
 		expect(checkQuote(await pageTexts(pdf), { quote: "rol", page: 2 })).toBeNull();
+	});
+});
+
+describe("checkPage", () => {
+	const page =
+		"Tema 1. La socialización es el proceso por el que una persona aprende las normas del grupo.";
+
+	it("accepts a page in Markdown with the same words", () => {
+		const md =
+			"# Tema 1\n\n**La socialización** es el proceso por el que una persona aprende las normas del grupo.";
+		expect(checkPage(page, md)).toEqual({ invented: [], coverage: 1 });
+	});
+
+	it("names the words that are not on the page", () => {
+		expect(checkPage(page, `${page} Y algo más.`).invented).toEqual(["y", "algo", "más"]);
+	});
+
+	it("measures what the Markdown left out", () => {
+		expect(checkPage(page, "La socialización es el proceso.").coverage).toBeLessThan(0.95);
+	});
+
+	it("accepts a page without the header that repeats on every page", () => {
+		const body = Array.from(
+			{ length: 12 },
+			(_, i) => `Frase número ${i} del contenido de la unidad sobre la dinámica social.`,
+		).join(" ");
+		expect(checkPage(`Contexto de la Intervención Social ${body}`, body).coverage).toBeGreaterThanOrEqual(
+			0.95,
+		);
 	});
 });

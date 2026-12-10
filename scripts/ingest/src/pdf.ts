@@ -20,3 +20,28 @@ export function checkQuote(pages: readonly string[], { quote, page }: Quote): st
 	if (text === undefined || normalizeQuote(quote).length < 12) return null;
 	return quoteAppearsIn(quote, text) ? quoteSha256(quote) : null;
 }
+
+/** The words of a text, normalised like the quotes, without Markdown link targets or comments. */
+export function wordsOf(text: string): string[] {
+	const plain = text.replace(/<!--[\s\S]*?-->/g, " ").replace(/\]\([^)]*\)/g, " ");
+	return normalizeQuote(plain)
+		.split(/[^\p{L}\p{N}]+/u)
+		.filter(Boolean);
+}
+
+/** The share of the page's words the Markdown must keep: the rest is headers and footers it may drop. */
+export const MIN_COVERAGE = 0.95;
+
+/**
+ * Checks the Markdown of one page against the text of that page in the PDF (ingest-api, decision 1): no word that is
+ * not on the page, and at least `MIN_COVERAGE` of the page's words. Order is not checked, because columns and tables
+ * come out of the PDF in a different order.
+ */
+export function checkPage(pageText: string, markdown: string): { invented: string[]; coverage: number } {
+	const page = wordsOf(pageText);
+	const md = new Set(wordsOf(markdown));
+	const onPage = new Set(page);
+	const invented = [...md].filter((w) => !onPage.has(w));
+	const coverage = page.length === 0 ? 1 : page.filter((w) => md.has(w)).length / page.length;
+	return { invented, coverage };
+}

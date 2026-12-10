@@ -74,8 +74,14 @@ export const unitFileSchema = z.strictObject({
 	}),
 	generation: z
 		.strictObject({
+			/** The model that generated the content. */
 			model: z.string().min(1),
-			claude_code: z.string().min(1),
+			/** The model that verified it, when it was another one. */
+			verifier: z.string().min(1).optional(),
+			/** Version of Claude Code, when it generated through the subscription (units before ingest-api always). */
+			claude_code: z.string().min(1).optional(),
+			/** Version of the Anthropic SDK, when it generated through the API. */
+			sdk: z.string().min(1).optional(),
 			pipeline: z.string().min(1),
 			date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "fecha AAAA-MM-DD"),
 		})

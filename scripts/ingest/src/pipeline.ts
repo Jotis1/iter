@@ -1,43 +1,59 @@
-// The ingest of one unit (content-model-and-ingest, decision 6): structure, generation per section, quote checks,
-// verification per section with a clean context, one retry, files and report. Every model call goes through `Model`.
+// The ingest of one unit (content-model-and-ingest, decision 6; ingest-api): the material as Markdown, structure,
+// generation per section, quote checks, verification per section with a clean context and one retry, all kept in the
+// working folder as it finishes, and the unit written in two phases only when it is whole. Every model call goes
+// through `Model`.
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { join, relative, sep } from "node:path";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import {
-	type ContentProblem,
 	conceptFile,
-	loadContent,
 	metaFile,
 	parentNumber,
 	sectionFile,
 	sectionId,
 	slug,
 	unitId,
-	validateActivityData,
 } from "me.jotis.iter.content";
-import type { z } from "zod";
-import { checkReplace, unitPrefix } from "./config";
-import type { Model } from "./model";
-import { checkQuote, pageTexts } from "./pdf";
+import { checkReplace, IngestError, unitPrefix } from "./config";
+import { unitMaterial } from "./material";
+import { type Model, ModelUnavailable } from "./model";
+import { type Billing, costOf, NO_USAGE, type Task } from "./models";
+import { pageTexts } from "./pdf";
 import {
 	type ActivityAnswer,
 	activityAnswer,
+	CONVERSION_SYSTEM_PROMPT,
 	type ConceptAnswer,
 	conceptAnswer,
-	jsonSchemaOf,
+	conversionAnswer,
+	conversionPrompt,
 	type LessonAnswer,
 	lessonAnswer,
-	plainTypography,
-	regenerationPrompt,
 	type SectionContext,
+	type StructureAnswer,
+	SYSTEM_PROMPT,
 	sectionAnswer,
 	sectionPrompt,
 	structureAnswer,
 	structurePrompt,
-	type VerifyItem,
-	verificationAnswer,
-	verificationPrompt,
 } from "./prompts";
+import {
+	type Ask,
+	approved,
+	checks,
+	type Element,
+	emptyReport,
+	type FileOps,
+	type IngestReport,
+	makeAsk,
+	runSections,
+	type Slot,
+	verifyAndRetry,
+	writeUnit,
+} from "./steps";
+import { type RunKey, Work } from "./work";
+
+export type { IngestReport } from "./steps";
 
 export type IngestOptions = {
 	course: string;
@@ -45,168 +61,171 @@ export type IngestOptions = {
 	unit: number;
 	/** Path of the PDF, already checked to be outside the repo. */
 	pdf: string;
-	/** The name the model sees the PDF by, in its working folder. */
+	/** The file name of the PDF, for the sources. */
 	pdfName: string;
 	/** The content folder: apps/web/content. */
 	contentRoot: string;
 	replace: boolean;
 	model: Model;
-	/** Version of Claude Code and of the pipeline, and the model id, for the metadata. */
-	generator: { model: string; claudeCode: string; pipeline: string };
+	/** The working folder of this unit, outside the repo. */
+	workDir: string;
+	/** Throws away the work of an earlier run. */
+	fresh: boolean;
+	/** Only these sections, to measure: the unit is not written. */
+	only: string[] | null;
+	/** What generates, for the metadata of the unit. */
+	generator: { models: Record<Task, string>; claudeCode?: string; sdk?: string; pipeline: string };
+	billing: Billing;
+	/** The command that goes on with this run, for the report. */
+	resumeCommand: string;
 	now: Date;
 	/** How many sections are generated at the same time. */
 	concurrency: number;
 	log?: (message: string) => void;
+	/** Only for the tests: file operations of the two-phase write. */
+	files?: FileOps;
 };
 
-type Status = "draft" | "reviewed";
-type Review = { verdict: "approved" | "rejected"; reasons: string[] };
-type Source = { file: string; page: number; quote_sha256: string };
+/** What both modes need before generating: the report, the working folder, the PDF's pages and the `ask` of the run. */
+export type Prepared = {
+	report: IngestReport;
+	work: Work;
+	pages: string[];
+	sha256: string;
+	ask: Ask;
+};
 
-/** An element after verification: what was generated, its source, its state and its last verdict. */
-type Element<T> = { answer: T; source: Source; status: Status; review: Review };
+/**
+ * Opens the working folder and gets the material as Markdown, converting the PDF only when needed. Returns the report
+ * alone when the model cannot be used.
+ */
+export async function prepare(
+	o: IngestOptions,
+	mode: RunKey["mode"],
+): Promise<Prepared | { stoppedReport: IngestReport }> {
+	const log = o.log ?? (() => {});
+	const bytes = readFileSync(o.pdf);
+	const pages = await pageTexts(bytes);
+	const sha256 = createHash("sha256").update(bytes).digest("hex");
+	const { work, discarded } = Work.open(
+		o.workDir,
+		{ mode, pdfSha256: sha256, pipeline: o.generator.pipeline },
+		o.fresh,
+	);
+	if (discarded) log(`Se descarta el trabajo de una ejecución anterior: ${discarded}.`);
+	const report = emptyReport(
+		mode,
+		unitId(o.module, o.unit),
+		work.run.consumption,
+		o.billing,
+		o.resumeCommand,
+	);
+	report.workDiscarded = discarded;
+	const convertAsk = makeAsk(o.model, work.run.consumption, {
+		system: CONVERSION_SYSTEM_PROMPT,
+		material: null,
+		pdf: o.pdf,
+	});
+	try {
+		const { markdown, converted } = await unitMaterial({
+			pdf: o.pdf,
+			bytes,
+			pages,
+			model: o.generator.models.convert,
+			convert: (first, last) =>
+				convertAsk("convert", conversionAnswer, conversionPrompt(o.pdfName, first, last)),
+			log,
+		});
+		if (converted) work.saveRun();
+		const ask = makeAsk(o.model, work.run.consumption, { system: SYSTEM_PROMPT, material: markdown });
+		return { report, work, pages, sha256, ask };
+	} catch (error) {
+		if (!(error instanceof ModelUnavailable)) throw error;
+		work.saveRun();
+		report.stopped = { reason: error.message, resetsAt: error.resetsAt };
+		return { stoppedReport: report };
+	}
+}
 
+/** A section as the working folder keeps it: everything generated and verified. */
 type SectionResult = {
 	context: SectionContext;
 	lesson: Element<LessonAnswer>;
 	concepts: { concept: Element<ConceptAnswer>; activities: Element<ActivityAnswer>[] }[];
 };
 
-/** What one run did: counts, rejections with reasons, discards, aborted sections and validation problems. */
-export type IngestReport = {
-	unitId: string;
-	unitDir: string | null;
-	counts: Record<"sections" | "concepts" | "activities", { reviewed: number; draft: number }>;
-	rejected: { id: string; reasons: string[] }[];
-	discarded: { where: string; reason: string }[];
-	aborted: { section: string; reason: string }[];
-	problems: ContentProblem[];
+type StructureSaved = {
+	structure: StructureAnswer;
+	sections: StructureAnswer["sections"];
+	discarded: IngestReport["discarded"];
 };
 
-/** Asks the model and checks the answer against its schema; a wrong answer or a failed call is retried once. */
-async function ask<T>(model: Model, schema: z.ZodType<T>, prompt: string): Promise<T> {
-	// The API wants an object at the root of the schema; an activity is an `anyOf`, so it goes inside `value`
-	const inner = jsonSchemaOf(schema);
-	const wrapped = inner.type !== "object";
-	const json = wrapped
-		? { type: "object", properties: { value: inner }, required: ["value"], additionalProperties: false }
-		: inner;
-	let last = "";
-	for (let attempt = 0; attempt < 2; attempt++) {
-		try {
-			const raw = await model({ prompt, schema: json });
-			const parsed = schema.safeParse(wrapped ? (raw as { value?: unknown } | null)?.value : raw);
-			if (parsed.success) return plainTypography(parsed.data);
-			last = parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ");
-		} catch (error) {
-			last = error instanceof Error ? error.message : String(error);
-		}
-	}
-	throw new Error(`la respuesta del modelo no fue válida dos veces (${last})`);
-}
-
-/** Runs `task` over `items` with at most `limit` at a time, keeping the order of the results. */
-async function pool<T, R>(items: readonly T[], limit: number, task: (item: T) => Promise<R>): Promise<R[]> {
-	const results: R[] = new Array(items.length);
-	let next = 0;
-	const worker = async () => {
-		while (next < items.length) {
-			const i = next++;
-			results[i] = await task(items[i] as T);
-		}
-	};
-	await Promise.all(Array.from({ length: Math.max(1, Math.min(limit, items.length)) }, worker));
-	return results;
-}
-
-const approved = (): Review => ({ verdict: "approved", reasons: [] });
-
 /**
- * Generates, checks and verifies one unit and writes its files. Refuses an existing unit without `replace` before any
- * model call. Never touches other units.
+ * Generates, checks and verifies one unit and writes its files when it is whole. Refuses an existing unit without
+ * `replace` before any model call. Never touches other units.
  */
 export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 	const log = o.log ?? (() => {});
 	const moduleDir = join(o.contentRoot, o.course, o.module);
 	const existing = checkReplace(moduleDir, o.unit, o.replace);
-	const id = unitId(o.module, o.unit);
-	const report: IngestReport = {
-		unitId: id,
-		unitDir: null,
-		counts: {
-			sections: { reviewed: 0, draft: 0 },
-			concepts: { reviewed: 0, draft: 0 },
-			activities: { reviewed: 0, draft: 0 },
-		},
-		rejected: [],
-		discarded: [],
-		aborted: [],
-		problems: [],
-	};
+	const prepared = await prepare(o, "generate");
+	if ("stoppedReport" in prepared) return prepared.stoppedReport;
+	const { report, work, pages, sha256, ask } = prepared;
+	const id = report.unitId;
+	const check = checks(report, pages, o.pdfName);
 
-	const bytes = readFileSync(o.pdf);
-	const pages = await pageTexts(bytes);
-	const file = o.pdfName;
-
-	log("Estructura de la unidad...");
-	const structure = await ask(o.model, structureAnswer, structurePrompt(o.pdfName));
-	const numbers = new Set<string>();
-	const sections = structure.sections.filter((s) => {
-		const parent = parentNumber(s.number);
-		const why = numbers.has(s.number)
-			? "numeración repetida"
-			: parent !== null && !numbers.has(parent)
-				? `falta su apartado padre ${parent}`
-				: s.first_page > s.last_page || s.last_page > pages.length
-					? "páginas fuera del PDF"
-					: null;
-		if (why) report.discarded.push({ where: `apartado ${s.number}`, reason: why });
-		else numbers.add(s.number);
-		return why === null;
-	});
+	let saved = work.readStructure<StructureSaved>();
+	if (!saved) {
+		log("Estructura de la unidad...");
+		let structure: StructureAnswer;
+		try {
+			structure = await ask("structure", structureAnswer, structurePrompt());
+		} catch (error) {
+			if (!(error instanceof ModelUnavailable)) throw error;
+			work.saveRun();
+			report.stopped = { reason: error.message, resetsAt: error.resetsAt };
+			return report;
+		}
+		const numbers = new Set<string>();
+		const discarded: IngestReport["discarded"] = [];
+		const sections = structure.sections.filter((s) => {
+			const parent = parentNumber(s.number);
+			const why = numbers.has(s.number)
+				? "numeración repetida"
+				: parent !== null && !numbers.has(parent)
+					? `falta su apartado padre ${parent}`
+					: s.first_page > s.last_page || s.last_page > pages.length
+						? "páginas fuera del PDF"
+						: null;
+			if (why) discarded.push({ where: `apartado ${s.number}`, reason: why });
+			else numbers.add(s.number);
+			return why === null;
+		});
+		saved = { structure, sections, discarded };
+		work.writeStructure(saved);
+	}
+	const { structure, sections } = saved;
+	report.discarded.push(...saved.discarded);
 	const outline = sections.map((s) => `${s.number} ${s.title}`).join("\n");
 
-	/** The source of an answer when its quote is on its page, or `null` after noting the discard. */
-	const sourceOf = (where: string, ref: { quote: string; page: number }): Source | null => {
-		const sha = checkQuote(pages, ref);
-		if (sha === null) {
-			report.discarded.push({ where, reason: `la cita no está en la página ${ref.page}` });
-			return null;
-		}
-		return { file, page: ref.page, quote_sha256: sha };
-	};
+	if (o.only) {
+		const unknown = o.only.filter((n) => !sections.some((s) => s.number === n));
+		if (unknown.length > 0)
+			throw new IngestError(
+				`La unidad no tiene estos apartados: ${unknown.join(", ")}. Tiene: ${sections.map((s) => s.number).join(", ")}.`,
+			);
+		report.only = o.only;
+	}
 
-	/** Whether an activity's data passes its type, noting the discard when it does not. */
-	const validActivity = (where: string, a: ActivityAnswer): boolean => {
-		const problems = validateActivityData(a.type, a.data);
-		if (problems.length > 0)
-			report.discarded.push({
-				where,
-				reason: problems.map((p) => `${p.field}: ${p.message}`).join("; "),
-			});
-		return problems.length === 0;
-	};
-
-	// The activities of a concept are of different types (specs/content-ingest, «Generación por unidad»): the first one
-	// stays and a later one of the same type is discarded, like an element whose quote is not on its page
-	const repeatsType = (
-		where: string,
-		type: string,
-		others: readonly Element<ActivityAnswer>[],
-	): boolean => {
-		if (!others.some((o) => o.answer.type === type)) return false;
-		report.discarded.push({ where, reason: `repite el tipo «${type}» de otra actividad del concepto` });
-		return true;
-	};
-
-	const processSection = async (s: (typeof sections)[number]): Promise<SectionResult | null> => {
+	const processSection = async (s: (typeof sections)[number]): Promise<SectionResult> => {
 		const context: SectionContext = { ...s, outline };
 		const at = `apartado ${s.number}`;
 		log(`Apartado ${s.number} ${s.title}...`);
-		const generated = await ask(o.model, sectionAnswer, sectionPrompt(o.pdfName, context));
+		const generated = await ask("generate", sectionAnswer, sectionPrompt(context));
 
-		const lessonSource = sourceOf(`${at}, lección`, generated.lesson);
-		if (!lessonSource) return null;
+		const lessonSource = check.sourceOf(`${at}, lección`, generated.lesson);
+		if (!lessonSource)
+			throw new Error(`la cita de la lección no está en la página ${generated.lesson.page}`);
 		const result: SectionResult = {
 			context,
 			lesson: { answer: generated.lesson, source: lessonSource, status: "draft", review: approved() },
@@ -214,15 +233,22 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 		};
 		for (const c of generated.concepts) {
 			const where = `${at}, concepto «${c.name}»`;
-			const source = sourceOf(where, c);
+			const source = check.sourceOf(where, c);
 			if (!source) continue;
 			const { activities, ...concept } = c;
 			const kept: Element<ActivityAnswer>[] = [];
 			for (const [ai, a] of activities.entries()) {
 				const aw = `${where}, actividad ${ai + 1}`;
-				if (!validActivity(aw, a)) continue;
-				if (repeatsType(aw, a.type, kept)) continue;
-				const as = sourceOf(aw, a);
+				if (!check.validActivity(aw, a)) continue;
+				if (
+					check.repeatsType(
+						aw,
+						a.type,
+						kept.map((k) => k.answer.type),
+					)
+				)
+					continue;
+				const as = check.sourceOf(aw, a);
 				if (as) kept.push({ answer: a, source: as, status: "draft", review: approved() });
 			}
 			result.concepts.push({
@@ -232,7 +258,6 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 		}
 
 		// Every element of the section, by its key, to verify it and to put the verdict back
-		type Slot = { item: VerifyItem; element: Element<unknown>; schema: z.ZodType<unknown> };
 		const slots: Slot[] = [
 			{
 				item: { key: "leccion", kind: "lección", content: result.lesson.answer },
@@ -258,132 +283,44 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 				});
 			});
 		});
-
-		const verify = async (batch: readonly Slot[]) => {
-			const answer = await ask(
-				o.model,
-				verificationAnswer,
-				verificationPrompt(
-					o.pdfName,
-					context,
-					batch.map((b) => b.item),
-				),
-			);
-			const byKey = new Map(answer.verdicts.map((v) => [v.key, v]));
-			return batch.map((b): Review => {
-				const v = byKey.get(b.item.key);
-				if (!v)
-					return {
-						verdict: "rejected",
-						reasons: ["El verificador no dio veredicto para este elemento."],
-					};
-				return v.verdict === "approved"
-					? approved()
-					: {
-							verdict: "rejected",
-							reasons: v.reasons.length > 0 ? v.reasons : ["Rechazado sin motivos."],
-						};
-			});
-		};
-
-		const first = await verify(slots);
-		const retry: Slot[] = [];
-		slots.forEach((slot, i) => {
-			const review = first[i] as Review;
-			slot.element.review = review;
-			slot.element.status = review.verdict === "approved" ? "reviewed" : "draft";
-			if (review.verdict === "rejected") retry.push(slot);
+		await verifyAndRetry({
+			ask,
+			context,
+			slots,
+			checks: check,
+			// The other activities of the concept an activity belongs to
+			siblingTypes: (slot) =>
+				result.concepts
+					.find((c) => c.activities.includes(slot.element as Element<ActivityAnswer>))
+					?.activities.filter((a) => a !== slot.element)
+					.map((a) => a.answer.type) ?? [],
+			report,
 		});
-
-		// The other activities of the concept an activity belongs to
-		const siblingsOf = (slot: Slot): Element<ActivityAnswer>[] =>
-			result.concepts
-				.find((c) => c.activities.includes(slot.element as Element<ActivityAnswer>))
-				?.activities.filter((a) => a !== slot.element) ?? [];
-
-		// One retry: regenerate each rejected element with the reasons, check it and verify all of them again
-		const regenerated: Slot[] = [];
-		for (const slot of retry) {
-			const where = `${at}, ${slot.item.kind} ${slot.item.key} (reintento)`;
-			try {
-				const fresh = (await ask(
-					o.model,
-					slot.schema,
-					regenerationPrompt(o.pdfName, context, slot.item, slot.element.review.reasons),
-				)) as { quote: string; page: number };
-				if (slot.item.kind === "actividad" && !validActivity(where, fresh as ActivityAnswer))
-					continue;
-				if (
-					slot.item.kind === "actividad" &&
-					repeatsType(where, (fresh as ActivityAnswer).type, siblingsOf(slot))
-				)
-					continue;
-				const source = sourceOf(where, fresh);
-				if (!source) continue;
-				const content =
-					slot.item.kind === "actividad"
-						? { concepto: (slot.item.content as { concepto: string }).concepto, ...fresh }
-						: fresh;
-				regenerated.push({
-					...slot,
-					item: { ...slot.item, content },
-					element: { ...slot.element, answer: fresh, source },
-				});
-			} catch (error) {
-				report.discarded.push({
-					where,
-					reason: error instanceof Error ? error.message : String(error),
-				});
-			}
-		}
-		if (regenerated.length > 0) {
-			const second = await verify(regenerated);
-			regenerated.forEach((slot, i) => {
-				const review = second[i] as Review;
-				// Copy the new version into the element the section holds
-				const target = slot.element;
-				const original = retry.find((r) => r.item.key === slot.item.key)?.element;
-				if (!original) return;
-				original.answer = target.answer;
-				original.source = target.source;
-				original.review = review;
-				original.status = review.verdict === "approved" ? "reviewed" : "draft";
-			});
-		}
 		return result;
 	};
 
-	const results = await pool(sections, o.concurrency, async (s) => {
-		try {
-			return await processSection(s);
-		} catch (error) {
-			report.aborted.push({
-				section: `${s.number} ${s.title}`,
-				reason: error instanceof Error ? error.message : String(error),
-			});
-			return null;
-		}
+	const wanted = o.only ? sections.filter((s) => o.only?.includes(s.number)) : sections;
+	const done = new Set(work.sections());
+	const todo = wanted.filter((s) => !done.has(s.number));
+	if (done.size > 0 && todo.length < wanted.length)
+		log(`Se retoma la ejecución: ${wanted.length - todo.length} apartados ya estaban hechos.`);
+	await runSections(todo, o.concurrency, report, async (s) => {
+		work.writeSection(s.number, await processSection(s));
 	});
+	work.saveRun();
 
-	// A section that did not make it takes its subsections with it: the hierarchy must stay whole
-	const kept = new Set<string>();
-	const done: SectionResult[] = [];
-	results.forEach((r, i) => {
-		const s = sections[i];
-		if (!r || !s) return;
-		const parent = parentNumber(s.number);
-		if (parent !== null && !kept.has(parent)) {
-			report.discarded.push({
-				where: `apartado ${s.number}`,
-				reason: `su apartado padre ${parent} no se generó`,
-			});
-			return;
-		}
-		kept.add(s.number);
-		done.push(r);
-	});
+	const results = sections.map((s) => work.readSection<SectionResult>(s.number));
+	report.missing = sections.filter((_, i) => !results[i]).map((s) => `${s.number} ${s.title}`);
+	if (report.stopped || report.only || report.missing.length > 0) {
+		countAll(
+			report,
+			id,
+			results.filter((r): r is SectionResult => r !== null),
+		);
+		return report;
+	}
 
-	// Files: course and module only when missing; the unit replaces the old one only with --replace
+	// Course and module only when missing
 	const courseFile = join(o.contentRoot, o.course, "course.yaml");
 	if (!existsSync(courseFile)) {
 		mkdirSync(join(o.contentRoot, o.course), { recursive: true });
@@ -405,37 +342,81 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 			}),
 		);
 	}
-	if (existing) rmSync(existing, { recursive: true, force: true });
-	const unitDir = join(moduleDir, `${unitPrefix(o.unit)}${slug(structure.unit_title)}`);
-	mkdirSync(join(unitDir, "sections"), { recursive: true });
-	mkdirSync(join(unitDir, "concepts"), { recursive: true });
-	report.unitDir = relative(o.contentRoot, unitDir).split(sep).join("/");
-	writeFileSync(
-		join(unitDir, "unit.yaml"),
-		metaFile({
-			id,
-			number: o.unit,
-			title: structure.unit_title,
-			material: { file, sha256: createHash("sha256").update(bytes).digest("hex") },
-			generation: {
-				model: o.generator.model,
-				claude_code: o.generator.claudeCode,
-				pipeline: o.generator.pipeline,
-				date: o.now.toISOString().slice(0, 10),
-			},
+
+	const name = `${unitPrefix(o.unit)}${slug(structure.unit_title)}`;
+	const all = results as SectionResult[];
+	const written = writeUnit({
+		contentRoot: o.contentRoot,
+		course: o.course,
+		module: o.module,
+		existing,
+		name,
+		files: o.files,
+		build: (dir) => {
+			mkdirSync(join(dir, "sections"), { recursive: true });
+			mkdirSync(join(dir, "concepts"), { recursive: true });
+			writeFileSync(
+				join(dir, "unit.yaml"),
+				metaFile({
+					id,
+					number: o.unit,
+					title: structure.unit_title,
+					material: { file: o.pdfName, sha256 },
+					generation: {
+						model: o.generator.models.generate,
+						verifier: o.generator.models.verify,
+						...(o.generator.claudeCode ? { claude_code: o.generator.claudeCode } : {}),
+						...(o.generator.sdk ? { sdk: o.generator.sdk } : {}),
+						pipeline: o.generator.pipeline,
+						date: o.now.toISOString().slice(0, 10),
+					},
+				}),
+			);
+			writeSections(dir, id, all);
+		},
+	});
+	countAll(report, id, all);
+	if (written.problems.length > 0 || written.error) {
+		report.problems = written.problems;
+		if (written.error) report.problems.push({ file: name, message: written.error });
+		return report;
+	}
+	report.written = true;
+	report.unitDir = `${o.course}/${o.module}/${name}`;
+	report.leftover = written.leftover;
+	work.remove();
+	return report;
+}
+
+/** The concept file names of the unit, in order, the same every time they are computed. */
+function conceptNames(id: string, results: readonly SectionResult[]): string[][] {
+	const taken = new Set<string>();
+	return results.map((r) =>
+		r.concepts.map(({ concept }) => {
+			let name = slug(concept.answer.name) || "concepto";
+			for (let n = 2; taken.has(`${id}/${name}`); n++) name = `${slug(concept.answer.name)}-${n}`;
+			taken.add(`${id}/${name}`);
+			return name;
 		}),
 	);
+}
 
-	const conceptIds = new Set<string>();
-	const count = (key: keyof IngestReport["counts"], e: Element<unknown>, eid: string) => {
-		report.counts[key][e.status]++;
-		if (e.status === "draft") report.rejected.push({ id: eid, reasons: e.review.reasons });
-	};
-	for (const r of done) {
+/** The id of each activity of a concept: its type and its number among those of its type. */
+function activityIds(cid: string, activities: readonly Element<ActivityAnswer>[]): string[] {
+	const perType = new Map<string, number>();
+	return activities.map((a) => {
+		const n = (perType.get(a.answer.type) ?? 0) + 1;
+		perType.set(a.answer.type, n);
+		return `${cid}/${a.answer.type}-${n}`;
+	});
+}
+
+function writeSections(dir: string, id: string, results: readonly SectionResult[]): void {
+	const names = conceptNames(id, results);
+	results.forEach((r, ri) => {
 		const sid = sectionId(id, r.context.number);
-		count("sections", r.lesson as Element<unknown>, sid);
 		writeFileSync(
-			join(unitDir, "sections", `${r.context.number.replaceAll(".", "-")}-${slug(r.context.title)}.md`),
+			join(dir, "sections", `${r.context.number.replaceAll(".", "-")}-${slug(r.context.title)}.md`),
 			sectionFile(
 				{
 					id: sid,
@@ -449,28 +430,11 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 			),
 		);
 		r.concepts.forEach(({ concept, activities }, i) => {
-			let name = slug(concept.answer.name) || "concepto";
-			for (let n = 2; conceptIds.has(`${id}/${name}`); n++) name = `${slug(concept.answer.name)}-${n}`;
+			const name = names[ri]?.[i] as string;
 			const cid = `${id}/${name}`;
-			conceptIds.add(cid);
-			count("concepts", concept as Element<unknown>, cid);
-			const perType = new Map<string, number>();
-			const entries = activities.map((a) => {
-				const n = (perType.get(a.answer.type) ?? 0) + 1;
-				perType.set(a.answer.type, n);
-				const aid = `${cid}/${a.answer.type}-${n}`;
-				count("activities", a as Element<unknown>, aid);
-				return {
-					id: aid,
-					type: a.answer.type,
-					status: a.status,
-					source: a.source,
-					review: a.review,
-					data: a.answer.data,
-				};
-			});
+			const ids = activityIds(cid, activities);
 			writeFileSync(
-				join(unitDir, "concepts", `${name}.yaml`),
+				join(dir, "concepts", `${name}.yaml`),
 				conceptFile({
 					id: cid,
 					section: sid,
@@ -480,21 +444,69 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 					status: concept.status,
 					source: concept.source,
 					review: concept.review,
-					activities: entries,
+					activities: activities.map((a, j) => ({
+						id: ids[j] as string,
+						type: a.answer.type,
+						status: a.status,
+						source: a.source,
+						review: a.review,
+						data: a.answer.data,
+					})),
 				}),
 			);
 		});
-	}
-
-	report.problems = loadContent(o.contentRoot).problems;
-	return report;
+	});
 }
 
-/** The report of a run, in Spanish and in Markdown, with the rejections first: it goes into the PR description. */
+/** Counts every element by its state and lists what stayed in draft, with its reasons. */
+function countAll(report: IngestReport, id: string, results: readonly SectionResult[]): void {
+	const names = conceptNames(id, results);
+	const count = (key: keyof IngestReport["counts"], e: Element<unknown>, eid: string) => {
+		report.counts[key][e.status]++;
+		if (e.status === "draft") report.rejected.push({ id: eid, reasons: e.review.reasons });
+	};
+	results.forEach((r, ri) => {
+		count("sections", r.lesson as Element<unknown>, sectionId(id, r.context.number));
+		r.concepts.forEach(({ concept, activities }, i) => {
+			const cid = `${id}/${names[ri]?.[i]}`;
+			count("concepts", concept as Element<unknown>, cid);
+			const ids = activityIds(cid, activities);
+			activities.forEach((a, j) => {
+				count("activities", a as Element<unknown>, ids[j] as string);
+			});
+		});
+	});
+}
+
+const thousands = (n: number) => n.toLocaleString("es-ES");
+const dollars = (n: number) =>
+	`${n.toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} $`;
+
+/** The report of a run, in Spanish and in Markdown, with what needs attention first: it goes into the PR description. */
 export function formatReport(r: IngestReport): string {
-	const lines: string[] = [`## Ingesta de la unidad ${r.unitId}`, ""];
+	const title = r.mode === "add-activities" ? "Actividades nuevas de la unidad" : "Ingesta de la unidad";
+	const lines: string[] = [`## ${title} ${r.unitId}`, ""];
+	if (r.workDiscarded)
+		lines.push(`Se descartó el trabajo de una ejecución anterior: ${r.workDiscarded}.`, "");
+	if (r.stopped) {
+		lines.push("### Parada antes de terminar", "", `Motivo: ${r.stopped.reason}`);
+		if (r.stopped.resetsAt) lines.push(`Se repone: ${r.stopped.resetsAt}.`);
+		lines.push("", `Lo hecho está guardado. Para seguir: \`${r.resumeCommand}\``, "");
+	}
+	if (r.only)
+		lines.push(
+			`### Solo los apartados ${r.only.join(", ")}`,
+			"",
+			"La unidad no se escribe hasta tener todos sus apartados; lo generado queda guardado para la ejecución completa.",
+			"",
+		);
+	else if (!r.written && r.missing.length > 0) {
+		lines.push(`### Sin escribir: faltan ${r.missing.length} apartados`, "");
+		for (const m of r.missing) lines.push(`- ${m}`);
+		lines.push("", `La unidad del repo no ha cambiado. Para seguir: \`${r.resumeCommand}\``, "");
+	}
 	if (r.problems.length > 0) {
-		lines.push("### El contenido no valida", "");
+		lines.push("### El contenido no valida: no se ha escrito", "");
 		for (const p of r.problems)
 			lines.push(`- \`${p.file}\`${p.field ? ` (${p.field})` : ""}: ${p.message}`);
 		lines.push("");
@@ -510,16 +522,47 @@ export function formatReport(r: IngestReport): string {
 		for (const x of r.aborted) lines.push(`- ${x.section}: ${x.reason}`);
 	}
 	const c = r.counts;
-	lines.push(
-		"",
-		"### Generado",
-		"",
-		"| | En `reviewed` | En `draft` |",
-		"| --- | --- | --- |",
-		`| Apartados | ${c.sections.reviewed} | ${c.sections.draft} |`,
-		`| Conceptos | ${c.concepts.reviewed} | ${c.concepts.draft} |`,
-		`| Actividades | ${c.activities.reviewed} | ${c.activities.draft} |`,
-	);
-	if (r.unitDir) lines.push("", `Archivos en \`apps/web/content/${r.unitDir}\`.`);
+	lines.push("", "### Generado", "", "| | En `reviewed` | En `draft` |", "| --- | --- | --- |");
+	if (r.mode === "generate")
+		lines.push(
+			`| Apartados | ${c.sections.reviewed} | ${c.sections.draft} |`,
+			`| Conceptos | ${c.concepts.reviewed} | ${c.concepts.draft} |`,
+		);
+	lines.push(`| Actividades | ${c.activities.reviewed} | ${c.activities.draft} |`);
+	lines.push(...formatConsumption(r));
+	if (r.written && r.unitDir) lines.push("", `Archivos en \`apps/web/content/${r.unitDir}\`.`);
+	if (r.leftover) lines.push("", `No se pudo borrar la unidad anterior: borra a mano \`${r.leftover}\`.`);
 	return lines.join("\n");
+}
+
+function formatConsumption(r: IngestReport): string[] {
+	const lines = [
+		"",
+		"### Consumo",
+		"",
+		r.billing.batch
+			? "Coste estimado con los precios de la API de lotes; la factura real está en la Claude Console."
+			: "Coste equivalente a los precios de la API, para comparar: con la suscripción no se paga por token.",
+		"",
+		"| Modelo | Entrada | Escritura en caché | Lectura de caché | Salida | Coste |",
+		"| --- | --- | --- | --- | --- | --- |",
+	];
+	let total = 0;
+	let unknownPrice = false;
+	const sum = { ...NO_USAGE };
+	for (const [model, u] of Object.entries(r.consumption.byModel)) {
+		const cost = costOf(model, u, r.billing);
+		if (cost === null) unknownPrice = true;
+		else total += cost;
+		for (const k of Object.keys(sum) as (keyof typeof sum)[]) sum[k] += u[k];
+		lines.push(
+			`| ${model} | ${thousands(u.input_tokens)} | ${thousands(u.cache_creation_input_tokens)} | ${thousands(u.cache_read_input_tokens)} | ${thousands(u.output_tokens)} | ${cost === null ? "sin precio" : dollars(cost)} |`,
+		);
+	}
+	lines.push(
+		`| **Total** | ${thousands(sum.input_tokens)} | ${thousands(sum.cache_creation_input_tokens)} | ${thousands(sum.cache_read_input_tokens)} | ${thousands(sum.output_tokens)} | ${dollars(total)}${unknownPrice ? " y lo que no tiene precio" : ""} |`,
+	);
+	if (r.consumption.unknownCalls > 0)
+		lines.push("", `${r.consumption.unknownCalls} llamadas no dieron su consumo: no están en la tabla.`);
+	return lines;
 }

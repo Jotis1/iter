@@ -127,7 +127,8 @@
 ### 6. Ejecución que se retoma
 
 - **Carpeta de trabajo:** `<ITER_SOURCES_DIR>/.iter-ingest/<id de la unidad>/`, fuera del repo. Guarda:
-  - `run.json`: el modo, el SHA-256 del PDF, la versión del pipeline, el consumo acumulado y, con la API, los lotes en curso;
+  - `run.json`: el modo, el SHA-256 del PDF, la versión del pipeline y el consumo acumulado;
+  - `batches.json`, solo con la API: los lotes enviados y aún sin recoger, con el hash de cada petición. Va aparte porque lo escribe el modelo de la API, no el pipeline;
   - `structure.json`: la estructura de la unidad;
   - `sections/<número>.json`, uno por apartado, con todo lo generado y verificado.
 - **Cada archivo se escribe al terminar su paso:** primero en un temporal y después se renombra, para que un corte a mitad no deje un JSON roto.
