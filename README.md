@@ -43,6 +43,8 @@ El contenido de los cursos vive en [`apps/web/content/`](apps/web/content/README
 
 El material original de los cursos no está en el repositorio: solo se cita por página y por el hash de la cita.
 
+Con sesión, cada curso se lee en `/courses/<curso>`: sus unidades, el índice de apartados y cada apartado con su texto y sus tests al final. Cada test se corrige en el servidor al responderlo, y cada respuesta queda guardada en la cuenta con su fecha; un apartado cuenta como leído cuando se han respondido todos sus tests.
+
 ## Puesta en marcha
 
 Lo hace el responsable del proyecto, una vez. Los agentes no tocan estas cuentas.

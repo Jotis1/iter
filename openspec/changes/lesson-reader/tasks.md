@@ -42,7 +42,7 @@
 
 ## 6. Comprobación final
 
-- [ ] 6.1 Actualizar `AGENTS.md` y `README.md` con las rutas del lector y el contrato ampliado de los tipos de actividad. Verificar: `bun run check:dev` pasa.
+- [x] 6.1 Actualizar `AGENTS.md` y `README.md` con las rutas del lector y el contrato ampliado de los tipos de actividad. Verificar: `bun run check:dev` pasa.
 - [ ] 6.2 Pasar todo antes de subir: `bun run lint`, `typecheck`, `test`, `test:db`, `test:e2e`, `check:dev`, `check:ci`, `check:weight`, `test:lighthouse` y `openspec validate --strict`. Verificar: todo en verde y la puerta «CI» de la PR en verde.
 - [ ] 6.3 Ver en la vista previa de Vercel la unidad 1 de CIS: responder los tests de un apartado y comprobar que queda leído. Verificar: captura o nota en la PR.
 
