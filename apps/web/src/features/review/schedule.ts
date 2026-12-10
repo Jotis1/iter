@@ -49,10 +49,14 @@ export function schedule(answers: readonly ScheduledAnswer[]): Map<string, Slot>
 }
 
 /**
- * Which test of a concept to ask in a review (specs/spaced-repetition, «Qué test se pregunta»): the first one never
- * answered, or else the one whose last answer is oldest. `tests` go in reading order, which breaks ties.
+ * Which activity of a concept to ask in a review, of whatever type (specs/spaced-repetition, «Qué actividad se
+ * pregunta»): the first one never answered, or else the one whose last answer is oldest. `activities` go in reading
+ * order, which breaks ties.
  */
-export function pickTest(tests: readonly string[], answers: readonly ScheduledAnswer[]): string | undefined {
+export function pickActivity(
+	activities: readonly string[],
+	answers: readonly ScheduledAnswer[],
+): string | undefined {
 	const last = new Map<string, number>();
 	for (const answer of answers) {
 		const time = answer.at.getTime();
@@ -61,10 +65,10 @@ export function pickTest(tests: readonly string[], answers: readonly ScheduledAn
 	}
 	let best: string | undefined;
 	let bestTime = Number.POSITIVE_INFINITY;
-	for (const test of tests) {
-		const time = last.get(test) ?? Number.NEGATIVE_INFINITY;
+	for (const activity of activities) {
+		const time = last.get(activity) ?? Number.NEGATIVE_INFINITY;
 		if (time < bestTime) {
-			best = test;
+			best = activity;
 			bestTime = time;
 		}
 	}

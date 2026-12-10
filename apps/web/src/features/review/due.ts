@@ -3,9 +3,9 @@
 // are still history of that idea (design, decision 3). Only visible concepts with a visible test are due.
 import { visibleConcepts } from "@/features/reader/content";
 import type { PrismaClient } from "@/lib/generated/prisma/client";
-import { dayOf, pickTest, type ScheduledAnswer, schedule } from "./schedule";
+import { dayOf, pickActivity, type ScheduledAnswer, schedule } from "./schedule";
 
-/** A concept due today: its section, the test to ask and how many days late it is (0 when due today). */
+/** A concept due today: its section, the activity to ask and how many days late it is (0 when due today). */
 export type DueConcept = { conceptId: string; sectionId: string; activityId: string; overdue: number };
 
 /**
@@ -48,7 +48,7 @@ export async function dueConcepts(
 		for (const concept of unitConcepts) {
 			const slot = slots.get(concept.id);
 			if (!slot || slot.due > today) continue;
-			const activityId = pickTest(
+			const activityId = pickActivity(
 				concept.activities,
 				answers.filter((a) => a.conceptId === concept.id),
 			);

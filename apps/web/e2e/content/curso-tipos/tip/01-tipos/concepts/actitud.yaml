@@ -1,0 +1,43 @@
+id: tip-01/actitud
+section: tip-01/1
+order: 1
+name: actitud
+definition: Forma aprendida de responder ante un objeto o una idea.
+status: reviewed
+source:
+    file: E2E_02.pdf
+    page: 1
+    quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: tip-01/actitud/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: E2E_02.pdf
+          page: 1
+          quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las actitudes son innatas.
+          correct: false
+          explanation: Las actitudes se aprenden de los grupos.
+    - id: tip-01/actitud/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: E2E_02.pdf
+          page: 1
+          quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La {{1}} es una forma aprendida de responder ante un {{2}}."
+          gaps: [actitud, objeto o idea]
+          distractors: [instinto, reflejo]
+          explanation: Así define el material la actitud.

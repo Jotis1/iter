@@ -46,6 +46,8 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 - **Fusionar es publicar.** El último paso de `vercel-build` (`scripts/sync-content.ts`) valida la carpeta y carga lo que está en `reviewed`, en una transacción. Si algo no valida, el despliegue falla sin tocar la base de datos.
 - Lo que está en `draft` nunca se carga. Lo que se quita o vuelve a `draft` queda retirado (`retiredAt`), no se borra.
 - Un agente no pasa nada a `reviewed` a mano: eso lo hace el verificador del pipeline.
+- **Tipos de actividad:** `test`, `true-false` (verdadero o falso), `matching` (emparejar), `ordering` (ordenar) y `gaps` (completar huecos). Se corrigen todo o nada, con el detalle de cada pieza. Los componentes de los cuatro últimos comparten `src/features/activities/answer.tsx`.
+- **Ninguna pieza que llega al navegador dice su lugar en la solución:** emparejar, ordenar y huecos nombran por su texto lo que su índice delataría, y por eso sus textos no se repiten.
 - Un tipo de actividad nuevo es una carpeta en `packages/content/src/activities/` con su contrato completo (esquema, generación, validación, rúbrica, `prompt`, `answer` y `grade`), una línea en su `index.ts` y su componente en `apps/web/src/features/activities/registry.tsx`. El componente avisa de cada corrección con `useActivityEvents().onResult`. Nada más cambia: un test de la app falla si un tipo registrado no tiene componente.
 - El material original nunca entra en el repo: se cita por archivo, página y SHA-256 de la cita.
 
@@ -64,7 +66,7 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 - **Cajas de Leitner por concepto** (`src/features/review/schedule.ts`): vuelve a 1, 3, 7, 16 o 35 días. Un fallo lo devuelve a la caja 1; un acierto lo sube solo si ya tocaba.
 - **El calendario se calcula** a partir de `activity_answer`, sin tabla propia: cambiar una regla no migra nada. Las respuestas a tests retirados siguen contando.
 - **«Hoy»** son días naturales de `Europe/Madrid`. Las funciones reciben `now`, para probarlas.
-- **El test baraja sus opciones** en cada visita: el `prompt` recibe `random` y cada opción lleva su índice en el archivo como `id`, que es lo que manda la respuesta.
+- **Las actividades se barajan** en cada visita: el `prompt` recibe `random`. El test nombra cada opción por su índice en el archivo (`id`); los tipos donde el índice es la solución, por su texto.
 - **Un componente de actividad** llama a `useActivityEvents().onResult` tras corregir: el repaso lo escucha para ofrecer la siguiente pregunta.
 - **Los e2e del repaso** escriben respuestas con fechas pasadas (`apps/web/e2e/answers.ts`).
 
@@ -82,7 +84,7 @@ bun run ingest --course integracion-social --module cis --unit 1 --pdf "CIS_01_C
 bun run ingest --help              # todas las opciones
 ```
 
-- **Qué hace:** lee el PDF, pide a Claude Code la estructura y el contenido de cada apartado, comprueba cada cita contra el texto del PDF, pasa cada apartado por un verificador con el contexto limpio y un reintento, escribe los archivos en `apps/web/content/<curso>/<módulo>/` y muestra el informe en español.
+- **Qué hace:** lee el PDF, pide a Claude Code la estructura y el contenido de cada apartado (su lección, sus conceptos y tres actividades por concepto, de tipos distintos), comprueba cada cita contra el texto del PDF, pasa cada apartado por un verificador con el contexto limpio y un reintento, escribe los archivos en `apps/web/content/<curso>/<módulo>/` y muestra el informe en español.
 - **Qué necesita en local:**
   - `ITER_SOURCES_DIR` en `scripts/ingest/.env` (copia `scripts/ingest/.env.example`): la carpeta del material, fuera del repo. Si está dentro, se niega.
   - Claude Code instalado y con sesión iniciada. Cada llamada es `claude -p` con Opus, solo la herramienta Read, sin servidores MCP ni ajustes del usuario, en una carpeta temporal con una copia del PDF.

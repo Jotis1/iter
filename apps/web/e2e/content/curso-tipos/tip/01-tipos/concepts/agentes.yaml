@@ -1,0 +1,31 @@
+id: tip-01/agentes
+section: tip-01/1
+order: 3
+name: agentes
+definition: Agentes de socialización y su papel.
+status: reviewed
+source:
+    file: E2E_02.pdf
+    page: 1
+    quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: tip-01/agentes/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: E2E_02.pdf
+          page: 1
+          quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada agente con su papel.
+          pairs:
+              - { left: Familia, right: Socialización primaria }
+              - { left: Escuela, right: Normas fuera de casa }
+              - { left: Medios, right: Modelos de conducta }
+          explanation: Cada agente socializa de una forma distinta.
