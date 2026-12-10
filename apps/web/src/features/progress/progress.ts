@@ -1,6 +1,7 @@
 // How far a person has got (specs/study-progress, «Apartado leído» and «Avance visible»). Nothing is stored about
 // sections: a section is read when every one of its visible activities has at least one answer of the account, so a
 // new test makes it pending again and a retired one stops counting (design.md of lesson-reader, decision 6).
+import { activityType } from "me.jotis.iter.content";
 import { visibleActivities } from "@/features/reader/content";
 import type { PrismaClient } from "@/lib/generated/prisma/client";
 
@@ -58,4 +59,31 @@ export function sumProgress(units: Iterable<UnitProgress>): { read: number; tota
 		total += unit.total;
 	}
 	return { read, total };
+}
+
+/**
+ * The correction of the last answer of the user to each activity, by activity id: what the reader shows for a test
+ * already answered. An answer that the activity no longer accepts (its options changed) counts as not answered.
+ */
+export async function lastResults(
+	prisma: PrismaClient,
+	userId: string,
+	activities: readonly { id: string; type: string; data: unknown }[],
+): Promise<Map<string, { correct: boolean; feedback: unknown }>> {
+	const result = new Map<string, { correct: boolean; feedback: unknown }>();
+	if (activities.length === 0) return result;
+	const rows = await prisma.activityAnswer.findMany({
+		where: { userId, activityId: { in: activities.map((a) => a.id) } },
+		orderBy: { answeredAt: "desc" },
+		distinct: ["activityId"],
+		select: { activityId: true, answer: true },
+	});
+	for (const row of rows) {
+		const activity = activities.find((a) => a.id === row.activityId);
+		const type = activity && activityType(activity.type);
+		if (!activity || !type) continue;
+		const checked = type.checkAnswer(activity.data, row.answer);
+		if (checked.ok) result.set(activity.id, type.grade(activity.data, checked.answer));
+	}
+	return result;
 }

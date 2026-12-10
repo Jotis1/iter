@@ -42,6 +42,21 @@ export const es = {
 		signOut: "Cerrar sesión",
 		signOutFailed: "No se ha podido cerrar la sesión. Vuelve a intentarlo.",
 	},
+	reader: {
+		home: "Inicio",
+		moduleTitle: "{code}: {title}",
+		unitTitle: "Unidad {number}: {title}",
+		sectionTitle: "{number}. {title}",
+		progress: "{read} de {total} apartados leídos",
+		progressLabel: "Avance en {title}",
+		sectionsTitle: "Apartados",
+		read: "Leído",
+		practiceTitle: "Practica",
+		activityPosition: "Pregunta {n} de {total}",
+		pager: "Apartado anterior y siguiente",
+		previous: "Anterior",
+		next: "Siguiente",
+	},
 	test: {
 		multiple: "Hay varias correctas: márcalas todas.",
 		check: "Comprobar",
@@ -62,10 +77,13 @@ export const es = {
 		metaTitle: "Privacidad",
 		metaDescription: "Qué datos guarda Iter de tu cuenta, para qué y cómo pedir que se borren.",
 		title: "Privacidad",
-		intro: "Iter guarda lo justo para saber que eres tú y, más adelante, tu progreso. Nada más.",
+		intro: "Iter guarda lo justo para saber que eres tú y lo que llevas estudiado. Nada más.",
 		whatTitle: "Qué guardamos",
 		whatBody:
 			"De tu cuenta de Google: tu nombre, tu correo y tu foto. De tu sesión: cuándo empieza y caduca, la dirección IP y el navegador desde el que entras.",
+		studyTitle: "Qué guardamos de lo que estudias",
+		studyBody:
+			"Cada respuesta que das a una actividad: qué marcaste, si acertaste y cuándo. Con eso sabemos qué apartados llevas leídos y, más adelante, qué te toca repasar. Se borran con tu cuenta.",
 		whyTitle: "Para qué",
 		whyBody:
 			"Para abrirte la sesión, saludarte por tu nombre y guardar lo que estudias. No lo vendemos, no lo compartimos y no hay publicidad ni analítica de terceros.",

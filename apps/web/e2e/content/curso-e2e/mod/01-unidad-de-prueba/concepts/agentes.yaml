@@ -1,0 +1,58 @@
+id: mod-01/agentes
+section: mod-01/1.1
+order: 1
+name: agentes
+definition: Definición de agentes.
+status: reviewed
+source:
+    file: E2E_01.pdf
+    page: 1
+    quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: mod-01/agentes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: E2E_01.pdf
+          page: 1
+          quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles son agentes de socialización?
+          options:
+              - text: La familia
+                correct: true
+                explanation: Es el primer agente.
+              - text: La escuela
+                correct: true
+                explanation: Socializa fuera de casa.
+              - text: El clima
+                correct: false
+                explanation: No es un agente social.
+    - id: mod-01/agentes/test-2
+      type: test
+      status: reviewed
+      source:
+          file: E2E_01.pdf
+          page: 1
+          quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué agente actúa primero?
+          options:
+              - text: La familia
+                correct: true
+                explanation: Actúa desde el nacimiento.
+              - text: El trabajo
+                correct: false
+                explanation: Llega mucho después.
+              - text: La televisión
+                correct: false
+                explanation: No es el primero.

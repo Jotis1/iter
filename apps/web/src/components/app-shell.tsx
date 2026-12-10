@@ -11,7 +11,8 @@ export function AppShell({
 	children,
 }: {
 	user: { name: string; email: string; image?: string | null };
-	current: "home";
+	/** The item of the header that is the current page, if any: the reader pages are under none. */
+	current?: "home";
 	children: ReactNode;
 }) {
 	return (

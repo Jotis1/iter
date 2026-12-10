@@ -1,0 +1,36 @@
+id: mod-01/socializacion
+section: mod-01/1
+order: 1
+name: socializacion
+definition: Definición de socializacion.
+status: reviewed
+source:
+    file: E2E_01.pdf
+    page: 1
+    quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: mod-01/socializacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: E2E_01.pdf
+          page: 1
+          quote_sha256: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué es la socialización?
+          options:
+              - text: La adaptación de una persona a un grupo
+                correct: true
+                explanation: Es la definición del apartado.
+              - text: El crecimiento físico de una persona
+                correct: false
+                explanation: Eso es el desarrollo físico.
+              - text: Un trastorno de la conducta
+                correct: false
+                explanation: No tiene que ver con la socialización.

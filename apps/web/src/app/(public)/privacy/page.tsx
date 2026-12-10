@@ -10,6 +10,7 @@ export const metadata: Metadata = publicMetadata(
 
 const SECTIONS = [
 	{ title: "privacy.whatTitle", body: "privacy.whatBody" },
+	{ title: "privacy.studyTitle", body: "privacy.studyBody" },
 	{ title: "privacy.whyTitle", body: "privacy.whyBody" },
 ] as const;
 

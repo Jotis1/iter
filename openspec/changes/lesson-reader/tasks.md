@@ -29,16 +29,16 @@
 ## 4. Páginas del lector
 
 - [x] 4.1 Componente de servidor para el texto de la lección: `react-markdown` con `skipHtml`, títulos desplazados para empezar en `h2`, dentro de un contenedor `.prose` con las reglas de la `.prose` de la web de Regula copiadas en `globals.css` y su ruta de origen en un comentario (design, decisión 3). Verificar: tests de «Títulos del texto», «Lista numerada» y un texto con HTML que no se pinta.
-- [ ] 4.2 Página del curso, `/courses/[course]`: módulos y unidades con su avance (`LinkCard`, `ProgressBar`), `noindex` y 404 si no existe o está retirado. Verificar: e2e de «Abrir un curso», «Curso que no existe» y «Sin empezar».
-- [ ] 4.3 Página de la unidad, `/courses/[course]/[unit]`: índice anidado con la numeración, `Badge` de leído y migas de pan. Verificar: e2e de «Subapartados en el índice» y de «Índice con avance» tras responder los tests de un apartado.
-- [ ] 4.4 Página del apartado, `/courses/[course]/[unit]/[section]`: `h1` con número y título, texto, tests en orden con la última respuesta ya corregida, migas de pan y `Pager`. Verificar: e2e de «Primer apartado», «Apartado que no existe», «Una sola correcta», «Varias correctas», «Acierto parcial» y «Responder dos veces», y un test de «HTML de un apartado» que pide el HTML sin responder y no encuentra explicaciones ni `correct`.
-- [ ] 4.5 Inicio con los cursos publicados y su avance, con el `EmptyState` cuando no hay ninguno. Verificar: e2e de «Inicio con cursos» y test unitario de la función que decide qué enseña el inicio, para «Inicio vacío».
-- [ ] 4.6 Página de privacidad: añadir lo que se guarda del estudio y que se borra con la cuenta. Verificar: e2e de «Datos del estudio».
+- [x] 4.2 Página del curso, `/courses/[course]`: módulos y unidades con su avance (`LinkCard`, `ProgressBar`), `noindex` y 404 si no existe o está retirado. Verificar: e2e de «Abrir un curso», «Curso que no existe» y «Sin empezar».
+- [x] 4.3 Página de la unidad, `/courses/[course]/[unit]`: índice anidado con la numeración, `Badge` de leído y migas de pan. Verificar: e2e de «Subapartados en el índice» y de «Índice con avance» tras responder los tests de un apartado.
+- [x] 4.4 Página del apartado, `/courses/[course]/[unit]/[section]`: `h1` con número y título, texto, tests en orden con la última respuesta ya corregida, migas de pan y `Pager`. Verificar: e2e de «Primer apartado», «Apartado que no existe», «Una sola correcta», «Varias correctas», «Acierto parcial» y «Responder dos veces», y un test de «HTML de un apartado» que pide el HTML sin responder y no encuentra explicaciones ni `correct`.
+- [x] 4.5 Inicio con los cursos publicados y su avance, con el `EmptyState` cuando no hay ninguno. Verificar: e2e de «Inicio con cursos» y test unitario de la función que decide qué enseña el inicio, para «Inicio vacío».
+- [x] 4.6 Página de privacidad: añadir lo que se guarda del estudio y que se borra con la cuenta. Verificar: e2e de «Datos del estudio».
 
 ## 5. Contenido de prueba y accesibilidad
 
-- [ ] 5.1 Contenido de prueba en `apps/web/e2e/content/` (design, decisión 7), cargado con `syncContent` en `global-setup`. Debe pasar la validación del contenido. Verificar: los e2e de la sección 4 corren sobre él y `bun run --cwd apps/web test:e2e` pasa.
-- [ ] 5.2 axe en el curso, la unidad y el apartado, este antes y después de corregir un test, en los dos temas, y un e2e que responde un test solo con el teclado. Verificar: escenarios «axe en las páginas» y «Test con el teclado» de `app-shell` en verde.
+- [x] 5.1 Contenido de prueba en `apps/web/e2e/content/` (design, decisión 7), cargado con `syncContent` en `global-setup`. Debe pasar la validación del contenido. Verificar: los e2e de la sección 4 corren sobre él y `bun run --cwd apps/web test:e2e` pasa.
+- [x] 5.2 axe en el curso, la unidad y el apartado, este antes y después de corregir un test, en los dos temas, y un e2e que responde un test solo con el teclado. Verificar: escenarios «axe en las páginas» y «Test con el teclado» de `app-shell` en verde.
 
 ## 6. Comprobación final
 
