@@ -84,6 +84,7 @@ function folder(opts: { concepts?: Record<string, Status>; section?: Status; bod
 const folders: string[] = [];
 
 async function wipe() {
+	await prisma.activityAnswer.deleteMany();
 	await prisma.activity.deleteMany();
 	await prisma.concept.deleteMany();
 	await prisma.section.updateMany({ data: { parentId: null } });
