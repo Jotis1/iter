@@ -503,6 +503,7 @@ describe("check-dev", () => {
 				"packages/react/CHANGELOG.md",
 				".claude/commands/opsx/apply.md",
 				"src/icons.generated.ts",
+				"apps/web/AGENTS.md",
 				"bun.lock",
 				"public/photo.png",
 			])

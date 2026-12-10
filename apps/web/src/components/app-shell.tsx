@@ -30,6 +30,12 @@ export function AppShell({
 							account: t("home.account"),
 							signOut: t("home.signOut"),
 							signOutFailed: t("home.signOutFailed"),
+							theme: t("home.theme"),
+							themes: {
+								sistema: t("home.themeSystem"),
+								claro: t("home.themeLight"),
+								oscuro: t("home.themeDark"),
+							},
 						}}
 					/>
 				}

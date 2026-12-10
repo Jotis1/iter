@@ -33,7 +33,7 @@ test("the security headers of SEC-012 are on every response", async ({ request }
 
 for (const path of ["/", "/privacy", "/sign-in", "/no-existe"])
 	test(`${path} runs with nothing blocked by the CSP, theme script included`, async ({ page }) => {
-		await page.addInitScript(() => localStorage.setItem("theme", "dark"));
+		await page.addInitScript(() => localStorage.setItem("iter-tema", "oscuro"));
 		expect(await cspViolations(page, path)).toEqual([]);
 		await expect(page.locator("html")).toHaveClass(/dark-mode/);
 	});

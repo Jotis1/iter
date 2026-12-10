@@ -41,6 +41,10 @@ export const es = {
 		account: "Cuenta",
 		signOut: "Cerrar sesión",
 		signOutFailed: "No se ha podido cerrar la sesión. Vuelve a intentarlo.",
+		theme: "Tema",
+		themeSystem: "Sistema",
+		themeLight: "Claro",
+		themeDark: "Oscuro",
 	},
 	reader: {
 		home: "Inicio",
