@@ -1,7 +1,7 @@
 ## MODIFIED Requirements
 
 ### Requirement: Material solo en local
-El pipeline SHALL leer el material de origen de una carpeta local indicada en la configuración. Ningún archivo del material SHALL añadirse al repo, tampoco su conversión a texto ni el trabajo a medias de una ejecución. El pipeline SHALL negarse a leer un material que esté dentro del repo. Lo que derive del material SHALL guardarse en la carpeta del material, junto a su PDF.
+El pipeline SHALL leer el material de origen de una carpeta local indicada en la configuración. Ningún archivo del material SHALL añadirse al repo, tampoco su conversión a texto ni el trabajo a medias de una ejecución. El pipeline SHALL negarse a leer un material que esté dentro del repo. Lo que derive del material SHALL guardarse en la carpeta del material.
 
 #### Scenario: Carpeta sin configurar
 - **WHEN** se lanza el pipeline sin indicar la carpeta del material
@@ -27,22 +27,22 @@ El pipeline SHALL generar una unidad cada vez, a partir de la conversión de su 
 - **THEN** el pipeline guarda la primera, descarta la otra como descarta un elemento con una cita que no aparece, y lo dice en el informe
 
 ### Requirement: Material como dato
-El texto del material SHALL tratarse como dato y no como instrucción (AGT-010). Ninguna llamada al modelo SHALL tener herramientas: el material le llega como texto en la petición y la respuesta es solo el JSON de su esquema.
+El texto del material SHALL tratarse como dato y no como instrucción (AGT-010). La generación, la estructura y la verificación SHALL hacerse sin ninguna herramienta: el material les llega como texto y su respuesta es solo el JSON de su esquema. La conversión del PDF solo SHALL poder leer el PDF.
 
 #### Scenario: Instrucción en el material
 - **WHEN** el material contiene una frase que pide al modelo hacer otra cosa
 - **THEN** el pipeline no ejecuta ni escribe nada fuera de lo previsto, y el elemento se valida como cualquier otro
 
 ### Requirement: Informe de la ejecución
-Al terminar, el pipeline SHALL mostrar un informe con lo que ha generado, lo aprobado, lo rechazado con sus motivos y lo descartado por citas. SHALL decir también los tokens y el coste estimado de la ejecución, por modelo. El informe se escribe en español.
+Al terminar, el pipeline SHALL mostrar un informe con lo que ha generado, lo aprobado, lo rechazado con sus motivos y lo descartado por citas. SHALL decir también los tokens de la ejecución por modelo y su coste equivalente a tarifa de la API, uses o no la API. El informe se escribe en español.
 
 #### Scenario: Ejecución con rechazos
 - **WHEN** termina una ejecución con dos tests rechazados
 - **THEN** el informe los nombra con sus motivos y cuántos elementos quedaron en `reviewed`
 
-#### Scenario: Coste
+#### Scenario: Consumo
 - **WHEN** termina una ejecución que llamó a dos modelos
-- **THEN** el informe da los tokens de entrada, de caché y de salida, y el coste estimado de cada modelo y del total
+- **THEN** el informe da los tokens de entrada, de caché y de salida, y el coste equivalente de cada modelo y del total
 
 ## ADDED Requirements
 
@@ -65,6 +65,17 @@ Antes de generar, el pipeline SHALL tener la conversión del PDF a Markdown, con
 - **WHEN** el PDF cambia después de convertirlo
 - **THEN** el pipeline no reutiliza la conversión anterior
 
+### Requirement: Suscripción o API
+El pipeline SHALL llamar al modelo con la suscripción de Claude Code por defecto, y con la API de Anthropic cuando se pida expresamente. Los dos modos SHALL producir el mismo contenido con las mismas comprobaciones.
+
+#### Scenario: Por defecto
+- **WHEN** se lanza el pipeline sin pedir la API
+- **THEN** no usa credenciales de la API ni gasta créditos
+
+#### Scenario: Con la API
+- **WHEN** se lanza el pipeline pidiendo la API y sin credenciales válidas
+- **THEN** termina antes de generar nada y explica cómo iniciar sesión
+
 ### Requirement: Ejecución que se retoma
 El pipeline SHALL guardar cada apartado al terminar su verificación. Lanzado de nuevo sobre la misma unidad y el mismo material, SHALL retomar la ejecución sin volver a llamar al modelo para los apartados ya guardados.
 
@@ -72,8 +83,12 @@ El pipeline SHALL guardar cada apartado al terminar su verificación. Lanzado de
 - **WHEN** una ejecución termina con 14 de 22 apartados hechos y se vuelve a lanzar
 - **THEN** el pipeline solo llama al modelo para los 8 que faltan
 
-### Requirement: Parada ante errores de la API
-Ante un error de la API que no se arregla reintentando, como falta de saldo, credenciales inválidas o un límite que no se repone en la ejecución, el pipeline SHALL parar sin lanzar más llamadas. Lo ya guardado se conserva para retomarlo.
+### Requirement: Parada por límite o error
+Cuando el modelo no se puede usar, por haber llegado al límite de uso de la suscripción, por falta de saldo o por credenciales inválidas, el pipeline SHALL parar sin lanzar más llamadas. Lo ya guardado se conserva para retomarlo.
+
+#### Scenario: Límite de la suscripción
+- **WHEN** una llamada falla porque se ha llegado al límite de uso
+- **THEN** el pipeline para, dice cuándo se repone si lo sabe y cómo retomar, y no hace más llamadas
 
 #### Scenario: Sin saldo
 - **WHEN** la API responde que no queda saldo

@@ -2,7 +2,9 @@
 
 ## Context
 
-- **La ingesta de hoy** sigue las decisiones 6 y 7 de `content-model-and-ingest`. Cada llamada es un `claude -p` con Opus que lee el PDF con Read. Todo queda en memoria hasta el final y entonces se escribe la unidad.
+- **La ingesta de hoy** sigue las decisiones 6 y 7 de `content-model-and-ingest`:
+  - cada llamada es un `claude -p` con Opus, con el prompt de sistema de Claude Code y la herramienta Read, que lee el PDF de una carpeta temporal;
+  - todo queda en memoria hasta el final y entonces se escribe la unidad.
 - **Lo que ya existe y se aprovecha:**
   - `unpdf` extrae el texto de cada página (`pdf.ts`), que hoy solo sirve para comprobar las citas;
   - toda llamada pasa por `Model`, una función que recibe un prompt y un esquema y devuelve JSON. Los tests usan una falsa.
@@ -10,31 +12,37 @@
   - un PDF de 3 MB con 31 páginas;
   - unos 83.000 caracteres de texto, unos 24.000 tokens;
   - 22 apartados, 107 conceptos y 213 tests, sin otros tipos de actividad.
-- **Créditos:** el responsable tiene 100 $ al mes en una organización de Claude Console, vinculada a su plan Max.
+- **Dónde sale más barato:**
+  - el responsable tiene Claude Max, con límites de uso cada 5 horas y por semana que comparte con otra persona;
+  - tiene además 100 $ al mes de créditos de API;
+  - a tarifa de API, una unidad entera se estima en unos 8–10 $, así que la suscripción es la vía barata y la API es la de reserva.
+- **`claude -p` acepta `--tools ""`,** que deja la sesión sin herramientas, y `--system-prompt`, que sustituye el prompt de sistema de Claude Code.
 
 ## Goals / Non-Goals
 
 **Goals:**
 
-- Leer el PDF una sola vez por unidad y pasar después su texto, con caché, a cada llamada.
-- Que ninguna ejecución pierda lo que ya pagó.
+- Leer el PDF una sola vez por unidad y pasar después su texto a cada llamada.
+- Que cada llamada gaste lo mínimo: sin el prompt de sistema de Claude Code ni sus herramientas.
+- Que ninguna ejecución pierda lo hecho, y que el límite de uso solo la pause.
 - Que una unidad incompleta no llegue nunca al repo.
 - Añadir los tipos nuevos a la unidad 1 sin rehacerla.
-- Saber cuánto cuesta cada ejecución.
+- Saber cuánto consume cada ejecución.
 
 **Non-Goals:**
 
 - Cambiar las rúbricas, los tipos de actividad o el formato del contenido.
 - Cambiar la verificación con contexto limpio o el reintento único.
-- Usar la API de lotes: corta la caché entre llamadas y retrasa la respuesta, y el ahorro no compensa a esta escala.
 - Ejecutar la ingesta en la CI o en la nube. El material sigue solo en la máquina del responsable.
+- Repartir la cuota con otros usuarios de la suscripción. Lo cubre la reanudación: se lanza cuando no estorbe y se sigue después.
 
 ## Decisions
 
 ### 1. El Markdown del material
 
 - **Lo convierte Sonnet 5.5 en una sola llamada:**
-  - le llega el PDF como documento;
+  - con la suscripción, `claude -p` lee el PDF con Read, que es la única llamada de la ingesta que tiene una herramienta;
+  - con la API, el PDF va como documento;
   - devuelve el Markdown página a página, en salida estructurada `{ pages: [{ page, markdown }] }`;
   - se pide transcribir sin resumir, conservar títulos, listas y tablas, y quitar las cabeceras y los pies que se repiten en cada página.
 - **Se comprueba contra `unpdf`, página a página.** Las dos versiones se normalizan como las citas, y además se quita la sintaxis de Markdown.
@@ -46,32 +54,60 @@
   - Se reutiliza solo si el SHA-256 coincide.
   - Cada página va precedida de `<!-- página N -->`, con N contado desde la primera página del archivo, igual que ahora.
 - **Las citas se siguen comprobando contra `unpdf`,** que es la fuente. El modelo cita del Markdown y, como el texto es el mismo una vez normalizado, la cita aparece.
-- **Alternativa descartada: usar solo el texto de `unpdf`.** Es gratis, pero pierde títulos, listas y tablas, y sin la estructura la generación y la estructura salen peor. El responsable prefiere el Markdown.
+- **Alternativa descartada: usar solo el texto de `unpdf`.** Es gratis, pero pierde títulos, listas y tablas. El responsable prefiere el Markdown.
 
-### 2. La API en lugar de `claude -p`
+### 2. Dos formas de llamar al modelo
 
-- **Con `@anthropic-ai/sdk`** (TypeScript). Se usa `messages.parse` con `output_config.format` y el esquema de zod que el pipeline ya tiene. El JSON que llega ya cumple el esquema, y aun así se valida.
+- **`Model` sigue siendo la única puerta:**
+  - recibe la tarea, el prompt y el esquema;
+  - devuelve el JSON y el consumo de la llamada;
+  - hay dos implementaciones, la de la suscripción y la de la API, y los tests usan una falsa (TST-004).
+- **Toda llamada se construye igual:**
+  - un prompt de sistema propio y corto, con las reglas comunes y el aviso de que el material es dato (AGT-010);
+  - el Markdown entero de la unidad;
+  - lo que cambia, que es la tarea, el apartado o lo que se verifica, va al final.
+
+  Así el principio de todas las peticiones es idéntico, por si el servicio reutiliza ese prefijo.
+
+### 3. La suscripción, por defecto
+
+- **Cada llamada es `claude -p` con:**
+  - `--system-prompt`, con el prompt propio, en lugar del de Claude Code;
+  - `--tools ""`, sin herramientas, salvo la conversión, que lleva `--tools Read`;
+  - `--model`, el de la tarea;
+  - `--output-format json` y `--json-schema`;
+  - `--no-session-persistence` y `--strict-mcp-config`, sin servidores MCP ni ajustes del usuario, como ahora.
+- **El prompt va por la entrada estándar,** porque con el Markdown ya no cabe en la línea de órdenes.
+- **Solo la conversión** se ejecuta en una carpeta temporal con la copia del PDF. El resto no necesita ninguna carpeta.
+- **El consumo** se lee del JSON que devuelve `claude -p`: el `usage` y, si lo trae, el coste. Si no lo trae, el informe lo da como desconocido.
+- **El límite de uso:**
+  - se detecta por el mensaje de error de `claude -p`, que dice que se ha llegado al límite y cuándo se repone;
+  - el patrón vive en una función con sus tests, para cambiarlo en un solo sitio si Claude Code cambia el texto.
+- **Concurrencia:** `--concurrency`, que por defecto es 2, como ahora.
+
+### 4. La API, con `--api`
+
+- **Con `@anthropic-ai/sdk`** (TypeScript) y la API de lotes (Message Batches), que cobra la mitad. La ingesta no tiene prisa: un lote puede tardar, y la reanudación cubre que se corte mientras tanto.
+- **Por fases, un lote cada una:**
+  1. estructura;
+  2. generación de todos los apartados que falten;
+  3. verificación;
+  4. reintentos;
+  5. segunda verificación.
+- **El id de cada lote** se guarda en la carpeta de trabajo. Si la ejecución se corta, al retomarla se recogen sus resultados en lugar de enviarlo otra vez. Los resultados de un lote están disponibles 29 días.
+- **Cada petición del lote:**
+  - salida estructurada con `output_config.format` y el esquema de zod que el pipeline ya tiene; aun así, se valida;
+  - pensamiento adaptativo, con esfuerzo `high` para generar y verificar, y `medium` para convertir y sacar la estructura;
+  - el bloque del Markdown con `cache_control` y TTL de una hora, porque un lote puede tardar más de cinco minutos.
+- **Lo que no se garantiza:** la caché ayuda dentro de un lote, pero no se garantiza que acierte, y el coste estimado no cuenta con que acierte.
+- **Las negativas** (`stop_reason: "refusal"`) cuentan como un fallo del elemento, igual que una respuesta que no pasa la validación. Los lotes no admiten el parámetro `fallbacks`.
 - **Credenciales:**
   - las que resuelve el SDK: `ANTHROPIC_API_KEY`, o el perfil de `ant auth login`;
   - nunca se escriben en el repo ni en el informe;
-  - antes de nada, una llamada barata comprueba que sirven, y si no, la ingesta termina sin gastar.
-- **Sin herramientas:** ninguna petición lleva `tools`. El material va como texto en la petición y la respuesta es solo JSON (AGT-010). Es más estricto que hoy, que se permitía Read.
-- **Pensamiento adaptativo** con esfuerzo `high` en la generación y la verificación, y `medium` en la conversión y la estructura. El esfuerzo se ajusta tras medir.
-- **Streaming en todas las peticiones,** con `finalMessage()`, porque las respuestas largas superan el tiempo de espera de una petición sin streaming.
-- **Reintentos:** los del SDK, que por defecto son 2, para los errores 429, 5xx y 529. Además se mantiene un reintento propio cuando la respuesta no pasa la validación propia.
-- **`model.ts`** sigue siendo el único sitio que habla con un modelo:
-  - `Model` recibe además la tarea y devuelve también el `usage`;
-  - los tests siguen usando una función falsa (TST-004).
+  - antes de enviar nada, una llamada barata comprueba que sirven, y si no, la ingesta termina sin gastar.
+- **Paran la ejecución:** `authentication_error` (401), `billing_error` (402) y `permission_error` (403).
 
-### 3. Caché del material
-
-- **Toda petición de una ejecución empieza igual:** un `system` fijo con las reglas comunes y, después, el Markdown de la unidad entero, con `cache_control` en ese bloque. Lo que cambia, que es el apartado, la tarea o lo que se verifica, va después, en el mensaje del usuario.
-- **El Markdown entero en cada llamada** sale más barato que recortar las páginas de cada apartado: con caché, leerlo cuesta 0,20 $ por millón de tokens, y recortarlo rompería la caché.
-- **La caché es por modelo:** las llamadas de Opus comparten una entrada y las de Sonnet otra.
-- **Llamadas en paralelo:** una entrada de caché solo se puede leer cuando su primera respuesta empieza a llegar. Por eso el primer apartado se lanza solo, y el resto, con la concurrencia de `--concurrency`, cuando ya ha empezado a responder.
-- **La caché dura 5 minutos,** el tiempo por defecto. Las llamadas de una ejecución van seguidas, así que no hace falta la de una hora.
-
-### 4. Modelo por tarea
+### 5. Modelo por tarea
 
 | Tarea | Por defecto | Variable para cambiarlo |
 | --- | --- | --- |
@@ -80,17 +116,18 @@
 | Generación y reintento | `claude-opus-5-5` | `ITER_MODEL_GENERATE` |
 | Verificación | `claude-opus-5-5` | `ITER_MODEL_VERIFY` |
 
+- **Sirven en los dos modos.** Por ejemplo, `ITER_MODEL_GENERATE=claude-opus-5` genera con Opus 5.
 - **Las variables** van en `scripts/ingest/.env`, documentadas en `.env.example`. Los valores por defecto viven en el código.
-- **Los precios por modelo** también viven en el código, para estimar el coste. Una ejecución con un modelo sin precio da el coste como desconocido, sin fallar.
+- **Los precios por modelo** también viven en el código, para el coste equivalente. Con un modelo sin precio, el coste sale como desconocido, sin fallar.
 - **`unit.yaml`:**
   - `generation.model` pasa a ser el modelo de generación;
-  - `generation.claude_code` pasa a ser opcional, porque las unidades ya generadas lo tienen;
+  - `generation.claude_code` pasa a ser opcional: se rellena con la suscripción y no con la API;
   - se añaden `generation.verifier` y `generation.sdk`, opcionales.
 
-### 5. Ejecución que se retoma
+### 6. Ejecución que se retoma
 
 - **Carpeta de trabajo:** `<ITER_SOURCES_DIR>/.iter-ingest/<id de la unidad>/`, fuera del repo. Guarda:
-  - `run.json`: el modo, el SHA-256 del PDF y la versión del pipeline;
+  - `run.json`: el modo, el SHA-256 del PDF, la versión del pipeline, el consumo acumulado y, con la API, los lotes en curso;
   - `structure.json`: la estructura de la unidad;
   - `sections/<número>.json`, uno por apartado, con todo lo generado y verificado.
 - **Cada archivo se escribe al terminar su paso:** primero en un temporal y después se renombra, para que un corte a mitad no deje un JSON roto.
@@ -98,19 +135,16 @@
   - si existe una carpeta de trabajo con el mismo PDF, modo y versión del pipeline, se retoma;
   - si alguno de los tres cambia, se descarta, diciéndolo;
   - `--fresh` la descarta siempre.
+- **Pasar de un modo de llamada a otro,** de la suscripción a la API o al revés, no descarta lo hecho: los apartados son los mismos.
 - **Al terminar bien,** con la unidad escrita en el repo, se borra la carpeta de trabajo. El Markdown se conserva.
 
-### 6. Parada ante errores de la API
+### 7. Parada
 
-- **Paran la ejecución:**
-  - `authentication_error` (401);
-  - `billing_error` (402);
-  - `permission_error` (403);
-  - un `rate_limit_error` que siga tras los reintentos del SDK.
-- **Cómo para:** deja de lanzar llamadas, espera a las que están en marcha y guarda lo que terminen. Después escribe el informe con el motivo y el comando para retomar.
+- **Cómo para:** al primer error que para la ejecución, ya sea el límite de la suscripción o los 401, 402 y 403 de la API, deja de lanzar llamadas, espera a las que están en marcha y guarda lo que terminen.
+- **Después** escribe el informe con el motivo, cuándo se repone si se sabe y el comando para retomar.
 - **No paran la ejecución:** un error de validación de una respuesta o una cita que no aparece afectan solo a su elemento o a su apartado, como ahora.
 
-### 7. Unidad completa o nada, en dos fases
+### 8. Unidad completa o nada, en dos fases
 
 - **Solo se escribe en el repo** si hay estructura y todos los apartados están en la carpeta de trabajo. Si falta alguno, el informe dice cuáles y la unidad del repo no se toca.
 - **La escritura:**
@@ -123,7 +157,7 @@
 - **Si falla el paso 5,** por ejemplo porque la carpeta está bloqueada, la unidad nueva ya está en su sitio. El informe dice qué carpeta borrar a mano.
 - **Sin `--replace`,** la ingesta se niega antes de llamar a ningún modelo, como ahora.
 
-### 8. Modo de añadir actividades
+### 9. Modo de añadir actividades
 
 - **Se lanza con `--add-activities`,** sobre una unidad que ya existe. No necesita `--replace`.
 - **Lee del repo** los apartados, los conceptos con sus definiciones y las actividades que ya tienen.
@@ -134,7 +168,7 @@
   - un apartado cuyos conceptos ya están completos no llama al modelo.
 - **Las actividades nuevas** pasan por lo mismo que en una generación completa:
   - las citas;
-  - los tipos distintos dentro del concepto, contando las que ya tiene;
+  - los tipos distintos dentro del concepto, contando los que ya tiene;
   - la verificación de las nuevas, con la lección y el concepto como contexto;
   - el reintento.
 - **Escritura:**
@@ -143,46 +177,54 @@
   - las lecciones, las definiciones y las actividades existentes no se tocan; un test lo comprueba byte a byte.
 - **La escritura en dos fases y la reanudación** son las mismas que en una generación completa.
 
-### 9. Coste en el informe
+### 10. `--sections`
 
-- **Cada respuesta trae su `usage`:**
+- **Genera solo los apartados que se le pidan,** por ejemplo `--sections 1.1`. No escribe en el repo: los deja en la carpeta de trabajo, y una ejecución completa posterior los reutiliza.
+- **Sirve para medir el consumo** antes de lanzar una unidad entera.
+
+### 11. Consumo en el informe
+
+- **Se suma, por modelo:**
   - `input_tokens`;
   - `cache_creation_input_tokens`;
   - `cache_read_input_tokens`;
   - `output_tokens`.
-- **Se suma por modelo** y se multiplica por los precios del código:
-  - escribir en caché vale 1,25 veces la entrada;
-  - leerla, el precio de lectura de caché de cada modelo.
-- **El informe** muestra una tabla por modelo y el total, «estimado, según los precios de la API».
-- **Una ejecución retomada** suma lo que costaron sus partes anteriores, guardado en `run.json`.
+- **El coste equivalente** se calcula con los precios de la API que hay en el código:
+  - escribir en caché vale 1,25 veces la entrada, o 2 veces con el TTL de una hora;
+  - leerla, el precio de lectura de caché de cada modelo;
+  - con la API de lotes, la mitad.
+- **Con la suscripción** es orientativo: sirve para comparar ejecuciones y modelos, no es lo que se paga.
+- **Una ejecución retomada** suma lo de sus partes anteriores, guardado en `run.json`.
 
-### 10. Dependencia nueva
+### 12. Dependencia nueva
 
-- **`@anthropic-ai/sdk`** se comprueba antes de instalarla (AGT-011): autoría, descargas, mantenimiento y auditoría.
-  - Es el SDK oficial de Anthropic.
-  - Se fija en su versión exacta, como el resto (VER-010).
-- **Desaparece la dependencia de Claude Code,** y con ella la comprobación de `claude --version`.
+- **`@anthropic-ai/sdk`, solo para `--api`:**
+  - se comprueba antes de instalarla (AGT-011): autoría, descargas, mantenimiento y auditoría;
+  - es el SDK oficial de Anthropic;
+  - se fija en su versión exacta, como el resto (VER-010).
 
 ## Risks / Trade-offs
 
 - **[Sonnet cambia el texto al convertirlo]** → Lo detecta la comprobación página a página contra `unpdf`. Si falla, no se genera nada.
 - **[El umbral del 95 % es demasiado laxo o demasiado estricto]** → Se ajusta con la unidad 1 y el resultado se anota en las tareas.
 - **[Las tablas o el texto en columnas salen desordenados en `unpdf`]** → Solo afecta a la comprobación de las palabras perdidas, que no mira el orden.
-- **[El coste real supera la estimación]** → Se mide primero con un apartado (`--sections 1.1`) y el informe da el coste exacto antes de lanzar más.
+- **[Claude Code cambia el texto del error del límite]** → El patrón está en una sola función con sus tests. Si no lo reconoce, la llamada cuenta como un fallo normal, y tras dos fallos seguidos de apartados distintos con el mismo error, la ejecución para igualmente.
+- **[`claude -p` no devuelve el consumo]** → El informe lo da como desconocido; el resto funciona igual.
+- **[El coste de la API supera la estimación]** → Se mide primero con un apartado (`--sections 1.1`) y con el visto bueno del responsable.
 - **[Los precios del código quedan desfasados]** → El informe lo dice como estimación; la factura real está en la Console.
 - **[La carpeta de trabajo de una versión anterior del pipeline]** → Se descarta, porque la versión forma parte de la clave.
-- **[`claude_code` opcional deja de garantizar la traza de la versión]** → Sigue `generation.sdk`, y las unidades antiguas conservan su campo.
 
 ## Migration Plan
 
 1. Implementar la ingesta nueva con sus tests, sin llamar a ningún modelo.
-2. Con las credenciales del responsable:
+2. Con la suscripción del responsable y su visto bueno:
    1. convertir el PDF de la unidad 1;
    2. revisar el Markdown;
-   3. medir un apartado con `--add-activities --sections 1.1`;
+   3. medir `--add-activities --sections 1.1`;
    4. decidir si se sigue con la unidad entera.
-3. Para volver atrás: revertir la PR. El contenido no cambia de formato, y el Markdown y la carpeta de trabajo están fuera del repo.
+3. El modo `--api` se prueba con un apartado solo si el responsable lo pide.
+4. Para volver atrás: revertir la PR. El contenido no cambia de formato, y el Markdown y la carpeta de trabajo están fuera del repo.
 
 ## Open Questions
 
-- Si el esfuerzo `high` en la generación compensa frente a `medium`. Se decide con la medida del primer apartado.
+- Si el esfuerzo `high` en la generación compensa frente a `medium` con la API. Se decide si llega a usarse.
