@@ -338,9 +338,12 @@ describe("runIngest", () => {
 		expect(report.discarded).toEqual([
 			{
 				where: "apartado 1, concepto «Socialización», actividad 2",
-				reason: "la cita no está en la página 2",
+				reason: "la cita no está en el PDF («la socializacion es un trastorno que se cura con descanso»)",
 			},
-			{ where: "apartado 1, concepto «Concepto inventado»", reason: "la cita no está en la página 2" },
+			{
+				where: "apartado 1, concepto «Concepto inventado»",
+				reason: "la cita no está en el PDF («esta frase no aparece en ninguna pagina del material»)",
+			},
 		]);
 		expect(formatReport(report)).toContain("Concepto inventado");
 	});
@@ -707,6 +710,29 @@ describe("writing the unit", () => {
 });
 
 describe("formatReport", () => {
+	it("says on which page a quote is when it is on another one", async () => {
+		const fake = changed(fakeModel(), (r, data) => {
+			if (!r.prompt.includes("Tarea: genera el contenido del apartado 1.1")) return;
+			const d = data as { concepts: { activities: { page: number }[] }[] };
+			(d.concepts[0]?.activities[1] as { page: number }).page = 2;
+			return d;
+		});
+		const report = await runIngest(setup(fake));
+		expect(report.discarded).toContainEqual({
+			where: "apartado 1.1, concepto «Rol», actividad 2",
+			reason: "la cita está en la página 3, no en la 2",
+		});
+	});
+
+	it("lists the calls by task and model, and keeps them in calls.jsonl", async () => {
+		const o = setup(fakeModel(), { only: ["1"] });
+		const report = await runIngest(o);
+		expect(report.calls.map((c) => c.task)).toEqual(["convert", "structure", "generate", "verify"]);
+		const text = formatReport(report);
+		expect(text).toContain("| Generación | claude-opus-5-5 | 1 | 1 | 100 | 0 | 1000 | 50 |");
+		expect(readFileSync(join(o.workDir, "calls.jsonl"), "utf8").trim().split("\n")).toHaveLength(4);
+	});
+
 	it("gives the tokens and the equivalent cost by model («Consumo»)", async () => {
 		const report = await runIngest(setup(fakeModel()));
 		const text = formatReport(report);

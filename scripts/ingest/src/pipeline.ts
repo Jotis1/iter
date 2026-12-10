@@ -3,7 +3,7 @@
 // working folder as it finishes, and the unit written in two phases only when it is whole. Every model call goes
 // through `Model`.
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
 	conceptFile,
@@ -40,6 +40,7 @@ import {
 import {
 	type Ask,
 	approved,
+	type CallRecord,
 	checks,
 	type Element,
 	emptyReport,
@@ -121,11 +122,21 @@ export async function prepare(
 		o.resumeCommand,
 	);
 	report.workDiscarded = discarded;
-	const convertAsk = makeAsk(o.model, work.run.consumption, {
-		system: CONVERSION_SYSTEM_PROMPT,
-		material: null,
-		pdf: o.pdf,
-	});
+	// Every call goes to the report and to calls.jsonl, which keeps the calls of every part of a run
+	const onCall = (call: CallRecord) => {
+		report.calls.push(call);
+		appendFileSync(join(work.dir, "calls.jsonl"), `${JSON.stringify(call)}\n`);
+	};
+	const convertAsk = makeAsk(
+		o.model,
+		work.run.consumption,
+		{
+			system: CONVERSION_SYSTEM_PROMPT,
+			material: null,
+			pdf: o.pdf,
+		},
+		onCall,
+	);
 	try {
 		const { markdown, converted } = await unitMaterial({
 			pdf: o.pdf,
@@ -137,7 +148,12 @@ export async function prepare(
 			log,
 		});
 		if (converted) work.saveRun();
-		const ask = makeAsk(o.model, work.run.consumption, { system: SYSTEM_PROMPT, material: markdown });
+		const ask = makeAsk(
+			o.model,
+			work.run.consumption,
+			{ system: SYSTEM_PROMPT, material: markdown },
+			onCall,
+		);
 		return { report, work, pages, sha256, ask };
 	} catch (error) {
 		if (!(error instanceof ModelUnavailable)) throw error;
@@ -562,7 +578,39 @@ function formatConsumption(r: IngestReport): string[] {
 	lines.push(
 		`| **Total** | ${thousands(sum.input_tokens)} | ${thousands(sum.cache_creation_input_tokens)} | ${thousands(sum.cache_read_input_tokens)} | ${thousands(sum.output_tokens)} | ${dollars(total)}${unknownPrice ? " y lo que no tiene precio" : ""} |`,
 	);
+	lines.push(...formatCalls(r.calls));
 	if (r.consumption.unknownCalls > 0)
 		lines.push("", `${r.consumption.unknownCalls} llamadas no dieron su consumo: no están en la tabla.`);
+	return lines;
+}
+
+const TASK_NAMES: Record<string, string> = {
+	convert: "Conversión",
+	structure: "Estructura",
+	generate: "Generación",
+	verify: "Verificación",
+};
+
+/** The calls of this run by task and model: how many, how many gave a valid answer, their tokens and their time. */
+function formatCalls(calls: readonly CallRecord[]): string[] {
+	if (calls.length === 0) return [];
+	const groups = new Map<string, CallRecord[]>();
+	for (const c of calls)
+		groups.set(`${c.task}|${c.model}`, [...(groups.get(`${c.task}|${c.model}`) ?? []), c]);
+	const lines = [
+		"",
+		"Llamadas de esta ejecución:",
+		"",
+		"| Tarea | Modelo | Llamadas | Válidas | Entrada | Escritura en caché | Lectura de caché | Salida | Segundos |",
+		"| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+	];
+	for (const [key, group] of groups) {
+		const [task, model] = key.split("|") as [string, string];
+		const sum = (k: keyof typeof NO_USAGE) =>
+			thousands(group.reduce((n, c) => n + (c.usage?.[k] ?? 0), 0));
+		lines.push(
+			`| ${TASK_NAMES[task] ?? task} | ${model} | ${group.length} | ${group.filter((c) => c.valid).length} | ${sum("input_tokens")} | ${sum("cache_creation_input_tokens")} | ${sum("cache_read_input_tokens")} | ${sum("output_tokens")} | ${group.reduce((n, c) => n + c.seconds, 0)} |`,
+		);
+	}
 	return lines;
 }

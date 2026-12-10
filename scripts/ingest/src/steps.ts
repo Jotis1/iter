@@ -6,7 +6,7 @@ import { basename, join } from "node:path";
 import { type ContentProblem, loadContent, validateActivityData } from "me.jotis.iter.content";
 import type { z } from "zod";
 import { type Model, ModelUnavailable } from "./model";
-import { addUsage, type Billing, type Consumption, type Task } from "./models";
+import { addUsage, type Billing, type Consumption, type Task, type Usage } from "./models";
 import { checkQuote } from "./pdf";
 import {
 	type ActivityAnswer,
@@ -56,6 +56,8 @@ export type IngestReport = {
 	resumeCommand: string;
 	/** Why the work of an earlier run was thrown away, if it was. */
 	workDiscarded: string | null;
+	/** Every call of this run, in order. */
+	calls: CallRecord[];
 };
 
 export function emptyReport(
@@ -87,6 +89,7 @@ export function emptyReport(
 		billing,
 		resumeCommand,
 		workDiscarded: null,
+		calls: [],
 	};
 }
 
@@ -99,7 +102,15 @@ export type Ask = <T>(task: Task, schema: z.ZodType<T>, prompt: string, base?: P
  * Asks the model and checks the answer against its schema; a wrong answer or a failed call is retried once. A model
  * that cannot be used is not retried: the run stops. Every call adds its usage to `consumption`.
  */
-export function makeAsk(model: Model, consumption: Consumption, base: Base): Ask {
+/** One call to the model, for the report: which task, which model, what it used, whether its answer was valid. */
+export type CallRecord = { task: Task; model: string; usage: Usage | null; valid: boolean; seconds: number };
+
+export function makeAsk(
+	model: Model,
+	consumption: Consumption,
+	base: Base,
+	onCall: (call: CallRecord) => void = () => {},
+): Ask {
 	return async <T>(task: Task, schema: z.ZodType<T>, prompt: string, over: Partial<Base> = {}) => {
 		// The API wants an object at the root of the schema; an activity is an `anyOf`, so it goes inside `value`
 		const inner = jsonSchemaOf(schema);
@@ -115,6 +126,7 @@ export function makeAsk(model: Model, consumption: Consumption, base: Base): Ask
 		const { system, material, pdf } = { ...base, ...over };
 		let last = "";
 		for (let attempt = 0; attempt < 2; attempt++) {
+			const started = Date.now();
 			try {
 				const answer = await model({
 					task,
@@ -127,6 +139,13 @@ export function makeAsk(model: Model, consumption: Consumption, base: Base): Ask
 				addUsage(consumption, answer.model, answer.usage);
 				const raw = answer.data;
 				const parsed = schema.safeParse(wrapped ? (raw as { value?: unknown } | null)?.value : raw);
+				onCall({
+					task,
+					model: answer.model,
+					usage: answer.usage,
+					valid: parsed.success,
+					seconds: Math.round((Date.now() - started) / 1000),
+				});
 				if (parsed.success) return plainTypography(parsed.data);
 				last = parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ");
 			} catch (error) {
@@ -199,7 +218,18 @@ export function checks(report: IngestReport, pages: readonly string[], file: str
 		sourceOf(where: string, ref: { quote: string; page: number }): Source | null {
 			const sha = checkQuote(pages, ref);
 			if (sha === null) {
-				report.discarded.push({ where, reason: `la cita no está en la página ${ref.page}` });
+				// Where the quote is, if it is anywhere: a wrong page and an invented quote are not the same failure
+				const other = pages.findIndex(
+					(_, i) => i + 1 !== ref.page && checkQuote(pages, { ...ref, page: i + 1 }),
+				);
+				const short = ref.quote.length > 90 ? `${ref.quote.slice(0, 90)}...` : ref.quote;
+				report.discarded.push({
+					where,
+					reason:
+						other >= 0
+							? `la cita está en la página ${other + 1}, no en la ${ref.page}`
+							: `la cita no está en el PDF («${short}»)`,
+				});
 				return null;
 			}
 			return { file, page: ref.page, quote_sha256: sha };
