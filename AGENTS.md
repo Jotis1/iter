@@ -83,17 +83,35 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 
 ```sh
 bun run ingest --course integracion-social --module cis --unit 1 --pdf "CIS_01_Contenidos_VI.pdf"
+bun run ingest ... --add-activities --sections 1.1   # medir con un apartado
 bun run ingest --help              # todas las opciones
 ```
 
-- **Qué hace:** lee el PDF, pide a Claude Code la estructura y el contenido de cada apartado (su lección, sus conceptos y tres actividades por concepto, de tipos distintos), comprueba cada cita contra el texto del PDF, pasa cada apartado por un verificador con el contexto limpio y un reintento, escribe los archivos en `apps/web/content/<curso>/<módulo>/` y muestra el informe en español.
+- **Qué hace:**
+  - convierte el PDF una vez con `pdftotext`, sin IA, a un `.md` junto al PDF, con una marca por página: es la única fuente de la verdad;
+  - con ese material, pide la estructura y el contenido de cada apartado (su lección, sus conceptos y tres actividades por concepto, de tipos distintos);
+  - comprueba cada cita contra su página del material;
+  - pasa cada apartado por un verificador con el contexto limpio y un reintento;
+  - escribe la unidad en `apps/web/content/<curso>/<módulo>/` solo si tiene todos sus apartados, en dos fases: la anterior no se borra hasta que la nueva está en su sitio;
+  - muestra el informe en español, con el consumo.
+- **Dos modos:**
+  - por defecto, la suscripción: cada llamada es `claude -p` con un prompt de sistema propio, sin herramientas, sin servidores MCP ni ajustes del usuario;
+  - con `--api`, la API de Anthropic en lotes, a mitad de precio: cada fase va en un lote, y el material, en la caché de una hora.
+- **Modelos:** Sonnet 5.5 para todo, por defecto: en la unidad 1 generó como Opus por la mitad, y verificó con más criterio que Haiku. Se cambian con `ITER_MODEL_STRUCTURE`, `ITER_MODEL_GENERATE` e `ITER_MODEL_VERIFY`.
 - **Qué necesita en local:**
   - `ITER_SOURCES_DIR` en `scripts/ingest/.env` (copia `scripts/ingest/.env.example`): la carpeta del material, fuera del repo. Si está dentro, se niega.
-  - Claude Code instalado y con sesión iniciada. Cada llamada es `claude -p` con Opus, solo la herramienta Read, sin servidores MCP ni ajustes del usuario, en una carpeta temporal con una copia del PDF.
+  - `pdftotext` (Poppler o Xpdf). En Windows viene con MSYS2; en macOS, `brew install poppler`; en Linux, `poppler-utils`.
+  - Sin `--api`: Claude Code instalado y con sesión iniciada.
+  - Con `--api`: `ant auth login` o `ANTHROPIC_API_KEY`. Nada de esto entra en el repo ni en el informe.
+- **Lo que queda fuera del repo, junto al PDF:** el material (`<PDF>.md`) y la carpeta de trabajo `.iter-ingest/<unidad>/`, con lo que termina cada apartado. Se borra al escribir la unidad.
+- **Retomar:** si se para por el límite de uso, por el saldo o por las credenciales, el informe dice el motivo, cuándo se repone y el comando para seguir, que es el mismo. Solo se piden los apartados que faltan. `--fresh` descarta lo guardado.
 - **Opciones:**
   - `--replace`: sin ella, una unidad que ya existe no se toca.
-  - `--concurrency <n>`: apartados a la vez (2 por defecto).
+  - `--add-activities`: no genera la unidad; añade a cada concepto las actividades que le faltan para tener tres de tipos distintos. Las lecciones, los conceptos y sus actividades no cambian.
+  - `--sections <números>`: solo esos apartados, para medir el consumo; no escribe la unidad y una ejecución completa los reutiliza.
+  - `--concurrency <n>`: apartados a la vez (2 por defecto; con `--api`, todos).
   - `--report <archivo>`: guarda también el informe, para pegarlo en la PR.
+- **Coste:** cada ejecución gasta la cuota de la suscripción o el saldo de la API del responsable. Antes de una unidad completa, se mide con `--sections`.
 - **Después:** el informe va en la descripción de la PR, con lo rechazado primero. Lo que el verificador rechazó dos veces queda en `draft` y no se publica.
 - Solo lo lanza el responsable, en su máquina: ni la CI ni un agente en la nube tienen el material.
 

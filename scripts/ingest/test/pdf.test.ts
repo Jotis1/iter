@@ -1,55 +1,25 @@
 import { describe, expect, it } from "vitest";
-import { checkQuote, pageTexts } from "../src/pdf";
-import { makePdf } from "./make-pdf";
+import { checkQuote } from "../src/pdf";
 
-const pdf = makePdf([
-	[
-		"1. La socialización",
-		"Podemos decir que la socialización es la",
-		"adaptación de una persona en un grupo.",
-	],
-	[
-		"2. Los roles",
-		"Un rol es el conjunto de conductas que se esperan",
-		"de quien ocupa una posición social.",
-	],
-]);
-
-describe("pageTexts", () => {
-	it("gives the text of each page, in order", async () => {
-		const pages = await pageTexts(pdf);
-		expect(pages).toHaveLength(2);
-		expect(pages[0]).toContain("socialización");
-		expect(pages[1]).toContain("posición social");
-	});
-});
+const pages = [
+	"Unidad 1. La dinamica social",
+	"# 1.1.- Los roles\nUn rol es el conjunto de conductas que se esperan de quien\nocupa una posicion social determinada.",
+];
 
 describe("checkQuote", () => {
-	it("gives the hash of a quote that is on its page, even split across lines", async () => {
-		const pages = await pageTexts(pdf);
-		expect(
-			checkQuote(pages, {
-				quote: "la socialización es la adaptación de una persona en un grupo",
-				page: 1,
-			}),
-		).toMatch(/^[0-9a-f]{64}$/);
+	it("finds a quote on its page of the material, across line breaks", () => {
+		const quote = "Un rol es el conjunto de conductas que se esperan de quien ocupa una posicion social";
+		expect(checkQuote(pages, { quote, page: 2 })).toMatch(/^[0-9a-f]{64}$/);
 	});
 
-	it("rejects an invented quote", async () => {
-		const pages = await pageTexts(pdf);
-		expect(
-			checkQuote(pages, { quote: "la socialización es un trastorno de la conducta", page: 1 }),
-		).toBeNull();
+	it("does not count the # of a heading, which is not in the PDF", () => {
+		expect(checkQuote(pages, { quote: "1.1.- Los roles Un rol es el conjunto", page: 2 })).not.toBeNull();
 	});
 
-	it("rejects a real quote on the wrong page, or on a page that does not exist", async () => {
-		const pages = await pageTexts(pdf);
-		const quote = "Un rol es el conjunto de conductas que se esperan";
+	it("refuses a quote on another page, a page that does not exist and a quote too short", () => {
+		const quote = "Un rol es el conjunto de conductas";
 		expect(checkQuote(pages, { quote, page: 1 })).toBeNull();
 		expect(checkQuote(pages, { quote, page: 9 })).toBeNull();
-	});
-
-	it("rejects a quote too short to mean anything", async () => {
-		expect(checkQuote(await pageTexts(pdf), { quote: "rol", page: 2 })).toBeNull();
+		expect(checkQuote(pages, { quote: "rol", page: 2 })).toBeNull();
 	});
 });
