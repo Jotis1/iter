@@ -31,7 +31,7 @@
 ## 5. Documentación y cierre
 
 - [x] 5.1 Actualizar `apps/web/content/README.md` y `AGENTS.md` con los tipos y lo que se pide por concepto. Verificar: `check:dev` en verde.
-- [ ] 5.2 Pasar en local `lint`, `typecheck`, `test`, `test:db`, `test:e2e`, `check:dev`, `check:ci`, `check:weight`, `check:audit`, `test:lighthouse` y `openspec validate --strict`; subir la rama y abrir la PR con «CI» en verde. Verificar: enlace a la PR con los checks en verde.
+- [x] 5.2 Pasar en local `lint`, `typecheck`, `test`, `test:db`, `test:e2e`, `check:dev`, `check:ci`, `check:weight`, `check:audit`, `test:lighthouse` y `openspec validate --strict`; subir la rama y abrir la PR con «CI» en verde. Verificar: enlace a la PR con los checks en verde. Resultado: https://github.com/Jotis1/iter/pull/9, con «CI» en verde. El primer intento falló por `check:colors`, que no estaba en la lista de `AGENTS.md` (ya está), y por un e2e de cerrar sesión que falló una vez y pasó al repetir.
 - [ ] 5.3 Que el responsable pruebe en local los cuatro tipos en el apartado de los e2e o con contenido de prueba en la base de desarrollo. Verificar: nota en la PR.
 
 ## Workflow follow-up
