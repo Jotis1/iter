@@ -17,7 +17,7 @@
 
   Verificar: tests de los argumentos de cada tarea.
 - [ ] 2.2 Leer el consumo del JSON de `claude -p`, y darlo como desconocido si no viene. Verificar: tests con un JSON con `usage` y otro sin él.
-- [ ] 2.3 Detectar el límite de uso en el error de `claude -p` y sacar la hora a la que se repone. Verificar: tests con el texto real visto el 2026-12-10 («You've hit your 5-hour limit · resets 9:50pm…»), con otro error, que no cuenta como límite, y con dos fallos seguidos con el mismo error desconocido, que paran.
+- [ ] 2.3 Detectar el límite de uso en el error de `claude -p` y sacar la hora a la que se repone. Verificar: tests con el texto real visto el 2026-12-10 («You've hit your 5-hour limit», seguido de la hora a la que se repone, «resets 9:50pm»), con otro error, que no cuenta como límite, y con dos fallos seguidos con el mismo error desconocido, que paran.
 - [ ] 2.4 Quitar de `prompts.ts` la petición «Léelo con la herramienta Read». Verificar: `grep` sin `Read` en los prompts de generación, verificación y estructura, y los tests en verde.
 
 ## 3. El Markdown del material

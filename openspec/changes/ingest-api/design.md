@@ -15,7 +15,7 @@
 - **Dónde sale más barato:**
   - el responsable tiene Claude Max, con límites de uso cada 5 horas y por semana que comparte con otra persona;
   - tiene además 100 $ al mes de créditos de API;
-  - a tarifa de API, una unidad entera se estima en unos 8–10 $, así que la suscripción es la vía barata y la API es la de reserva.
+  - a tarifa de API, una unidad entera se estima en unos 8-10 $, así que la suscripción es la vía barata y la API es la de reserva.
 - **`claude -p` acepta `--tools ""`,** que deja la sesión sin herramientas, y `--system-prompt`, que sustituye el prompt de sistema de Claude Code.
 
 ## Goals / Non-Goals
