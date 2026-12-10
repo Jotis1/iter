@@ -62,3 +62,37 @@ activities:
               - text: La creación de normas grupales a largo plazo
                 correct: false
                 explanation: "Incorrecto: el contagio se refiere a procesos acelerados de influencia dentro de una multitud, no a la elaboración duradera de normas."
+    - id: cis-01/contagio/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 25c6b3add84211c26e16a6d0ccb53b8c6e51fa96434a23ccfd3c14fa377c8cb0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "El contagio en una multitud se limita a transmitir acciones visibles: las emociones o afectos de los participantes quedan fuera de este fenómeno."
+          correct: false
+          explanation: "Es falsa: el contagio es la difusión tanto del afecto como de la conducta de un participante de la multitud a otro."
+    - id: cis-01/contagio/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: f4d538bf2b84a95f1a7bbdc58ff3fdb1d4ca4895fec9eb53717f7508a7a7abb4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En una multitud, el entusiasmo o el enfado de una persona puede pasar a otra por distintas vías, como la {{1}} de lo que hace o la llamada reacción {{2}}.
+          gaps:
+              - imitación
+              - circular
+          distractors:
+              - coacción
+              - obediencia
+              - jerárquica
+          explanation: La imitación y la reacción circular son dos de las vías por las que el contagio difunde el afecto o la conducta entre los miembros de la multitud.

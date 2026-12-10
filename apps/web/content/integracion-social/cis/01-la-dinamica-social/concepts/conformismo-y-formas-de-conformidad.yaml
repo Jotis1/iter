@@ -62,3 +62,37 @@ activities:
               - text: Normalización.
                 correct: false
                 explanation: Incorrecta. La normalización es una influencia recíproca sin norma previa, no una forma de conformidad.
+    - id: cis-01/conformismo-y-formas-de-conformidad/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 6ffd80defd9553e911266367fafae5db8a0afcde4607c20d64db478159fbfb5b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada forma de conformidad de Kelman con lo que ocurre en la persona.
+          pairs:
+              - left: Complacencia
+                right: Acepta la norma ante los demás, pero en su interior mantiene sus propias ideas.
+              - left: Identificación
+                right: Acepta la norma por fuera y por dentro, pero solo mientras sigue en el grupo.
+              - left: Internalización
+                right: Acepta la norma por fuera y por dentro, incluso después de abandonar el grupo.
+          explanation: Las tres formas se diferencian por si la conformidad es solo pública o también privada, y por si se mantiene o no al dejar el grupo.
+    - id: cis-01/conformismo-y-formas-de-conformidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 6e8731b30357a8e3f214a31ca8a35ab3434ca8d90555582fec059e68d65f26a9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el conformismo, la presión de un grupo puede cambiar tanto lo que una persona cree como lo que hace, acercándola a la norma colectiva.
+          correct: true
+          explanation: Es verdadera. El conformismo es el cambio de creencias o conductas por la presión de un grupo, que modifica las disposiciones previas de la persona en la dirección de su norma.

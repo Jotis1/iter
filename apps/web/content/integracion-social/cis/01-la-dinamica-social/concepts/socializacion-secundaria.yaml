@@ -62,3 +62,37 @@ activities:
               - text: Porque en ellas las instituciones tienen más peso que en las sociedades desarrolladas.
                 correct: false
                 explanation: Incorrecta. Según el material, la socialización en contextos institucionales es muy importante precisamente en las sociedades más desarrolladas.
+    - id: cis-01/socializacion-secundaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 7b498476c82e1f771f92e7ab3479a7196258957b0096014f257c1696e401c595
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Durante la socialización secundaria, la familia sigue siendo el único contexto cuyas normas aprende la persona.
+          correct: false
+          explanation: "Falsa. La socialización secundaria supone conocer otros contextos y aprender otras normas: la persona descubre que hay más contextos que el familiar."
+    - id: cis-01/socializacion-secundaria/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: d161358a159ece016c85c92865e89ccd429f24a075cc8c2fa44257bfd91719b3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si se comparan con las de la socialización primaria, las reglas de la socialización secundaria resultan más {{1}}, sobre todo porque se trata de reglas {{2}}.
+          gaps:
+              - rígidas
+              - colectivas
+          distractors:
+              - flexibles
+              - negociables
+              - personalizadas
+          explanation: Según el material, en la socialización secundaria las reglas son menos flexibles y personalizadas, es decir, más rígidas, debido fundamentalmente a que son reglas colectivas. La flexibilidad, la negociación y el trato personalizado son propios de la socialización primaria.

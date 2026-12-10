@@ -56,3 +56,37 @@ activities:
               - text: Recibir información que confirma lo que ya pensábamos.
                 correct: false
                 explanation: La disonancia surge de la contradicción, no de la confirmación de nuestras ideas.
+    - id: cis-01/disonancia-cognitiva/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: e54d9f7a13ed083addc5b76376b328827332f66b084b3eecd2f72984b2a318c9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada ejemplo con el tipo de situación que puede producir disonancia cognitiva.
+          pairs:
+              - left: Sostener dos afirmaciones que no pueden ser ciertas a la vez
+                right: Opinión que parece desafiar las reglas de la lógica
+              - left: Ver fallar un remedio que antes siempre nos había funcionado
+                right: Hecho que contradice la experiencia pasada
+              - left: Considerarse una persona solidaria y negar ayuda a quien la pide
+                right: Acto que no va con la idea que tenemos de quiénes somos
+          explanation: "En los tres casos aparece una contradicción: con la lógica, con lo vivido anteriormente o con la imagen que tenemos de nosotros mismos."
+    - id: cis-01/disonancia-cognitiva/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 8257ed759f332c5f0447e2d452ea375796740cd50dc72efffd3d9ec922f8b02b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "La disonancia cognitiva solo puede surgir entre ideas u opiniones: lo que una persona hace no puede provocarla."
+          correct: false
+          explanation: "Es falso: también puede producirse disonancia cuando hacemos algo contrario a nuestras creencias más firmes sobre lo que es correcto y apropiado."

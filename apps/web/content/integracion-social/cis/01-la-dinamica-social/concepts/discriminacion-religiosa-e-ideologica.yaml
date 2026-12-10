@@ -56,3 +56,37 @@ activities:
               - text: Ambas se dan sobre todo en el mercado de trabajo por la crisis económica.
                 correct: false
                 explanation: Ese contexto corresponde a la discriminación laboral; las otras dos se originan en la incomprensión.
+    - id: cis-01/discriminacion-religiosa-e-ideologica/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 9678a7fcf205278487a062f95cb306203dff5bf3d8edd296fa5653af3abe3474
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intolerancia hacia quien tiene una creencia distinta es una señal de madurez de pensamiento y de firmeza en las propias ideas.
+          correct: false
+          explanation: "Es falsa: el material afirma lo contrario, que la intolerancia muestra una inmadurez de pensamiento y entendimiento."
+    - id: cis-01/discriminacion-religiosa-e-ideologica/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: a86481b4b008891586f133c5849c32f96609fe76f649c8f5779a49122f0e0fc8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Rechazar a otras personas por no comprender sus ideales o sus sueños es discriminación {{1}}, que en esa causa, la incomprensión, se asemeja a la discriminación {{2}}.
+          gaps:
+              - ideológica
+              - religiosa
+          distractors:
+              - racial
+              - positiva
+              - laboral
+          explanation: Según el material, la discriminación ideológica es un rechazo causado por la incomprensión hacia los ideales, creencias, pensamientos o sueños de otras personas, y en esto es igual que la discriminación religiosa.

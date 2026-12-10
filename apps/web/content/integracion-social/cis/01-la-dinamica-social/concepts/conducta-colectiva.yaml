@@ -62,3 +62,38 @@ activities:
               - text: Siguen guiando la conducta igual que en las situaciones rutinarias.
                 correct: false
                 explanation: Precisamente lo que distingue a la conducta colectiva es que esas normas dejan de actuar.
+    - id: cis-01/conducta-colectiva/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 5c67ab347f30679f4150f29f747c4b004fc1e98f8ffd91e947f90128a71c28b1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la conducta colectiva, un grupo emprende una acción {{1}} y orientada a una {{2}}, en medio de una situación relativamente {{3}}.
+          gaps:
+              - voluntaria
+              - meta
+              - desorganizada
+          distractors:
+              - involuntaria
+              - norma
+              - planificada
+          explanation: El material la define como una acción voluntaria dirigida a una meta, que se produce en una situación relativamente desorganizada y que un grupo asume de forma colectiva.
+    - id: cis-01/conducta-colectiva/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: abab94756ced711e27a2996ec2d9728a96f56ae2513335a2b79ced9904e6deb7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las expresiones «conducta de masas» y «dinámica colectiva» sirven para nombrar el mismo fenómeno que la conducta colectiva.
+          correct: true
+          explanation: "Es verdadera: el material presenta «conducta colectiva», «conducta de masas» y «dinámica colectiva» como nombres de un mismo fenómeno, relativamente espontáneo."

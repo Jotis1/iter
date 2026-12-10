@@ -62,3 +62,37 @@ activities:
               - text: Poseen una estructura sólida que les permite mantenerse unidas durante años.
                 correct: false
                 explanation: El material señala que, al ser inestables, generalmente tienen una estructura deficitaria y no se sostienen mucho tiempo.
+    - id: cis-01/multitud/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: e923f010d1d4c38e6f9d20815265e6600ac745425411237630fe8a5ae888560c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para que un conjunto de personas forme una multitud, sus integrantes deben compartir una historia previa como grupo.
+          correct: false
+          explanation: "Es falsa: el material señala que estos grupos no tienen un pasado común ni prevén un futuro. Lo que comparten es un centro de interés durante un tiempo limitado."
+    - id: cis-01/multitud/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 3eeef492654a51e534fc8d0ae513d6587b7c156e18042cae6b474779b6ac5298
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "El estudio de las distintas clases de multitud responde a dos rasgos de esta: su naturaleza, a veces muy {{1}}, y su falta de {{2}}."
+          gaps:
+              - explosiva
+              - predictibilidad
+          distractors:
+              - jerárquica
+              - anonimato
+              - igualdad
+          explanation: La falta de predictibilidad de la multitud y su naturaleza, a veces altamente explosiva, han llevado a estudiar sus diferentes clases. En la multitud no falta el anonimato ni la igualdad, sino que ambos la caracterizan, y al dominar la igualdad no se describe como jerárquica.

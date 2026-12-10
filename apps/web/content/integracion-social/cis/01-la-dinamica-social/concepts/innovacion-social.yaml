@@ -59,3 +59,37 @@ activities:
               - text: No es innovación, sino una conducta desviada del grupo.
                 correct: false
                 explanation: El material afirma que la innovación no es desviación, sino un proceso fundamental de la vida social.
+    - id: cis-01/innovacion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 7e48a1300efa26ea05d36213eeaa76148710753e92ec3f4e8687df4f250f849d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Toda innovación social lleva consigo un {{1}}, y su desenlace depende tanto de las fuerzas que impulsan el cambio como de las fuerzas de {{2}}.
+          gaps:
+              - conflicto
+              - control
+          distractors:
+              - consenso
+              - atribución
+              - afiliación
+          explanation: La innovación presupone un conflicto cuya solución depende de las fuerzas de cambio y de las fuerzas de control.
+    - id: cis-01/innovacion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: abfe430d45b0d2d59775f55fb8ba04319fd6e5d0932cf64d2aa2d63cfbeb23c5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La innovación social puede consistir en cambiar juicios que ya existían, además de en crear actitudes nuevas.
+          correct: true
+          explanation: "Es verdadero: según el material, innovar implica crear o cambiar actitudes, o bien modificar los juicios existentes."

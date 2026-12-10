@@ -62,3 +62,36 @@ activities:
               - text: La dimensión microsocial.
                 correct: false
                 explanation: La dimensión microsocial se refiere a las redes y grupos previos de los que nace el movimiento.
+    - id: cis-01/dimensiones-psicosociales-de-los-movimientos-sociales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 225e346b0290eb8bb1676eb90994f1bc359bf6c189b40cc73dd054a9b0cde0a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La dimensión de socialización de un movimiento social se fija en cómo las personas {{1}} valores, normas, creencias y {{2}} propios de los grupos o de la sociedad.
+          gaps:
+              - aprenden
+              - roles
+          distractors:
+              - heredan
+              - emociones
+          explanation: Según la dimensión de socialización, los individuos aprenden los valores, normas, motivos, creencias y roles de los grupos o de la sociedad general.
+    - id: cis-01/dimensiones-psicosociales-de-los-movimientos-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 090ef7f319f84c4bc6b107716aa3fe1f58d0e76ba3c263031342bf1aa9f2d101
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el análisis psicosocial de los movimientos sociales, las emociones se dejan al margen porque estos contextos apenas las despiertan.
+          correct: false
+          explanation: "Es falso: la dimensión afectiva es una de las cinco que deben considerarse, y los movimientos sociales se presentan como uno de los contextos que más emociones evocan."

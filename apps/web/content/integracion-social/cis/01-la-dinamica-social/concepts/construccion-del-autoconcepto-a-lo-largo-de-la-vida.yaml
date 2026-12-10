@@ -62,3 +62,37 @@ activities:
               - text: "El autoconcepto funciona como un todo o nada: o se tiene o no se tiene."
                 correct: false
                 explanation: El material dice expresamente que no es un todo o nada.
+    - id: cis-01/construccion-del-autoconcepto-a-lo-largo-de-la-vida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 80e38805795b25c27a93499be49d46ac913d160f9377e2f9abd2a61a46cef8cc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al llegar a la edad adulta, la imagen que una persona tiene de sí misma queda fijada y las nuevas experiencias ya no pueden cambiarla.
+          correct: false
+          explanation: "Es falsa: la imagen de uno mismo no es invariable, se puede modificar y se va haciendo según experiencias, sensaciones, deseos y preferencias que cambian constantemente."
+    - id: cis-01/construccion-del-autoconcepto-a-lo-largo-de-la-vida/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 46fb6da01787ab4187cff2e827c0609ac591938c4e889052877ef9226e6521a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Más que algo que se tiene o no se tiene, el autoconcepto es un {{1}} que dura toda la {{2}}.
+          gaps:
+              - proceso
+              - vida
+          distractors:
+              - infancia
+              - estado
+              - adolescencia
+          explanation: El material indica que el autoconcepto no es un todo o nada, sino un proceso que dura toda la vida, por lo que no se limita a una etapa.

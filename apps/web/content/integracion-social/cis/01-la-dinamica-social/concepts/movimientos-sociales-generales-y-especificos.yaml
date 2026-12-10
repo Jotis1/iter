@@ -59,3 +59,34 @@ activities:
               - text: "No tienen relación: son dos fenómenos independientes."
                 correct: false
                 explanation: El material los presenta como parte de un mismo proceso, en el que unos dan lugar a los otros.
+    - id: cis-01/movimientos-sociales-generales-y-especificos/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9c1c4fa688fbed38eb3a951a92ed6bed6e168d5007de89111773aa5358051491
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena el proceso que lleva a la aparición de movimientos sociales específicos, desde lo que ocurre primero hasta lo que ocurre al final.
+          items:
+              - Se producen cambios graduales y acumulativos en la cultura
+              - Aparecen nuevas expectativas, demandas y líneas de acción
+              - Surgen los movimientos sociales específicos
+          explanation: Los cambios graduales y acumulativos en la cultura, propios de los movimientos generales, dan lugar a nuevas expectativas, demandas y líneas de acción, y sobre esa base surgen los movimientos específicos.
+    - id: cis-01/movimientos-sociales-generales-y-especificos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 13fb4641c992ea9a6fa709b79e15ae8f483d6e635b92302dd8a2748d49f2f622
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los movimientos revolucionarios y los movimientos de reforma son las dos clases en que se dividen los movimientos sociales generales.
+          correct: false
+          explanation: "Es falso: los movimientos revolucionarios y de reforma son las dos clases de movimientos sociales específicos. Los generales son la base de la que surgen los específicos."

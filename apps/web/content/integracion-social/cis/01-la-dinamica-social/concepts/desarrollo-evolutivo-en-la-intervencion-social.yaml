@@ -62,3 +62,37 @@ activities:
               - text: Ningún dato previo, porque la intervención se ajusta sola una vez que ha empezado.
                 correct: false
                 explanation: El material plantea que hay que conocer el momento evolutivo antes de aplicar la intervención para poder ajustarla.
+    - id: cis-01/desarrollo-evolutivo-en-la-intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 60d1a444421c6f5fbc6ad8985cfbd924c13ab843d695980d0ae727daf469a780
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Conocer el momento evolutivo de un grupo sirve para describir a sus integrantes, pero no es necesario para ajustar la intervención social que se va a aplicar en él.
+          correct: false
+          explanation: "Es falsa: según el material, para ajustar la intervención se debe conocer el momento evolutivo en que se encuentra el grupo en el que se va a implementar."
+    - id: cis-01/desarrollo-evolutivo-en-la-intervencion-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: b7da3c17c8c817ffd78c626ecabd32dcd5356be8fbdcde95a1ddf44108c93ca9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: En una asociación de personas con discapacidad, relaciona cada grupo con el programa adaptado a su momento evolutivo.
+          pairs:
+              - left: Niños y niñas de 0 a 6 años
+                right: Programa de atención temprana
+              - left: Adolescentes
+                right: Programa de ocio saludable
+              - left: Adultos en edad laboral
+                right: Proyecto de asesoramiento y orientación laboral
+          explanation: Las actividades se adaptan al momento evolutivo en el que se encuentra cada grupo, para que sirvan al desarrollo personal.

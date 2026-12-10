@@ -62,3 +62,36 @@ activities:
               - text: Limitadas a la familia, sin vínculos con grupos más amplios.
                 correct: false
                 explanation: Incorrecta. Las identidades pueden vincular con grupos muy amplios, incluida la humanidad.
+    - id: cis-01/pertenencia-al-grupo-e-identidades-multiples/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 2f77277845362c3d75ad91f4801758dcfa54c271c53870975ae852bd678d03b5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En las sociedades complejas, sentirse parte de un grupo cercano impide que la persona se vincule a la vez con un colectivo tan amplio como la humanidad.
+          correct: false
+          explanation: Falsa. Las identidades son múltiples y pueden vincular a la persona con grupos diversos, desde los más próximos hasta el más inclusivo, que es la humanidad.
+    - id: cis-01/pertenencia-al-grupo-e-identidades-multiples/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: f062dbf0244ac0cdc3cbf58e0f7dce8ef8d4592ea4c3bc58cfbe22125d41b6b4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La pertenencia a grupos, es decir, la {{1}}, resulta decisiva para formar la identidad personal y permite que alguien sea reconocido como miembro de {{2}} sociales que lo distinguen.
+          gaps:
+              - socialización
+              - categorías
+          distractors:
+              - discriminación
+              - jerarquías
+          explanation: El material equipara la pertenencia al grupo con la socialización e indica que la persona es reconocida también como miembro de categorías sociales distintivas.

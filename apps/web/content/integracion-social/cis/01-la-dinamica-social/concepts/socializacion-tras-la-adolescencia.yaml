@@ -37,3 +37,39 @@ activities:
               - text: Busca la autoafirmación a través de la autoafirmación grupal.
                 correct: false
                 explanation: Incorrecta. Este rasgo corresponde a la adolescencia, no a la etapa posterior.
+    - id: cis-01/socializacion-tras-la-adolescencia/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 6c5211859cd64e76b2b28c5f971433e9edfefd7ba51b0a883b06fc807fcd6ea7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena estas situaciones para mostrar cómo avanza la socialización de una persona hasta la etapa posterior a la adolescencia, de la primera a la última.
+          items:
+              - Depende afectivamente de su familia, que le aporta las bases para comportarse en sociedad.
+              - Busca afirmarse como persona a través de la afirmación de su grupo de iguales.
+              - Establece relaciones maduras, gana independencia y se guía por un sistema propio de valores.
+          explanation: Al principio la persona depende de la familia, que le da las herramientas sociales básicas. En la adolescencia busca su autoafirmación a través del grupo. Tras la adolescencia establece relaciones nuevas y maduras, afianza sus roles, adquiere independencia conductual y económica y se guía por valores éticos propios.
+    - id: cis-01/socializacion-tras-la-adolescencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a0dab3abb6d8a2b2b1c49399e8a34a0c833b52043cb1eef858e88acbb069b2fc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Tras la adolescencia también influyen los medios de comunicación, que conducen a la {{1}} de la cultura de {{2}}, con sus modelos de identificación y normas de conducta.
+          gaps:
+              - universalización
+              - masas
+          distractors:
+              - fragmentación
+              - élites
+          explanation: Los medios de comunicación llevan a lo que se denomina la universalización de la cultura de masas, con sus modelos de identificación, valores, pautas y normas de conducta.

@@ -62,3 +62,37 @@ activities:
               - text: Discriminación laboral.
                 correct: false
                 explanation: El material no la incluye en la discriminación laboral, sino en la sexual.
+    - id: cis-01/discriminacion-sexual/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 3b575f44ff6c5f82963b837ef97f693152d49b8cf8b14221bc6e55d0bfcac15f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Si en un club se da a las socias un trato injusto y peor que a los socios solo por ser mujeres, se trata de un caso de discriminación sexual.
+          correct: true
+          explanation: "Es verdadera: hay un comportamiento desigual que deja a un sexo en situación inferior por el mero hecho de pertenecer a ese género."
+    - id: cis-01/discriminacion-sexual/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 16441f085f80c13abc547d154a9680ccc7448c163c2699c0697f0c32ddaec46c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Dentro de la discriminación sexual se recoge también la {{1}}, es decir, el {{2}} dirigido a las personas homosexuales.
+          gaps:
+              - homofobia
+              - odio
+          distractors:
+              - xenofobia
+              - misandria
+              - miedo
+          explanation: El material incluye aquí la homofobia, que hace referencia al odio hacia las personas homosexuales.

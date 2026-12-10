@@ -65,3 +65,39 @@ activities:
               - text: Se incorpora a nuevos grupos con reglas jerárquicas.
                 correct: false
                 explanation: Incorrecta. Incorporarse a contextos con reglas y jerarquía describe la socialización secundaria.
+    - id: cis-01/socializacion-terciaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: ddd04bf3bd42a1a77f8a010162b92cb4c8ac6594e4b512337ab9fb542c308556
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La socialización terciaria llega como una continuación serena de las etapas anteriores, sin que la persona atraviese ninguna crisis.
+          correct: false
+          explanation: Falsa. El material indica que la socialización terciaria se inicia con una crisis personal, porque el mundo social de la persona se restringe y se vuelve monótono.
+    - id: cis-01/socializacion-terciaria/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: c3bea0df72bae09d8bebf403619c1180497695544785f7b442b67b170b540807
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto de la socialización terciaria con lo que ocurre en él.
+          pairs:
+              - left: Etapa de la vida en que comienza
+                right: La vejez
+              - left: Situación con la que se inicia
+                right: Una crisis de carácter personal
+              - left: Cambio que sufre el mundo social
+                right: Se reduce y se hace monótono
+              - left: Efecto sobre conductas ya aprendidas
+                right: La persona se ve forzada a dejarlas
+          explanation: La socialización terciaria comienza en la vejez y se inicia con una crisis personal, porque el mundo social se restringe y se vuelve monótono, y la persona se ve obligada a abandonar comportamientos que había aprendido.

@@ -64,3 +64,37 @@ activities:
               - text: Con un aumento de la obediencia a las autoridades legítimas.
                 correct: false
                 explanation: Incorrecta. El material presenta la influencia de las minorías como algo distinto de la obediencia y la presión grupal, que explican la conducta grupal de otra manera.
+    - id: cis-01/vias-de-influencia-de-las-minorias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 31447b19061a521cc20d2a38cdad9012d0f9ef533703db77ba72b240ebb1577e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La contaminación y la sugestión son fenómenos que las minorías pueden ejercer sobre los demás.
+          correct: true
+          explanation: Es verdadera. El material señala que, además de procesos como la obediencia o la presión grupal, existen la influencia, la contaminación y la sugestión ejercidas por minorías.
+    - id: cis-01/vias-de-influencia-de-las-minorias/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 5a9dec1e2de05224f83de4311b66e1b96dcaec7f54f239166cb3b8e0c16bc729
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La baza de la mayoría es que puede {{1}} con más fuerza; la de la minoría, que cuenta con caminos más {{2}} y subjetivos para llegar a las personas.
+          gaps:
+              - presionar
+              - íntimos
+          distractors:
+              - formales
+              - sancionar
+              - jerárquicos
+          explanation: Las mayorías pueden ejercer mayor presión, mientras que las minorías disfrutan de vías más íntimas y subjetivas, como las conversaciones personales frecuentes.

@@ -59,3 +59,36 @@ activities:
               - text: Su caso solo se considera discriminación racial, no de otro tipo.
                 correct: false
                 explanation: El ejemplo del material combina el color de piel, la condición de extranjera y el hecho de ser mujer.
+    - id: cis-01/caracter-intergrupal-y-multiple-de-la-discriminacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 30c7231eac6d3ba21bd14812f58d959f96b8863587a353713b9542bb35969d95
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los grupos implicados en la discriminación pueden estar integrados, a su vez, en otros grupos sociales más amplios o más reducidos.
+          correct: true
+          explanation: "Es verdadera: el material indica que estos grupos pueden ser parte de otros grupos sociales mayores o menores."
+    - id: cis-01/caracter-intergrupal-y-multiple-de-la-discriminacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 7fbfb8daacdecaba72a8bdc915343fccd4228ffd2d05d4c9c5209f0902c150b0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La discriminación no se entiende mirando a una persona aislada, ya que se apoya en las {{1}} que se establecen entre distintos {{2}}.
+          gaps:
+              - relaciones
+              - grupos sociales
+          distractors:
+              - diferencias biológicas
+              - rasgos de personalidad
+          explanation: Según el material, es un fenómeno basado en relaciones entre diversos grupos sociales, no en características biológicas o de personalidad.

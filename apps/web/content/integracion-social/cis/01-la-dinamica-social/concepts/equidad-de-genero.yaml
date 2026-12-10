@@ -62,3 +62,37 @@ activities:
               - text: Campañas para mantener el reparto tradicional de tareas entre mujeres y hombres.
                 correct: false
                 explanation: Mantener el reparto tradicional de tareas no corrige ninguna discriminación, que es lo que buscan las acciones positivas.
+    - id: cis-01/equidad-de-genero/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 1881a6193a5a8cb6caf1751b0292ba2ee19e713aa0ca9ba9b6f9f639e2c1c41a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La equidad de género pretende garantizar a todos los miembros de la sociedad tanto el acceso a los bienes como la participación en la toma de decisiones.
+          correct: true
+          explanation: "Es verdadera: según el material, la equidad busca garantizar el acceso a bienes económicos, materiales, educativos y culturales, y la participación en las esferas económica, política, social y de decisión."
+    - id: cis-01/equidad-de-genero/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: a408c6d94f576d33ad7ce7c356ea993d2ec8a4d8e6d4c2e4d6fb8a1b91dc838f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada concepto con la idea que lo define.
+          pairs:
+              - left: Igualdad
+                right: Tratamiento equivalente para mujeres y hombres
+              - left: Equidad de género
+                right: Identificar y tratar necesidades diferentes para corregir el desequilibrio entre los sexos
+              - left: Acciones positivas
+                right: Medidas concretas, de carácter temporal, como formación para acceder al mercado laboral
+          explanation: La igualdad se entiende como un trato equivalente, la equidad atiende a las necesidades diferentes para corregir desequilibrios y las acciones positivas son medidas concretas para corregir discriminaciones.

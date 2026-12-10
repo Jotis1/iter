@@ -59,3 +59,37 @@ activities:
               - text: De grupos con los que no tenemos ningún vínculo afectivo.
                 correct: false
                 explanation: "Es al revés: se toman de los grupos a los que tenemos mayor simpatía."
+    - id: cis-01/actitud/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: c64f4e48e152f0db70f36e1c3955a23cbef537388636433702b7fc72b8ff2e37
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las actitudes son reacciones momentáneas que suelen desaparecer en cuanto termina la situación que las provocó.
+          correct: false
+          explanation: "Es falso: las actitudes tienden a permanecer bastante estables con el tiempo y se dirigen siempre hacia un objeto o una idea particular."
+    - id: cis-01/actitud/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: bb894906f5520769de2463554be62851571c925103c988c6b0f340dcfad6ae9a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En una de sus definiciones, la actitud es una reacción de tipo {{1}} ante un objeto o una proposición, y esa reacción puede ser favorable o {{2}}.
+          gaps:
+              - afectivo
+              - desfavorable
+          distractors:
+              - fisiológico
+              - reflejo
+              - indiferente
+          explanation: La actitud se ha definido como una reacción afectiva, positiva o negativa, hacia un objeto o una proposición, ya sea abstracto o concreto.

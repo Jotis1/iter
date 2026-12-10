@@ -62,3 +62,37 @@ activities:
               - text: Mantenerse al margen del tejido social.
                 correct: false
                 explanation: Incorrecta. Las redes forman parte del tejido social; mantenerse al margen no es una característica suya.
+    - id: cis-01/solidaridad-cooperacion-y-conocimiento-compartido/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 7b97c1749cba0ede02b5f56dd622fa62dde8e8c7190b9ac9d786ecb971420dea
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una red comunitaria, lo que se produce y maneja es fruto de un trabajo conjunto en el que sus integrantes intercambian experiencias y conocimientos.
+          correct: true
+          explanation: Verdadera. La construcción colectiva propia de la red supone que sus productos resultan de una labor conjunta, con transmisión e intercambio de experiencias y conocimientos.
+    - id: cis-01/solidaridad-cooperacion-y-conocimiento-compartido/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: b931d720d4e0ab8df20c500f41d7cd38b16cf294746d2a18dc2c8ea3f18cf362
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En una red comunitaria la colaboración no se consigue mediante la {{1}}, y el saber no queda en manos de unos pocos, porque la red se apoya en información y conocimiento {{2}}.
+          gaps:
+              - coacción
+              - compartidos
+          distractors:
+              - solidaridad
+              - reservados
+              - especializados
+          explanation: Las redes se basan en la solidaridad y la cooperación, no en la coacción, y en la información y el conocimiento compartidos.

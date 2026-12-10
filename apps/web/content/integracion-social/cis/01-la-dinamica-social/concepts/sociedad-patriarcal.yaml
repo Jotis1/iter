@@ -62,3 +62,37 @@ activities:
               - text: Responde a diferencias biológicas que hacen inevitable ese reparto.
                 correct: false
                 explanation: El material afirma que la distinción de funciones según el género es una construcción cultural, no un hecho biológico.
+    - id: cis-01/sociedad-patriarcal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 3324c7cae0c94b0824348dcdcc8b7f68a6e19257b90101ec4596cf247eee2f82
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La concentración de los puestos clave de poder en manos de los hombres es un rasgo común que se observa con independencia del país en que se viva.
+          correct: true
+          explanation: "Es verdadera: el material indica que, vivamos en el país en que vivamos, esos puestos están exclusiva o mayoritariamente en manos de los hombres."
+    - id: cis-01/sociedad-patriarcal/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 05eaa3df18edfbb4ae9bf5996bc512908584ddeb413c2911e4d8a807db2525b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando una sociedad deja el poder en manos de los hombres se la llama {{1}}, y en ella las mujeres sufren dominación e incluso {{2}}.
+          gaps:
+              - patriarcal
+              - explotación
+          distractors:
+              - igualitaria
+              - matriarcal
+              - protección
+          explanation: El material denomina patriarcales a las sociedades con poder masculino, en las que la mujer se encuentra en una situación de dominación e incluso de explotación.

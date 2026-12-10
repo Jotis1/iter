@@ -65,3 +65,37 @@ activities:
               - text: Reducción de las presiones sobre la persona.
                 correct: false
                 explanation: Incorrecta. Una de las condiciones es la intensificación de las presiones, no su reducción.
+    - id: cis-01/resocializacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 18258867d95ac000093f87c7a68a0c8b98c828b59c88544815eae91cefd99b50
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Aunque tiene lugar en la edad adulta, la resocialización se parece más a la socialización primaria que a la secundaria.
+          correct: true
+          explanation: Verdadera. El material señala que la resocialización tiene más semejanza con la socialización primaria, aunque se realiza durante la fase adulta.
+    - id: cis-01/resocializacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 61451b8cd6a71e8a64a0e3e37634a643fd41b097463a2567807cba65c68dcc5a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La resocialización se lleva a cabo en la etapa {{1}} de la vida y busca {{2}} la socialización que la persona había tenido antes.
+          gaps:
+              - adulta
+              - sustituir
+          distractors:
+              - infantil
+              - reforzar
+              - completar
+          explanation: El material indica que la resocialización se realiza en la fase adulta y que consiste en la sustitución de la socialización anterior, no en reforzarla ni completarla.

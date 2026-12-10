@@ -62,3 +62,37 @@ activities:
               - text: Siempre lleva a la agresión física contra el grupo.
                 correct: false
                 explanation: Incorrecta. El material dice que puede asociarse a conductas hostiles, no que lleve siempre a la agresión.
+    - id: cis-01/prejuicio-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 8d568f958e80a7dd484b10be487a47cc720b730c68d9d0b3dd7a3d30c63dc2bc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El prejuicio social es un asunto entre individuos concretos, en el que la pertenencia a grupos no desempeña ningún papel.
+          correct: false
+          explanation: Falsa. El material caracteriza el prejuicio como un fenómeno intergrupal, es decir, que se produce entre grupos y se dirige hacia un grupo.
+    - id: cis-01/prejuicio-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: b5a2a300fed2f3046b2849c849865463e269b6bf66c0936049e8aa4ce7ee467d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Tener un prejuicio social supone mantener una {{1}} desfavorable hacia un grupo, apoyada en {{2}} que no están justificadas.
+          gaps:
+              - actitud
+              - generalizaciones
+          distractors:
+              - conducta
+              - creencia
+              - comparaciones
+          explanation: Según el material, el prejuicio es una actitud, injusta y sesgada, que incurre en generalizaciones injustificadas. No es una conducta, que es lo propio de la discriminación, ni una creencia, que corresponde al estereotipo.

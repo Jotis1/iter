@@ -62,3 +62,37 @@ activities:
               - text: Imponer la convivencia, que el individuo solo puede aceptar de forma activa.
                 correct: false
                 explanation: "Incorrecto: el material indica que el individuo acepta la convivencia de forma activa o pasiva."
+    - id: cis-01/socializacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: b0d3fef9584d7d4d67006cb2e7d3206d53a3556b2063d37eca71cc0887274dc5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al socializarse, una persona se {{1}} a un grupo y va asumiendo sus {{2}} en diferentes ámbitos.
+          gaps:
+              - adapta
+              - características
+          distractors:
+              - opone
+              - limitaciones
+              - anticipa
+          explanation: El material define la socialización como la adaptación de una persona a un grupo, cuyas características asume en distintos ámbitos.
+    - id: cis-01/socializacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 8514a1cbec9fe0cad4bdf69e164cfae24fd567731a506af54d0e32f0259546ac
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las interacciones con otras personas, propias de la vida social, influyen en la forma de comunicarse y en los estilos de comportamiento que desarrolla un individuo.
+          correct: true
+          explanation: "Verdadero: según el material, estas interacciones determinan los modos de comunicación y la aparición de estilos de comportamiento, entre otros aspectos."

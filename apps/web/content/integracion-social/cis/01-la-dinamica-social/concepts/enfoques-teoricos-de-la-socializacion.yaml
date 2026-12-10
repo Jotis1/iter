@@ -62,3 +62,43 @@ activities:
               - text: Que la persona no recibe ninguna influencia de la cultura de su entorno.
                 correct: false
                 explanation: "Incorrecto: para este enfoque, la persona es precisamente el resultado de interiorizar la cultura."
+    - id: cis-01/enfoques-teoricos-de-la-socializacion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 12cf637a7a440191b4339a48d10e27c1f4a11e543f57ea32bee3df8b8dfc3be4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada enfoque teórico con su forma de entender la socialización.
+          pairs:
+              - left: Teorías biológicas
+                right: Es necesaria para que la especie pueda subsistir.
+              - left: Teorías antropológicas
+                right: Está ligada a la transmisión cultural y al desarrollo de las sociedades humanas.
+              - left: Teorías sociológicas
+                right: La persona resulta de interiorizar la cultura, de forma activa o pasiva.
+          explanation: "Son los tres enfoques fundamentales: el biológico se centra en la subsistencia de la especie, el antropológico en la cultura y las sociedades, y el sociológico en la persona que internaliza la cultura."
+    - id: cis-01/enfoques-teoricos-de-la-socializacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: b69dce102ea3c95ea5ec6b4f7067d59441e2378b8cb032af3d8692886b00f43a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Según la teoría que la explique, la socialización puede concebirse, por ejemplo, como {{1}} o como la adquisición del control de los {{2}}.
+          gaps:
+              - enculturación
+              - impulsos
+          distractors:
+              - maduración
+              - conocimientos
+              - recursos
+          explanation: El material pone estos dos ejemplos de las distintas maneras de concebir la socialización que surgen de las diferentes teorías.

@@ -62,3 +62,38 @@ activities:
               - text: El conjunto de procesos de innovación que transforman un grupo
                 correct: false
                 explanation: Incorrecta. La innovación es un proceso de la dinámica social, no lo que define a la estructura.
+    - id: cis-01/estructura-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: b785f9ea8ba6dbe1a69486bfb8200f64d64191512f9f994500f7013dfb2b27be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando un profesional describe cómo se distribuyen las personas de una comunidad en estratos y clases sociales, está analizando su estructura social.
+          correct: true
+          explanation: Verdadera. La estructura social es la distribución de los individuos dentro de un grupo social, y los estratos y las clases sociales forman parte de ella.
+    - id: cis-01/estructura-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: b785f9ea8ba6dbe1a69486bfb8200f64d64191512f9f994500f7013dfb2b27be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La estructura social se refiere a la manera en que están distribuidos los {{1}} dentro de un grupo social. La componen las clases sociales, los {{2}} sociales y las {{3}} sociales.
+          gaps:
+              - individuos
+              - estratos
+              - instituciones
+          distractors:
+              - roles
+              - movimientos
+              - redes
+          explanation: Según el material, la estructura social es la distribución de los individuos dentro de un grupo social y está compuesta por los estratos, las clases y las instituciones sociales. Los movimientos sociales, en cambio, se mencionan entre los procesos que intervienen en la dinámica social, es decir, en la evolución y el desarrollo de la sociedad.

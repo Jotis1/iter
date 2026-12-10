@@ -59,3 +59,37 @@ activities:
               - text: Los ignora, porque solo le interesa el cambio de conductas individuales.
                 correct: false
                 explanation: "El reformismo no ignora las normas: se apoya en ellas para criticar defectos sociales."
+    - id: cis-01/movimientos-revolucionarios-y-reformistas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: bc659d3a9c150025f0b194fa7357677488a314beef5f62c07732d90d1777f099
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un colectivo que denuncia una injusticia apoyándose en valores que su sociedad ya reconoce, sin pretender reemplazarlos, actúa como un movimiento reformista.
+          correct: true
+          explanation: "Es verdadero: los movimientos reformistas aceptan las normas y los valores existentes y los usan para criticar los defectos sociales a los que se oponen."
+    - id: cis-01/movimientos-revolucionarios-y-reformistas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 89fa3342b331c1330fca4f8a28abd920175add491a00ccc44a9f8e9853d33c3d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ante las normas y los valores vigentes, los movimientos {{1}} tratan de reemplazarlos, mientras que los reformistas los {{2}} y se sirven de ellos en su crítica.
+          gaps:
+              - revolucionarios
+              - aceptan
+          distractors:
+              - conservadores
+              - rechazan
+              - generales
+          explanation: Los movimientos revolucionarios atacan las normas y los valores para sustituirlos por otros nuevos. Los reformistas los aceptan y los usan para criticar los defectos sociales.

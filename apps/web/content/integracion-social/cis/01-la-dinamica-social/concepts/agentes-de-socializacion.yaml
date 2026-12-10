@@ -62,3 +62,36 @@ activities:
               - text: Únicamente la familia, ya que el resto de contextos solo transmite información.
                 correct: false
                 explanation: Incorrecta. La socialización se produce en muchos contextos, no solo en la familia.
+    - id: cis-01/agentes-de-socializacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 0a957cbddffcd966e1541c96a1dd90b21c72ec21358c8a1ca57354a79673737a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La función de los agentes de socialización es que cada individuo realice de forma efectiva la {{1}} de la {{2}}.
+          gaps:
+              - interiorización
+              - estructura social
+          distractors:
+              - transformación
+              - herencia biológica
+          explanation: Los agentes de socialización son las personas e instituciones que se ocupan de que la interiorización de la estructura social se haga efectiva.
+    - id: cis-01/agentes-de-socializacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 9bf9517f9f1bfa39546b55f84563b8be2bb7fa43f290a4812973c24fe49cd571
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La dirección en la que un agente socializador orienta nuestro comportamiento suele coincidir con lo que la sociedad acepta.
+          correct: true
+          explanation: Verdadera. El agente influye en la dirección que él mismo marca y que, normalmente, coincide con la orientación aceptada socialmente.

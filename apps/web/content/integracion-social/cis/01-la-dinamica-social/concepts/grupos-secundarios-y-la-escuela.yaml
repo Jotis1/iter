@@ -62,3 +62,36 @@ activities:
               - text: Sustituye la función de la familia, que deja de influir.
                 correct: false
                 explanation: Incorrecta. La escuela continúa, complementa y amplía la función familiar; no la sustituye.
+    - id: cis-01/grupos-secundarios-y-la-escuela/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 06620af2b6df9bbf3c92643bdee1032aa75fc3bc9f2da5ee08297565753d94ff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Por la posición que ocupa, la escuela actúa como {{1}} entre la familia y la {{2}}.
+          gaps:
+              - nexo
+              - sociedad
+          distractors:
+              - barrera
+              - adolescencia
+          explanation: La escuela continúa, complementa y amplía la función de la familia, y sirve de nexo entre el grupo primario y la sociedad.
+    - id: cis-01/grupos-secundarios-y-la-escuela/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: da786efca0f80dcd6dda3760d77cb2163ff4e491e42cce9261e8431df68d9962
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la escuela, el niño o la niña sigue formando su personalidad social al experimentar el igualitarismo, la competencia, la división del trabajo y la jerarquía.
+          correct: true
+          explanation: Verdadera. En el centro educativo continúa estructurando su personalidad social a través del sometimiento a estas experiencias.

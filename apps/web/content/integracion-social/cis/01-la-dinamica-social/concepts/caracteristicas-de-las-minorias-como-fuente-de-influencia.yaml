@@ -62,3 +62,37 @@ activities:
               - text: El conflicto lo inicia siempre la mayoría, nunca la minoría.
                 correct: false
                 explanation: Incorrecta. El material atribuye a las minorías la capacidad de provocar el conflicto.
+    - id: cis-01/caracteristicas-de-las-minorias-como-fuente-de-influencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 32c2a89993843da56f2bd51de5e093c0cca81a858bd8e67a58fb5815923665e1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La posición que defiende una minoría se aparta tanto de lo aceptado que no puede resultar coherente en ninguna circunstancia.
+          correct: false
+          explanation: Es falsa. Aunque la postura de una minoría sea desviada o prohibida, podría ser coherente en un momento o circunstancia concretos.
+    - id: cis-01/caracteristicas-de-las-minorias-como-fuente-de-influencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 47881bd987a5e36fab58284554660ccfc0f5ff3abc08f4c5bd9def217488d433
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Lo que sostiene una minoría es una postura {{1}} respecto a lo aceptado, y la mayoría puede resistirse a la crisis de {{2}} que esa minoría provoca.
+          gaps:
+              - desviada
+              - cambio
+          distractors:
+              - dominante
+              - identidad
+              - oficial
+          explanation: Las minorías representan una postura desviada o prohibida y pueden provocar un conflicto, aunque la mayoría evite o rechace esa crisis de cambio.

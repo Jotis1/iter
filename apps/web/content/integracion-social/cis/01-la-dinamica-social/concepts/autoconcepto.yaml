@@ -62,3 +62,37 @@ activities:
               - text: Porque evita que la opinión de los demás influya en la persona.
                 correct: false
                 explanation: El material no dice esto. Al contrario, explica que el autoconcepto se forma en gran parte a partir de lo que comunican los demás.
+    - id: cis-01/autoconcepto/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: e542fd2291cd1cb827e5879c363aa5f521a447e9fe4e9ccc4e4474a6186cd135
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando una persona admite que suele ser impaciente, ese defecto que se reconoce forma parte de su autoconcepto.
+          correct: true
+          explanation: "Es verdadera: el autoconcepto incluye las virtudes y también los defectos que la persona es capaz de reconocerse, tanto en lo físico como en lo psíquico."
+    - id: cis-01/autoconcepto/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 7c352f8f01182e185a5201d46a25527855f01fac65ef8eec3fcfd1018bb5289f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La {{1}} y la educación tienen entre sus resultados más importantes el autoconcepto, es decir, la {{2}} mental que cada persona se forma de sí misma.
+          gaps:
+              - socialización
+              - imagen
+          distractors:
+              - maduración
+              - norma
+              - herencia
+          explanation: El material define el autoconcepto como la imagen mental que nos hacemos de nosotros mismos y lo presenta como uno de los resultados más importantes del proceso socializador y educativo.

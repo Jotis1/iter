@@ -62,3 +62,41 @@ activities:
               - text: Son impredecibles porque cada situación es distinta.
                 correct: false
                 explanation: En la conducta rutinizada, las normas definen la conducta esperada en cada momento, por lo que es predecible.
+    - id: cis-01/suspension-de-las-normas-ante-lo-novedoso/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 193ed4d0520092bd17692229ca5c154776c3a6b0997e4f7bfbb39cb5d87a4d3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena lo que ocurre cuando se pasa de una conducta rutinaria a una conducta impredecible.
+          items:
+              - Las personas siguen un curso normal de acción, ajustadas a las normas
+              - Surge una emergencia o una situación novedosa
+              - Las normas que regían hasta ese momento quedan suspendidas
+              - El comportamiento deja de ser ordenado y predecible
+          explanation: Primero la conducta sigue las normas; al aparecer una emergencia o una novedad, esas normas se suspenden y, como consecuencia, el comportamiento pierde su orden y previsibilidad.
+    - id: cis-01/suspension-de-las-normas-ante-lo-novedoso/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 193ed4d0520092bd17692229ca5c154776c3a6b0997e4f7bfbb39cb5d87a4d3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si ocurre algo inesperado, como una emergencia, las pautas que indicaban a la gente cómo actuar quedan {{1}} y, en consecuencia, su comportamiento deja de ser {{2}}.
+          gaps:
+              - suspendidas
+              - predecible
+          distractors:
+              - reforzadas
+              - espontáneo
+              - emocional
+          explanation: Ante una emergencia o una situación novedosa, las normas anteriores no se refuerzan, sino que quedan suspendidas, y por eso el comportamiento deja de ser ordenado y predecible. La conducta colectiva que puede surgir entonces es, en cambio, espontánea y las multitudes tienden a ser emocionales.

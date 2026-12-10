@@ -62,3 +62,38 @@ activities:
               - text: Una persona imita lo que hacen sus compañeros aunque ninguno de ellos tenga autoridad sobre ella.
                 correct: false
                 explanation: Incorrecta. En la obediencia la conducta se modifica para someterse a órdenes directas de una autoridad legítima, no por imitar a iguales.
+    - id: cis-01/obediencia-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 3cf10520a6988b3055ab84342f9b9f219c8c1f9393b2b167d1db98a294d70328
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La obediencia, igual que la normalización y el conformismo, es un proceso de influencia social que interviene en la conformación de la conducta.
+          correct: true
+          explanation: Es verdadera. El material cita la normalización, el conformismo y la obediencia como procesos dinámicos de influencia social que intervienen en la conducta social.
+    - id: cis-01/obediencia-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 59b484798a5d8705f7e7aea5e3c8c7bfefd49531ad48a533c4f9f0e9c137006c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Hablamos de obediencia cuando la {{1}} social lleva a una persona a actuar de otro modo para cumplir {{2}} directas de una autoridad {{3}}.
+          gaps:
+              - influencia
+              - órdenes
+              - legítima
+          distractors:
+              - sugerencias
+              - mayoritaria
+              - categorización
+          explanation: Según Moscovici, la obediencia es una forma de influencia social en la que se modifica la conducta para someterse a las órdenes directas de una autoridad legítima.

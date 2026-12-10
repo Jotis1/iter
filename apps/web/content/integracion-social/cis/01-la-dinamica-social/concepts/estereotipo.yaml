@@ -62,3 +62,37 @@ activities:
               - text: El prejuicio es la creencia de la que surge el estereotipo, que es una actitud.
                 correct: false
                 explanation: "Es al revés: el estereotipo es la creencia y puede llevar al prejuicio como actitud."
+    - id: cis-01/estereotipo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: a0475276a8395c10e9da6fb842f28b3c04164844e50c82e49b99ed1c03c71259
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Dentro de una actitud, el estereotipo corresponde al componente {{1}}. Como reduce la complejidad de lo real para ahorrar esfuerzo mental, la imagen que ofrece puede sufrir una {{2}}.
+          gaps:
+              - cognitivo
+              - distorsión
+          distractors:
+              - afectivo
+              - conductual
+              - innovación
+          explanation: El material sitúa el estereotipo en el componente cognitivo de una actitud y advierte que, al simplificar la realidad, presenta el peligro de la distorsión.
+    - id: cis-01/estereotipo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 9fe6a214bd07295788df3df39123da41d0c5f631ccd910c42350627e531525cf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un estereotipo se forma porque la persona tiene mucho interés en comprobar por su propia experiencia cómo es cada grupo antes de opinar sobre él.
+          correct: false
+          explanation: "Es falso: el material relaciona su formación con querer tener una opinión a partir de lo que dicen otras personas, o con la falta de interés por basarla en la observación directa o en la propia experiencia."

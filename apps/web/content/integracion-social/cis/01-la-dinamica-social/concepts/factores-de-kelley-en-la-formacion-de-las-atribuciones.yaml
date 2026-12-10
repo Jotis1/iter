@@ -59,3 +59,37 @@ activities:
               - text: La atribución disposicional.
                 correct: false
                 explanation: "Incorrecto: es un tipo de atribución descrito por Heider, no uno de los factores de información añadidos por Kelley."
+    - id: cis-01/factores-de-kelley-en-la-formacion-de-las-atribuciones/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 2f9ef5f6cae2a2134227fab4a9425caba825626f25ab16a794311b3108012551
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Marta se ha enfadado porque se canceló una clase. Relaciona cada dato observado con el tipo de información de Kelley que aporta.
+          pairs:
+              - left: Marta se ha enfadado todas las otras veces que se canceló esa clase
+                right: Consistencia
+              - left: Marta reacciona de formas muy diversas ante otros hechos distintos
+                right: Distinción
+              - left: Sus compañeros también se enfadan ante esa misma cancelación
+                right: Información consensuada
+          explanation: La consistencia mira si la persona repite su conducta ante un mismo evento, la distinción si actúa de formas diversas ante eventos diversos y el consenso si otras personas actúan igual ante el mismo evento.
+    - id: cis-01/factores-de-kelley-en-la-formacion-de-las-atribuciones/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 742ff454575b6fb63f7bac01c4d9c68489ba7e131f733df6308eb8a3e3b5fb8f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Kelley rechazó la teoría de la atribución de Heider y la sustituyó por una explicación sin relación con ella.
+          correct: false
+          explanation: "Falso: Kelley profundizó en la teoría de Heider y le agregó hipótesis sobre los factores que afectan a la formación de las atribuciones."

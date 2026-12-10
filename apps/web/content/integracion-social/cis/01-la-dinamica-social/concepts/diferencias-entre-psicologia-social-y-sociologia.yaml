@@ -62,3 +62,36 @@ activities:
               - text: Únicamente por el funcionamiento mental de cada individuo aislado.
                 correct: false
                 explanation: La sociología se ocupa de la sociedad, la acción social y los grupos, no del individuo aislado.
+    - id: cis-01/diferencias-entre-psicologia-social-y-sociologia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: be9de98be7f5fed75c7fef0b4fe3429dfd4c44f5ae58ce1340e6f9eef1afee85
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una diferencia entre la sociología y la psicología social es que solo la primera se interesa por cómo funciona la sociedad, ya que la segunda se limita a los procesos mentales de cada persona, al margen de lo social.
+          correct: false
+          explanation: "Es falso: la psicología social parte de que existen procesos psicológicos que determinan cómo funciona la sociedad y cómo tiene lugar la interacción social. Por eso no deja de lado lo social, sino que lo estudia en relación con el comportamiento y el funcionamiento mental."
+    - id: cis-01/diferencias-entre-psicologia-social-y-sociologia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 1a2687cb33aab1ddd9fbd1e652e8229a3dd4146a3e4098aad7f4e4841f14cfe3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un análisis de cómo el ambiente que rodea a una persona afecta a su comportamiento es propio de la {{1}}; un examen ordenado de la sociedad y de la acción social corresponde a la {{2}}.
+          gaps:
+              - psicología social
+              - sociología
+          distractors:
+              - antropología
+              - psicología clínica
+          explanation: La psicología social estudia cómo el entorno influye en la conducta del ser humano, y la sociología estudia de forma sistemática la sociedad, la acción social y los grupos.

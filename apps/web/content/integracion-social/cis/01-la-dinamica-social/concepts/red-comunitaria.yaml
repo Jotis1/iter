@@ -62,3 +62,37 @@ activities:
               - text: El número de miembros, independientemente del tipo de vínculo.
                 correct: false
                 explanation: Incorrecto. Lo distintivo es el tipo de relación que une a las personas, no la cantidad de miembros.
+    - id: cis-01/red-comunitaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: a385fa943f76774fab01fa96d7feb5cf7c8dbdf7767603c717c39b94b74acafd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los movimientos sociales quedan fuera de las redes comunitarias, porque estas se limitan a vínculos cercanos como los familiares o los de compadrazgo.
+          correct: false
+          explanation: Es falsa. Las relaciones de una red pueden ir desde las familiares o de compadrazgo hasta los movimientos sociales, siempre con un objetivo común como hilo conductor.
+    - id: cis-01/red-comunitaria/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 8066efa5660e7f87dc6cdee4e0db37378ab47377d7a24053aec5c0069f261fa8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para Sluzki, nuestra red está formada por los seres con quienes {{1}} de manera frecuente y {{2}}.
+          gaps:
+              - interactuamos
+              - regular
+          distractors:
+              - competimos
+              - ocasional
+              - coincidimos
+          explanation: "Sluzki describe la red como el conjunto de seres con quienes interactuamos de forma frecuente y regular: lo que cuenta es una relación sostenida, no un contacto esporádico."

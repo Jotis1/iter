@@ -62,3 +62,37 @@ activities:
               - text: Las medidas temporales para corregir discriminaciones.
                 correct: false
                 explanation: Esas medidas son acciones positivas, no roles de género.
+    - id: cis-01/roles-de-genero/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ede44cdefc481f8a48c666f0b55a9088759fcc4380f81ca90c3f3826b59b971d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Comportarse al margen de lo que marcan los roles de género no tiene consecuencias, porque la sociedad considera igual de apropiado cualquier comportamiento.
+          correct: false
+          explanation: "Es falsa: la sociedad considera unos comportamientos apropiados y otros no según el género, y esto puede favorecer la inserción social o provocar reacciones adversas."
+    - id: cis-01/roles-de-genero/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 6ef1cc764e1d2f0cedb52097ae62fabd42846af9301e69d84265831bb040964b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cada persona llega a asumir como propio el reparto de responsabilidades entre mujeres y hombres a través de la {{1}}, y los roles que marcan ese reparto actúan a la vez como {{2}} de género.
+          gaps:
+              - socialización
+              - estereotipos
+          distractors:
+              - maduración
+              - prejuicios
+              - atribución
+          explanation: "Según el material, los roles de género son una construcción cultural, no biológica: son también los estereotipos de género y se aprenden e interiorizan mediante la socialización. La maduración se refiere a cambios biológicos, la atribución a la búsqueda de causas de la conducta y el prejuicio es una actitud desfavorable hacia un grupo."

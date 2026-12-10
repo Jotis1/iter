@@ -59,3 +59,37 @@ activities:
               - text: Rechazar de forma explícita todo contacto con el exogrupo.
                 correct: false
                 explanation: Incorrecta. El rechazo explícito del contacto es propio del prejuicio manifiesto, no del sutil.
+    - id: cis-01/prejuicio-sutil/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 0e457fd85460f5224b0de1125efe44e8ba25ade4095095b164603cc26a99cee6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada situación con el rasgo del prejuicio sutil que ilustra.
+          pairs:
+              - left: Insiste en que las costumbres de su grupo son las que hay que proteger
+                right: Defensa de los valores del endogrupo
+              - left: Nunca reconoce sentir admiración o simpatía por personas del otro grupo
+                right: Negación de emociones positivas hacia el exogrupo
+              - left: Sostiene que su grupo y el otro no se parecen en casi nada
+                right: Exageración de las diferencias entre grupos
+          explanation: "El prejuicio sutil se apoya en tres elementos: defender los valores del propio grupo, negar emociones positivas hacia el ajeno y exagerar las diferencias entre ambos."
+    - id: cis-01/prejuicio-sutil/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: b22f36a312f41988a4b28b4bff99ca5336b4423cffed72ad651d4c1b6a178ce5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona puede mostrar prejuicio sutil hacia un grupo aunque no rechace de forma abierta el contacto con sus miembros.
+          correct: true
+          explanation: Verdadera. El rechazo explícito al contacto es propio del prejuicio manifiesto, mientras que el sutil se basa en otros elementos, como la defensa de los valores del endogrupo.

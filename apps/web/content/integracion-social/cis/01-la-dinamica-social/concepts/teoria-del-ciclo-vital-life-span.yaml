@@ -62,3 +62,39 @@ activities:
               - text: Porque ambos conceptos significan exactamente lo mismo.
                 correct: false
                 explanation: "Incorrecto: son dos elementos distintos que están conectados, no sinónimos."
+    - id: cis-01/teoria-del-ciclo-vital-life-span/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 1e81bc5a9732b29f286895a7bd8c84dd303b17ff4ec17c40e11a96e99eb399a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La teoría del ciclo vital amplía la visión tradicional, que hablaba del desarrollo de una persona solo hasta que alcanzaba la edad adulta.
+          correct: true
+          explanation: "Verdadero: frente a esa visión tradicional, la teoría indica que el desarrollo se realiza a lo largo de toda la vida."
+    - id: cis-01/teoria-del-ciclo-vital-life-span/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: bdc1bcda40f1f0de1210e3831252f481ea8b7f4471b17d9ab18ab2c4dfa3f0b1
+      review:
+          verdict: rejected
+          reasons:
+              - "La cita no respalda el segundo hueco: termina en «a lo largo de toda la vida» y no contiene que el planteamiento tradicional hablaba del desarrollo hasta la «edad adulta»."
+              - La cita corta la idea a la mitad. Debe ampliarse hasta «hasta llegar a la edad adulta», en la misma frase de la página 3, y así sigue dentro de las 40 palabras.
+      data:
+          text: Para la teoría del ciclo vital, el desarrollo de una persona tiene lugar {{1}}, a diferencia del planteamiento tradicional, que hablaba de desarrollo hasta llegar a la {{2}}.
+          gaps:
+              - a lo largo de toda la vida
+              - edad adulta
+          distractors:
+              - durante las primeras etapas
+              - adolescencia
+              - vejez
+          explanation: La teoría del ciclo vital (life-span) indica que el desarrollo se realiza a lo largo de toda la vida. Tradicionalmente se hablaba del desarrollo hasta la edad adulta, pero en esa etapa y en las posteriores aún se producen numerosos cambios.

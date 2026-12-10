@@ -62,3 +62,37 @@ activities:
               - text: Porque ambas se forman sin intervención de los demás.
                 correct: false
                 explanation: Incorrecta. La identidad se construye en la interacción con otros.
+    - id: cis-01/rasgos-fundamentales-de-la-identidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 8018b86abf3b73f2b7624dade89a8e68be889d81c38c41dad578f379af67fe0f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La identidad es una definición del ser que viene dada de forma natural, sin que la sociedad intervenga en su construcción.
+          correct: false
+          explanation: Falsa. El material indica que la identidad es una definición del ser construida socialmente.
+    - id: cis-01/rasgos-fundamentales-de-la-identidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: d3d57203776ee4d90fe0d3857db0e7fb775839e5441c5fc90205b2ec8d9bc160
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al vivir su identidad, cada persona experimenta algo sobre todo {{1}}, en lo que la dimensión {{2}} tiene mucho peso.
+          gaps:
+              - subjetivo
+              - emocional
+          distractors:
+              - objetivo
+              - biológica
+              - económica
+          explanation: La identidad es un fenómeno eminentemente subjetivo y contiene un fuerte componente emocional.

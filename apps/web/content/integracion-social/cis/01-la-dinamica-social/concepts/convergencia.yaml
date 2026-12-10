@@ -62,3 +62,37 @@ activities:
               - text: Actúan igual porque temen al ridículo si se oponen
                 correct: false
                 explanation: "Incorrecto: el temor al ridículo como presión hacia la conformidad pertenece a las teorías psicosociales."
+    - id: cis-01/convergencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 87738b5b0f803a79486db99f250f82c2e8139f8d33c185fca4248e2c1b38e2ad
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "Para la convergencia, no importa qué piense cada asistente: personas con intereses muy dispares acaban actuando como una unidad por el simple hecho de estar juntas."
+          correct: false
+          explanation: "Es falsa: la convergencia explica la acción conjunta porque los integrantes comparten parecer, actitudes o intereses, y por esa razón se reúnen."
+    - id: cis-01/convergencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: df740f871e316d70c5fb459e54ee2782de310cd202f8822d3fd39b17d84084e7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para la convergencia, que una multitud actúe como una {{1}} se explica por un factor que ya está presente {{2}} de que esa multitud llegue a formarse.
+          gaps:
+              - unidad
+              - antes
+          distractors:
+              - jerarquía
+              - después
+              - competición
+          explanation: "Según la convergencia, las multitudes son unidades en acción por un factor previo a su formación: quienes las integran son del mismo parecer o tienen las mismas actitudes o intereses, y por eso se reúnen para actuar de acuerdo con ellos."

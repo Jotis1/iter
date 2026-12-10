@@ -56,3 +56,38 @@ activities:
               - text: La necesidad de crear una jerarquía que imponga un único punto de vista.
                 correct: false
                 explanation: Incorrecto. Las redes comunitarias son horizontales y no imponen valores; la diversidad se integra por complementariedad.
+    - id: cis-01/pluralidad-y-diversidad-de-miembros/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: a624c05fad662b56a32c3ba461d35532051792251e046da62e019b6ecedf51c9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una misma red comunitaria pueden convivir una entidad religiosa, un club deportivo y una organización económica, y esa diferencia de áreas favorece que se complementen.
+          correct: true
+          explanation: Es verdadera. Los miembros pueden actuar en áreas y desde perspectivas distintas, y eso determina la complementariedad de esas dimensiones hacia un fin común.
+    - id: cis-01/pluralidad-y-diversidad-de-miembros/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 11b7b2b5628a0a9fb803c915d3c675ddaeaa5a21cb8d9c51a22c4421025273f6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La pluralidad abre la red comunitaria a miembros de distintos {{1}} de la comunidad e incluso de otras {{2}}, a los que no puede {{3}}.
+          gaps:
+              - sectores
+              - localidades
+              - excluir
+          distractors:
+              - jerarquías
+              - financiar
+              - estratos
+          explanation: La red admite, y no puede excluir, a grupos, personas u organizaciones de diferentes sectores de la comunidad o de otras localidades.

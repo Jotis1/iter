@@ -62,3 +62,36 @@ activities:
               - text: Solo la presencia física y directa de una autoridad
                 correct: false
                 explanation: "La definición no se limita a la presencia física ni a figuras de autoridad: también cuentan la presencia imaginada y la implícita de cualquier persona."
+    - id: cis-01/influencia-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 97fea2d8a619ed9bf0d90c6a5786159292cb9abab0244f9171babde0ca8d57c1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El estudio de la influencia social se ocupa solo de las conductas observables, y deja fuera los pensamientos y los sentimientos de las personas.
+          correct: false
+          explanation: "Es falsa: según la definición de Allport, se estudia cómo se ven influidos los pensamientos, los sentimientos y también las conductas de las personas."
+    - id: cis-01/influencia-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 5e823e2bf5ae90c6998b0e1387dcd9aa91eea71296145435d899f669b2bf31d6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En una situación de influencia social, la persona que intenta cambiar lo que otra hace o piensa actúa como {{1}}, mientras que la que recibe ese intento es el {{2}}.
+          gaps:
+              - agente influyente
+              - blanco
+          distractors:
+              - observador
+              - mediador
+          explanation: "El material distingue dos papeles: el de agente influyente, que ejerce la influencia, y el de blanco, que la recibe. Todas las personas ocupamos uno u otro según el momento."

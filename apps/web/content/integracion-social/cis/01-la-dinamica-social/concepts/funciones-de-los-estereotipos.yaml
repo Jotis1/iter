@@ -61,3 +61,37 @@ activities:
               - text: Hacen que se valore a cada persona por sus rasgos individuales.
                 correct: false
                 explanation: Los estereotipos quitan al sujeto su carácter individual y lo igualan con el grupo.
+    - id: cis-01/funciones-de-los-estereotipos/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 23c1bc3f48a3bb9f13399f20965dfc58c43951e62e8a9f5cf3cf92f282012218
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada función de los estereotipos con aquello que le corresponde.
+          pairs:
+              - left: Justificar privilegios y diferencias sociales
+                right: Se alimenta una visión negativa del otro
+              - left: Economía cognitiva y predictiva
+                right: Se facilita conocer y anticipar conductas
+              - left: Identidad social del individuo
+                right: Se favorece su identificación e integración
+          explanation: "El material atribuye a los estereotipos funciones distintas: justificar privilegios, ahorrar esfuerzo al predecir conductas y facilitar la identidad e integración social."
+    - id: cis-01/funciones-de-los-estereotipos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 3223a5e89f1b0400f43d25f03a40f739ac438156586c04dea28229dcd5b8d8fb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los estereotipos pueden servir para proteger el yo de quien los usa, a través de mecanismos como el desplazamiento y la proyección.
+          correct: true
+          explanation: "Es verdadero: entre las funciones de los estereotipos el material recoge la defensa y protección del yo mediante esos dos mecanismos."

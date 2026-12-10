@@ -59,3 +59,37 @@ activities:
               - text: Que el autoconcepto no influye en cómo se interpretan las situaciones.
                 correct: false
                 explanation: "Sí influye: según el concepto que la persona tenga de sí misma interpretará la realidad."
+    - id: cis-01/autoconcepto-como-marco-de-referencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 44cbd7dc79740685987efc4154b03618d59fc3f04c4fd520a00b300cd3c09701
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El autoconcepto sirve para describirse a uno mismo, pero no influye en la manera en que se interpreta lo que ocurre alrededor.
+          correct: false
+          explanation: "Es falsa: el autoconcepto es un marco de referencia que da pautas para interpretar las experiencias, y la persona interpreta la realidad según el concepto que tiene de sí misma."
+    - id: cis-01/autoconcepto-como-marco-de-referencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 3fc682c89d9b264b50616f996555a0c1652647504fedbb9c3c8f306d0baf6f94
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El autoconcepto actúa como un {{1}} desde el que cada persona organiza lo que vive. Por eso, ante un mismo suspenso, lo que este signifique para cada estudiante dependerá en gran parte de {{2}}.
+          gaps:
+              - marco de referencia
+              - la imagen que tiene de sí
+          distractors:
+              - registro objetivo
+              - rasgo invariable
+              - la dificultad real del examen
+          explanation: El autoconcepto es el marco de referencia con el que se organizan e interpretan las experiencias, así que el significado de un hecho depende en gran parte de cómo se ve la persona, más que del hecho en sí. No es un registro objetivo de la realidad ni un rasgo invariable, porque se puede modificar con las experiencias y la relación con los demás.

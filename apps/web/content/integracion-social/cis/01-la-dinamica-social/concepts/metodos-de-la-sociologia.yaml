@@ -62,3 +62,35 @@ activities:
               - text: Consiste en describir con detalle situaciones y personas sin usar datos numéricos.
                 correct: false
                 explanation: Las descripciones detalladas corresponden al método cualitativo.
+    - id: cis-01/metodos-de-la-sociologia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 8591938f3732843369ada49928be985851f9bcdd72ebb97c8de3fe26fc13d5e1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "La sociología no está limitada a una sola forma de investigar: puede estudiarse a partir de distintos métodos, como el cualitativo y el cuantitativo."
+          correct: true
+          explanation: "Es verdadero: la sociología puede estudiarse con el método cualitativo, basado en descripciones y relatos, y con el cuantitativo, basado en variables numéricas."
+    - id: cis-01/metodos-de-la-sociologia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: a3ec02da1a8ff05cd00b98d06ecb91f423d589bab5e2e240d9acc2056b0f4d2d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando la sociología estudia la realidad mediante descripciones minuciosas y da cabida a lo que narran las propias personas, está empleando el método {{1}}.
+          gaps:
+              - cualitativo
+          distractors:
+              - cuantitativo
+              - funcionalista
+          explanation: El método cualitativo incluye descripciones detalladas y puede recoger el relato de los participantes. El cuantitativo, en cambio, se ocupa de variables que se representan con valores numéricos, y el funcionalismo es un paradigma sociológico, no uno de estos métodos.
