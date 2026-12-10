@@ -21,9 +21,12 @@ export function checkQuote(pages: readonly string[], { quote, page }: Quote): st
 	return quoteAppearsIn(quote, text) ? quoteSha256(quote) : null;
 }
 
-/** The words of a text, normalised like the quotes, without Markdown link targets or comments. */
+/** The words of a text, normalised like the quotes, without Markdown link targets, comments or HTML tags. */
 export function wordsOf(text: string): string[] {
-	const plain = text.replace(/<!--[\s\S]*?-->/g, " ").replace(/\]\([^)]*\)/g, " ");
+	const plain = text
+		.replace(/<!--[\s\S]*?-->/g, " ")
+		.replace(/<\/?[a-z][^>]*>/gi, " ")
+		.replace(/\]\([^)]*\)/g, " ");
 	return normalizeQuote(plain)
 		.split(/[^\p{L}\p{N}]+/u)
 		.filter(Boolean);

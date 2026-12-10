@@ -80,6 +80,8 @@
   - medir `--add-activities --sections 1.1`.
 
   Anotar aquí el umbral de la comprobación y el consumo real. Verificar: el informe de la medida.
+
+  Medida de la conversión (2026-12-10, suscripción, Sonnet 5.5): 31 páginas en 4 llamadas, 1 minuto. Consumo: 24 de entrada, 332.442 de escritura en caché (el PDF leído con Read), 19.416 de lectura de caché y 37.319 de salida; unos 1,21 $ a precios de la API. Markdown de 86.096 caracteres. Umbral: el 95 % se queda; todas las páginas dieron el 100 % y la única palabra «inventada» fue una etiqueta `<br>` de una tabla, que la comprobación ya ignora.
 - [ ] 8.3 PR con el informe de la medida y «CI» en verde. La fusión la hace el responsable, o el agente con su permiso expreso para esta PR.
 
 ## Workflow follow-up

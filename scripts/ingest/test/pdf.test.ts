@@ -64,6 +64,10 @@ describe("checkPage", () => {
 		expect(checkPage(page, md)).toEqual({ invented: [], coverage: 1 });
 	});
 
+	it("ignores HTML tags, such as a line break inside a table", () => {
+		expect(checkPage("Uno dos", "| Uno<br>dos |").invented).toEqual([]);
+	});
+
 	it("names the words that are not on the page", () => {
 		expect(checkPage(page, `${page} Y algo más.`).invented).toEqual(["y", "algo", "más"]);
 	});
