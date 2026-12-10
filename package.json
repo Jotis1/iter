@@ -30,7 +30,7 @@
 		"@commitlint/cli": "^21.3.0",
 		"@commitlint/config-conventional": "^21.3.0",
 		"turbo": "^2.11.13",
-		"typescript": "^6"
+		"typescript": "^7"
 	},
 	"overrides": {
 		"effect": "3.22.6"
