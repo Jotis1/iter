@@ -6,7 +6,7 @@
   - cada llamada es un `claude -p` con Opus, con el prompt de sistema de Claude Code y la herramienta Read, que lee el PDF de una carpeta temporal;
   - todo queda en memoria hasta el final y entonces se escribe la unidad.
 - **Lo que ya existe y se aprovecha:**
-  - `unpdf` extrae el texto de cada página (`pdf.ts`), que hoy solo sirve para comprobar las citas;
+  - `pdf.ts` comprueba cada cita contra el texto de su página;
   - toda llamada pasa por `Model`, una función que recibe un prompt y un esquema y devuelve JSON. Los tests usan una falsa.
 - **Medida de la unidad 1:**
   - un PDF de 3 MB con 31 páginas;
@@ -38,23 +38,21 @@
 
 ## Decisions
 
-### 1. El Markdown del material
+### 1. El material, convertido sin IA
 
-- **Lo convierte Sonnet 5.5 en una sola llamada:**
-  - con la suscripción, `claude -p` lee el PDF con Read, que es la única llamada de la ingesta que tiene una herramienta;
-  - con la API, el PDF va como documento;
-  - devuelve el Markdown página a página, en salida estructurada `{ pages: [{ page, markdown }] }`;
-  - se pide transcribir sin resumir, conservar títulos, listas y tablas, y quitar las cabeceras y los pies que se repiten en cada página.
-- **Se comprueba contra `unpdf`, página a página.** Las dos versiones se normalizan como las citas, y además se quita la sintaxis de Markdown.
-  - **Sin texto inventado:** cada palabra del Markdown tiene que estar en la página del PDF.
-  - **Sin texto perdido:** al menos el 95 % de las palabras de la página tiene que estar en el Markdown. El margen cubre las cabeceras y los pies quitados.
-  - Si una página falla, no se usa la conversión y el error dice qué páginas fallan. El umbral se ajusta con la unidad 1.
+- **Lo convierte `pdftotext`** (Poppler o Xpdf), una vez por PDF, sin ningún modelo. Los PDFs del curso son casi todo texto.
+- **Por qué `pdftotext` y no `unpdf`:** en la unidad 1, `unpdf` perdía 66 palabras, los términos que el material destaca, como «adaptación» o «instinto gregario». Las citas con esos términos se descartaban aunque fueran literales. `pdftotext` los extrae todos: en las 31 páginas da exactamente las mismas palabras que una transcripción hecha con Sonnet mirando cada página.
+- **Por qué no `markitdown`:** necesita Python y, para los PDFs, también se limita a extraer el texto.
+- **Alternativa descartada: convertir con Sonnet.** Costó 1,21 $ en la unidad 1 y no da más texto que `pdftotext`.
+- **El formato:**
+  - cada página va precedida de `<!-- página N -->`, con N contado desde la primera página del archivo;
+  - las líneas que empiezan un apartado numerado («1.1.- Socialización y Ciclo Vital.») llevan `#`, para que se vea la estructura. Hace falta el guion: sin él, cualquier lista numerada se convertiría en título.
 - **Dónde se guarda:** junto al PDF, como `<nombre del PDF sin extensión>.md`.
-  - Lleva un comentario inicial con el SHA-256 del PDF y el modelo que lo convirtió.
-  - Se reutiliza solo si el SHA-256 coincide.
-  - Cada página va precedida de `<!-- página N -->`, con N contado desde la primera página del archivo, igual que ahora.
-- **Las citas se siguen comprobando contra `unpdf`,** que es la fuente. El modelo cita del Markdown y, como el texto es el mismo una vez normalizado, la cita aparece.
-- **Alternativa descartada: usar solo el texto de `unpdf`.** Es gratis, pero pierde títulos, listas y tablas. El responsable prefiere el Markdown.
+  - Lleva un comentario inicial con el SHA-256 del PDF y la versión de `pdftotext`.
+  - Se reutiliza solo si el SHA-256 coincide y lo hizo `pdftotext`; uno hecho por un modelo se convierte otra vez.
+- **Es la única fuente de la verdad.** La estructura, la generación, la verificación y la comprobación de las citas lo usan; ningún modelo lee el PDF. Para comparar una cita, se quita el `#` de los títulos, que no está en el PDF.
+- **Sin `pdftotext` instalado,** la ingesta para y dice cómo instalarlo. Los tests usan un extractor falso, salvo uno que se salta si no está instalado.
+- **Un PDF sin texto** (escaneado) para la ingesta: necesitaría OCR, que queda fuera de este cambio.
 
 ### 2. Dos formas de llamar al modelo
 
@@ -73,12 +71,12 @@
 
 - **Cada llamada es `claude -p` con:**
   - `--system-prompt`, con el prompt propio, en lugar del de Claude Code;
-  - `--tools ""`, sin herramientas, salvo la conversión, que lleva `--tools Read`;
+  - `--tools ""`, sin herramientas;
   - `--model`, el de la tarea;
   - `--output-format json` y `--json-schema`;
   - `--no-session-persistence` y `--strict-mcp-config`, sin servidores MCP ni ajustes del usuario, como ahora.
 - **El prompt va por la entrada estándar,** porque con el Markdown ya no cabe en la línea de órdenes.
-- **Solo la conversión** se ejecuta en una carpeta temporal con la copia del PDF. El resto no necesita ninguna carpeta.
+- **Cada llamada** se ejecuta en una carpeta temporal vacía, para que no haya nada que leer a su alrededor.
 - **El consumo** se lee del JSON que devuelve `claude -p`: el `usage` y, si lo trae, el coste. Si no lo trae, el informe lo da como desconocido.
 - **El límite de uso:**
   - se detecta por el mensaje de error de `claude -p`, que dice que se ha llegado al límite y cuándo se repone;
@@ -111,7 +109,6 @@
 
 | Tarea | Por defecto | Variable para cambiarlo |
 | --- | --- | --- |
-| Convertir a Markdown | `claude-sonnet-5-5` | `ITER_MODEL_CONVERT` |
 | Estructura | `claude-sonnet-5-5` | `ITER_MODEL_STRUCTURE` |
 | Generación y reintento | `claude-opus-5-5` | `ITER_MODEL_GENERATE` |
 | Verificación | `claude-opus-5-5` | `ITER_MODEL_VERIFY` |
@@ -206,9 +203,8 @@
 
 ## Risks / Trade-offs
 
-- **[Sonnet cambia el texto al convertirlo]** → Lo detecta la comprobación página a página contra `unpdf`. Si falla, no se genera nada.
-- **[El umbral del 95 % es demasiado laxo o demasiado estricto]** → Se ajusta con la unidad 1 y el resultado se anota en las tareas.
-- **[Las tablas o el texto en columnas salen desordenados en `unpdf`]** → Solo afecta a la comprobación de las palabras perdidas, que no mira el orden.
+- **[Las tablas o el texto en columnas salen desordenados en `pdftotext`]** → El modelo los lee igual; una cita que cruce columnas puede descartarse, y el informe dice si la cita está en otra página o en ninguna.
+- **[Otro PDF del curso no sigue la forma «1.1.- Título»]** → Solo se pierden los `#`; la estructura la saca el modelo del texto.
 - **[Claude Code cambia el texto del error del límite]** → El patrón está en una sola función con sus tests. Si no lo reconoce, la llamada cuenta como un fallo normal, y tras dos fallos seguidos de apartados distintos con el mismo error, la ejecución para igualmente.
 - **[`claude -p` no devuelve el consumo]** → El informe lo da como desconocido; el resto funciona igual.
 - **[El coste de la API supera la estimación]** → Se mide primero con un apartado (`--sections 1.1`) y con el visto bueno del responsable.

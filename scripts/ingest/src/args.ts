@@ -6,7 +6,7 @@ export const HELP = `Uso: bun run ingest --course <id> --module <id> --unit <n> 
 Genera una unidad a partir de su PDF y la escribe en apps/web/content/<curso>/<módulo>/.
 Todo queda en draft salvo lo que aprueba el verificador; revisa la PR antes de fusionar.
 
-El PDF se convierte a Markdown una vez y se guarda a su lado. Lo que termina cada apartado se guarda en
+El PDF se convierte una vez con pdftotext, sin IA, y se guarda a su lado. Lo que termina cada apartado se guarda en
 <ITER_SOURCES_DIR>/.iter-ingest/<unidad>/: si la ejecución se para, el mismo comando sigue donde se quedó.
 
 Opciones:
@@ -27,7 +27,8 @@ Necesita en local:
   - ITER_SOURCES_DIR en scripts/ingest/.env: la carpeta del material, fuera del repo
   - Sin --api: Claude Code instalado y con sesión iniciada
   - Con --api: \`ant auth login\` o ANTHROPIC_API_KEY
-  - Opcional: ITER_MODEL_CONVERT, ITER_MODEL_STRUCTURE, ITER_MODEL_GENERATE e ITER_MODEL_VERIFY, para cambiar de modelo`;
+  - pdftotext (Poppler o Xpdf), que convierte el PDF sin IA
+  - Opcional: ITER_MODEL_STRUCTURE, ITER_MODEL_GENERATE e ITER_MODEL_VERIFY, para cambiar de modelo`;
 
 export type CliOptions = {
 	course: string;

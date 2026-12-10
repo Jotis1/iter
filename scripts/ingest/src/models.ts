@@ -3,12 +3,11 @@
 // per token.
 
 /** The tasks of the ingest that call a model. A retry is a generation. */
-export const TASKS = ["convert", "structure", "generate", "verify"] as const;
+export const TASKS = ["structure", "generate", "verify"] as const;
 export type Task = (typeof TASKS)[number];
 
 /** The model each task uses when its variable is not set. */
 export const DEFAULT_MODELS: Record<Task, string> = {
-	convert: "claude-sonnet-5-5",
 	structure: "claude-sonnet-5-5",
 	generate: "claude-opus-5-5",
 	verify: "claude-opus-5-5",
@@ -16,7 +15,6 @@ export const DEFAULT_MODELS: Record<Task, string> = {
 
 /** The variable that changes the model of each task, in scripts/ingest/.env. */
 export const MODEL_VARIABLES: Record<Task, string> = {
-	convert: "ITER_MODEL_CONVERT",
 	structure: "ITER_MODEL_STRUCTURE",
 	generate: "ITER_MODEL_GENERATE",
 	verify: "ITER_MODEL_VERIFY",
@@ -31,7 +29,6 @@ export function modelsFor(env: Record<string, string | undefined>): Record<Task,
 
 /** The effort each task asks for: thinking where it matters, less where the task is mechanical. */
 export const EFFORT: Record<Task, "medium" | "high"> = {
-	convert: "medium",
 	structure: "medium",
 	generate: "high",
 	verify: "high",

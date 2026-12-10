@@ -122,11 +122,9 @@ export function nextIds(
  */
 export async function runAddActivities(o: IngestOptions): Promise<IngestReport> {
 	const log = o.log ?? (() => {});
-	// Before converting anything: a unit that does not exist or another PDF stop here, without calling the model
+	// Before anything else: a unit that does not exist or another PDF stop here
 	const unit = readUnit(o, createHash("sha256").update(readFileSync(o.pdf)).digest("hex"));
-	const prepared = await prepare(o, "add-activities");
-	if ("stoppedReport" in prepared) return prepared.stoppedReport;
-	const { report, work, pages, ask } = prepared;
+	const { report, work, pages, ask } = prepare(o, "add-activities");
 	const check = checks(report, pages, o.pdfName);
 	const outline = unit.sections.map((s) => `${s.number} ${s.title}`).join("\n");
 

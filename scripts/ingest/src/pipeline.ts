@@ -15,18 +15,14 @@ import {
 	unitId,
 } from "me.jotis.iter.content";
 import { checkReplace, IngestError, unitPrefix } from "./config";
-import { unitMaterial } from "./material";
+import { type Extractor, pdftotext, unitMaterial } from "./material";
 import { type Model, ModelUnavailable } from "./model";
 import { type Billing, costOf, NO_USAGE, type Task } from "./models";
-import { pageTexts } from "./pdf";
 import {
 	type ActivityAnswer,
 	activityAnswer,
-	CONVERSION_SYSTEM_PROMPT,
 	type ConceptAnswer,
 	conceptAnswer,
-	conversionAnswer,
-	conversionPrompt,
 	type LessonAnswer,
 	lessonAnswer,
 	type SectionContext,
@@ -83,6 +79,8 @@ export type IngestOptions = {
 	/** How many sections are generated at the same time. */
 	concurrency: number;
 	log?: (message: string) => void;
+	/** What turns the PDF into text: pdftotext, or a fake one in the tests. */
+	extractor?: Extractor;
 	/** Only for the tests: file operations of the two-phase write. */
 	files?: FileOps;
 };
@@ -97,17 +95,14 @@ export type Prepared = {
 };
 
 /**
- * Opens the working folder and gets the material as Markdown, converting the PDF only when needed. Returns the report
- * alone when the model cannot be used.
+ * Opens the working folder and gets the material, converting the PDF with pdftotext only when it has no material yet
+ * or the PDF changed. No model takes part in this.
  */
-export async function prepare(
-	o: IngestOptions,
-	mode: RunKey["mode"],
-): Promise<Prepared | { stoppedReport: IngestReport }> {
+export function prepare(o: IngestOptions, mode: RunKey["mode"]): Prepared {
 	const log = o.log ?? (() => {});
 	const bytes = readFileSync(o.pdf);
-	const pages = await pageTexts(bytes);
 	const sha256 = createHash("sha256").update(bytes).digest("hex");
+	const { markdown, pages } = unitMaterial({ pdf: o.pdf, bytes, extractor: o.extractor ?? pdftotext, log });
 	const { work, discarded } = Work.open(
 		o.workDir,
 		{ mode, pdfSha256: sha256, pipeline: o.generator.pipeline },
@@ -127,40 +122,8 @@ export async function prepare(
 		report.calls.push(call);
 		appendFileSync(join(work.dir, "calls.jsonl"), `${JSON.stringify(call)}\n`);
 	};
-	const convertAsk = makeAsk(
-		o.model,
-		work.run.consumption,
-		{
-			system: CONVERSION_SYSTEM_PROMPT,
-			material: null,
-			pdf: o.pdf,
-		},
-		onCall,
-	);
-	try {
-		const { markdown, converted } = await unitMaterial({
-			pdf: o.pdf,
-			bytes,
-			pages,
-			model: o.generator.models.convert,
-			convert: (first, last) =>
-				convertAsk("convert", conversionAnswer, conversionPrompt(o.pdfName, first, last)),
-			log,
-		});
-		if (converted) work.saveRun();
-		const ask = makeAsk(
-			o.model,
-			work.run.consumption,
-			{ system: SYSTEM_PROMPT, material: markdown },
-			onCall,
-		);
-		return { report, work, pages, sha256, ask };
-	} catch (error) {
-		if (!(error instanceof ModelUnavailable)) throw error;
-		work.saveRun();
-		report.stopped = { reason: error.message, resetsAt: error.resetsAt };
-		return { stoppedReport: report };
-	}
+	const ask = makeAsk(o.model, work.run.consumption, { system: SYSTEM_PROMPT, material: markdown }, onCall);
+	return { report, work, pages, sha256, ask };
 }
 
 /** A section as the working folder keeps it: everything generated and verified. */
@@ -184,9 +147,7 @@ export async function runIngest(o: IngestOptions): Promise<IngestReport> {
 	const log = o.log ?? (() => {});
 	const moduleDir = join(o.contentRoot, o.course, o.module);
 	const existing = checkReplace(moduleDir, o.unit, o.replace);
-	const prepared = await prepare(o, "generate");
-	if ("stoppedReport" in prepared) return prepared.stoppedReport;
-	const { report, work, pages, sha256, ask } = prepared;
+	const { report, work, pages, sha256, ask } = prepare(o, "generate");
 	const id = report.unitId;
 	const check = checks(report, pages, o.pdfName);
 
@@ -585,7 +546,6 @@ function formatConsumption(r: IngestReport): string[] {
 }
 
 const TASK_NAMES: Record<string, string> = {
-	convert: "Conversión",
 	structure: "Estructura",
 	generate: "Generación",
 	verify: "Verificación",

@@ -19,7 +19,6 @@ const usage = (input: number, write: number, read: number, output: number): Usag
 describe("modelsFor", () => {
 	it("gives Sonnet for the mechanical tasks and Opus for generating and verifying by default", () => {
 		expect(modelsFor({})).toEqual({
-			convert: "claude-sonnet-5-5",
 			structure: "claude-sonnet-5-5",
 			generate: "claude-opus-5-5",
 			verify: "claude-opus-5-5",

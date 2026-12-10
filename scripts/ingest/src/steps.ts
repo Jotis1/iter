@@ -94,7 +94,7 @@ export function emptyReport(
 }
 
 /** The parts of a request that are the same in every call of a run. */
-export type Base = { system: string; material: string | null; pdf?: string };
+export type Base = { system: string; material: string | null };
 
 export type Ask = <T>(task: Task, schema: z.ZodType<T>, prompt: string, base?: Partial<Base>) => Promise<T>;
 
@@ -123,7 +123,7 @@ export function makeAsk(
 					additionalProperties: false,
 				}
 			: inner;
-		const { system, material, pdf } = { ...base, ...over };
+		const { system, material } = { ...base, ...over };
 		let last = "";
 		for (let attempt = 0; attempt < 2; attempt++) {
 			const started = Date.now();
@@ -134,7 +134,6 @@ export function makeAsk(
 					material,
 					prompt,
 					schema: json,
-					...(pdf ? { pdf } : {}),
 				});
 				addUsage(consumption, answer.model, answer.usage);
 				const raw = answer.data;

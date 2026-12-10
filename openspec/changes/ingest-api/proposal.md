@@ -12,14 +12,13 @@ La suscripción sigue siendo la forma más barata de generar: la API cobra por t
 
 ## What Changes
 
-- **El material, una vez a Markdown:**
-  - el PDF de una unidad se convierte en un Markdown con una marca «Página N» por página;
-  - se comprueba página a página contra el texto que se extrae en local;
+- **El material, una vez y sin IA:**
+  - `pdftotext` convierte el PDF de una unidad en un `.md` con una marca por página;
   - se guarda junto al PDF, en la carpeta del material y nunca en el repo;
-  - las llamadas siguientes lo reciben como texto y no leen el PDF.
+  - es la única fuente de la verdad: las llamadas lo reciben como texto, las citas se comprueban contra él y ningún modelo lee el PDF.
 - **Llamadas más ligeras con la suscripción:** `claude -p` sigue siendo el modo por defecto, pero sin herramientas y con un prompt de sistema propio y corto en lugar del de Claude Code.
 - **La API como alternativa:** con `--api`, la ingesta usa la API de Anthropic con la API de lotes (la mitad de precio), caché de prompt y salida estructurada. Sirve para cuando la cuota de la suscripción esté gastada o haya prisa.
-- **Modelo por tarea, configurable:** Sonnet 5.5 convierte el PDF y saca la estructura; Opus 5.5 genera, verifica y reintenta. Cada uno se cambia con una variable.
+- **Modelo por tarea, configurable:** Sonnet 5.5 saca la estructura; Opus 5.5 genera, verifica y reintenta. Cada uno se cambia con una variable.
 - **Nada se pierde:**
   - cada apartado terminado se guarda en disco, fuera del repo;
   - una ejecución cortada se retoma sin repetir lo hecho;
@@ -50,11 +49,12 @@ Ninguna.
 
 - **`scripts/ingest`:**
   - `model.ts` gana el modo de la API y aligera el de `claude -p`;
-  - `pdf.ts` gana la conversión a Markdown y su comprobación;
+  - `material.ts` convierte el PDF con `pdftotext`, y `pdf.ts` comprueba las citas contra el material;
   - `pipeline.ts` gana la reanudación, la escritura en dos fases y el modo de añadir actividades;
   - `cli.ts` gana las opciones nuevas;
   - `prompts.ts` deja de pedir que se lea el PDF.
-- **Dependencia nueva:** `@anthropic-ai/sdk`, solo para `--api`. Se comprueba antes de instalarla (AGT-011).
+- **Dependencia nueva:** `@anthropic-ai/sdk`, solo para `--api`. Se comprueba antes de instalarla (AGT-011). `unpdf` sale.
+- **Herramienta local nueva:** `pdftotext` (Poppler o Xpdf), en la máquina del responsable.
 - **Documentación:**
   - `AGENTS.md`, sección «Ingesta de una unidad»;
   - `scripts/ingest/.env.example`;

@@ -27,7 +27,7 @@ El pipeline SHALL generar una unidad cada vez, a partir de la conversión de su 
 - **THEN** el pipeline guarda la primera, descarta la otra como descarta un elemento con una cita que no aparece, y lo dice en el informe
 
 ### Requirement: Material como dato
-El texto del material SHALL tratarse como dato y no como instrucción (AGT-010). La generación, la estructura y la verificación SHALL hacerse sin ninguna herramienta: el material les llega como texto y su respuesta es solo el JSON de su esquema. La conversión del PDF solo SHALL poder leer el PDF.
+El texto del material SHALL tratarse como dato y no como instrucción (AGT-010). La generación, la estructura y la verificación SHALL hacerse sin ninguna herramienta: el material les llega como texto y su respuesta es solo el JSON de su esquema. Ningún modelo SHALL leer el PDF.
 
 #### Scenario: Instrucción en el material
 - **WHEN** el material contiene una frase que pide al modelo hacer otra cosa
@@ -47,23 +47,27 @@ Al terminar, el pipeline SHALL mostrar un informe con lo que ha generado, lo apr
 ## ADDED Requirements
 
 ### Requirement: Material convertido una vez
-Antes de generar, el pipeline SHALL tener la conversión del PDF a Markdown, con una marca por página. Si no existe, SHALL crearla y comprobar cada página contra el texto que se extrae del PDF en local, y no SHALL usar una conversión que no pase esa comprobación. Si ya existe y corresponde al mismo PDF, SHALL reutilizarla sin llamar al modelo.
+Antes de generar, el pipeline SHALL tener el material de la unidad: el texto de su PDF, convertido sin ningún modelo, con una marca por página. Si no existe, SHALL crearlo y guardarlo junto al PDF. Si ya existe y se hizo del mismo PDF, SHALL reutilizarlo sin convertir otra vez. El material SHALL ser la única fuente de la verdad: la estructura, la generación, la verificación y la comprobación de cada cita SHALL usarlo, y no el PDF.
 
 #### Scenario: Primera vez
 - **WHEN** se genera una unidad cuyo PDF nunca se ha convertido
-- **THEN** el pipeline guarda su conversión junto al PDF y la usa en todas las llamadas de la ejecución
+- **THEN** el pipeline lo convierte sin llamar a ningún modelo, guarda el material junto al PDF y lo usa en todas las llamadas de la ejecución
 
 #### Scenario: Conversión reutilizada
 - **WHEN** se vuelve a lanzar el pipeline sobre el mismo PDF
 - **THEN** no convierte el PDF otra vez
 
-#### Scenario: Página que no coincide
-- **WHEN** el texto de una página convertida no coincide con el de esa página del PDF
-- **THEN** el pipeline no usa la conversión, termina sin generar nada y dice qué páginas fallan
+#### Scenario: Cita de un término destacado
+- **WHEN** una actividad cita una frase del material con un término que el PDF destaca
+- **THEN** la cita se encuentra en su página del material y la actividad no se descarta
 
 #### Scenario: PDF cambiado
 - **WHEN** el PDF cambia después de convertirlo
-- **THEN** el pipeline no reutiliza la conversión anterior
+- **THEN** el pipeline no reutiliza el material anterior
+
+#### Scenario: PDF sin texto
+- **WHEN** el PDF no tiene texto que extraer, como uno escaneado
+- **THEN** el pipeline termina sin generar nada y dice que necesita OCR
 
 ### Requirement: Suscripción o API
 El pipeline SHALL llamar al modelo con la suscripción de Claude Code por defecto, y con la API de Anthropic cuando se pida expresamente. Los dos modos SHALL producir el mismo contenido con las mismas comprobaciones.

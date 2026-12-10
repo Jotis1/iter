@@ -88,21 +88,22 @@ bun run ingest --help              # todas las opciones
 ```
 
 - **Qué hace:**
-  - convierte el PDF a Markdown una vez, con Sonnet, y lo comprueba página a página contra el texto del PDF (sin palabras inventadas y con al menos el 95 % de las de cada página);
-  - con el Markdown, pide la estructura y el contenido de cada apartado (su lección, sus conceptos y tres actividades por concepto, de tipos distintos);
-  - comprueba cada cita contra el texto del PDF;
+  - convierte el PDF una vez con `pdftotext`, sin IA, a un `.md` junto al PDF, con una marca por página: es la única fuente de la verdad;
+  - con ese material, pide la estructura y el contenido de cada apartado (su lección, sus conceptos y tres actividades por concepto, de tipos distintos);
+  - comprueba cada cita contra su página del material;
   - pasa cada apartado por un verificador con el contexto limpio y un reintento;
   - escribe la unidad en `apps/web/content/<curso>/<módulo>/` solo si tiene todos sus apartados, en dos fases: la anterior no se borra hasta que la nueva está en su sitio;
   - muestra el informe en español, con el consumo.
 - **Dos modos:**
-  - por defecto, la suscripción: cada llamada es `claude -p` con un prompt de sistema propio, sin herramientas (la conversión solo tiene Read), sin servidores MCP ni ajustes del usuario;
-  - con `--api`, la API de Anthropic en lotes, a mitad de precio: cada fase va en un lote, y el Markdown, en la caché de una hora.
-- **Modelos:** Sonnet 5.5 para convertir y la estructura; Opus 5.5 para generar y verificar. Se cambian con `ITER_MODEL_CONVERT`, `ITER_MODEL_STRUCTURE`, `ITER_MODEL_GENERATE` e `ITER_MODEL_VERIFY`.
+  - por defecto, la suscripción: cada llamada es `claude -p` con un prompt de sistema propio, sin herramientas, sin servidores MCP ni ajustes del usuario;
+  - con `--api`, la API de Anthropic en lotes, a mitad de precio: cada fase va en un lote, y el material, en la caché de una hora.
+- **Modelos:** Sonnet 5.5 para la estructura; Opus 5.5 para generar y verificar. Se cambian con `ITER_MODEL_STRUCTURE`, `ITER_MODEL_GENERATE` e `ITER_MODEL_VERIFY`.
 - **Qué necesita en local:**
   - `ITER_SOURCES_DIR` en `scripts/ingest/.env` (copia `scripts/ingest/.env.example`): la carpeta del material, fuera del repo. Si está dentro, se niega.
+  - `pdftotext` (Poppler o Xpdf). En Windows viene con MSYS2; en macOS, `brew install poppler`; en Linux, `poppler-utils`.
   - Sin `--api`: Claude Code instalado y con sesión iniciada.
   - Con `--api`: `ant auth login` o `ANTHROPIC_API_KEY`. Nada de esto entra en el repo ni en el informe.
-- **Lo que queda fuera del repo, junto al PDF:** el Markdown (`<PDF>.md`) y la carpeta de trabajo `.iter-ingest/<unidad>/`, con lo que termina cada apartado. Se borra al escribir la unidad.
+- **Lo que queda fuera del repo, junto al PDF:** el material (`<PDF>.md`) y la carpeta de trabajo `.iter-ingest/<unidad>/`, con lo que termina cada apartado. Se borra al escribir la unidad.
 - **Retomar:** si se para por el límite de uso, por el saldo o por las credenciales, el informe dice el motivo, cuándo se repone y el comando para seguir, que es el mismo. Solo se piden los apartados que faltan. `--fresh` descarta lo guardado.
 - **Opciones:**
   - `--replace`: sin ella, una unidad que ya existe no se toca.

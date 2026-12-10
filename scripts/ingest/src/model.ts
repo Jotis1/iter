@@ -2,23 +2,19 @@
 // request and gives back JSON with its usage; the tests pass a fake one, because a test never calls a model. This file
 // holds the subscription one (`claude -p`); the API one is in api.ts.
 import { spawn, spawnSync } from "node:child_process";
-import { copyFileSync, mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { basename, join } from "node:path";
+import { join } from "node:path";
 import { EFFORT, type Task, type Usage } from "./models";
 import { MATERIAL_HEADER } from "./prompts";
 
-/**
- * A call to the model. `material` is the Markdown of the unit, the same in every call of a run; `pdf` is the path of
- * the PDF, only for the conversion, which is the only call that reads it.
- */
+/** A call to the model. `material` is the material of the unit, the same in every call of a run. */
 export type ModelRequest = {
 	task: Task;
 	system: string;
 	material: string | null;
 	prompt: string;
 	schema: Record<string, unknown>;
-	pdf?: string;
 };
 
 /** What a call gives back: the JSON, the model that answered and its usage, when known. */
@@ -61,8 +57,7 @@ export function usageLimit(text: string): { resetsAt: string | null } | null {
 }
 
 /**
- * Arguments of `claude -p` for one call: its own system prompt instead of Claude Code's, no tools (only the conversion
- * reads its PDF), no MCP servers, no settings files (the user's could add tools or hooks), the model and effort of the
+ * Arguments of `claude -p` for one call: its own system prompt instead of Claude Code's, no tools, no MCP servers, no settings files (the user's could add tools or hooks), the model and effort of the
  * task, and the answer checked against `schema`.
  */
 export function claudeArgs(r: ModelRequest, model: string): string[] {
@@ -75,7 +70,7 @@ export function claudeArgs(r: ModelRequest, model: string): string[] {
 		"--system-prompt",
 		r.system,
 		"--tools",
-		r.task === "convert" ? "Read" : "",
+		"",
 		"--model",
 		model,
 		"--effort",
@@ -106,24 +101,16 @@ export function usageOf(result: { usage?: Partial<Usage> }): Usage | null {
 }
 
 /**
- * The subscription model: one `claude -p` per call, with the prompt through stdin. Only the conversion runs in a
- * temporary folder that holds a copy of the PDF; the other calls get no folder of their own to read.
+ * The subscription model: one `claude -p` per call, with the prompt through stdin, in an empty temporary folder, so
+ * that there is nothing around it to read.
  */
 export function claudeModel(models: Record<Task, string>): Model {
 	return (r) =>
 		new Promise((resolvePromise, reject) => {
 			const model = models[r.task];
-			let dir: string | null = null;
-			let prompt = userText(r);
-			if (r.pdf) {
-				dir = mkdtempSync(join(tmpdir(), "iter-ingest-"));
-				copyFileSync(r.pdf, join(dir, basename(r.pdf)));
-				prompt = `El PDF está en tu carpeta de trabajo como «${basename(r.pdf)}»: léelo con la herramienta Read, por partes si hace falta.\n\n${prompt}`;
-			}
-			const cwd = dir ?? tmpdir();
-			const done = () => {
-				if (dir) rmSync(dir, { recursive: true, force: true });
-			};
+			const prompt = userText(r);
+			const cwd = mkdtempSync(join(tmpdir(), "iter-ingest-"));
+			const done = () => rmSync(cwd, { recursive: true, force: true });
 			// No shell: the schema and the system prompt go as arguments, never through a command line something parses
 			const child = spawn("claude", claudeArgs(r, model), { cwd, stdio: ["pipe", "pipe", "pipe"] });
 			let out = "";

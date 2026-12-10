@@ -10,10 +10,10 @@
 
 - [x] 2.1 Reescribir la llamada a `claude -p` (design, decisión 3):
   - `--system-prompt` propio;
-  - `--tools ""`, salvo la conversión, que lleva `Read`;
+  - `--tools ""`;
   - el modelo de la tarea;
   - el prompt por la entrada estándar;
-  - la carpeta temporal solo para la conversión.
+  - una carpeta temporal vacía.
 
   Verificar: tests de los argumentos de cada tarea.
 - [x] 2.2 Leer el consumo del JSON de `claude -p`, y darlo como desconocido si no viene. Verificar: tests con un JSON con `usage` y otro sin él.
@@ -22,9 +22,9 @@
 
 ## 3. El Markdown del material
 
-- [x] 3.1 La petición de conversión, con su esquema `{ pages: [{ page, markdown }] }` (design, decisión 1). Verificar: un test con un `Model` falso que devuelve las páginas.
-- [x] 3.2 La comprobación página a página contra `unpdf`: sin palabras inventadas y al menos un 95 % de las palabras de la página. Verificar: tests unitarios de una página idéntica, de una con una palabra inventada, de una a la que le falta un párrafo y de una sin la cabecera repetida, que pasa.
-- [x] 3.3 Guardar el Markdown junto al PDF, con el SHA-256 y las marcas de página, y reutilizarlo solo si el SHA-256 coincide. Verificar: tests de «Primera vez», «Conversión reutilizada» (sin llamar al modelo), «PDF cambiado» y «Página que no coincide».
+- [x] 3.1 La conversión con `pdftotext`, sin modelo, con las marcas de página y los títulos de los apartados numerados (design, decisión 1). Verificar: tests con un extractor falso y uno con el `pdftotext` real, que se salta si no está instalado.
+- [x] 3.2 Las citas se comprueban contra el material, sin el `#` de los títulos. Verificar: tests de una cita entre líneas, de una que cruza un título y de una en otra página.
+- [x] 3.3 Guardar el material junto al PDF, con el SHA-256 y las marcas de página, y reutilizarlo solo si el SHA-256 coincide y lo hizo `pdftotext`. Verificar: tests de «Primera vez», «Conversión reutilizada» (sin convertir otra vez), «PDF cambiado» y «PDF sin texto».
 - [x] 3.4 Que la estructura, la generación y la verificación reciban el Markdown en lugar del PDF. Verificar: los tests del pipeline en verde, con el Markdown en las peticiones del `Model` falso.
 
 ## 4. Retomar, parar y escribir
@@ -55,8 +55,7 @@
   - salida estructurada;
   - pensamiento adaptativo con esfuerzo por tarea;
   - sin `tools`;
-  - el Markdown con `cache_control` y TTL de una hora;
-  - el PDF como documento en la conversión.
+  - el material con `cache_control` y TTL de una hora.
 
   Verificar: un test que construye la petición sin enviarla.
 - [x] 6.3 Las fases en lotes, con el id de cada lote guardado en `batches.json`, junto a `run.json`, y la recogida de resultados al retomar. Verificar: tests con un cliente falso de lotes: una ejecución completa y una cortada con un lote en curso, que lo recoge sin volver a enviarlo.
@@ -81,7 +80,7 @@
 
   Anotar aquí el umbral de la comprobación y el consumo real. Verificar: el informe de la medida.
 
-  Medida de la conversión (2026-12-10, suscripción, Sonnet 5.5): 31 páginas en 4 llamadas, 1 minuto. Consumo: 24 de entrada, 332.442 de escritura en caché (el PDF leído con Read), 19.416 de lectura de caché y 37.319 de salida; unos 1,21 $ a precios de la API. Markdown de 86.096 caracteres. Umbral: el 95 % se queda; todas las páginas dieron el 100 % y la única palabra «inventada» fue una etiqueta `<br>` de una tabla, que la comprobación ya ignora.
+  Medida de la conversión con Sonnet (2026-12-10): 31 páginas en 4 llamadas, 1 minuto, unos 1,21 $ a precios de la API. Se descartó: `pdftotext` da las mismas palabras sin modelo (design, decisión 1).
 - [ ] 8.3 PR con el informe de la medida y «CI» en verde. La fusión la hace el responsable, o el agente con su permiso expreso para esta PR.
 
 ## Workflow follow-up

@@ -1,92 +1,119 @@
-// The material of a unit as Markdown (ingest-api, decision 1): converted once from its PDF, checked page by page
-// against the text extracted in local, and kept next to the PDF, outside the repo.
+// The material of a unit (ingest-api, decision 1): its PDF converted once to text with pdftotext, without a model,
+// and kept next to the PDF, outside the repo, with a mark before each page. From then on it is the only source of
+// truth: the structure, the generation, the verification and the check of every quote read it, never the PDF.
+import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { IngestError } from "./config";
-import { checkPage, MIN_COVERAGE } from "./pdf";
-import type { ConversionAnswer } from "./prompts";
 
-/** Pages per conversion call: few enough for one answer and for the Read tool, which reads PDFs in parts. */
-export const PAGES_PER_CALL = 8;
+/** Something that gives the text of each page of a PDF; the tests pass a fake one. */
+export type Extractor = { name: string; pages: (pdf: string) => string[] };
 
-/** Where the Markdown of a PDF lives: next to it, with the same name and `.md`. */
+/** pdftotext, from Poppler or Xpdf: the text of every page, with a form feed between pages. */
+export const pdftotext: Extractor = {
+	get name() {
+		const r = spawnSync("pdftotext", ["-v"], { encoding: "utf8" });
+		return /pdftotext version (\S+)/.exec(`${r.stderr}${r.stdout}`)?.[0] ?? "pdftotext";
+	},
+	pages(pdf) {
+		const r = spawnSync("pdftotext", ["-enc", "UTF-8", pdf, "-"], {
+			encoding: "utf8",
+			maxBuffer: 64 * 1024 * 1024,
+		});
+		if (r.error || r.status !== 0)
+			throw new IngestError(
+				`No se pudo convertir el PDF con pdftotext (${r.error?.message ?? r.stderr.trim()}). Instala Poppler o Xpdf: en Windows, con MSYS2 (pacman -S mingw-w64-ucrt-x86_64-poppler); en macOS, \`brew install poppler\`; en Linux, el paquete poppler-utils.`,
+			);
+		const pages = r.stdout.split("\f");
+		// pdftotext ends the last page with a form feed too
+		if (pages.at(-1)?.trim() === "") pages.pop();
+		return pages;
+	},
+};
+
+/** Where the material of a PDF lives: next to it, with the same name and `.md`. */
 export const markdownPath = (pdf: string) => join(dirname(pdf), `${basename(pdf).replace(/\.pdf$/i, "")}.md`);
 
-const header = (pdf: string, sha256: string, model: string) =>
-	`<!-- iter: material de «${pdf}», sha256 ${sha256}, convertido con ${model} -->`;
+const header = (pdf: string, sha256: string, converter: string) =>
+	`<!-- iter: material de «${pdf}», sha256 ${sha256}, convertido con ${converter} -->`;
 
-/** The text of the material file: its header, then each page after its mark. */
-export function materialFile(pdf: string, sha256: string, model: string, pages: readonly string[]): string {
-	const body = pages.map((md, i) => `<!-- página ${i + 1} -->\n\n${md.trim()}`).join("\n\n");
-	return `${header(pdf, sha256, model)}\n\n${body}\n`;
+/** A line that starts a numbered section, such as «1.1.- Socialización y Ciclo Vital.»: it becomes a heading. */
+// The dash is required: without it, any numbered list of the text would become a heading
+const SECTION_LINE = /^(\d+(?:\.\d+)*)\.?-\s+\S/;
+
+/** The text of one page as Markdown: the lines of numbered sections become headings; the rest stays as it is. */
+export function pageMarkdown(text: string): string {
+	return text
+		.split("\n")
+		.map((line) => (SECTION_LINE.test(line.trim()) ? `# ${line.trim()}` : line.trimEnd()))
+		.join("\n")
+		.trim();
 }
 
-/** The SHA-256 of the PDF a material file was converted from, or `null` when the file has no header. */
-export function materialSha256(text: string): string | null {
-	return /^<!-- iter: material de .*?, sha256 ([0-9a-f]{64}),/.exec(text)?.[1] ?? null;
+/** The text of the material file: its header, then each page after its mark. */
+export function materialFile(
+	pdf: string,
+	sha256: string,
+	converter: string,
+	pages: readonly string[],
+): string {
+	const body = pages.map((text, i) => `<!-- página ${i + 1} -->\n\n${pageMarkdown(text)}`).join("\n\n");
+	return `${header(pdf, sha256, converter)}\n\n${body}\n`;
+}
+
+/** The SHA-256 of the PDF and the converter of a material file, or `null` when the file has no header. */
+export function materialHeader(text: string): { sha256: string; converter: string } | null {
+	const m = /^<!-- iter: material de .*?, sha256 ([0-9a-f]{64}), convertido con (.+?) -->/.exec(text);
+	return m ? { sha256: m[1] as string, converter: m[2] as string } : null;
 }
 
 /** The material without its header: what every call gets. */
 export const materialBody = (text: string) => text.replace(/^<!-- iter: [^\n]*\n\n/, "");
 
-/** Something that converts a range of pages: the model, through the pipeline's `ask`. */
-export type Converter = (first: number, last: number) => Promise<ConversionAnswer>;
+/** The text of each page of the material, from its marks: the first page is index 0. */
+export function materialPages(body: string): string[] {
+	const parts = body.split(/<!-- página (\d+) -->/);
+	const pages: string[] = [];
+	for (let i = 1; i < parts.length; i += 2) pages[Number(parts[i]) - 1] = (parts[i + 1] ?? "").trim();
+	return Array.from(pages, (p) => p ?? "");
+}
 
 /**
- * The Markdown of the unit's material, without its header. Reuses the file next to the PDF when it was converted from
- * the same PDF; otherwise converts the PDF in ranges of pages, checks every page and only then writes the file. A
- * page that does not pass stops the run before anything is generated.
+ * The material of the unit and its pages. Reuses the file next to the PDF when pdftotext made it from the same PDF;
+ * otherwise converts the PDF and writes the file. No model takes part.
  */
-export async function unitMaterial(o: {
+export function unitMaterial(o: {
 	pdf: string;
 	bytes: Uint8Array;
-	pages: readonly string[];
-	model: string;
-	convert: Converter;
+	extractor: Extractor;
 	log?: (message: string) => void;
-}): Promise<{ markdown: string; converted: boolean }> {
+}): { markdown: string; pages: string[]; converted: boolean } {
 	const sha256 = createHash("sha256").update(o.bytes).digest("hex");
 	const path = markdownPath(o.pdf);
 	if (existsSync(path)) {
 		const text = readFileSync(path, "utf8");
-		if (materialSha256(text) === sha256) return { markdown: materialBody(text), converted: false };
-		o.log?.("El PDF ha cambiado desde su conversión: se convierte otra vez.");
-	}
-
-	const markdown: string[] = new Array(o.pages.length).fill("");
-	const ranges: [number, number][] = [];
-	for (let first = 1; first <= o.pages.length; first += PAGES_PER_CALL)
-		ranges.push([first, Math.min(first + PAGES_PER_CALL - 1, o.pages.length)]);
-	// All the ranges at once: with the API they go in the same batch
-	o.log?.(`Material: ${o.pages.length} páginas en ${ranges.length} partes...`);
-	const answers = await Promise.all(ranges.map(([first, last]) => o.convert(first, last)));
-	answers.forEach((answer, i) => {
-		const [first, last] = ranges[i] as [number, number];
-		for (const p of answer.pages)
-			if (p.page >= first && p.page <= last) markdown[p.page - 1] = p.markdown;
-	});
-
-	const failing: string[] = [];
-	o.pages.forEach((text, i) => {
-		const { invented, coverage } = checkPage(text, markdown[i] ?? "");
-		if (invented.length > 0)
-			failing.push(
-				`página ${i + 1}: palabras que no están en el PDF (${invented.slice(0, 5).join(", ")})`,
-			);
-		else if (coverage < MIN_COVERAGE)
-			failing.push(
-				`página ${i + 1}: solo tiene el ${Math.floor(coverage * 100)} % de las palabras del PDF`,
-			);
-	});
-	if (failing.length > 0)
-		throw new IngestError(
-			`La conversión del PDF a Markdown no coincide con el PDF; no se genera nada.\n${failing.map((f) => `- ${f}`).join("\n")}`,
+		const h = materialHeader(text);
+		if (h?.sha256 === sha256 && h.converter.startsWith("pdftotext")) {
+			const markdown = materialBody(text);
+			return { markdown, pages: materialPages(markdown), converted: false };
+		}
+		o.log?.(
+			h?.sha256 === sha256
+				? "El material se convirtió de otra forma: se convierte otra vez con pdftotext."
+				: "El PDF ha cambiado desde su conversión: se convierte otra vez.",
 		);
-
+	}
+	const pages = o.extractor.pages(o.pdf);
+	if (pages.every((p) => p.trim() === ""))
+		throw new IngestError(
+			"El PDF no tiene texto que extraer: si es escaneado, necesita OCR antes de la ingesta.",
+		);
+	o.log?.(`Material: ${pages.length} páginas convertidas con ${o.extractor.name}.`);
 	// Written to a temporary file first, so that a cut leaves no half file
 	const tmp = `${path}.tmp`;
-	writeFileSync(tmp, materialFile(basename(o.pdf), sha256, o.model, markdown));
+	writeFileSync(tmp, materialFile(basename(o.pdf), sha256, o.extractor.name, pages));
 	renameSync(tmp, path);
-	return { markdown: materialBody(readFileSync(path, "utf8")), converted: true };
+	const markdown = materialBody(readFileSync(path, "utf8"));
+	return { markdown, pages: materialPages(markdown), converted: true };
 }

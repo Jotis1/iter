@@ -42,12 +42,6 @@ describe("claudeArgs", () => {
 			expect.arrayContaining(["--strict-mcp-config", "--no-session-persistence", "--restricted"]),
 		);
 	});
-
-	it("gives only Read to the conversion", () => {
-		const args = claudeArgs(request({ task: "convert", pdf: "u.pdf" }), "claude-sonnet-5-5");
-		expect(value(args, "--tools")).toBe("Read");
-		expect(value(args, "--effort")).toBe("medium");
-	});
 });
 
 describe("the message", () => {

@@ -21,19 +21,10 @@ export const MAX_TOKENS = 32_000;
 /**
  * The request of one call, without sending it: its own system prompt, the material first with a one-hour cache
  * breakpoint, then what changes; adaptive thinking with the effort of the task; no tools; the answer checked against
- * the schema. The conversion gets the PDF as a document instead of the material.
+ * the schema.
  */
-export function apiRequest(
-	r: ModelRequest,
-	model: string,
-	pdfBase64?: string,
-): MessageCreateParamsNonStreaming {
+export function apiRequest(r: ModelRequest, model: string): MessageCreateParamsNonStreaming {
 	const content: ContentBlockParam[] = [];
-	if (pdfBase64)
-		content.push({
-			type: "document",
-			source: { type: "base64", media_type: "application/pdf", data: pdfBase64 },
-		});
 	if (r.material !== null)
 		content.push({
 			type: "text",
@@ -240,8 +231,7 @@ export function batchModel(o: {
 
 	return async (r) => {
 		const model = o.models[r.task];
-		const pdf = r.pdf ? readFileSync(r.pdf).toString("base64") : undefined;
-		const params = apiRequest(r, model, pdf);
+		const params = apiRequest(r, model);
 		const got = await result(params);
 		// A result is used once: a retry of the same request goes to the model again
 		collected.delete(hashOf(params));
