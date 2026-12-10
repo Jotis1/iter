@@ -2,8 +2,8 @@
 
 ## 1. Contrato de los tipos de actividad
 
-- [ ] 1.1 Sumar al contrato `ActivityType` las piezas `answer` (función de los datos que da el esquema zod de una respuesta), `prompt` (lo que se enseña antes de responder, sin la solución) y `grade` (si acierta y lo que se enseña al corregir), y exponerlas en `RegisteredActivityType` (design, decisión 4). Verificar: el test que falla si a un tipo registrado le falta una pieza cubre las tres nuevas, también el escenario «Tipo sin corrección».
-- [ ] 1.2 Implementar las tres piezas en el tipo `test`:
+- [x] 1.1 Sumar al contrato `ActivityType` las piezas `answer` (función de los datos que da el esquema zod de una respuesta), `prompt` (lo que se enseña antes de responder, sin la solución) y `grade` (si acierta y lo que se enseña al corregir), y exponerlas en `RegisteredActivityType` (design, decisión 4). Verificar: el test que falla si a un tipo registrado le falta una pieza cubre las tres nuevas, también el escenario «Tipo sin corrección».
+- [x] 1.2 Implementar las tres piezas en el tipo `test`:
   - `answer`: `{ selected }` con índices sin repetir, dentro del rango, al menos uno, y uno solo si hay una sola correcta;
   - `prompt`: la pregunta, los textos y si hay varias correctas;
   - `grade`: acierta solo con el conjunto exacto, y da cada opción con si es correcta, si se marcó y su explicación.

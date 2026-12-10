@@ -1,4 +1,14 @@
-export type { ActivityProblem, ActivityType, RegisteredActivityType, TestData } from "./activities";
+export type {
+	ActivityProblem,
+	ActivityType,
+	CheckedAnswer,
+	Grade,
+	RegisteredActivityType,
+	TestAnswer,
+	TestData,
+	TestFeedback,
+	TestPrompt,
+} from "./activities";
 export { ACTIVITY_TYPES, activityType, testActivity, validateActivityData } from "./activities";
 export { conceptFile, metaFile, sectionFile, slug } from "./files";
 export type { Activity, Concept, ContentProblem, ContentSet, Course, Module, Section, Unit } from "./load";

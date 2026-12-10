@@ -15,6 +15,56 @@ const testSchema = z.strictObject({
 /** Data of a `test` activity: a question with 3 to 5 options, one or more of them correct, each with its explanation. */
 export type TestData = z.infer<typeof testSchema>;
 
+/** What a test shows before it is answered: no option says whether it is correct, and none brings its explanation. */
+export type TestPrompt = { question: string; options: string[]; multiple: boolean };
+
+/** An answer to a test: the indexes of the marked options. */
+export type TestAnswer = { selected: number[] };
+
+/** A corrected test: every option with whether it is correct, whether it was marked and its explanation. */
+export type TestFeedback = {
+	options: { text: string; correct: boolean; selected: boolean; explanation: string }[];
+};
+
+const correctCount = (data: TestData) => data.options.filter((o) => o.correct).length;
+
+function prompt(data: TestData): TestPrompt {
+	return {
+		question: data.question,
+		options: data.options.map((o) => o.text),
+		multiple: correctCount(data) > 1,
+	};
+}
+
+function answer(data: TestData): z.ZodType<TestAnswer> {
+	const count = data.options.length;
+	const single = correctCount(data) === 1;
+	return z.strictObject({
+		selected: z
+			.array(
+				z
+					.number()
+					.int()
+					.min(0)
+					.max(count - 1, `el test solo tiene ${count} opciones`),
+			)
+			.min(1, "no hay ninguna opción marcada")
+			.refine((s) => new Set(s).size === s.length, "una opción está marcada dos veces")
+			.refine((s) => !single || s.length === 1, "este test tiene una sola opción correcta"),
+	});
+}
+
+function grade(data: TestData, { selected }: TestAnswer) {
+	const marked = new Set(selected);
+	const options = data.options.map((o, i) => ({
+		text: o.text,
+		correct: o.correct,
+		selected: marked.has(i),
+		explanation: o.explanation,
+	}));
+	return { correct: options.every((o) => o.correct === o.selected), feedback: { options } };
+}
+
 function validate(data: TestData): ActivityProblem[] {
 	const problems: ActivityProblem[] = [];
 	if (!data.options.some((o) => o.correct))
@@ -50,11 +100,14 @@ const rubric = `Aprueba el test solo si se cumple todo:
 Si algo falla, recházalo y di qué falla en los motivos.`;
 
 /** The `test` activity type: a multiple-choice question with one or more correct options. */
-export const testActivity: ActivityType<TestData> = {
+export const testActivity: ActivityType<TestData, TestAnswer, TestPrompt, TestFeedback> = {
 	id: "test",
 	name: "test",
 	schema: testSchema,
 	generation,
 	validate,
 	rubric,
+	prompt,
+	answer,
+	grade,
 };
