@@ -46,7 +46,7 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 - **Fusionar es publicar.** El último paso de `vercel-build` (`scripts/sync-content.ts`) valida la carpeta y carga lo que está en `reviewed`, en una transacción. Si algo no valida, el despliegue falla sin tocar la base de datos.
 - Lo que está en `draft` nunca se carga. Lo que se quita o vuelve a `draft` queda retirado (`retiredAt`), no se borra.
 - Un agente no pasa nada a `reviewed` a mano: eso lo hace el verificador del pipeline.
-- Un tipo de actividad nuevo es una carpeta en `packages/content/src/activities/` con su contrato completo (esquema, generación, validación, rúbrica, `prompt`, `answer` y `grade`), una línea en su `index.ts` y su componente en `apps/web/src/features/activities/registry.tsx`. Nada más cambia: un test de la app falla si un tipo registrado no tiene componente.
+- Un tipo de actividad nuevo es una carpeta en `packages/content/src/activities/` con su contrato completo (esquema, generación, validación, rúbrica, `prompt`, `answer` y `grade`), una línea en su `index.ts` y su componente en `apps/web/src/features/activities/registry.tsx`. El componente avisa de cada corrección con `useActivityEvents().onResult`. Nada más cambia: un test de la app falla si un tipo registrado no tiene componente.
 - El material original nunca entra en el repo: se cita por archivo, página y SHA-256 de la cita.
 
 ### Lector y progreso
@@ -57,6 +57,16 @@ bun run --cwd apps/web test:lighthouse  # Lighthouse en móvil, sobre el build
 - **El progreso** son solo las respuestas (`activity_answer`), sin borrar las anteriores. Un apartado está leído cuando cada una de sus actividades visibles tiene al menos una respuesta; se calcula, no se guarda.
 - **El texto de la lección** usa la clase `.prose`, copiada de la web de Regula en `globals.css` hasta que Regula la publique en un paquete.
 - **Los e2e** cargan su propio contenido (`apps/web/e2e/content/`) con `scripts/sync-content.ts`, no el real.
+
+### Repaso
+
+- **Ruta:** `/courses/<curso>/<unidad>/review`. El índice de la unidad avisa de cuántos conceptos tocan hoy y enlaza a ella; la página del curso lo dice en cada unidad.
+- **Cajas de Leitner por concepto** (`src/features/review/schedule.ts`): vuelve a 1, 3, 7, 16 o 35 días. Un fallo lo devuelve a la caja 1; un acierto lo sube solo si ya tocaba.
+- **El calendario se calcula** a partir de `activity_answer`, sin tabla propia: cambiar una regla no migra nada. Las respuestas a tests retirados siguen contando.
+- **«Hoy»** son días naturales de `Europe/Madrid`. Las funciones reciben `now`, para probarlas.
+- **El test baraja sus opciones** en cada visita: el `prompt` recibe `random` y cada opción lleva su índice en el archivo como `id`, que es lo que manda la respuesta.
+- **Un componente de actividad** llama a `useActivityEvents().onResult` tras corregir: el repaso lo escucha para ofrecer la siguiente pregunta.
+- **Los e2e del repaso** escriben respuestas con fechas pasadas (`apps/web/e2e/answers.ts`).
 
 ### Ingesta de una unidad
 

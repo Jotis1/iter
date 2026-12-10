@@ -1,5 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { ACTIVITY_TYPES, activityType, type TestData, testActivity, validateActivityData } from "../src";
+import {
+	ACTIVITY_TYPES,
+	activityType,
+	type TestData,
+	type TestFeedback,
+	type TestPrompt,
+	testActivity,
+	validateActivityData,
+} from "../src";
 
 const valid: TestData = {
 	question: "¿Qué es la socialización?",
@@ -102,13 +110,15 @@ describe("answering a test", () => {
 		{ ...valid.options[2], correct: false },
 	] as TestData["options"]);
 
+	/** A fixed sequence for `random`, so the shuffle is predictable. */
+	const sequence = (...values: number[]) => {
+		let i = 0;
+		return () => values[i++ % values.length] as number;
+	};
+
 	it("shows the question and options without the solution", () => {
-		const prompt = test.prompt(valid);
-		expect(prompt).toEqual({
-			question: valid.question,
-			options: valid.options.map((o) => o.text),
-			multiple: false,
-		});
+		const prompt = test.prompt(valid, Math.random);
+		expect(prompt).toMatchObject({ question: valid.question, multiple: false });
 		const json = JSON.stringify(prompt);
 		expect(json).not.toContain("correct");
 		expect(json).not.toContain("explanation");
@@ -116,7 +126,27 @@ describe("answering a test", () => {
 	});
 
 	it("says when several options are correct", () => {
-		expect(test.prompt(twoCorrect)).toMatchObject({ multiple: true });
+		expect(test.prompt(twoCorrect, Math.random)).toMatchObject({ multiple: true });
+	});
+
+	it("shuffles the options and keeps their index in the data as id", () => {
+		// Fisher-Yates on 3 items: i=2 takes j=floor(0*3)=0, i=1 takes j=floor(0.99*2)=1.
+		const prompt = test.prompt(valid, sequence(0, 0.99)) as TestPrompt;
+		expect(prompt.options.map((o) => o.id)).toEqual([2, 1, 0]);
+		for (const o of prompt.options) expect(o.text).toBe(valid.options[o.id]?.text);
+	});
+
+	it("shows every option once, whatever the shuffle", () => {
+		for (let run = 0; run < 20; run++) {
+			const ids = (test.prompt(valid, Math.random) as TestPrompt).options.map((o) => o.id);
+			expect([...ids].sort()).toEqual([0, 1, 2]);
+		}
+	});
+
+	it("names every corrected option by its id", () => {
+		const { feedback } = test.grade(valid, { selected: [2] }) as { feedback: TestFeedback };
+		expect(feedback.options.map((o) => o.id)).toEqual([0, 1, 2]);
+		expect(feedback.options.find((o) => o.id === 2)).toMatchObject({ selected: true });
 	});
 
 	it("is right only with exactly the correct options", () => {
@@ -130,7 +160,7 @@ describe("answering a test", () => {
 		const graded = test.grade(twoCorrect, { selected: [0] });
 		expect(graded.correct).toBe(false);
 		expect(graded.feedback).toEqual({
-			options: twoCorrect.options.map((o, i) => ({ ...o, selected: i === 0 })),
+			options: twoCorrect.options.map((o, i) => ({ id: i, ...o, selected: i === 0 })),
 		});
 	});
 

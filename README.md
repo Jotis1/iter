@@ -45,6 +45,8 @@ El material original de los cursos no está en el repositorio: solo se cita por 
 
 Con sesión, cada curso se lee en `/courses/<curso>`: sus unidades, el índice de apartados y cada apartado con su texto y sus tests al final. Cada test se corrige en el servidor al responderlo, y cada respuesta queda guardada en la cuenta con su fecha; un apartado cuenta como leído cuando se han respondido todos sus tests.
 
+Cada concepto respondido vuelve para repasarlo a los 1, 3, 7, 16 o 35 días, según se acierte (cajas de Leitner): un fallo lo devuelve al principio. El índice de cada unidad dice cuántos conceptos tocan hoy y lleva a su repaso, que pregunta un test de cada uno, con las opciones barajadas. Los días se cuentan en la hora de España peninsular.
+
 ## Puesta en marcha
 
 Lo hace el responsable del proyecto, una vez. Los agentes no tocan estas cuentas.

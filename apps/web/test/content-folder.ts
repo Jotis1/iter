@@ -7,7 +7,6 @@ import { conceptFile, metaFile, sectionFile } from "me.jotis.iter.content";
 import type { PrismaClient } from "@/lib/generated/prisma/client";
 
 const HASH = "c".repeat(64);
-const source = { file: "MOD_01.pdf", page: 1, quote_sha256: HASH };
 const review = { verdict: "approved" as const };
 
 /** A section of the folder: its number and its concepts, each with how many tests it has. */
@@ -19,28 +18,47 @@ export const UNIT = "mod-01";
 
 const folders: string[] = [];
 
-/** Writes the folder and returns its root. Sections are in the order given among their siblings. */
-export function contentFolder(sections: SectionSpec[]): string {
+/** The second unit that `contentFolder` can write, `mod-02`, with ids built the same way. */
+export const UNIT_2 = "mod-02";
+
+/**
+ * Writes the folder and returns its root. Sections are in the order given among their siblings. With `secondUnit`,
+ * the module also has unit `mod-02` with those sections.
+ */
+export function contentFolder(sections: SectionSpec[], secondUnit?: SectionSpec[]): string {
 	const root = mkdtempSync(join(tmpdir(), "iter-reader-"));
 	folders.push(root);
-	const unit = join(root, COURSE, "mod", "01-unidad");
-	mkdirSync(join(unit, "sections"), { recursive: true });
-	mkdirSync(join(unit, "concepts"));
+	mkdirSync(join(root, COURSE, "mod"), { recursive: true });
 	writeFileSync(join(root, COURSE, "course.yaml"), metaFile({ id: COURSE, title: "Curso de prueba" }));
 	writeFileSync(
 		join(root, COURSE, "mod", "module.yaml"),
 		metaFile({ id: "mod", code: "MOD", title: "Módulo", order: 1 }),
 	);
+	writeUnit(root, UNIT, 1, sections);
+	if (secondUnit) writeUnit(root, UNIT_2, 2, secondUnit);
+	return root;
+}
+
+function writeUnit(root: string, unitId: string, number: number, sections: SectionSpec[]) {
+	const source = { file: `MOD_0${number}.pdf`, page: 1, quote_sha256: HASH };
+	const unit = join(root, COURSE, "mod", `0${number}-unidad`);
+	mkdirSync(join(unit, "sections"), { recursive: true });
+	mkdirSync(join(unit, "concepts"));
 	writeFileSync(
 		join(unit, "unit.yaml"),
-		metaFile({ id: UNIT, number: 1, title: "Unidad", material: { file: "MOD_01.pdf", sha256: HASH } }),
+		metaFile({
+			id: unitId,
+			number,
+			title: `Unidad ${number}`,
+			material: { file: `MOD_0${number}.pdf`, sha256: HASH },
+		}),
 	);
 	for (const spec of sections) {
 		writeFileSync(
 			join(unit, "sections", `${spec.number.replaceAll(".", "-")}.md`),
 			sectionFile(
 				{
-					id: `${UNIT}/${spec.number}`,
+					id: `${unitId}/${spec.number}`,
 					number: spec.number,
 					title: `Apartado ${spec.number}`,
 					status: "reviewed",
@@ -54,8 +72,8 @@ export function contentFolder(sections: SectionSpec[]): string {
 			writeFileSync(
 				join(unit, "concepts", `${concept.name}.yaml`),
 				conceptFile({
-					id: `${UNIT}/${concept.name}`,
-					section: `${UNIT}/${spec.number}`,
+					id: `${unitId}/${concept.name}`,
+					section: `${unitId}/${spec.number}`,
 					order: i + 1,
 					name: concept.name,
 					definition: `Definición de ${concept.name}.`,
@@ -63,7 +81,7 @@ export function contentFolder(sections: SectionSpec[]): string {
 					source,
 					review,
 					activities: Array.from({ length: concept.tests }, (_, n) => ({
-						id: `${UNIT}/${concept.name}/test-${n + 1}`,
+						id: `${unitId}/${concept.name}/test-${n + 1}`,
 						type: "test",
 						status: "reviewed" as const,
 						source,
@@ -81,7 +99,6 @@ export function contentFolder(sections: SectionSpec[]): string {
 			);
 		});
 	}
-	return root;
 }
 
 /** Deletes the folders written so far. */

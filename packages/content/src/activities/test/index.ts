@@ -15,23 +15,39 @@ const testSchema = z.strictObject({
 /** Data of a `test` activity: a question with 3 to 5 options, one or more of them correct, each with its explanation. */
 export type TestData = z.infer<typeof testSchema>;
 
-/** What a test shows before it is answered: no option says whether it is correct, and none brings its explanation. */
-export type TestPrompt = { question: string; options: string[]; multiple: boolean };
+/**
+ * What a test shows before it is answered, with the options shuffled: each keeps as `id` its index in the data, which
+ * an answer uses. No option says whether it is correct, and none brings its explanation.
+ */
+export type TestPrompt = { question: string; options: { id: number; text: string }[]; multiple: boolean };
 
-/** An answer to a test: the indexes of the marked options. */
+/** An answer to a test: the ids (indexes in the data) of the marked options. */
 export type TestAnswer = { selected: number[] };
 
-/** A corrected test: every option with whether it is correct, whether it was marked and its explanation. */
+/** A corrected test: every option, by its id, with whether it is correct, whether it was marked and its explanation. */
 export type TestFeedback = {
-	options: { text: string; correct: boolean; selected: boolean; explanation: string }[];
+	options: { id: number; text: string; correct: boolean; selected: boolean; explanation: string }[];
 };
 
 const correctCount = (data: TestData) => data.options.filter((o) => o.correct).length;
 
-function prompt(data: TestData): TestPrompt {
+/** Fisher-Yates over a copy, with `random` returning numbers in [0, 1). */
+function shuffle<T>(items: readonly T[], random: () => number): T[] {
+	const out = [...items];
+	for (let i = out.length - 1; i > 0; i--) {
+		const j = Math.floor(random() * (i + 1));
+		[out[i], out[j]] = [out[j] as T, out[i] as T];
+	}
+	return out;
+}
+
+function prompt(data: TestData, random: () => number): TestPrompt {
 	return {
 		question: data.question,
-		options: data.options.map((o) => o.text),
+		options: shuffle(
+			data.options.map((o, id) => ({ id, text: o.text })),
+			random,
+		),
 		multiple: correctCount(data) > 1,
 	};
 }
@@ -57,6 +73,7 @@ function answer(data: TestData): z.ZodType<TestAnswer> {
 function grade(data: TestData, { selected }: TestAnswer) {
 	const marked = new Set(selected);
 	const options = data.options.map((o, i) => ({
+		id: i,
 		text: o.text,
 		correct: o.correct,
 		selected: marked.has(i),
