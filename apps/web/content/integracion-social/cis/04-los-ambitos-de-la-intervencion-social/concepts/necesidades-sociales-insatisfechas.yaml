@@ -1,0 +1,73 @@
+id: cis-04/necesidades-sociales-insatisfechas
+section: cis-04/2
+order: 1
+name: Necesidades sociales insatisfechas
+definition: "Carencias que no quedan atendidas en campos como la sanidad, la educación, el empleo, la vivienda o las prestaciones económicas, y de las que se ocupa la intervención social: acceso a los recursos sociales, necesidades básicas e integración social."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 54a474d37a0c80064b99abf69a4303e4f67e7b78c5b743d234d15aad719f6a9b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/necesidades-sociales-insatisfechas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 54a474d37a0c80064b99abf69a4303e4f67e7b78c5b743d234d15aad719f6a9b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿De qué carencias se ocupa específicamente la intervención social?
+          options:
+              - text: De las que no quedan atendidas en campos como la sanidad, la educación o el empleo
+                correct: true
+                explanation: "Es la delimitación propia de la intervención social: se centra en las necesidades sociales que quedan insatisfechas."
+              - text: De todas las carencias humanas, aunque ya las atiendan otros campos
+                correct: false
+                explanation: Las necesidades son muy variadas, pero la intervención social se ocupa de las que no quedan atendidas en esos otros campos.
+              - text: Solo de las que se resuelven con prestaciones económicas
+                correct: false
+                explanation: Las necesidades sociales incluyen también el acceso a recursos, las necesidades básicas y la integración social.
+              - text: De la falta de alojamiento, alimentación y vestido, dejando fuera la participación en la vida social
+                correct: false
+                explanation: La cobertura de las necesidades básicas es una parte, pero también cuentan la integración social y la participación plena en la vida social.
+    - id: cis-04/necesidades-sociales-insatisfechas/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: c2e4ae7db907729eac4eb0710effaf089d4de91c4d6d5a5d2fcd2037225a612d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de necesidad social con lo que busca o incluye.
+          pairs:
+              - left: Acceso a los recursos sociales
+                right: Lograr una igualdad de oportunidades real
+              - left: Cobertura de las necesidades básicas
+                right: Alojamiento, alimentación, vestido o afecto
+              - left: Integración social
+                right: Participación plena en la vida social
+          explanation: Las necesidades sociales insatisfechas se agrupan en estos tres bloques.
+    - id: cis-04/necesidades-sociales-insatisfechas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 8700bc6ae5d3761d6daa17ff6da9fec9106c9ba4f68cd9eb929bbcb54814b15f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El afecto y la intimidad se consideran necesidades básicas, igual que el alojamiento y la alimentación.
+          correct: true
+          explanation: La cobertura de las necesidades básicas incluye alojamiento, alimentación, vestido y cuidados corporales, y también afecto, intimidad y realización sexual.

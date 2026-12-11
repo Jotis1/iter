@@ -1,0 +1,70 @@
+id: cis-04/necesidades-segun-la-situacion-y-los-recursos
+section: cis-04/2.4
+order: 5
+name: Necesidades según la situación y los recursos
+definition: Las necesidades de las personas inmigrantes son similares a las de otros grupos populares, y la intervención mediante política social se requiere cuando cuentan con pocos recursos.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: fbd071bb2e5364feb3223453e8ec8dc4abe9b623e03007e23124a807f7cb6b0a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/necesidades-segun-la-situacion-y-los-recursos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 25d360775e26e2b34c68dd68d30a342427915f9e0be35579e954d8f747c103b6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona inmigrante tiene los papeles en regla, un trabajo digno e ingresos suficientes para cubrir sus necesidades básicas. Según este planteamiento, ¿qué se puede afirmar?
+          options:
+              - text: No presenta ningún problema por el hecho de ser inmigrante
+                correct: true
+                explanation: Con esas tres condiciones, el material indica que no presentan ningún problema.
+              - text: Necesita obligatoriamente una intervención social específica
+                correct: false
+                explanation: La política social se plantea para quienes cuentan con menos recursos.
+              - text: Sigue necesitando una política social distinta de la del resto de la población
+                correct: false
+                explanation: Incluso quienes tienen menos recursos precisan una política social al igual que los grupos no inmigrantes.
+    - id: cis-04/necesidades-segun-la-situacion-y-los-recursos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 9f43ef2da64a20f5b9e53d60be047f177b606ff9947fb8c06eb0cfa1cfe662fd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Desde una perspectiva individual o familiar, las necesidades de las personas inmigrantes extranjeras son radicalmente distintas de las del resto de los grupos populares.
+          correct: false
+          explanation: El material afirma que son similares a las del resto de los grupos populares.
+    - id: cis-04/necesidades-segun-la-situacion-y-los-recursos/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: fbd071bb2e5364feb3223453e8ec8dc4abe9b623e03007e23124a807f7cb6b0a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las personas inmigrantes con menos {{1}} necesitan, igual que otros grupos, una política social que les facilite condiciones de vida {{2}}.
+          gaps:
+              - recursos
+              - dignas
+          distractors:
+              - estudios
+              - provisionales
+              - clandestinas
+          explanation: La necesidad de política social depende de la falta de recursos y busca asegurar unas condiciones de vida dignas.

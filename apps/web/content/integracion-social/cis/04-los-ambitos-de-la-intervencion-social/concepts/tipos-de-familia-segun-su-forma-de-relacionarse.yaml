@@ -1,0 +1,75 @@
+id: cis-04/tipos-de-familia-segun-su-forma-de-relacionarse
+section: cis-04/2.2
+order: 4
+name: Tipos de familia según su forma de relacionarse
+definition: "Clasificación basada en cómo se relacionan los miembros: familias multiproblemáticas (sin diálogo), caóticas (reglas cambiantes), rígidas (reglas excesivas) y reconstruidas (nuevas relaciones tras una separación)."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 7d59e95646ee47daf95add8a93d688609d0dbfa62a7a0a36530b2e4b5bf6c204
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/tipos-de-familia-segun-su-forma-de-relacionarse/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 187478711df8826b067caf3e019717b0c787d7f85903fc317991ae6b2c8b13c8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de familia con el rasgo que la describe.
+          pairs:
+              - left: Multiproblemática
+                right: Escaso intercambio de información y falta de diálogo
+              - left: Caótica
+                right: Las reglas cambian constantemente
+              - left: Rígida
+                right: Reglas excesivamente estrictas, sin flexibilidad
+              - left: Reconstruida
+                right: Nueva relación de cada cónyuge tras la separación
+          explanation: Cada tipo se distingue por la manera en que sus miembros se comunican, manejan las reglas o rehacen sus relaciones.
+    - id: cis-04/tipos-de-familia-segun-su-forma-de-relacionarse/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 1166786b5dc07ec57b18b8f15b6f29201233bfebf4657776857f12e7c50898c8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una familia casi no se dialoga, el nivel de instrucción es bajo y nadie sabe cómo afrontar los problemas. ¿Cómo se clasifica?
+          options:
+              - text: Multiproblemática
+                correct: true
+                explanation: "Reúne sus rasgos: falta de diálogo, bajo nivel de instrucción y sin habilidades de resolución de problemas."
+              - text: Caótica
+                correct: false
+                explanation: Su rasgo principal es que las reglas cambian constantemente.
+              - text: Rígida
+                correct: false
+                explanation: Se caracteriza por reglas excesivamente estrictas que no admiten flexibilidad.
+              - text: Reconstruida
+                correct: false
+                explanation: Se refiere a nuevas relaciones tras una separación.
+    - id: cis-04/tipos-de-familia-segun-su-forma-de-relacionarse/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 176822cf06616c758ac76c7b68c39e604522971819b497e2315ebe961c9823b6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las familias rígidas se caracterizan por tener normas muy estrictas que no dejan margen a la flexibilidad.
+          correct: true
+          explanation: El material describe las familias rígidas como aquellas con reglas excesivamente rectas que no permiten la flexibilidad.

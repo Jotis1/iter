@@ -1,0 +1,75 @@
+id: cis-04/diagnostico-como-base-del-desarrollo-profesional
+section: cis-04/4.2
+order: 2
+name: Diagnóstico como base del desarrollo profesional
+definition: Planteamiento en el que la detección de necesidades implica a los profesionales y se comparte con los responsables de su formación, para impulsar la reflexión y decidir prioridades.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 33
+    quote_sha256: bd2dd92961c9f173331c81cd976d5384db2045f8ae0c83b651f86b088ba2cacb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/diagnostico-como-base-del-desarrollo-profesional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: bd2dd92961c9f173331c81cd976d5384db2045f8ae0c83b651f86b088ba2cacb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el modelo orientado hacia la mejora de la inclusión social, ¿quiénes deben encargarse de detectar las necesidades?
+          options:
+              - text: Los responsables de la formación de los profesionales junto con los propios profesionales
+                correct: true
+                explanation: El modelo la define como una tarea compartida entre ambos.
+              - text: Únicamente los responsables de la formación, para asegurar la objetividad
+                correct: false
+                explanation: "Los propios profesionales también deben participar: es esencial que estén implicados."
+              - text: Únicamente cada profesional, de forma individual y privada
+                correct: false
+                explanation: El modelo plantea identificar las necesidades de un modo colaborativo.
+              - text: La Administración, a partir de una simple recopilación de datos
+                correct: false
+                explanation: El diagnóstico exige algo más complejo que recopilar datos y se comparte con los profesionales.
+    - id: cis-04/diagnostico-como-base-del-desarrollo-profesional/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 45d775bd40a51d2c9d1b83ea154329a20848b56107d3e8baac40d3d6d579ec93
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Implicar a los profesionales de los servicios sociales en la detección de necesidades puede favorecer que reflexionen sobre su actuación profesional.
+          correct: true
+          explanation: "Es verdadero: su implicación se considera esencial y, si la detección se realiza adecuadamente, puede generar reflexión profesional."
+    - id: cis-04/diagnostico-como-base-del-desarrollo-profesional/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 1304e7aea7cd1a281e12ee4039f6fef008ed09499c58b239e20b81eee31fdd89
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento del diagnóstico como base del desarrollo profesional con lo que implica.
+          pairs:
+              - left: Vínculos estrechos
+                right: Unen el desarrollo profesional de los agentes con la mejora de los procesos
+              - left: Implicación de los profesionales
+                right: Su participación en la detección puede generar reflexión
+              - left: Discrepancia
+                right: Distancia entre los resultados reales y los deseados o requeridos
+              - left: Exploración de necesidades
+                right: Debe producir propuestas de decisión sobre prioridades
+          explanation: Son los cuatro aspectos que el modelo pide considerar cuando el diagnóstico sirve de base al desarrollo de los profesionales.

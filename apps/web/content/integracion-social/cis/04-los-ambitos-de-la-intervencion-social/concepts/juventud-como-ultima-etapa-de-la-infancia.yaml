@@ -1,0 +1,75 @@
+id: cis-04/juventud-como-ultima-etapa-de-la-infancia
+section: cis-04/2.3
+order: 6
+name: Juventud como última etapa de la infancia
+definition: Etapa que cuenta con pocas ayudas y recursos sociales, y para la que existen servicios específicos como ocio alternativo, reinserción o formación ocupacional.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: bc3d9a00add46a7a9bd58c3b5b7bfabbf3c4316b108c5db63d39243389e79faa
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/juventud-como-ultima-etapa-de-la-infancia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 42732cb29f952fb37f46be718b9aac59fde4950e72b6910a39605363ab7d51fa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: La juventud puede considerarse la última etapa de la infancia. ¿Cuáles de estas respuestas sociales corresponden a la atención que se ofrece a esta etapa?
+          options:
+              - text: Programas de ocio alternativo
+                correct: true
+                explanation: Figuran entre los servicios específicos que se destacan para jóvenes.
+              - text: Programas de reintegración o reinserción
+                correct: true
+                explanation: Forman parte de los servicios específicos destinados a jóvenes.
+              - text: Servicios para jóvenes con problemas relacionados con su condición sexual
+                correct: true
+                explanation: Es uno de los servicios específicos que se destacan para la juventud.
+              - text: Colocación directa en un empleo para quienes no logran acceder al primero
+                correct: false
+                explanation: Ante las dificultades de acceso al primer empleo, lo que se provee es formación ocupacional, no un puesto de trabajo.
+              - text: Un amplio sistema de ayudas sociales que se conceden por el solo hecho de ser joven
+                correct: false
+                explanation: La juventud como tal no tiene muchas ayudas sociales y los recursos para esta etapa son insuficientes.
+    - id: cis-04/juventud-como-ultima-etapa-de-la-infancia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 445a278bd1b1145effcea60f6c78596fe68cf6913d5c57c98d0a368e2065ba71
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La juventud es una etapa para la que no hay suficientes recursos sociales.
+          correct: true
+          explanation: Se indica que los jóvenes no tienen muchas ayudas sociales y que los recursos para esta etapa son insuficientes.
+    - id: cis-04/juventud-como-ultima-etapa-de-la-infancia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: c47fd9c79971b842901b4e89565219683efc96e49cd41ed60f161e6c85fa0c34
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando a una persona joven le cuesta conseguir su primer {{1}}, el recurso previsto es la formación {{2}}.
+          gaps:
+              - empleo
+              - ocupacional
+          distractors:
+              - alojamiento
+              - universitaria
+          explanation: Para las dificultades de acceso al primer empleo se ofrece formación ocupacional.

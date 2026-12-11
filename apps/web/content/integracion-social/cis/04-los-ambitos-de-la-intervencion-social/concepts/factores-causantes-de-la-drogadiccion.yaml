@@ -1,0 +1,78 @@
+id: cis-04/factores-causantes-de-la-drogadiccion
+section: cis-04/2.7
+order: 3
+name: Factores causantes de la drogadicción
+definition: Circunstancias que favorecen la adicción, como las dificultades de relación, el rechazo social, la soledad, la alienación, la imitación del consumo o la falta de autocuidado.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 3e485e737aeb974d515d5ba83a232d6b8cb3b9608818e6862abbfdf688e48808
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/factores-causantes-de-la-drogadiccion/test-1
+      type: test
+      status: draft
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 3ea2a6e8af299d5208718eb5cec2fa2d7cee85752f4e1b1ec82319a0b687db53
+      review:
+          verdict: rejected
+          reasons:
+              - "La pregunta repite casi literalmente la autoevaluación de la página 13: «¿Cuáles son los factores causantes de la drogadicción?»."
+              - La opción «Aprendizaje imitativo del consumo» está copiada literalmente de esa autoevaluación.
+      data:
+          question: En las adicciones conviene distinguir los factores que las causan de las manifestaciones que presenta la persona ya adicta. ¿Cuáles de los siguientes son factores causantes de la drogadicción?
+          options:
+              - text: Aprendizaje imitativo del consumo
+                correct: true
+                explanation: "Figura entre los factores causantes: el consumo puede aprenderse por imitación."
+              - text: Inmadurez e irresponsabilidad emocionales
+                correct: false
+                explanation: El material las describe como características de la persona adicta, no como factores causantes.
+              - text: Sentimiento de alienación
+                correct: true
+                explanation: Está incluido entre los factores causantes de la drogadicción.
+              - text: Trastorno de las actividades escolares y laborales
+                correct: false
+                explanation: El material lo presenta como una característica de la persona adicta, que le genera problemas crecientes, y no como causa.
+              - text: Falta de hábitos de autocuidado
+                correct: true
+                explanation: Es un factor causante, junto con las creencias erróneas sobre el consumo de sustancias.
+    - id: cis-04/factores-causantes-de-la-drogadiccion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 3e485e737aeb974d515d5ba83a232d6b8cb3b9608818e6862abbfdf688e48808
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las causas de la drogadicción son únicamente biológicas y no guardan relación con las relaciones personales ni con el entorno social.
+          correct: false
+          explanation: "Es falso: entre los factores causantes están las dificultades de relación, el rechazo o desajuste social y la falta de confianza en los iguales."
+    - id: cis-04/factores-causantes-de-la-drogadiccion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 87b3bf3e5275e8ed09d1a90a2d4ce29b360a1d49f7db169e725f37183dff03c0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La adicción puede verse favorecida al aprender a consumir por {{1}} de otras personas y al carecer de hábitos de {{2}}.
+          gaps:
+              - imitación
+              - autocuidado
+          distractors:
+              - obligación
+              - estudio
+              - ahorro
+          explanation: Entre los factores causantes están el aprendizaje imitativo del consumo y la falta de hábitos de autocuidado.

@@ -1,0 +1,74 @@
+id: cis-04/apoyo-social-a-la-familia
+section: cis-04/2.2
+order: 6
+name: Apoyo social a la familia
+definition: Ayuda que puede mejorar el funcionamiento familiar. Ante necesidades como la falta de vivienda o alimentación, las entidades públicas o privadas del ámbito social aportan información y acceso a recursos para que la familia subsista y participe en la sociedad.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 5f43716e48f34a74820d15d58e2b4cf1993c9d66b037e833d9847a09cb2ca4e2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/apoyo-social-a-la-familia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 82f84f1e45c9f1806e7aa6c7766684c67212194d6ab8cf6a8e28a5f5f09279c0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿De qué manera ayudan a las familias las entidades del ámbito social?
+          options:
+              - text: Proporcionando información
+                correct: true
+                explanation: Es una de las formas de apoyo que menciona el material.
+              - text: Facilitando el acceso a los recursos sociales
+                correct: true
+                explanation: Permite que la familia pueda subsistir y participar en la sociedad.
+              - text: Sustituyendo a la familia como primer agente socializador
+                correct: false
+                explanation: Las entidades completan las necesidades de la familia, no la sustituyen.
+              - text: Actuando solo desde organismos públicos
+                correct: false
+                explanation: Intervienen entidades tanto públicas como privadas.
+    - id: cis-04/apoyo-social-a-la-familia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 822b7eb43fa31bb194090b5e96b91e85dd6e0daf948a540b4de6ed96b22ba49c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El apoyo social puede influir de forma positiva en el funcionamiento de una familia, por ejemplo al luchar contra la pobreza.
+          correct: true
+          explanation: El apoyo social puede mejorar el funcionamiento familiar corrigiendo desigualdades, luchando contra la pobreza y asistiendo a personas marginadas, entre otras acciones.
+    - id: cis-04/apoyo-social-a-la-familia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 5f43716e48f34a74820d15d58e2b4cf1993c9d66b037e833d9847a09cb2ca4e2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando una familia no puede cubrir por sí misma necesidades como la vivienda o el alimento, el apoyo social de entidades {{1}} contribuye a que pueda subsistir y {{2}} en la sociedad, por ejemplo, facilitándole el acceso a los {{3}}.
+          gaps:
+              - públicas o privadas
+              - participar
+              - recursos sociales
+          distractors:
+              - exclusivamente estatales
+              - competir
+              - medios de comunicación
+          explanation: Según el material, las entidades del ámbito social, tanto públicas como privadas, completan la necesidad de la familia de subsistir y de participar en la sociedad, proporcionando información y acceso a los recursos sociales. Los medios de comunicación aparecen, en cambio, como uno de los agentes que compiten con la familia.

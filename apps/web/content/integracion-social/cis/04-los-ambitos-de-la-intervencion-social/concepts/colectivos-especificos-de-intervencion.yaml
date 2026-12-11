@@ -1,0 +1,75 @@
+id: cis-04/colectivos-especificos-de-intervencion
+section: cis-04/2
+order: 3
+name: Colectivos específicos de intervención
+definition: Grupos de población, como menores, tercera edad, mujeres o personas con discapacidad, según los cuales se diferencia el análisis de necesidades, sin olvidar que cada persona tiene su propia problemática.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 13991b8e0800a39117b329c0951cd7668da2d0ab1745a374b6b27155e10963ba
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/colectivos-especificos-de-intervencion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 93c18d7056ce87712848412e2ca2156a235343b4b4a790abb98cac176f3a6c8d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al agrupar los colectivos de intervención social según sus características, ¿cuáles se incluyen en el bloque de «otros colectivos»?
+          options:
+              - text: Las personas sin techo
+                correct: true
+                explanation: Figuran en «otros colectivos», junto a toxicómanos, delincuentes y personas con SIDA.
+              - text: Las personas con SIDA
+                correct: true
+                explanation: Forman parte del bloque de «otros colectivos».
+              - text: Las personas con discapacidad
+                correct: false
+                explanation: Constituyen un grupo propio en la clasificación.
+              - text: Los menores
+                correct: false
+                explanation: Constituyen un grupo propio en la clasificación.
+              - text: La tercera edad
+                correct: false
+                explanation: Constituye un grupo propio en la clasificación.
+    - id: cis-04/colectivos-especificos-de-intervencion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 8de062a5467cc7ce68857c7b323a3eedfe92f5fca6e8e5615a3e32442e65a57f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas de un mismo colectivo presentan necesidades homogéneas, por lo que no hace falta valorar la situación de cada una.
+          correct: false
+          explanation: "Las necesidades no surgen de forma homogénea: prima la perspectiva individual, según la problemática personal."
+    - id: cis-04/colectivos-especificos-de-intervencion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 13991b8e0800a39117b329c0951cd7668da2d0ab1745a374b6b27155e10963ba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En intervención social, las necesidades de la población no se estudian con un esquema único, sino que su análisis se diferencia en función de los {{1}}.
+          gaps:
+              - colectivos específicos
+          distractors:
+              - niveles de intervención
+              - principios de actuación
+              - campos de atención
+          explanation: El análisis cambia según el colectivo específico, como la infancia, la tercera edad o la mujer. Los niveles (individual, grupal, comunitario) indican a qué escala se interviene, los principios (normalización y universalización) son la base de la intervención y los campos, como sanidad o vivienda, son áreas de atención.

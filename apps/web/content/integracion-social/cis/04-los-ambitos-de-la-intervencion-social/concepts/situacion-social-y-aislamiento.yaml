@@ -1,0 +1,70 @@
+id: cis-04/situacion-social-y-aislamiento
+section: cis-04/2.1
+order: 3
+name: Situación social y aislamiento
+definition: Posición desventajosa en la que las pautas culturales colocan a la persona mayor, con pérdida de autoridad familiar y dependencia económica, y que la conduce al aislamiento.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: b2cc4feab62baadfbe62cf283073cb1a9ddc59f16cfa81e0b10dd852571eea9f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/situacion-social-y-aislamiento/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: b2cc4feab62baadfbe62cf283073cb1a9ddc59f16cfa81e0b10dd852571eea9f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena la cadena de causas y consecuencias que afecta a la persona mayor, desde el origen hasta el resultado.
+          items:
+              - Las pautas culturales la colocan en una situación de desventaja
+              - Esa desventaja la conduce al aislamiento
+              - El aislamiento acentúa el deterioro de su organismo
+          explanation: Las pautas culturales generan desventaja, esta lleva al aislamiento y el aislamiento agrava el deterioro.
+    - id: cis-04/situacion-social-y-aislamiento/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 1497ab45e2aa6852deb34524625b2d88c57d55c2a82a03f53fe017a4b2bf1d43
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué cambios en las relaciones familiares afectan a la situación social de la persona mayor?
+          options:
+              - text: Pierde autoridad a medida que los hijos se independizan
+                correct: true
+                explanation: La persona mayor se queja de esa falta de autoridad en el núcleo familiar.
+              - text: Aumenta su dependencia económica de los hijos
+                correct: true
+                explanation: La dependencia económica hacia los hijos crece progresivamente.
+              - text: Gana autoridad por ser quien acumula más años
+                correct: false
+                explanation: Lo que se describe es una falta de autoridad en la familia.
+              - text: Los hijos pasan a depender económicamente de ella
+                correct: false
+                explanation: La dependencia que aumenta es la de la persona mayor respecto a los hijos.
+    - id: cis-04/situacion-social-y-aislamiento/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: b2cc4feab62baadfbe62cf283073cb1a9ddc59f16cfa81e0b10dd852571eea9f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El aislamiento de la persona mayor es una consecuencia social que no influye en su deterioro físico.
+          correct: false
+          explanation: El aislamiento acentúa a su vez el deterioro progresivo del organismo.

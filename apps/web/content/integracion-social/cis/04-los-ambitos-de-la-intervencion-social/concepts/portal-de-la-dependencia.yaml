@@ -1,0 +1,73 @@
+id: cis-04/portal-de-la-dependencia
+section: cis-04/3.3
+order: 2
+name: Portal de la Dependencia
+definition: "Sitio web con la información más básica sobre la atención a las personas en situación de dependencia: legislación actualizada, enlaces, servicios disponibles y documentación."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 6adc8a85c9ee5d4c8e4a304df8534b61a13be34d399625b26995e1a8f6b53176
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/portal-de-la-dependencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: ae9e55c654dd75bf1111109320390dac3db62f38403363805574473cea741e16
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué recursos puede encontrar un técnico en el Portal de la Dependencia?
+          options:
+              - text: Legislación actualizada
+                correct: true
+                explanation: Es uno de los contenidos que ofrece el portal.
+              - text: Los servicios disponibles
+                correct: true
+                explanation: El portal informa sobre los servicios disponibles.
+              - text: Documentación sobre el ámbito de la dependencia
+                correct: true
+                explanation: El portal incluye documentación sobre este ámbito.
+              - text: Pasatiempos para las personas mayores
+                correct: false
+                explanation: Los pasatiempos se asocian al sitio web Mayores Europeos, no a este portal.
+    - id: cis-04/portal-de-la-dependencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: ae9e55c654dd75bf1111109320390dac3db62f38403363805574473cea741e16
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Además de sus propios contenidos, el Portal de la Dependencia remite a otras páginas relacionadas con las personas en situación de dependencia.
+          correct: true
+          explanation: "Es verdadero: el portal incluye enlaces a otras páginas cuyos contenidos tienen que ver con este colectivo."
+    - id: cis-04/portal-de-la-dependencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 6adc8a85c9ee5d4c8e4a304df8534b61a13be34d399625b26995e1a8f6b53176
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien empieza a informarse sobre cómo se atiende a las personas en situación de {{1}} puede acudir a este portal, que ofrece la información más {{2}} sobre el tema.
+          gaps:
+              - dependencia
+              - básica
+          distractors:
+              - exclusión
+              - especializada
+              - jubilación
+          explanation: El Portal de la Dependencia sirve para conocer la información más básica sobre la atención a las personas en situación de dependencia.

@@ -1,0 +1,73 @@
+id: cis-04/feafes
+section: cis-04/3.2
+order: 6
+name: FEAFES
+definition: Confederación Española de Agrupaciones de Familiares y Personas con Enfermedad Mental, que busca mejorar su calidad de vida, defender sus derechos y representar al movimiento asociativo.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: b482250ceead8c2b9a1098ec83c31ccc62aa6a6b28865dfe8cecd8207facda3c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/feafes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 0979f7bb0e7547f9a0fd22ecd484bec9218a53ac3abd1a678b38faf488c8c985
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: FEAFES es una confederación de agrupaciones formadas por {{1}} y por personas con {{2}}.
+          gaps:
+              - familiares
+              - enfermedad mental
+          distractors:
+              - profesionales
+              - discapacidad intelectual
+              - voluntarios
+          explanation: El nombre completo de FEAFES es Confederación Española de Agrupaciones de Familiares y Personas con Enfermedad Mental.
+    - id: cis-04/feafes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: b482250ceead8c2b9a1098ec83c31ccc62aa6a6b28865dfe8cecd8207facda3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de las siguientes finalidades corresponde a la confederación FEAFES?
+          options:
+              - text: Mejorar la calidad de vida de las personas con enfermedad mental y sus familias, y defender sus derechos
+                correct: true
+                explanation: FEAFES busca mejorar la calidad de vida de este colectivo y de sus familias, defender sus derechos y representar al movimiento asociativo.
+              - text: Defender los derechos de las personas con discapacidad intelectual o del desarrollo y de sus familias
+                correct: false
+                explanation: Es la labor de Plena Inclusión, antes llamada FEAPS. FEAFES se dedica a la enfermedad mental.
+              - text: Mejorar la calidad de vida de las familias con enfermedades raras mediante proyectos y servicios
+                correct: false
+                explanation: Esta labor corresponde a FEDER, la Federación de Enfermedades Raras.
+              - text: Atender a las personas con trastorno del espectro del autismo y a sus familias
+                correct: false
+                explanation: Es la labor de las entidades que integran la Confederación Autismo España.
+    - id: cis-04/feafes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: b482250ceead8c2b9a1098ec83c31ccc62aa6a6b28865dfe8cecd8207facda3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los objetivos de FEAFES incluyen a las familias de las personas con enfermedad mental, además de a las propias personas afectadas.
+          correct: true
+          explanation: "Es verdadero: busca mejorar la calidad de vida tanto de las personas con enfermedad mental como de sus familias."

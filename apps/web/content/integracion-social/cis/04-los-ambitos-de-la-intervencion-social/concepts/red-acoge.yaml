@@ -1,0 +1,73 @@
+id: cis-04/red-acoge
+section: cis-04/3.5
+order: 2
+name: Red Acoge
+definition: Federación de organizaciones repartidas por el territorio estatal, basada fundamentalmente en el voluntariado, cuyo objetivo es promover los derechos de las personas inmigrantes en España.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 6e74b3e79844adbac56cdbdaa0909a93eb528354cf1cb07fc70fc498004bbcd0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/red-acoge/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 757143af35059652e856fd6bc4b3330705eea81ad9d20d7606a9a50a48ba7499
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente a Red Acoge?
+          options:
+              - text: Su objetivo es promover los derechos de las personas inmigrantes en España
+                correct: true
+                explanation: Ese es el objetivo que se atribuye a esta entidad.
+              - text: Es una federación formada por varias organizaciones
+                correct: true
+                explanation: Red Acoge es una federación de 24 organizaciones.
+              - text: Concentra su actividad en una sola comunidad autónoma
+                correct: false
+                explanation: Sus organizaciones están repartidas por todo el territorio estatal.
+              - text: Es una web comercial dedicada a tramitar visados
+                correct: false
+                explanation: Es una federación de organizaciones orientada a promover los derechos de las personas inmigrantes.
+    - id: cis-04/red-acoge/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 1665c217389a14325b328fb2bfdaf9942940c3537afd549bc8f8af15ed00fb39
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Red Acoge es una organización que se apoya fundamentalmente en el voluntariado.
+          correct: true
+          explanation: "Es verdadera: se trata de una organización fundamentalmente de voluntariado, con 972 voluntarios y voluntarias según el material."
+    - id: cis-04/red-acoge/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 757143af35059652e856fd6bc4b3330705eea81ad9d20d7606a9a50a48ba7499
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Red Acoge funciona como una {{1}} que agrupa a distintas organizaciones y busca que se promuevan los {{2}} de la población inmigrante.
+          gaps:
+              - federación
+              - derechos
+          distractors:
+              - fundación
+              - confederación
+              - visados
+          explanation: Red Acoge es una federación de organizaciones y su objetivo es promover los derechos de las personas inmigrantes en España.

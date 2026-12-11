@@ -1,0 +1,73 @@
+id: cis-04/derecho-a-la-igualdad-y-a-la-no-discriminacion
+section: cis-04/2.6
+order: 1
+name: Derecho a la igualdad y a la no discriminación
+definition: "Principal necesidad de las mujeres como colectivo de intervención social: ejercer el derecho a no ser discriminadas por razón de sexo y el derecho a la igualdad de trato y de oportunidades."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: fa734cce58162a0207c24a6fd3dc48f5bcb65fac47c920c2e15d3ae2f6e83a6f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/derecho-a-la-igualdad-y-a-la-no-discriminacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: fa734cce58162a0207c24a6fd3dc48f5bcb65fac47c920c2e15d3ae2f6e83a6f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Desde dónde se plantea la principal necesidad de las mujeres como colectivo específico de intervención social?
+          options:
+              - text: Desde el ejercicio del derecho a no ser discriminadas por razón de sexo y a la igualdad de trato y de oportunidades
+                correct: true
+                explanation: Es la forma en que el material plantea la principal necesidad de este colectivo.
+              - text: Desde la atención a las limitaciones funcionales que dificultan sus actividades cotidianas
+                correct: false
+                explanation: Eso se relaciona con la discapacidad. La necesidad principal de las mujeres como colectivo se vincula a la igualdad y la no discriminación.
+              - text: Desde el mantenimiento del reparto tradicional de roles entre hombres y mujeres
+                correct: false
+                explanation: La atribución estereotipada de roles es precisamente el origen de las desigualdades.
+              - text: Desde la cobertura exclusiva de las necesidades de alimentación y alojamiento
+                correct: false
+                explanation: El material sitúa la necesidad principal en el ejercicio de derechos, no solo en la cobertura de necesidades básicas.
+    - id: cis-04/derecho-a-la-igualdad-y-a-la-no-discriminacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 6b37f3552534f7a2d39fbf1a7ec58d2e9b26a4deb549f24eefc98e691ed20074
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La igualdad de trato y de oportunidades de las mujeres es una cuestión que se resuelve por completo dentro del derecho de familia.
+          correct: false
+          explanation: "Es falsa: requiere una respuesta jurídica individualizada en cuestiones muy variadas, como el derecho de familia, el derecho laboral, la nacionalidad o la extranjería."
+    - id: cis-04/derecho-a-la-igualdad-y-a-la-no-discriminacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: d7043c32d55fe0d85bdae86ac21f6785597e1320130cec06d6a4726f9b0a74af
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las mujeres necesitan poder ejercer su derecho a no sufrir discriminación por razón de {{1}} y su derecho a la igualdad, para lo cual hace falta una respuesta {{2}} adaptada a cada cuestión.
+          gaps:
+              - sexo
+              - jurídica
+          distractors:
+              - edad
+              - sanitaria
+              - nacionalidad
+          explanation: El material habla del derecho a la no discriminación por razón de sexo y de que estos derechos requieren una respuesta jurídica individualizada.

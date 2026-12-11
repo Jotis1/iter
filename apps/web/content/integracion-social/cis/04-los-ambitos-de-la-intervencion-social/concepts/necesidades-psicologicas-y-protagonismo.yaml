@@ -1,0 +1,73 @@
+id: cis-04/necesidades-psicologicas-y-protagonismo
+section: cis-04/2.9
+order: 3
+name: Necesidades psicológicas y protagonismo
+definition: "Las necesidades más complejas de las personas sin hogar son psicológicas: trabajar la autoestima y la autovaloración permite que sean protagonistas de su integración."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 34c7b651a3bc243dc0383e53eb0fa838218855279b215472fce84e6ea5871eb1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/necesidades-psicologicas-y-protagonismo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 422182125ee9700194cdc1cebee9f54482fe36e1ff66c84a6012f9b778e29261
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo debe comenzar una intervención correcta con una persona sin hogar?
+          options:
+              - text: Con programas que ayuden a mejorar su autoestima y autovaloración
+                correct: true
+                explanation: Es el punto de partida que garantiza que la persona sea protagonista de su integración.
+              - text: Cubriendo la higiene y la salud, y dando con ello por terminado el trabajo
+                correct: false
+                explanation: Además de las necesidades biológicas hay otras más complejas, las psicológicas.
+              - text: Dejando el área psicológica para cuando tenga un empleo estable
+                correct: false
+                explanation: El trabajo con el usuario debe comenzar precisamente por el área psicológica.
+              - text: Tomando los profesionales las decisiones para que la persona solo las acepte
+                correct: false
+                explanation: Se busca que la propia persona sea la protagonista de su integración.
+    - id: cis-04/necesidades-psicologicas-y-protagonismo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 34c7b651a3bc243dc0383e53eb0fa838218855279b215472fce84e6ea5871eb1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En las personas sin hogar, las necesidades más complejas y personales son las biológicas, como la higiene.
+          correct: false
+          explanation: Las necesidades más complejas y personales son las del área psicológica, aparte de las biológicas.
+    - id: cis-04/necesidades-psicologicas-y-protagonismo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 422182125ee9700194cdc1cebee9f54482fe36e1ff66c84a6012f9b778e29261
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Aunque una persona sin hogar suela pedir techo y dinero, la intervención debe comenzar por reforzar su {{1}} y su autovaloración, de modo que sea {{2}} de su propia integración.
+          gaps:
+              - autoestima
+              - protagonista
+          distractors:
+              - empleabilidad
+              - autosuficiencia económica
+              - destinataria
+          explanation: Según el material, la intervención debe comenzar con programas que ayuden en las áreas psicológicas de autoestima y autovaloración, porque así la propia persona es protagonista de su integración. Lo laboral y lo económico forman parte de objetivos más amplios, y la persona no se limita a recibir la ayuda.

@@ -1,0 +1,73 @@
+id: cis-04/rupturas-de-lazos
+section: cis-04/2.9
+order: 2
+name: Rupturas de lazos
+definition: "Tres tipos de ruptura que explican la situación de las personas sin hogar: familiar y personal, laboral y social."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: e7b45ce45bb769e28a27e4b73311b630820719d5f244e153bc1ddbaeb18c4b85
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/rupturas-de-lazos/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 274f95632db7b54713db419b732a69a12e9d6316c79edc1f6644cb006f5742b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de ruptura de lazos con la situación que le corresponde.
+          pairs:
+              - left: Familiares y personales
+                right: No hay relación habitual o contacto con los parientes
+              - left: Laborales
+                right: Falta un empleo fijo que aporte ingresos estables
+              - left: Sociales
+                right: Pérdida de amistades o problemas judiciales
+          explanation: "Cada ruptura afecta a un ámbito distinto: la familia, el trabajo o las amistades e instituciones."
+    - id: cis-04/rupturas-de-lazos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 0737c49fa6d305f22eeb9f49776bc2132df278d48fc86ceebf0ce0d915dbf614
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una persona sin hogar, ¿qué situaciones corresponden a la ruptura de lazos sociales?
+          options:
+              - text: Perder a sus amistades
+                correct: true
+                explanation: La pérdida de amigos forma parte de la ruptura de lazos sociales.
+              - text: Tener problemas judiciales o con la policía
+                correct: true
+                explanation: Son las dificultades institucionales incluidas en la ruptura social.
+              - text: No contar con un empleo fijo
+                correct: false
+                explanation: Esto pertenece a la ruptura de lazos laborales.
+              - text: No mantener contacto con su familia directa
+                correct: false
+                explanation: Esto pertenece a la ruptura de lazos familiares y personales.
+    - id: cis-04/rupturas-de-lazos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 9217aa34ae721de9b31bff6fc4f7c5fcfdb1b9fb4b3967874db9f2f13c7ed0f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La ruptura de lazos laborales implica que las personas sin hogar, con toda probabilidad, nunca han tenido un empleo.
+          correct: false
+          explanation: Ahora no tienen empleo o no tienen uno fijo con ingresos estables, pero probablemente lo tuvieron antes.

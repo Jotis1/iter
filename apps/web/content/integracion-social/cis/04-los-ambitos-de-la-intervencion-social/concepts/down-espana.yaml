@@ -1,0 +1,73 @@
+id: cis-04/down-espana
+section: cis-04/3.2
+order: 3
+name: DOWN ESPAÑA
+definition: Federación de 83 asociaciones, presente en todas las Comunidades Autónomas, que es la única organización de síndrome de Down de ámbito nacional en España.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 1550621ff84eb7eaed9347ebb3cbb6bacb027c0136eb21cc88be66923bc11fe4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/down-espana/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 3e0805d8e08682306afdc8fd4c2e9846d2a46cede9c9236945eb516aa06fd4cc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: DOWN ESPAÑA está presente en todas las Comunidades Autónomas a través de sus asociaciones.
+          correct: true
+          explanation: "Es verdadero: sus 83 asociaciones le permiten estar presente en todas las Comunidades Autónomas."
+    - id: cis-04/down-espana/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 1550621ff84eb7eaed9347ebb3cbb6bacb027c0136eb21cc88be66923bc11fe4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: DOWN ESPAÑA se organiza como una {{1}} y cuenta con {{2}} asociaciones repartidas por el territorio.
+          gaps:
+              - federación
+              - "83"
+          distractors:
+              - confederación
+              - fundación
+              - "64"
+          explanation: DOWN ESPAÑA es una federación de asociaciones y actúa a través de 83 de ellas.
+    - id: cis-04/down-espana/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 5e604fda00377b6912bf0aa5e00bafc85cddf797fc4e72a0936cc9b3bc7845c8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se organiza DOWN ESPAÑA y qué alcance tiene dentro de las entidades dedicadas al síndrome de Down?
+          options:
+              - text: Es una federación de asociaciones y la única organización de síndrome de Down de ámbito nacional en España
+                correct: true
+                explanation: Reúne 83 asociaciones, está presente en todas las Comunidades Autónomas y, por ello, es la única de su campo con ámbito nacional.
+              - text: Es una confederación de federaciones, con presencia en la mayoría de las Comunidades Autónomas, pero no en todas
+                correct: false
+                explanation: El material la describe como una federación de asociaciones y señala que está presente en todas las Comunidades Autónomas.
+              - text: Es una de varias organizaciones de síndrome de Down de ámbito nacional, que se reparten las asociaciones del país
+                correct: false
+                explanation: Según el material, es la única organización de síndrome de Down de ámbito nacional en el país.
+              - text: Es una asociación única, sin otras asociaciones integradas, que atiende a todo el país desde sus propias sedes
+                correct: false
+                explanation: "No es una asociación única: es una federación y su presencia territorial se logra a través de sus 83 asociaciones."

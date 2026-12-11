@@ -1,0 +1,78 @@
+id: cis-04/condiciones-para-un-diagnostico-de-excelencia
+section: cis-04/4.2
+order: 4
+name: Condiciones para un diagnóstico de excelencia
+definition: "Requisitos para que el diagnóstico de necesidades alcance la excelencia, según el modelo que lo concibe como instrumento para el cambio de la intervención social: ambiente favorable, modelos y estrategias claras, exploración orientada al desarrollo social y prioridades basadas en sus resultados."
+status: draft
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 33
+    quote_sha256: d46af9352d7311351ac9f51245c62467e0b9585496071950708bd04b7b04679f
+review:
+    verdict: rejected
+    reasons:
+        - "La cita no respalda el concepto: no menciona la excelencia ni que se trate de condiciones para alcanzarla."
+        - La cita solo apoya una de las cuatro condiciones de la definición (exploración orientada al desarrollo social).
+        - "Conviene citar la frase de la página 33 que introduce las condiciones: «El diagnóstico de necesidades para que alcance la excelencia debe realizarse en las condiciones siguientes»."
+activities:
+    - id: cis-04/condiciones-para-un-diagnostico-de-excelencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: d46af9352d7311351ac9f51245c62467e0b9585496071950708bd04b7b04679f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el modelo de cambio y excelencia, ¿para qué debe realizarse la exploración de necesidades?
+          options:
+              - text: Para propiciar y ayudar en el desarrollo social
+                correct: true
+                explanation: Es la finalidad que señala el modelo para alcanzar la excelencia.
+              - text: Exclusivamente para reducir las insuficiencias que ya existen
+                correct: false
+                explanation: El modelo indica que no debe hacerse solo para mitigarlas.
+              - text: Para justificar las prioridades que las instituciones habían fijado de antemano
+                correct: false
+                explanation: "Es al revés: las prioridades se basan en los resultados de la valoración diagnóstica."
+              - text: Para recopilar datos sin que de ellos se deriven acciones
+                correct: false
+                explanation: Los resultados del diagnóstico deben servir de base a las prioridades y acciones sociales.
+    - id: cis-04/condiciones-para-un-diagnostico-de-excelencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 3e272061d064323c0cf01cb1bd81a7442a1482950f823fe1fb5a32b4cd417b69
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para que el diagnóstico alcance la excelencia, conviene que los profesionales consideren factible influir en las instituciones y en ciertas medidas de su política.
+          correct: true
+          explanation: "Es verdadero: ese es el ambiente favorable que el modelo señala como una de sus condiciones."
+    - id: cis-04/condiciones-para-un-diagnostico-de-excelencia/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: e6f2032028eaed640008422bfb8fdbfdfc71d90cc7ceb925324079f5f0ce5538
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada condición del diagnóstico de excelencia con su contenido.
+          pairs:
+              - left: Ambiente favorable
+                right: Los profesionales ven factible incidir en las instituciones
+              - left: Claridad metodológica
+                right: Modelos y estrategias definidos para diagnosticar e intervenir
+              - left: Finalidad de la exploración
+                right: Impulsar el desarrollo social, más allá de mitigar carencias
+              - left: Base de las prioridades
+                right: Resultados de la valoración diagnóstica
+          explanation: Cada pareja recoge una de las cuatro condiciones que el modelo fija para que el diagnóstico alcance la excelencia.

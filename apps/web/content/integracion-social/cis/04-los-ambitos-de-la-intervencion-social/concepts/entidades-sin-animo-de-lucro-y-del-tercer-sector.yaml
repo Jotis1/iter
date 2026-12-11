@@ -1,0 +1,71 @@
+id: cis-04/entidades-sin-animo-de-lucro-y-del-tercer-sector
+section: cis-04/3
+order: 1
+name: Entidades sin ánimo de lucro y del tercer sector
+definition: Organizaciones sin ánimo de lucro que trabajan por los derechos y la igualdad de los colectivos de intervención social, y que desarrollan planes y proyectos para evitar su marginación y exclusión.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: fb14d3185bbff1c3f1f14eec9d6249ff338007460c4b0d56c8a04a683f4fe91e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/entidades-sin-animo-de-lucro-y-del-tercer-sector/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 38e492c12fe31f8a798fe8444f89d9d437c89095420050567c6b0571c3911ad2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué función cumplen las entidades sin ánimo de lucro y del tercer sector respecto a los colectivos de intervención social?
+          options:
+              - text: Trabajar por sus derechos y su igualdad, con planes y proyectos contra la exclusión social
+                correct: true
+                explanation: El material les atribuye el trabajo por los derechos y la igualdad de estos colectivos, mediante planes y proyectos para evitar la marginación y la exclusión social.
+              - text: Gestionar los servicios sociales complementarios del sistema de la Seguridad Social que les corresponden
+                correct: false
+                explanation: Según el material, esa gestión corresponde al IMSERSO, un instituto, y no es la función que define a las entidades del tercer sector.
+              - text: Aprobar las leyes que reconocen sus derechos y fijar las políticas públicas que deben aplicarse
+                correct: false
+                explanation: "El material no les atribuye la función de legislar: señala que trabajan los derechos y la igualdad a través de planes y proyectos."
+    - id: cis-04/entidades-sin-animo-de-lucro-y-del-tercer-sector/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: fb14d3185bbff1c3f1f14eec9d6249ff338007460c4b0d56c8a04a683f4fe91e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las entidades del tercer sector desarrollan planes y proyectos dirigidos a evitar la marginación y la exclusión social.
+          correct: true
+          explanation: Además de trabajar por los derechos y la igualdad, estas entidades actúan mediante planes y proyectos contra la marginación y la exclusión.
+    - id: cis-04/entidades-sin-animo-de-lucro-y-del-tercer-sector/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 21873c64e209d6b1a3a9966f0a397d49c672039f53698bddc9613bb70027259e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En intervención social conviene conocer las entidades del {{1}} sector, que actúan sin ánimo de {{2}} y defienden los derechos y la {{3}} de los distintos colectivos.
+          gaps:
+              - tercer
+              - lucro
+              - igualdad
+          distractors:
+              - primer
+              - segundo
+              - competencia
+          explanation: Se trata de entidades sin ánimo de lucro y del tercer sector, que trabajan los derechos y la igualdad de los colectivos.

@@ -1,0 +1,73 @@
+id: cis-04/pronostico
+section: cis-04/4
+order: 5
+name: Pronóstico
+definition: Estimación de las posibilidades de revertir la situación social estudiada, de los medios necesarios para mejorarla y de las posibilidades de atención desde el servicio o ámbito de trabajo.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 045e211f0216e2046aeaa16be711d9bc7a8956d610aba99d5e898506ea7c841c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/pronostico/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 045e211f0216e2046aeaa16be711d9bc7a8956d610aba99d5e898506ea7c841c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué información aporta el pronóstico en el estudio de una situación social?
+          options:
+              - text: Las posibilidades de que la situación se pueda revertir
+                correct: true
+                explanation: El pronóstico indica las posibilidades de reversibilidad.
+              - text: Los medios que hacen falta para mejorar la situación
+                correct: true
+                explanation: También señala los medios necesarios para mejorarla.
+              - text: Las posibilidades de atenderla desde el servicio en que se trabaja
+                correct: true
+                explanation: Indica las posibilidades de atención desde el servicio o ámbito de trabajo.
+              - text: Los resultados obtenidos tras ejecutar el programa
+                correct: false
+                explanation: El pronóstico estima posibilidades; valorar el programa ejecutado corresponde a la evaluación.
+    - id: cis-04/pronostico/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 045e211f0216e2046aeaa16be711d9bc7a8956d610aba99d5e898506ea7c841c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El pronóstico permite valorar hasta qué punto el servicio desde el que se trabaja puede atender la situación estudiada.
+          correct: true
+          explanation: "Es verdadero: además de la reversibilidad y los medios, indica las posibilidades de atención desde el servicio o ámbito de trabajo."
+    - id: cis-04/pronostico/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 045e211f0216e2046aeaa16be711d9bc7a8956d610aba99d5e898506ea7c841c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al formular un pronóstico, un equipo estima qué posibilidades de {{1}} tiene la situación social estudiada y qué medios harían falta para mejorarla. También valora qué posibilidades de {{2}} existen desde el servicio o ámbito en el que trabaja.
+          gaps:
+              - reversibilidad
+              - atención
+          distractors:
+              - priorización
+              - derivación
+              - financiación
+          explanation: Según el material, el pronóstico indica si la situación puede revertirse y con qué medios, y también las posibilidades de atenderla desde el propio servicio o ámbito de trabajo.

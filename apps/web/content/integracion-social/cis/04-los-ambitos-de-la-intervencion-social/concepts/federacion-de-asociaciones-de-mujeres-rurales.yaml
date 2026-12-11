@@ -1,0 +1,73 @@
+id: cis-04/federacion-de-asociaciones-de-mujeres-rurales
+section: cis-04/3.4
+order: 5
+name: Federación de Asociaciones de Mujeres Rurales
+definition: Federación que lucha por la igualdad de las mujeres en el ámbito rural, en especial en la propiedad de las explotaciones agrarias y en la gestión de granjas y cultivos.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: 283fcb9c3f484b9db229e40f333e8b676ab8ca4d4a99594d24225fc3860de1af
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/federacion-de-asociaciones-de-mujeres-rurales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: ce5666b88bf0e1bf7420d95ecb9bf7eebc96a5769b70beeb04c341f5c70c73de
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué reivindica la Federación de Asociaciones de Mujeres Rurales?
+          options:
+              - text: La igualdad para tener en propiedad las explotaciones agrarias
+                correct: true
+                explanation: "Es una de sus reclamaciones: que las mujeres puedan ser propietarias de las explotaciones en igualdad."
+              - text: El papel de la mujer en la gestión de las granjas y los cultivos
+                correct: true
+                explanation: Además de la propiedad, la federación reclama el papel de la mujer en la gestión.
+              - text: El reconocimiento de las mujeres como ayuda familiar en las explotaciones, sin necesidad de ser titulares
+                correct: false
+                explanation: La federación reclama igualdad para tener en propiedad las explotaciones, no limitarse a un papel de apoyo sin titularidad.
+              - text: El apoyo y asesoramiento a las mujeres en sus procesos de separación y divorcio
+                correct: false
+                explanation: Esa es la labor de la Federación de mujeres separadas y divorciadas, no la de la federación de mujeres rurales.
+    - id: cis-04/federacion-de-asociaciones-de-mujeres-rurales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: e496888a04685c4b01f3646d621fbf440635a0b5d561f8093b4bba165d7c5637
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Federación de Asociaciones de Mujeres Rurales defiende que las mujeres puedan ser propietarias de explotaciones agrarias en condiciones de igualdad.
+          correct: true
+          explanation: "Es verdadero: reclama la igualdad para tener en propiedad las explotaciones agrarias."
+    - id: cis-04/federacion-de-asociaciones-de-mujeres-rurales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: e496888a04685c4b01f3646d621fbf440635a0b5d561f8093b4bba165d7c5637
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las mujeres rurales de esta federación piden igualdad para tener en {{1}} las explotaciones agrarias y defienden su papel en la {{2}} de granjas y cultivos.
+          gaps:
+              - propiedad
+              - gestión
+          distractors:
+              - alquiler
+              - limpieza
+              - venta
+          explanation: La federación reclama la propiedad de las explotaciones en igualdad y el papel de la mujer en la gestión de granjas y cultivos.

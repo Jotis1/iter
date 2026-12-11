@@ -1,0 +1,76 @@
+id: cis-04/entidades-para-colectivos-especificos-de-discapacidad
+section: cis-04/3.2
+order: 1
+name: Entidades para colectivos específicos de discapacidad
+definition: Organizaciones con menos socios que las grandes confederaciones, cuyas webs son útiles porque ofrecen información interesante o se dirigen a colectivos más concretos, como el autismo, el síndrome de Down o la parálisis cerebral.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: ae3264da316c626e400086602b600c1a2774092eb163ac5b82dc97a8242f8770
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/entidades-para-colectivos-especificos-de-discapacidad/matching-1
+      type: matching
+      status: draft
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 9ccb7c4fa577abd041ab7d14a63772d339f5a5e2a1be7b24b4e1627782efd554
+      review:
+          verdict: rejected
+          reasons:
+              - La cita solo respalda la pareja de FEDER.
+              - 'La cita no contiene nada que vincule a DOWN ESPAÑA con el síndrome de Down: solo aparece "Web de DOWN ESPAÑA".'
+              - La cita no menciona la Confederación Autismo España ni a las personas con TEA.
+      data:
+          instruction: Relaciona cada entidad con el colectivo al que se dirige.
+          pairs:
+              - left: DOWN ESPAÑA
+                right: Personas con síndrome de Down
+              - left: FEDER
+                right: Familias con enfermedades raras
+              - left: Confederación Autismo España
+                right: Personas con TEA (trastorno del espectro del autismo) y sus familias
+          explanation: "Son entidades dirigidas a colectivos específicos: DOWN ESPAÑA es la organización de síndrome de Down de ámbito nacional, FEDER trabaja con las familias con enfermedades raras y la Confederación Autismo España atiende a personas con TEA y a sus familias."
+    - id: cis-04/entidades-para-colectivos-especificos-de-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ae3264da316c626e400086602b600c1a2774092eb163ac5b82dc97a8242f8770
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué puede interesar a un integrador social consultar las webs de entidades más pequeñas del ámbito de la discapacidad?
+          options:
+              - text: Porque pueden contener información interesante para su trabajo
+                correct: true
+                explanation: Es una de las razones que justifican conocer estas entidades.
+              - text: Porque algunas se dirigen a colectivos más específicos
+                correct: true
+                explanation: Permiten acercarse a realidades concretas dentro de la discapacidad.
+              - text: Porque son las que reúnen un mayor número de socios
+                correct: false
+                explanation: Se trata precisamente de entidades con menos número de socios.
+              - text: Porque sustituyen por completo a las grandes confederaciones
+                correct: false
+                explanation: "Se presentan como un complemento: también son interesantes, además de las grandes entidades."
+    - id: cis-04/entidades-para-colectivos-especificos-de-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ae3264da316c626e400086602b600c1a2774092eb163ac5b82dc97a8242f8770
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las entidades de discapacidad dirigidas a colectivos muy concretos carecen de interés para la intervención social porque tienen menos socios.
+          correct: false
+          explanation: "Es falso: aunque tienen menos socios, interesan porque contienen información útil o se dirigen a colectivos más específicos."

@@ -1,0 +1,74 @@
+id: cis-04/modelo-orientado-hacia-la-mejora-de-las-acciones-de-inclusion-social
+section: cis-04/4.2
+order: 1
+name: Modelo orientado hacia la mejora de las acciones de inclusión social
+definition: Modelo de diagnóstico de necesidades que busca mejorar las acciones de inclusión social y el desarrollo de sus profesionales, mediante la reflexión sobre la propia práctica.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 33
+    quote_sha256: d0c5d0614dd4b7feda78c362d2cbca56489aef921a972d7987297237086536b1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/modelo-orientado-hacia-la-mejora-de-las-acciones-de-inclusion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: f08a1b2dfecc9523495354a5d81f4b39c97417033ef17bfca6a2cc9d03e67b06
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es la hipótesis principal del modelo de diagnóstico orientado hacia la mejora de las acciones de inclusión social?
+          options:
+              - text: El profesional puede y debe aprender continuamente y mejorar reflexionando sobre su propia actuación
+                correct: true
+                explanation: "Es la hipótesis en la que se apoya el modelo: aprendizaje continuo a partir de la reflexión sobre la experiencia propia."
+              - text: El profesional mejora sobre todo al aplicar sin cambios los procedimientos que fija la institución
+                correct: false
+                explanation: El modelo plantea revisar el propio trabajo, no repetir procedimientos sin cuestionarlos.
+              - text: La mejora depende de que expertos externos recopilen datos sin la participación de los profesionales
+                correct: false
+                explanation: El modelo considera esencial implicar a los profesionales, y el diagnóstico exige más que recopilar datos.
+              - text: La formación inicial del profesional basta para afrontar cualquier contexto de exclusión
+                correct: false
+                explanation: "El modelo sostiene lo contrario: el aprendizaje debe ser continuo."
+    - id: cis-04/modelo-orientado-hacia-la-mejora-de-las-acciones-de-inclusion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 1777dd479fb95c532e7bd5a504a9ffccf88bfebab3648b7b2a0dce94f990acf6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo orientado hacia la mejora, el diagnóstico de necesidades se centra en evaluar a las personas usuarias y deja fuera la revisión del trabajo de los profesionales.
+          correct: false
+          explanation: "Es falso: en este modelo los agentes revisan su propio trabajo para detectar insuficiencias y mejorar sus habilidades de intervención."
+    - id: cis-04/modelo-orientado-hacia-la-mejora-de-las-acciones-de-inclusion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 1777dd479fb95c532e7bd5a504a9ffccf88bfebab3648b7b2a0dce94f990acf6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien trabaja según el modelo orientado hacia la mejora examina su labor a través de la {{1}} sobre su {{2}}, con el fin de localizar {{3}} y así intervenir mejor.
+          gaps:
+              - reflexión
+              - práctica
+              - insuficiencias
+          distractors:
+              - normativa
+              - financiación
+              - sanciones
+          explanation: El modelo propone que los agentes reflexionen sobre su práctica para detectar las insuficiencias y mejorar sus habilidades de intervención.

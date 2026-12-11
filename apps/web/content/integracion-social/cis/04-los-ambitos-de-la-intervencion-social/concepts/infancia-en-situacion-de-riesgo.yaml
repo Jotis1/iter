@@ -1,0 +1,73 @@
+id: cis-04/infancia-en-situacion-de-riesgo
+section: cis-04/2.3
+order: 1
+name: Infancia en situación de riesgo
+definition: Término que agrupa a menores en proceso de desadaptación social por causas básicamente familiares.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: 704a7050f732bb716db25c26ee6e0229a6f5a67a27e452592065b3fea40ba3da
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/infancia-en-situacion-de-riesgo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 704a7050f732bb716db25c26ee6e0229a6f5a67a27e452592065b3fea40ba3da
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A qué se refiere la expresión «infancia en situación de riesgo»?
+          options:
+              - text: A un grupo de menores en proceso de desadaptación social, sobre todo por causas familiares
+                correct: true
+                explanation: "Es la definición del término: desadaptación social por causas básicamente familiares."
+              - text: A todos los menores, por el simple hecho de no ser adultos
+                correct: false
+                explanation: El término se refiere a un grupo concreto que está en un proceso de desadaptación social.
+              - text: A menores con una enfermedad física que limita su actividad
+                correct: false
+                explanation: La definición se centra en la desadaptación social, no en una enfermedad.
+              - text: A menores cuyos problemas proceden principalmente del mercado laboral
+                correct: false
+                explanation: Las causas señaladas son básicamente familiares.
+    - id: cis-04/infancia-en-situacion-de-riesgo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 29bf289a8d46367f43273d8636f8b5c908757d51b77a4914530b6b79f866fab7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los menores son menos vulnerables que el resto de la familia, porque los problemas familiares no les afectan de forma directa.
+          correct: false
+          explanation: "Es al contrario: los menores son aún más vulnerables, ya que todas las problemáticas familiares inciden directamente en ellos."
+    - id: cis-04/infancia-en-situacion-de-riesgo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 704a7050f732bb716db25c26ee6e0229a6f5a67a27e452592065b3fea40ba3da
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un menor forma parte de la infancia en riesgo cuando atraviesa un proceso de {{1}} social cuyo origen es principalmente {{2}}.
+          gaps:
+              - desadaptación
+              - familiar
+          distractors:
+              - integración
+              - económico
+              - sanitario
+          explanation: El término recoge a un grupo en proceso de desadaptación social por causas básicamente familiares.
