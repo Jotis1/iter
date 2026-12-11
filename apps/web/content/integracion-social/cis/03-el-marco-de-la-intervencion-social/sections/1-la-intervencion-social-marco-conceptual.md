@@ -40,18 +40,15 @@ La concepción actual de la IS parte de una ciudadanía participativa y diversa,
 
 **1. Beneficencia privada**
 
-- **Época medieval (gremios):** una cuota servía para proteger a los integrantes del gremio.
+- **Época medieval (gremios):** una cuota servía para proteger a los integrantes del gremio. El recurso es la caridad.
 - **Caridad cristiana (siglo XV):** marcada por el teocentrismo, ayuda a las personas marginadas mediante limosnas, albergues, hospitales y casas de misericordia.
-**De la beneficencia privada a la pública: el Humanismo**
-
-Con el comercio y la concentración urbana se cuestiona el teocentrismo. Surge la beneficencia pública, con la filantropía, y sus recursos son las ayudas públicas y la legislación.
+- **Humanismo:** con el comercio y la concentración urbana se cuestiona el teocentrismo. Aparece la beneficencia pública, con la filantropía, y sus recursos son las ayudas públicas y la legislación.
+- **Revolución francesa (1798):** se afirman los derechos del ciudadano y los principios de fraternidad, igualdad y libertad. La ayuda pasa a ser una obligación del Estado, con ayudas estatales.
+- **Industrialización (siglo XIX):** en un contexto de migración e industrialización, las ayudas estatales resultan insuficientes y se mantiene la beneficencia privada, con instituciones privadas de acción benéfico asistencial.
 
 **2. Beneficencia estatal**
 
-- **Revolución francesa (1798):** se afirman los derechos del ciudadano y los principios de fraternidad, igualdad y libertad. La ayuda pasa a ser una obligación del Estado, que la presta con ayudas estatales.
-- **Industrialización (siglo XIX):** en un contexto de migración e industrialización, las ayudas estatales resultan insuficientes y se mantiene la beneficencia privada, con instituciones privadas de acción benéfico asistencial. Con el movimiento obrero, el Estado asume el papel benéfico y surgen los primeros intentos de profesionalización.
-
-En este periodo conviven posturas distintas: los liberales rechazan la intervención del Estado, la religión defiende la caridad privada y los obreros reclaman ayudas sociales. El **modelo asistencial** consiste en servicios mínimos regulados por el Estado.
+Con el movimiento obrero, el Estado asume el papel benéfico y surgen los primeros intentos de profesionalización. Conviven posturas distintas: los liberales rechazan la intervención del Estado, la religión defiende la caridad privada y los obreros reclaman ayudas sociales. El **modelo asistencial** consiste en servicios mínimos regulados por el Estado.
 
 **3. Estado de bienestar**
 
