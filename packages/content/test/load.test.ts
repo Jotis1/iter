@@ -182,6 +182,23 @@ describe("loadContent", () => {
 			expect(loadContent(root).problems).toEqual([expect.objectContaining({ field: "review" })]);
 		});
 
+		it("accepts `reviewed` approved by the responsible person", () => {
+			const root = validCopy();
+			edit(unitFile(root, SECTION), "verdict: approved\n", "verdict: approved\n  by: person\n");
+			expect(loadContent(root).problems).toEqual([]);
+		});
+
+		it("does not accept a rejection by the responsible person", () => {
+			const root = validCopy();
+			edit(unitFile(root, SECTION), "status: reviewed", "status: draft");
+			edit(
+				unitFile(root, SECTION),
+				"verdict: approved\n",
+				"verdict: rejected\n  by: person\n  reasons:\n    - No se entiende.\n",
+			);
+			expect(loadContent(root).problems).toEqual([expect.objectContaining({ field: "review.by" })]);
+		});
+
 		it("keeps a rejection in draft, with its reasons", () => {
 			const root = validCopy();
 			edit(unitFile(root, SECTION), "status: reviewed", "status: draft");

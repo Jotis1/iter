@@ -135,8 +135,14 @@ export function loadContent(root: string): { content: ContentSet; problems: Cont
 		if (status === "reviewed" && review?.verdict !== "approved")
 			problem(
 				path,
-				"está en `reviewed` sin un veredicto `approved` del verificador",
+				"está en `reviewed` sin un veredicto `approved`, del verificador o de la persona responsable",
 				`${prefix}review`,
+			);
+		if (review?.by === "person" && review.verdict !== "approved")
+			problem(
+				path,
+				"la persona responsable solo aprueba: lo que no aprueba se deja en `draft` o se quita",
+				`${prefix}review.by`,
 			);
 		if (review?.verdict === "rejected" && review.reasons.length === 0)
 			problem(path, "un rechazo tiene que dar sus motivos", `${prefix}review.reasons`);

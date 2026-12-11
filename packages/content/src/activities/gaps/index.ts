@@ -91,7 +91,7 @@ function grade(data: GapsData, { filled }: GapsAnswer) {
 const generation = `Escribe una actividad de completar huecos sobre el concepto.
 - Un texto corto, de una o dos frases, con tus palabras y no copiado del material, con entre 1 y 3 huecos marcados {{1}}, {{2}} y {{3}}, cada uno una sola vez.
 - En "gaps", la palabra o expresión breve que va en cada hueco, en el orden de los números.
-- En "distractors", 2 o 3 palabras o expresiones del mismo tipo que las correctas, plausibles pero que no encajan en ningún hueco según el material.
+- En "distractors", 2 o 3 palabras o expresiones del mismo tipo que las correctas, plausibles pero que no encajan en ningún hueco según el material. Cada hueco tiene al menos un distractor del mismo género y número que su palabra, para que la gramática no delate la respuesta.
 - Ninguna palabra se repite entre "gaps" y "distractors".
 - Los huecos van en lo que el concepto enseña, no en palabras de relleno.
 - Una explicación breve de por qué van esas palabras, según el material.
@@ -100,7 +100,7 @@ const generation = `Escribe una actividad de completar huecos sobre el concepto.
 const rubric = `Aprueba el completar huecos solo si se cumple todo:
 1. Cada palabra de "gaps" es la correcta para su hueco según el material.
 2. Ningún distractor completa también un hueco con una frase igual de correcta según el material.
-3. Los distractores son plausibles para quien no domina el concepto.
+3. Los distractores son plausibles para quien no domina el concepto, y la gramática (género y número) no delata la palabra de ningún hueco.
 4. El texto no copia literalmente el material ni una autoevaluación.
 5. La explicación es correcta según el material.
 Si algo falla, recházalo y di qué falla en los motivos.`;
