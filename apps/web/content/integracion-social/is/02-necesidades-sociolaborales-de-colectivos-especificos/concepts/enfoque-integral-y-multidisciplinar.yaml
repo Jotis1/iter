@@ -1,0 +1,73 @@
+id: is-02/enfoque-integral-y-multidisciplinar
+section: is-02/4
+order: 2
+name: Enfoque integral y multidisciplinar
+definition: "Forma de intervenir que responde a la diversidad de factores de la inserción sociolaboral: adopta perspectivas multidisciplinares y aborda el proceso de manera globalizada, considerando a la persona ligada a su contexto."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 51
+    quote_sha256: cea1e7d4d7d25476be77ac1c7d8bcd101bd573864025b59f1c28376c4c7987bc
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/enfoque-integral-y-multidisciplinar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 3f49577286f532047fa383410fd2a5a232208b4c525376af5ffe8925838a29d2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué conviene adoptar perspectivas multidisciplinares en los procesos de inserción sociolaboral?
+          options:
+              - text: Porque los factores que determinan estos procesos son diversos y heterogéneos
+                correct: true
+                explanation: "Correcta: ante la diversidad y heterogeneidad de factores resulta conveniente un enfoque multidisciplinar."
+              - text: Porque todas las personas usuarias presentan los mismos factores y así se les aplica una respuesta común
+                correct: false
+                explanation: "Incorrecta: el material destaca justamente la diversidad y heterogeneidad de los factores."
+              - text: Porque el único factor que cuenta es la situación del mercado de trabajo
+                correct: false
+                explanation: "Incorrecta: el mercado de trabajo es una variable más, junto a otras individuales y sociales."
+              - text: Porque permite estudiar a la persona separada de su contexto
+                correct: false
+                explanation: "Incorrecta: los modelos integrales consideran al individuo como un elemento ligado a su contexto."
+    - id: is-02/enfoque-integral-y-multidisciplinar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: cea1e7d4d7d25476be77ac1c7d8bcd101bd573864025b59f1c28376c4c7987bc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un modelo integral de intervención aborda la inserción de forma global y tiene en cuenta el contexto al que está ligada la persona.
+          correct: true
+          explanation: "Es verdadera: los modelos integrales abordan el proceso de manera globalizada y consideran al individuo unido a su contexto."
+    - id: is-02/enfoque-integral-y-multidisciplinar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: cea1e7d4d7d25476be77ac1c7d8bcd101bd573864025b59f1c28376c4c7987bc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Con modelos de intervención {{1}}, el profesional no mira a la persona de forma aislada, sino unida a su {{2}}.
+          gaps:
+              - integrales
+              - contexto
+          distractors:
+              - parciales
+              - expediente
+              - currículum
+          explanation: Los modelos integrales permiten abordar la inserción de forma globalizada, considerando a la persona ligada a su contexto.

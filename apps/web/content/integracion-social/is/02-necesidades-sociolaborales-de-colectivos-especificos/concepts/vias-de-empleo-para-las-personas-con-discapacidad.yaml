@@ -1,0 +1,75 @@
+id: is-02/vias-de-empleo-para-las-personas-con-discapacidad
+section: is-02/2.9
+order: 1
+name: Vías de empleo para las personas con discapacidad
+definition: "Son tres: el empleo ordinario (en empresas y administraciones públicas, incluidos los servicios de empleo con apoyo), el empleo protegido (en centros especiales de empleo y enclaves laborales) y el empleo autónomo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: f7cd6828c0e69963d2271908504fe0515e7ba7b4363b424266c91911eb3bca6b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/vias-de-empleo-para-las-personas-con-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 4b2d31da4626ac2104cb67e36babb0f50858c88a86bc840aed6f049c3778aa84
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes opciones forman parte del empleo ordinario de las personas con discapacidad?
+          options:
+              - text: El empleo en empresas
+                correct: true
+                explanation: El empleo ordinario se desarrolla en las empresas y en las administraciones públicas.
+              - text: El empleo en las administraciones públicas
+                correct: true
+                explanation: Las administraciones públicas, junto con las empresas, forman parte del empleo ordinario.
+              - text: Los servicios de empleo con apoyo
+                correct: true
+                explanation: El empleo con apoyo se incluye expresamente dentro del empleo ordinario.
+              - text: Los centros especiales de empleo
+                correct: false
+                explanation: Los centros especiales de empleo pertenecen al empleo protegido.
+              - text: Los enclaves laborales
+                correct: false
+                explanation: Los enclaves laborales pertenecen al empleo protegido.
+    - id: is-02/vias-de-empleo-para-las-personas-con-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 24d263c56192f4cd858692f885b0581346d94431a6c705aa11ac229f169eb287
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Además del empleo ordinario y del empleo protegido, el empleo autónomo es una vía de inserción laboral para las personas con discapacidad.
+          correct: true
+          explanation: "Se distinguen tres vías: empleo ordinario, empleo protegido y empleo autónomo."
+    - id: is-02/vias-de-empleo-para-las-personas-con-discapacidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: f100203932a44efb92f5e2f94d096934653734110bf98160c2ef3171bbb9cfb5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una persona con discapacidad que trabaja en un centro especial de empleo está en el empleo {{1}}, mientras que si accede a una empresa mediante un servicio de empleo con apoyo está en el empleo {{2}}.
+          gaps:
+              - protegido
+              - ordinario
+          distractors:
+              - autónomo
+              - temporal
+          explanation: Los centros especiales de empleo son un recurso del empleo protegido, y los servicios de empleo con apoyo se incluyen en el empleo ordinario.

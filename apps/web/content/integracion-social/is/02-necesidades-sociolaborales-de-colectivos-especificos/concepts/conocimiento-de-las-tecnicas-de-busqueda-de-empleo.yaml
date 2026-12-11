@@ -1,0 +1,73 @@
+id: is-02/conocimiento-de-las-tecnicas-de-busqueda-de-empleo
+section: is-02/3.3
+order: 4
+name: Conocimiento de las técnicas de búsqueda de empleo
+definition: Competencia indispensable para buscar un puesto de trabajo, que supone saber en qué lugares se pueden encontrar ofertas y conocer los instrumentos necesarios para acceder a ellas.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 49
+    quote_sha256: 856bcab8160654f3e5f71978aa3b52cd778205b3b9ab0e59fc7e89838f3e155f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/conocimiento-de-las-tecnicas-de-busqueda-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: e9b39446c81ea313093fe0091ba1142715a08eb2559f1a13f92a225c52034b95
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En cuál de estas situaciones una persona está mejorando su conocimiento de las técnicas de búsqueda de empleo?
+          options:
+              - text: Aprende en qué lugares se publican ofertas de trabajo
+                correct: true
+                explanation: Conocer dónde encontrar ofertas forma parte de estas técnicas.
+              - text: Practica operaciones de cálculo
+                correct: false
+                explanation: El cálculo es una competencia básica.
+              - text: Aprende a manejar una máquina propia de su oficio
+                correct: false
+                explanation: Es una habilidad técnica, es decir, una competencia profesional.
+              - text: Entrena su capacidad de trabajar en equipo
+                correct: false
+                explanation: El trabajo en equipo es una competencia transversal.
+    - id: is-02/conocimiento-de-las-tecnicas-de-busqueda-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: 856bcab8160654f3e5f71978aa3b52cd778205b3b9ab0e59fc7e89838f3e155f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para afrontar la búsqueda de un puesto de trabajo es indispensable conocer las técnicas de búsqueda de empleo.
+          correct: true
+          explanation: El material califica este conocimiento como indispensable para afrontar un proceso de búsqueda de empleo.
+    - id: is-02/conocimiento-de-las-tecnicas-de-busqueda-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: e9b39446c81ea313093fe0091ba1142715a08eb2559f1a13f92a225c52034b95
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Conocer las técnicas de búsqueda de empleo supone saber en qué lugares se encuentran las {{1}} de trabajo y manejar los {{2}} que permiten acceder a ellas.
+          gaps:
+              - ofertas
+              - instrumentos
+          distractors:
+              - demandas
+              - itinerarios
+              - indicadores
+          explanation: Según el material, estas técnicas implican conocer los lugares donde encontrar ofertas de trabajo y los instrumentos necesarios para acceder a ellas.

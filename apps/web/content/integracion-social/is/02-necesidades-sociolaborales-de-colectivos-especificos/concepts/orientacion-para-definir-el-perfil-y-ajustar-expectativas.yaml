@@ -1,0 +1,75 @@
+id: is-02/orientacion-para-definir-el-perfil-y-ajustar-expectativas
+section: is-02/2.14
+order: 1
+name: Orientación para definir el perfil y ajustar expectativas
+definition: "Necesidad de asesoramiento que comprende cuatro actuaciones: definir el perfil profesional, ajustar las expectativas a la realidad del mercado, dar a conocer la oferta formativa cercana y trabajar la autonomía y la seguridad de la persona."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 40
+    quote_sha256: b8cccdfa021e829f088535b2a80006d94d2b04fd78d72142639c88f3009e3a8a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/orientacion-para-definir-el-perfil-y-ajustar-expectativas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 68d3336bdcd1c5b966feac01465f667c8b1de899aa4ca1a7c0b0161255145412
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué suele ser necesario ayudar a las personas sin hogar, exreclusas o drogodependientes a ajustar sus expectativas laborales?
+          options:
+              - text: Porque su nivel formativo suele estar muy por encima de lo que piden las ofertas
+                correct: false
+                explanation: "Al contrario: la mayor parte de estas personas ha abandonado los estudios básicos."
+              - text: Porque, tras un tiempo desconectadas del mercado, sus aspiraciones no suelen coincidir con la realidad laboral
+                correct: true
+                explanation: La desconexión con el mercado laboral explica el desajuste entre las aspiraciones y la realidad.
+              - text: Porque siguen muy al día del mercado y solo aceptan los puestos mejor pagados
+                correct: false
+                explanation: El problema es justamente el tiempo que llevan desconectadas del mercado.
+              - text: Porque solo pueden optar a empleos dentro de instituciones asistenciales
+                correct: false
+                explanation: "El material no limita así sus empleos: las instituciones asistenciales sirven para atender otras necesidades."
+    - id: is-02/orientacion-para-definir-el-perfil-y-ajustar-expectativas/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 2279b3aadf0c32e87a249087bac598120930a547b552c1223762bf21b4f3998f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: En la orientación a personas sin hogar, población penitenciaria o con drogodependencias, relaciona cada elemento de la intervención con lo que le corresponde.
+          pairs:
+              - left: Desajuste que se observa en la persona usuaria
+                right: Sus aspiraciones no coinciden con la realidad del mercado laboral
+              - left: Causa de ese desajuste
+                right: El tiempo que lleva desconectada del mercado laboral
+              - left: Actuación ante ese desajuste
+                right: Ayudarle a ajustar sus expectativas
+              - left: Información formativa que conviene darle a conocer
+                right: La oferta disponible en su entorno más cercano
+          explanation: La orientación parte de que, tras un tiempo de desconexión, las aspiraciones no suelen coincidir con el mercado laboral. Por eso se ayuda a ajustar las expectativas y se da a conocer la oferta formativa cercana.
+    - id: is-02/orientacion-para-definir-el-perfil-y-ajustar-expectativas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: e4e6767a98674ace1a03ca6611c3ffb4517ef372c8a1394782f1cee87e888eab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Como estos colectivos dependen mucho de la ayuda externa, en su itinerario de inserción no hace falta trabajar la autonomía.
+          correct: false
+          explanation: "Es falso: precisamente por esa alta dependencia hay que ir trabajando la autonomía y la seguridad."

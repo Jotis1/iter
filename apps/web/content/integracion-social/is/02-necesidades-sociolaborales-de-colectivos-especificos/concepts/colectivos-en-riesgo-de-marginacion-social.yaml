@@ -1,0 +1,73 @@
+id: is-02/colectivos-en-riesgo-de-marginacion-social
+section: is-02/1.2
+order: 3
+name: Colectivos en riesgo de marginación social
+definition: "Grupos con características y motivos de exclusión diferentes que comparten dos rasgos: la fragilidad de sus redes sociales y una necesidad prioritaria de intervención profesional. Solo pueden cambiar su situación con la ayuda necesaria, prestada con atención individualizada."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 0d2a877ce185295bac947dd569d887225de8e1dfab86c6ce391624e4dc76a9c7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/colectivos-en-riesgo-de-marginacion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 0d2a877ce185295bac947dd569d887225de8e1dfab86c6ce391624e4dc76a9c7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué tienen en común los distintos colectivos en riesgo de marginación social?
+          options:
+              - text: Los mismos motivos que les han llevado a su situación
+                correct: false
+                explanation: Los motivos son diferentes según el colectivo.
+              - text: La fragilidad de sus redes sociales
+                correct: true
+                explanation: Es uno de los dos rasgos comunes que señala el material.
+              - text: Unas características personales idénticas
+                correct: false
+                explanation: Estos colectivos presentan características diferenciadas.
+              - text: Una necesidad prioritaria de intervención profesional
+                correct: true
+                explanation: Es el otro rasgo que comparten.
+    - id: is-02/colectivos-en-riesgo-de-marginacion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: c135824dc57fd0245b8eb3dc265a074fdebfdffdb31cc05c878ea1d2995bed05
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los colectivos en riesgo de marginación social pueden cambiar su situación sin necesidad de recibir ayuda.
+          correct: false
+          explanation: El material afirma que solo pueden cambiar su situación si reciben la ayuda necesaria.
+    - id: is-02/colectivos-en-riesgo-de-marginacion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 0d2a877ce185295bac947dd569d887225de8e1dfab86c6ce391624e4dc76a9c7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quienes están en riesgo de marginación social llegan a esa situación por motivos distintos, pero comparten la {{1}} de sus redes sociales y precisan, como prioridad, una intervención {{2}}.
+          gaps:
+              - fragilidad
+              - profesional
+          distractors:
+              - dependencia
+              - amplitud
+              - económica
+          explanation: Según el material, estos colectivos difieren en sus características y motivos, pero tienen en común la fragilidad de sus redes sociales y una necesidad prioritaria de intervención profesional.

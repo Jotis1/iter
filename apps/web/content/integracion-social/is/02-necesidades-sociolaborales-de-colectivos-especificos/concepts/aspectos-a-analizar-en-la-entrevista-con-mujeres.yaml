@@ -1,0 +1,71 @@
+id: is-02/aspectos-a-analizar-en-la-entrevista-con-mujeres
+section: is-02/2.3
+order: 4
+name: Aspectos a analizar en la entrevista con mujeres
+definition: "Entre los aspectos que pueden condicionar el acceso de las mujeres al empleo, y que conviene analizar en una entrevista, hay cuatro señalados: la edad, la formación, la experiencia y la disponibilidad."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: 3b0891baa829724f03483e2017c4f0d4d611fb47427e9b385e5fd82471dfc72b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/aspectos-a-analizar-en-la-entrevista-con-mujeres/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 3b0891baa829724f03483e2017c4f0d4d611fb47427e9b385e5fd82471dfc72b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al entrevistar a una usuaria para valorar qué puede condicionar su acceso al empleo, ¿qué aspectos se recomienda analizar en el caso de las mujeres?
+          options:
+              - text: La edad
+                correct: true
+                explanation: Es uno de los aspectos señalados como condicionantes.
+              - text: La apariencia física
+                correct: false
+                explanation: No figura entre los aspectos que se recomienda analizar.
+              - text: La disponibilidad
+                correct: true
+                explanation: Es otro de los aspectos que conviene revisar en la entrevista.
+              - text: La formación y la experiencia
+                correct: true
+                explanation: Ambas forman parte de los aspectos que pueden condicionar el acceso al empleo.
+    - id: is-02/aspectos-a-analizar-en-la-entrevista-con-mujeres/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 3b0891baa829724f03483e2017c4f0d4d611fb47427e9b385e5fd82471dfc72b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La disponibilidad de una mujer puede condicionar su acceso al mercado de trabajo, por lo que conviene tratarla en la entrevista.
+          correct: true
+          explanation: La disponibilidad se incluye, junto a la edad, la formación y la experiencia, entre los aspectos que conviene analizar.
+    - id: is-02/aspectos-a-analizar-en-la-entrevista-con-mujeres/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 3b0891baa829724f03483e2017c4f0d4d611fb47427e9b385e5fd82471dfc72b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una orientadora ya ha preguntado a una usuaria por su edad, su formación y su experiencia. Para completar los aspectos señalados, le falta analizar su {{1}}.
+          gaps:
+              - disponibilidad
+          distractors:
+              - nacionalidad
+              - apariencia
+          explanation: Los aspectos señalados para la entrevista son la edad, la formación, la experiencia y la disponibilidad.

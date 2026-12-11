@@ -1,0 +1,72 @@
+id: is-02/orientacion-y-reorientacion-laboral
+section: is-02/2.12
+order: 1
+name: Orientación y reorientación laboral
+definition: Acciones para informar sobre el mercado laboral, adaptar el perfil mediante formación si el sector de origen aún ofrece posibilidades, reorientar hacia sectores emergentes si no las ofrece y ajustar las expectativas a las condiciones actuales.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 36
+    quote_sha256: b82bdc65ba8e7a1b59c28aca322f1f9d795cb1062dac3b33d1202afd308ed484
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/orientacion-y-reorientacion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: c84044bd987d7cb00ae4ccd8233009142aa7c9d64c3b583212e762e5c8f31eab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: El sector en el que trabajaba una persona desempleada de larga duración ya no ofrece posibilidades de empleo. ¿Qué actuaciones corresponden?
+          options:
+              - text: Reorientarla laboralmente teniendo en cuenta los sectores emergentes
+                correct: true
+                explanation: Cuando los sectores anteriores no tienen posibilidades de trabajo, se reorienta a la persona hacia otros, considerando los emergentes.
+              - text: Ayudarla a formarse y adquirir nuevas capacidades
+                correct: true
+                explanation: La reorientación exige que la persona se forme y adquiera nuevas capacidades.
+              - text: Centrar la búsqueda solo en su sector de origen hasta que se recupere
+                correct: false
+                explanation: Si ese sector no ofrece posibilidades de trabajo, lo que procede es reorientar, no esperar.
+              - text: Mantener su perfil sin cambios para aprovechar la experiencia acumulada
+                correct: false
+                explanation: Un cambio de sector requiere formación y nuevas capacidades, por lo que el perfil no puede quedar igual.
+    - id: is-02/orientacion-y-reorientacion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: fa773e9df8d80ffbe479a207aeb802cd909fb3b6d27b6e6aed3e172213828f8d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al orientar a una persona mayor de 45 años, conviene que mantenga las mismas expectativas sobre las condiciones laborales que tenía en sus empleos anteriores.
+          correct: false
+          explanation: Es necesario adaptar las expectativas a las condiciones laborales actuales, porque es probable que la persona deba ajustarlas a la realidad del mercado.
+    - id: is-02/orientacion-y-reorientacion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: c9ac355230e0b909835bfaa46d83a91204c6ad74e7675353a765faf6de43c449
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando el sector de origen todavía admite el regreso si cambia el perfil, se proponen acciones de {{1}}; cuando ya no ofrece trabajo, se opta por la {{2}} laboral.
+          gaps:
+              - formación
+              - reorientación
+          distractors:
+              - intermediación
+              - derivación
+          explanation: La formación adapta el perfil a las nuevas necesidades del mercado, y la reorientación se plantea cuando el sector anterior no tiene posibilidades de trabajo.

@@ -1,0 +1,77 @@
+id: is-02/deficits-comunes-que-dificultan-el-acceso-al-empleo
+section: is-02/2
+order: 1
+name: Déficits comunes que dificultan el acceso al empleo
+definition: "Son 12 carencias o circunstancias habituales entre quienes tienen más dificultades para trabajar: baja cualificación profesional, escasa formación, falta de experiencia laboral, baja motivación para buscar empleo, escasas competencias laborales y personales, falta de una red de relaciones adecuada, falta de comprensión real de la propia problemática, falta de información sobre el mundo laboral, adicciones, problemas de salud, ciertas crisis vitales y responsabilidades de cuidado de menores y personas dependientes."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 7410ac95654f5413159c309858716f4263c6f4941e9bd7ce775521c2cc4f89bd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/deficits-comunes-que-dificultan-el-acceso-al-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: c0e2fd5491b6dcc1ca94e3e1840c9199f95cb48f11b390b13fed27f3ad0ced8f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes circunstancias figuran entre los déficits más comunes que dificultan el acceso al mercado de trabajo?
+          options:
+              - text: Tener que cuidar de menores o de personas dependientes
+                correct: true
+                explanation: Las responsabilidades derivadas del cuidado de menores y personas dependientes son uno de los déficits señalados.
+              - text: No disponer de información sobre el mundo laboral
+                correct: true
+                explanation: La falta de información respecto al mundo laboral forma parte de la lista de déficits comunes.
+              - text: Atravesar ciertas crisis vitales
+                correct: true
+                explanation: Las crisis vitales aparecen entre las circunstancias que dificultan el acceso al empleo.
+              - text: Tener una cualificación superior a la que exige el puesto
+                correct: false
+                explanation: "El déficit que se señala es el contrario: la baja cualificación profesional."
+              - text: Contar con una amplia experiencia en un mismo sector
+                correct: false
+                explanation: Lo que se considera un déficit es la falta de experiencia laboral.
+    - id: is-02/deficits-comunes-que-dificultan-el-acceso-al-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: c0e2fd5491b6dcc1ca94e3e1840c9199f95cb48f11b390b13fed27f3ad0ced8f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los déficits que dificultan el acceso al empleo se refieren solo a la formación y la experiencia, por lo que las adicciones o los problemas de salud quedan fuera de ellos.
+          correct: false
+          explanation: "Es falso: las adicciones, los problemas de salud, las crisis vitales y las responsabilidades de cuidado también se incluyen entre los déficits más comunes."
+    - id: is-02/deficits-comunes-que-dificultan-el-acceso-al-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 3e6192b13424b8fcaeb7b6cd3b27021c24a08f57e6c5981923ec983a096fc19b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entre los déficits más habituales para encontrar trabajo están tener una baja {{1}} profesional, mostrar poca {{2}} para buscar empleo y no contar con una {{3}} adecuada que sirva de apoyo.
+          gaps:
+              - cualificación
+              - motivación
+              - red de relaciones
+          distractors:
+              - remuneración
+              - disponibilidad
+              - vivienda
+          explanation: La lista de déficits comunes incluye la baja cualificación profesional, la baja motivación para la búsqueda de empleo y la falta de una red de relaciones adecuada.

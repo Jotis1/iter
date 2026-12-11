@@ -1,0 +1,73 @@
+id: is-02/trabajo-con-apoyo
+section: is-02/2.9
+order: 3
+name: Trabajo con Apoyo
+definition: Modalidad que permite a las personas con discapacidad acceder a un trabajo remunerado en entornos ordinarios y facilita su autonomía personal y social, con un preparador laboral que entrena, supervisa y se retira progresivamente.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: 40e202c710ad6b9daee31567f81bed60583b89a22a2aa5428200416ace91eb5d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/trabajo-con-apoyo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: f2719c2a49a544a5ea331bb46161934defdcdbb19822bdd7bc15ce26618fadc5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué hace el preparador laboral en la modalidad de Trabajo con Apoyo?
+          options:
+              - text: Entrena y supervisa de forma continuada a la persona y se va retirando progresivamente
+                correct: true
+                explanation: Su función combina entrenamiento y supervisión con una retirada gradual que fomenta la autonomía.
+              - text: Permanece siempre junto al trabajador con la misma intensidad de apoyo
+                correct: false
+                explanation: "El apoyo no es fijo: el preparador se va retirando para que la persona gane autonomía."
+              - text: Realiza las tareas del puesto en lugar de la persona con discapacidad
+                correct: false
+                explanation: Su papel es entrenar y supervisar para que la propia persona sea autónoma en su trabajo.
+              - text: Certifica que no hay demandantes de empleo para cubrir una oferta
+                correct: false
+                explanation: Esa certificación corresponde a la oficina de empleo pública, no al preparador laboral.
+    - id: is-02/trabajo-con-apoyo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 899021aec112b1876c079343168005974597b0a6be06500c16473b15f42dd1ab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Trabajo con Apoyo puede utilizarse para incorporar a una persona con discapacidad tanto a una empresa pública como a una privada.
+          correct: true
+          explanation: Es una de las formas de incorporar a la persona con discapacidad a la empresa, ya sea pública o privada.
+    - id: is-02/trabajo-con-apoyo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 40e202c710ad6b9daee31567f81bed60583b89a22a2aa5428200416ace91eb5d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Con el Trabajo con Apoyo, la persona con discapacidad puede acceder a un empleo {{1}} dentro de entornos {{2}}.
+          gaps:
+              - remunerado
+              - ordinarios
+          distractors:
+              - voluntario
+              - protegidos
+              - ocupacionales
+          explanation: Esta modalidad permite el acceso a un trabajo remunerado en entornos ordinarios.

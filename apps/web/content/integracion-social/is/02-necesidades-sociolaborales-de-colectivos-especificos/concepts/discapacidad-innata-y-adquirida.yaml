@@ -1,0 +1,74 @@
+id: is-02/discapacidad-innata-y-adquirida
+section: is-02/2.7
+order: 4
+name: Discapacidad innata y adquirida
+definition: Distinción según el momento en que se produce la discapacidad. La adquirida supone más dificultad para adaptarse a la nueva situación, aunque puede haber formación y experiencia previas. La innata va unida a mayores habilidades adaptativas, aunque puede haber poca formación y falta de experiencia laboral.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 24
+    quote_sha256: 39c90f5a6f10d57440b4950fbe443a4e99fa8941ac2506cd91b38228699b2a5e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/discapacidad-innata-y-adquirida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 8c60e77f0333c9a39f57271533fe8a13a1af9ac519948de1786d40444181db75
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona adquiere una discapacidad en la edad adulta, tras varios años trabajando. ¿Qué situaciones son esperables en su caso?
+          options:
+              - text: Que le resulte más difícil adaptarse a su nueva situación
+                correct: true
+                explanation: Cuando la discapacidad es adquirida hay una mayor dificultad de adaptación.
+              - text: Que pueda contar con cierta formación y experiencia laboral
+                correct: true
+                explanation: Es posible que haya adquirido un nivel formativo y experiencia antes de la discapacidad.
+              - text: Que tenga más habilidades adaptativas que alguien con una discapacidad de nacimiento
+                correct: false
+                explanation: Las mayores habilidades adaptativas se asocian a la discapacidad innata.
+              - text: Que el momento en que apareció la discapacidad no influya en su empleabilidad
+                correct: false
+                explanation: La edad en la que se produce puede determinar algunos factores de empleabilidad.
+    - id: is-02/discapacidad-innata-y-adquirida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: e582de1b6137cb082ee00ae06b37322e15d8fd1c30d9e6d5937ffb881e2d93d9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas con una discapacidad innata suelen tener mayores habilidades adaptativas, aunque pueden presentar falta de experiencia laboral.
+          correct: true
+          explanation: La discapacidad innata se asocia a mayores habilidades adaptativas, pero puede acompañarse de un nivel formativo bajo y de falta de experiencia.
+    - id: is-02/discapacidad-innata-y-adquirida/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: e582de1b6137cb082ee00ae06b37322e15d8fd1c30d9e6d5937ffb881e2d93d9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien tiene una discapacidad {{1}} suele mostrar más capacidad de {{2}}, pero puede haber alcanzado un nivel de formación {{3}}.
+          gaps:
+              - innata
+              - adaptación
+              - bajo
+          distractors:
+              - adquirida
+              - comunicación
+              - alto
+          explanation: La discapacidad innata va unida a mayores habilidades adaptativas, aunque el nivel formativo puede ser bajo.

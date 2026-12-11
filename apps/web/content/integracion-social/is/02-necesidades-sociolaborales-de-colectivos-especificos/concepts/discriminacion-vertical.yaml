@@ -1,0 +1,70 @@
+id: is-02/discriminacion-vertical
+section: is-02/2.3
+order: 2
+name: Discriminación vertical
+definition: Menor acceso de las mujeres a los cargos directivos y mayor presencia en trabajos peor remunerados o por debajo de sus posibilidades.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: b45a2e1c3d89725164605328017680aa2541766427bc5f9d1b5b88bd06523515
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/discriminacion-vertical/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: b45a2e1c3d89725164605328017680aa2541766427bc5f9d1b5b88bd06523515
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estos casos refleja mejor una discriminación vertical?
+          options:
+              - text: En un sector como el comercio, la mayor parte de la plantilla son mujeres
+                correct: false
+                explanation: El predominio de mujeres en ciertos sectores es discriminación horizontal.
+              - text: Una mujer capacitada permanece en un puesto inferior a sus posibilidades y no accede a la dirección
+                correct: true
+                explanation: La discriminación vertical afecta al acceso a cargos directivos y lleva a empleos por debajo de las posibilidades.
+              - text: Una profesión con grandes expectativas económicas se considera más adecuada para los hombres
+                correct: false
+                explanation: Esta idea tradicional sobre las profesiones se explica dentro de la discriminación horizontal.
+    - id: is-02/discriminacion-vertical/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: b5ad24326153fd2d8b7ea847e33962e9d600a13b904705bd4a7962bb61d33804
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el reparto de los cargos directivos, las mujeres ocupan una proporción claramente menor que la de los hombres.
+          correct: true
+          explanation: Solo un 30 por ciento de los cargos directivos está en manos de mujeres, lo que muestra la discriminación vertical.
+    - id: is-02/discriminacion-vertical/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: b45a2e1c3d89725164605328017680aa2541766427bc5f9d1b5b88bd06523515
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Hay discriminación vertical cuando las mujeres tienen menor acceso a los puestos {{1}} y quedan en empleos peor {{2}} o inferiores a lo que podrían desempeñar.
+          gaps:
+              - directivos
+              - remunerados
+          distractors:
+              - administrativos
+              - comerciales
+              - organizados
+          explanation: La discriminación vertical consiste en que las mujeres acceden menos a los cargos directivos y se encuentran con los trabajos peor remunerados o por debajo de sus posibilidades.

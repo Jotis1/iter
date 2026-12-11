@@ -1,0 +1,72 @@
+id: is-02/responsabilidad-de-promover-el-acceso-al-empleo
+section: is-02/1
+order: 4
+name: Responsabilidad de promover el acceso al empleo
+definition: Deber de las administraciones, instituciones, empresas y entidades de promover el acceso al empleo de las personas con mayores dificultades, con el objetivo de evitar la exclusión social de determinados colectivos.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 59ab090946b2f9024bc750d69bfacd109688f41faf3f53630d34850977d96739
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/responsabilidad-de-promover-el-acceso-al-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 59ab090946b2f9024bc750d69bfacd109688f41faf3f53630d34850977d96739
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Cuando las administraciones, instituciones y empresas promueven el empleo de las personas con mayores dificultades para acceder a él, ¿qué objetivo social persiguen?
+          options:
+              - text: Evitar que determinados colectivos queden excluidos de la sociedad
+                correct: true
+                explanation: "Correcta: el empleo es un elemento clave de integración, por eso se promueve su acceso para prevenir la exclusión social."
+              - text: Reducir el gasto público destinado a las prestaciones por desempleo
+                correct: false
+                explanation: "Incorrecta: el material no plantea el ahorro como finalidad, sino la prevención de la exclusión social."
+              - text: Cubrir las vacantes de las empresas con los perfiles más cualificados
+                correct: false
+                explanation: "Incorrecta: la atención se dirige a quienes tienen más dificultades de acceso, no a seleccionar los perfiles más cualificados."
+              - text: Abaratar los costes laborales de las empresas mediante la contratación bonificada
+                correct: false
+                explanation: "Incorrecta: las ventajas económicas pueden servir de incentivo para contratar, pero la finalidad es evitar la exclusión social."
+    - id: is-02/responsabilidad-de-promover-el-acceso-al-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 0227d207920110ce8f5c5f4bb88f769f1c220663dd3845d08cc1190f9b5ecd7b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Facilitar el empleo a quienes tienen más dificultades es una responsabilidad que alcanza tanto a las administraciones como a las empresas.
+          correct: true
+          explanation: "Es verdadera: la responsabilidad corresponde a administraciones, instituciones, empresas y entidades."
+    - id: is-02/responsabilidad-de-promover-el-acceso-al-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 0227d207920110ce8f5c5f4bb88f769f1c220663dd3845d08cc1190f9b5ecd7b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Junto con las administraciones, instituciones y entidades, las {{1}} deben favorecer el empleo de quienes encuentran más {{2}} para acceder a él.
+          gaps:
+              - empresas
+              - dificultades
+          distractors:
+              - familias
+              - facilidades
+          explanation: Las empresas comparten la responsabilidad de promover el empleo de las personas con mayores dificultades.

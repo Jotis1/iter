@@ -1,0 +1,75 @@
+id: is-02/factores-de-analisis-en-la-entrevista-inicial
+section: is-02/2.5
+order: 1
+name: Factores de análisis en la entrevista inicial
+definition: "Son los cuatro grupos de factores que se analizan para determinar las necesidades de una persona inmigrante: motivo del proceso migratorio, características del país de origen, situación de la persona en el país de acogida y estado emocional."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: b9b264419395ba1de7ab73454356488ae2c63fa21b2a57a2d14f69971b51d6e9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/factores-de-analisis-en-la-entrevista-inicial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: e02dd29cbe33b4355120afbbd2af72b758cc2cf950d1ca899d9de30bfffb912a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una orientadora va a entrevistar por primera vez a varias personas inmigrantes para detectar sus necesidades. ¿Qué planteamiento es el adecuado?
+          options:
+              - text: Explorar en cada caso su motivo para migrar, su país de origen, su situación en el país de acogida y su estado emocional
+                correct: true
+                explanation: Son los cuatro grupos de factores que ayudan a determinar las necesidades de cada persona.
+              - text: Aplicar a todas el mismo plan, porque comparten las mismas necesidades
+                correct: false
+                explanation: El colectivo es muy heterogéneo y sus necesidades pueden ser distintas.
+              - text: Revisar solo la situación administrativa, porque el resto no influye en la inserción
+                correct: false
+                explanation: La situación jurídica es solo uno de los aspectos que hay que analizar.
+              - text: Preguntar únicamente por la formación y dejar fuera lo personal y emocional
+                correct: false
+                explanation: El estado emocional es uno de los factores que deben analizarse, además de otros aspectos personales.
+    - id: is-02/factores-de-analisis-en-la-entrevista-inicial/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: a61bd830bb221acd4ad640a475f5221ad2cdccdad0550424274bc51ec3935791
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada factor que se analiza en la entrevista inicial con lo que permite conocer de la persona inmigrante.
+          pairs:
+              - left: Estado emocional
+                right: Cómo vive el cambio personal y si asume los nuevos roles
+              - left: Motivo del proceso migratorio
+                right: El objetivo con el que ha llegado al país
+              - left: Características del país de origen
+                right: La economía y los rasgos socioculturales del lugar del que procede
+              - left: Situación de la persona en el país de acogida
+                right: Su estatus jurídico, su vivienda y su red de relaciones actuales
+          explanation: "Cada factor observa una dimensión distinta: el estado emocional atiende a lo psicológico, el motivo a la finalidad de la migración, el país de origen al contexto de procedencia y la situación en el país de acogida a las condiciones actuales. Juntos ayudan a determinar las necesidades."
+    - id: is-02/factores-de-analisis-en-la-entrevista-inicial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 0127f5be15e1544656cd2f61a46c4da38568bd1ce3899c977a37855e93fe05f4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las características socioculturales del país de origen no influyen en la integración de la persona inmigrante en el país de acogida.
+          correct: false
+          explanation: Tanto la situación económica como las características socioculturales del país de origen condicionan la integración. Compartir lengua y tradiciones la favorece.

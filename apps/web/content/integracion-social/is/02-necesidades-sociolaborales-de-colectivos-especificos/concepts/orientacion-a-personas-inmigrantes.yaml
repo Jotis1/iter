@@ -1,0 +1,72 @@
+id: is-02/orientacion-a-personas-inmigrantes
+section: is-02/2.6
+order: 1
+name: Orientación a personas inmigrantes
+definition: "Asesoramiento amplio que va más allá de lo laboral: ayuda a la persona inmigrante a conocer los servicios del territorio, a dónde dirigirse y sus derechos y deberes, y en el ámbito laboral le informa del mercado de trabajo y le ayuda a definir sus intereses profesionales."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: f837b9355cedd9a28c9e94c42307b12db98a4b2f6d3015435f7adf328b35dea7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/orientacion-a-personas-inmigrantes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: f837b9355cedd9a28c9e94c42307b12db98a4b2f6d3015435f7adf328b35dea7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza la orientación que se ofrece a las personas inmigrantes?
+          options:
+              - text: Es una orientación amplia, que cubre aspectos laborales y también otros aspectos de la vida de la persona.
+                correct: true
+                explanation: "Correcta: en este colectivo la orientación va más allá de lo meramente laboral."
+              - text: Se limita a informar sobre las ofertas de empleo disponibles.
+                correct: false
+                explanation: "Incorrecta: la orientación no se queda en lo laboral, incluye servicios, derechos y deberes, entre otros aspectos."
+              - text: Informa sobre los servicios del territorio y sobre a dónde dirigirse para resolver sus demandas.
+                correct: true
+                explanation: "Correcta: conocer estos servicios es la primera necesidad de quienes provienen de otros países."
+              - text: Deja fuera el asesoramiento sobre intereses profesionales, porque no es una prioridad para este colectivo.
+                correct: false
+                explanation: "Incorrecta: las personas inmigrantes también deben ser asesoradas en la definición de sus intereses profesionales."
+    - id: is-02/orientacion-a-personas-inmigrantes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 0df674af0c0b16a59b916ea86815948361438da5f7ba6fdc4e8b1f0da3b82e08
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La primera necesidad de orientación de una persona que llega de otro país es definir su objetivo profesional, y solo después conocer qué servicios existen donde vive.
+          correct: false
+          explanation: "Es falsa: la primera necesidad es conocer qué servicios existen en el territorio y a dónde dirigirse para solucionar su situación o sus demandas."
+    - id: is-02/orientacion-a-personas-inmigrantes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 5a68a92f6953205d421f182494834eda0b3b871db3eb596048ae82d68003ded2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando la orientación a una persona inmigrante se centra en el empleo, se le asesora sobre la situación del {{1}} y se le ayuda a concretar sus intereses {{2}}.
+          gaps:
+              - mercado de trabajo
+              - profesionales
+          distractors:
+              - sistema educativo
+              - académicos
+          explanation: En el ámbito laboral, el asesoramiento abarca el estado del mercado de trabajo y la definición de los intereses profesionales.

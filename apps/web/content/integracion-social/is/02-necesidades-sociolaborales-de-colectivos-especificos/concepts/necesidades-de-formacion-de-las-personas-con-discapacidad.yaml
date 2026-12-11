@@ -1,0 +1,73 @@
+id: is-02/necesidades-de-formacion-de-las-personas-con-discapacidad
+section: is-02/2.8
+order: 2
+name: Necesidades de formación de las personas con discapacidad
+definition: "En las personas con discapacidad, estas necesidades suelen ser muy amplias: es habitual una formación baja por las dificultades de acceso a la escolarización, aunque el modelo de escuela inclusiva ofrece hoy recursos que garantizan la igualdad de oportunidades. Además, suele ser necesario darles a conocer las técnicas de búsqueda de empleo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: f70a89403cd96c030ee6347413c79a5dc5ac06d2aaf8703d65c37d7cd6583e6b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/necesidades-de-formacion-de-las-personas-con-discapacidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: b27263de0a19358431565b5f7759b3596f2cbe737017a5ae645b440ae8a5760a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En las personas con discapacidad es habitual una formación baja por las trabas para escolarizarse, aunque hoy el modelo de escuela {{1}} aporta recursos formativos que garantizan la igualdad de oportunidades. Entre sus necesidades de formación también suele estar conocer las {{2}}.
+          gaps:
+              - inclusiva
+              - técnicas de búsqueda de empleo
+          distractors:
+              - especial
+              - taller
+              - bonificaciones por contratación
+          explanation: Según el material, el modelo de escuela inclusiva ofrece hoy recursos que garantizan la igualdad de oportunidades, y además suele ser necesario enseñar las técnicas de búsqueda de empleo, que dan a conocer canales e instrumentos para buscar trabajo. Las bonificaciones por contratación son una información dirigida al empresario, no una necesidad formativa de la persona.
+    - id: is-02/necesidades-de-formacion-de-las-personas-con-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: c63f0fd4770f1735f9a3427a565282735ee005ac9110e26f80d033b95f1b8c0a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El modelo de escuela inclusiva permite contar hoy con recursos formativos que garantizan la igualdad de oportunidades a las personas con discapacidad.
+          correct: true
+          explanation: "Es verdadero: aunque históricamente han tenido dificultades para acceder a la educación, la escuela inclusiva aporta esos recursos."
+    - id: is-02/necesidades-de-formacion-de-las-personas-con-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: b22fe7725abb5f8e507c6472d5661d9d44d0bdccf00b2dcc9001c50a168411a0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Dentro de la formación de las personas con discapacidad, ¿qué se aprende principalmente al trabajar las técnicas de búsqueda de empleo?
+          options:
+              - text: Qué canales e instrumentos se pueden utilizar para optar a un trabajo
+                correct: true
+                explanation: Según el material, con estas técnicas se dan a conocer los canales y los instrumentos necesarios para la búsqueda.
+              - text: Cuáles son los propios intereses ocupacionales y qué itinerario personal conviene seguir
+                correct: false
+                explanation: Analizar los intereses y formular un itinerario personal forma parte de la orientación.
+              - text: Qué itinerarios formativos existen y qué salidas ofrece cada uno
+                correct: false
+                explanation: Informar sobre las posibilidades formativas es una tarea de orientación, no el contenido de estas técnicas.
+              - text: Cómo desempeñar las tareas de un puesto concreto con el apoyo de un preparador laboral
+                correct: false
+                explanation: Eso corresponde al trabajo con apoyo, que facilita la adaptación al puesto de trabajo.

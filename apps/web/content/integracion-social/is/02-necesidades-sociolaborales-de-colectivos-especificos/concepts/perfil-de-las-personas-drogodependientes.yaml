@@ -1,0 +1,76 @@
+id: is-02/perfil-de-las-personas-drogodependientes
+section: is-02/2.13
+order: 3
+name: Perfil de las personas drogodependientes
+definition: Colectivo en evolución, con más mujeres y edades más diversas, que presenta cierto deterioro físico y mental por el consumo, según los años y la sustancia. Su perfil más habitual es el politoxicómano y puede tener deteriorados los vínculos familiares y sociales.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: 7ec183ea5814cd0174c81823ecd47ce1be77ed8b0dc825eff140f22235a41029
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/perfil-de-las-personas-drogodependientes/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 7ec183ea5814cd0174c81823ecd47ce1be77ed8b0dc825eff140f22235a41029
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto del colectivo drogodependiente con lo que le corresponde.
+          pairs:
+              - left: Origen del deterioro físico y mental
+                right: El propio consumo
+              - left: De qué dependen las repercusiones
+                right: De los años y la sustancia consumida
+              - left: Perfil más habitual
+                right: La persona politoxicómana
+          explanation: El consumo causa un deterioro físico y mental, cuyo alcance varía según el tiempo y la sustancia, y lo más frecuente es el policonsumo.
+    - id: is-02/perfil-de-las-personas-drogodependientes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 9433c1b8a24855feae490bf837a7b6d66aa8e91046cbe416b9c9d73a92f7a0ee
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el colectivo de personas drogodependientes hay cada vez más mujeres y una mayor variedad de edades.
+          correct: true
+          explanation: "Es verdadero: aumentan las mujeres y se amplía el abanico de edades, que antes se limitaba a los jóvenes."
+    - id: is-02/perfil-de-las-personas-drogodependientes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: c34d63aff4601f8cf7374c5edadf901543e77ae1e0882b30e4dd3b58cd873396
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al valorar la situación de una persona drogodependiente que busca empleo, ¿cuáles de estos planteamientos son adecuados?
+          options:
+              - text: Explorar si se han deteriorado sus relaciones familiares y sociales
+                correct: true
+                explanation: "Correcto: en este colectivo se puede encontrar un deterioro de los vínculos familiares y sociales."
+              - text: Comprobar si presenta problemas de salud asociados
+                correct: true
+                explanation: "Correcto: los problemas de salud están entre los problemas asociados que hay que tener en cuenta."
+              - text: Considerar si tiene antecedentes por delitos
+                correct: true
+                explanation: "Correcto: los antecedentes por delitos también figuran entre los problemas asociados que se deben considerar."
+              - text: Centrar el análisis en una sola sustancia, porque el perfil más frecuente consume una única droga
+                correct: false
+                explanation: "Incorrecto: según el material, el perfil más habitual es el de la persona politoxicómana, que consume varias sustancias."
+              - text: Partir de que será una persona joven, porque el consumo se concentra cada vez más en esas edades
+                correct: false
+                explanation: "Incorrecto: el abanico de edades, que antes se limitaba a los jóvenes, se va ampliando."

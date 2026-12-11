@@ -1,0 +1,73 @@
+id: is-02/edad-y-sexo-como-factores-de-ocupabilidad
+section: is-02/3.1
+order: 3
+name: Edad y sexo como factores de ocupabilidad
+definition: "Son dos factores referidos a las personas: la edad y el sexo. Se incluyen en la ocupabilidad porque son objetivos, no modificables y es el mercado el que determina si facilitan o dificultan el acceso al empleo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 44
+    quote_sha256: 46936e2d952c76998304ad7e6d942f4ec57dbccc8a0eebb52db82d8f20d3b3e0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/edad-y-sexo-como-factores-de-ocupabilidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 46936e2d952c76998304ad7e6d942f4ec57dbccc8a0eebb52db82d8f20d3b3e0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Aunque la edad y el sexo son características de las personas, se consideran factores de ocupabilidad porque no se pueden modificar y es el mercado el que determina su efecto.
+          correct: true
+          explanation: Son factores objetivos y no modificables, y es el mercado el que hace que faciliten o dificulten el acceso al mundo laboral.
+    - id: is-02/edad-y-sexo-como-factores-de-ocupabilidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: a1ddffcb157abaa8b35a7bfd8a61e28dcd531faec42167bc5fe65f27b9f84db8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones son correctas sobre la edad como factor que condiciona el acceso al empleo?
+          options:
+              - text: Influye a través de las expectativas que tienen los empresarios
+                correct: true
+                explanation: La edad influye en lo que se refiere a las expectativas de los empresarios.
+              - text: Determina qué colectivos tienen más dificultades para acceder al mercado laboral
+                correct: true
+                explanation: En función de la edad, unos colectivos encuentran más dificultades que otros.
+              - text: Es un factor de empleabilidad, porque es una característica propia de la persona
+                correct: false
+                explanation: Aunque es una característica de la persona, se considera un factor de ocupabilidad porque es objetiva, no modificable y es el mercado quien determina su efecto.
+              - text: Supone una mayor dificultad de acceso solo para las personas mayores de 45 años
+                correct: false
+                explanation: También las personas jóvenes presentan mayores dificultades para acceder al mundo laboral.
+    - id: is-02/edad-y-sexo-como-factores-de-ocupabilidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 46936e2d952c76998304ad7e6d942f4ec57dbccc8a0eebb52db82d8f20d3b3e0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Aunque describen a la persona, la edad y el sexo se incluyen en la ocupabilidad porque no son {{1}}, y es el {{2}} el que hace que ayuden o perjudiquen al buscar empleo.
+          gaps:
+              - modificables
+              - mercado
+          distractors:
+              - objetivos
+              - candidato
+              - orientador
+          explanation: La edad y el sexo son rasgos de la persona, pero cuentan como factores de ocupabilidad porque son objetivos y no modificables, y es el mercado quien determina que faciliten o dificulten el acceso al mundo laboral.

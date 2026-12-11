@@ -1,0 +1,73 @@
+id: is-02/competencias-profesionales
+section: is-02/3.3
+order: 3
+name: Competencias profesionales
+definition: Habilidades técnicas propias de cada puesto de trabajo, que la persona ha podido adquirir mediante la formación o la experiencia y que se reflejan por escrito en el currículum vitae.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 49
+    quote_sha256: fca7c61c3d0ce94f407b935b13d81e29ee8329ef37c7bea4b3e3e2ed4cfd4e3c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/competencias-profesionales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: fca7c61c3d0ce94f407b935b13d81e29ee8329ef37c7bea4b3e3e2ed4cfd4e3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estos ejemplos corresponde a una competencia profesional?
+          options:
+              - text: Saber manejar las herramientas propias del oficio de carpintería
+                correct: true
+                explanation: Es una habilidad técnica propia de un puesto de trabajo.
+              - text: Actuar con responsabilidad
+                correct: false
+                explanation: Es una competencia transversal, común a cualquier puesto.
+              - text: Saber leer y escribir
+                correct: false
+                explanation: La lectoescritura es una competencia básica.
+              - text: Saber organizar el propio trabajo
+                correct: false
+                explanation: La capacidad de organización es una competencia transversal.
+    - id: is-02/competencias-profesionales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: fca7c61c3d0ce94f407b935b13d81e29ee8329ef37c7bea4b3e3e2ed4cfd4e3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las competencias profesionales solo pueden adquirirse mediante estudios, nunca a través de la experiencia de trabajo.
+          correct: false
+          explanation: Cada persona ha podido adquirir sus competencias profesionales a través de la formación o de la experiencia.
+    - id: is-02/competencias-profesionales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: 2ae34c94e912e707b0330bd5413ccfdbcd6279ff896da86495a083ccadca53a9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para dar a conocer a una empresa sus competencias {{1}}, una persona las recoge por escrito en el {{2}}.
+          gaps:
+              - profesionales
+              - currículum vitae
+          distractors:
+              - básicas
+              - contrato de trabajo
+              - itinerario de inserción
+          explanation: El currículum vitae es el documento que refleja las competencias profesionales y sirve para presentar el perfil a las empresas.

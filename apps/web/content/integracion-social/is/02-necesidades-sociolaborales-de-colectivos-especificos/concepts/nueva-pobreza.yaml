@@ -1,0 +1,74 @@
+id: is-02/nueva-pobreza
+section: is-02/1.2
+order: 2
+name: Nueva pobreza
+definition: "Forma de pobreza ligada al aumento de la exclusión social en Europa desde los años ochenta. Tiene cuatro rasgos: desempleo de larga duración, altas tasas de desempleo juvenil, incremento de las personas sin hogar y alta concentración de población en áreas periféricas con escasos recursos sociales."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 32b3046dd4815ba639cca1bd8c5e43faf98f887827659b8ddaf7d4c0f72bd493
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/nueva-pobreza/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 32b3046dd4815ba639cca1bd8c5e43faf98f887827659b8ddaf7d4c0f72bd493
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos rasgos caracterizan la llamada nueva pobreza, vinculada al aumento de la exclusión social en Europa desde los años ochenta?
+          options:
+              - text: El desempleo que se prolonga durante largo tiempo
+                correct: true
+                explanation: Las situaciones de desempleo de larga duración son uno de los rasgos de esta nueva pobreza.
+              - text: Una incidencia mucho mayor entre las personas extranjeras que entre las nacionales
+                correct: false
+                explanation: Según el material, los procesos de exclusión social afectan de igual modo a nacionales y extranjeros.
+              - text: El aumento del número de personas sin hogar
+                correct: true
+                explanation: El incremento de las personas sin hogar es uno de los rasgos de esta nueva pobreza.
+              - text: Un desempleo que recae sobre los adultos y apenas alcanza a los jóvenes
+                correct: false
+                explanation: La nueva pobreza incluye altas tasas de desempleo juvenil, y la exclusión afecta tanto a jóvenes como a adultos.
+    - id: is-02/nueva-pobreza/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 32b3046dd4815ba639cca1bd8c5e43faf98f887827659b8ddaf7d4c0f72bd493
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un rasgo de la nueva pobreza es la concentración de mucha población en áreas periféricas con pocos recursos sociales.
+          correct: true
+          explanation: El material incluye esta concentración en zonas periféricas entre las características de la nueva pobreza.
+    - id: is-02/nueva-pobreza/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 32b3046dd4815ba639cca1bd8c5e43faf98f887827659b8ddaf7d4c0f72bd493
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la nueva pobreza se combinan el paro de {{1}} duración, un elevado desempleo {{2}} y un {{3}} del número de personas sin hogar.
+          gaps:
+              - larga
+              - juvenil
+              - incremento
+          distractors:
+              - corta
+              - agrario
+              - descenso
+          explanation: Sus rasgos incluyen el desempleo de larga duración, las altas tasas de desempleo juvenil y el incremento de las personas sin hogar.

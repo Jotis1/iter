@@ -1,0 +1,76 @@
+id: is-02/mejora-de-las-actitudes-laborales
+section: is-02/2.2
+order: 5
+name: Mejora de las actitudes laborales
+definition: Necesidad de mejorar la motivación y las actitudes ante el trabajo, ya que suele detectarse falta de interés profesional y tendencia a asumir pocos compromisos, lo que genera reticencias en las empresas.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 0be04efae900aa81789ce262123b69eab2ab306d5ab39e6e8b0a0de156fb6350
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/mejora-de-las-actitudes-laborales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: f5373c2a6ff52cad29085d23036ec650f41a6866242ea9de772ecb3512eb4cb9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Entre las necesidades del colectivo de jóvenes, ¿cuáles de estas situaciones corresponden a la mejora de las actitudes laborales y no a orientación, formación o experiencia?
+          options:
+              - text: Mostrar poco interés por lo profesional
+                correct: true
+                explanation: La falta de interés profesional es una de las actitudes que se suelen detectar y que conviene modificar.
+              - text: Tender a asumir pocos compromisos
+                correct: true
+                explanation: Es una actitud que se suele detectar en este colectivo y que afecta su adaptación al puesto de trabajo.
+              - text: Plantear demandas de empleo que no se ajustan a sus posibilidades
+                correct: false
+                explanation: Se trata en la orientación, donde se acerca a la persona joven a la realidad del mercado laboral.
+              - text: Tener dificultades de lectoescritura y cálculo
+                correct: false
+                explanation: Corresponde a la necesidad de formación básica, por ejemplo cuando no se completó la educación obligatoria.
+              - text: No haber tenido todavía prácticas ni contratos previos
+                correct: false
+                explanation: Corresponde a la adquisición de experiencia laboral, que se logra con prácticas, contratos de formación y programas formativos.
+    - id: is-02/mejora-de-las-actitudes-laborales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: b1cc9a1a4fae4534b20b7050c2b9f70d9f6564615af1827b5b14d396500b3b75
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las actitudes laborales apenas influyen en las reservas que tienen las empresas para contratar a personas jóvenes.
+          correct: false
+          explanation: "Es falso: es precisamente en las actitudes donde el sector empresarial presenta mayores reticencias para contratar un perfil joven."
+    - id: is-02/mejora-de-las-actitudes-laborales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 1cc4c7c6b6fc56dec0cf9d3bedfdecccfa664486b001fe4b59b0c01e5e8891f5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para que se adapten mejor al puesto, conviene que los jóvenes sean {{1}} de sus actitudes y entiendan que necesitan {{2}}.
+          gaps:
+              - conscientes
+              - modificarlas
+          distractors:
+              - independientes
+              - justificarlas
+              - mantenerlas
+          explanation: Hay que hacer consciente al colectivo de sus actitudes y de la necesidad de modificarlas para mejorar su adaptación a los puestos de trabajo.

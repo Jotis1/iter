@@ -1,0 +1,74 @@
+id: is-02/objetivo-de-los-poderes-publicos-ante-el-desempleo
+section: is-02/1.1
+order: 3
+name: Objetivo de los poderes públicos ante el desempleo
+definition: "Su objetivo principal es erradicar los obstáculos que dificulten o impidan la participación de todos los ciudadanos en cuatro ámbitos de la vida: político, económico, cultural y social, con atención preferente a los colectivos en riesgo de exclusión social."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: c54b239574b1d5d44539e76ff62cc3693d9f453d88040f133f1d28eb5c65579a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/objetivo-de-los-poderes-publicos-ante-el-desempleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: c54b239574b1d5d44539e76ff62cc3693d9f453d88040f133f1d28eb5c65579a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el objetivo principal de los poderes públicos para superar las consecuencias del desempleo?
+          options:
+              - text: Eliminar los obstáculos que dificultan o impiden la participación de todos los ciudadanos en la sociedad
+                correct: true
+                explanation: Es el objetivo principal que señala el material, referido a la vida política, económica, cultural y social.
+              - text: Garantizar únicamente unos ingresos a las personas desempleadas
+                correct: false
+                explanation: "El objetivo es más amplio: abarca la participación política, económica, cultural y social."
+              - text: Recuperar la participación económica de la ciudadanía, dejando en segundo plano la social y la cultural
+                correct: false
+                explanation: "El material no establece esa jerarquía: incluye la participación política, económica, cultural y social."
+              - text: Atender a toda la población sin dar prioridad a ningún colectivo
+                correct: false
+                explanation: El material fija un foco de atención preferente en los colectivos en riesgo de exclusión social.
+    - id: is-02/objetivo-de-los-poderes-publicos-ante-el-desempleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 0073419e09276e1590c648841fa670cadc4a1e0c0b1729e24b45f5ca8d50f5ce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los poderes públicos se proponen eliminar solo los obstáculos que impiden participar en la vida económica.
+          correct: false
+          explanation: "Es falso: el objetivo abarca la participación en la vida política, económica, cultural y social."
+    - id: is-02/objetivo-de-los-poderes-publicos-ante-el-desempleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 70887850ff3667c70c8648da9b9473df8acf280afe3748c096668582071afdcd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ante las consecuencias del desempleo, los poderes públicos se proponen eliminar las barreras a la participación de {{1}} en la vida política, económica, cultural y social, con una atención {{2}} a los colectivos en riesgo de {{3}} social.
+          gaps:
+              - todos los ciudadanos
+              - preferente
+              - exclusión
+          distractors:
+              - los trabajadores en activo
+              - secundaria
+              - dependencia
+          explanation: Según el material, el objetivo es erradicar los obstáculos que impiden la participación de todos los ciudadanos, no solo de quienes trabajan, con un foco de atención preferente en los colectivos en riesgo de exclusión social.

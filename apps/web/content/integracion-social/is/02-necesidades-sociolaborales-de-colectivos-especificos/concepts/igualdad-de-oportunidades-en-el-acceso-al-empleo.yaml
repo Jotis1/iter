@@ -1,0 +1,71 @@
+id: is-02/igualdad-de-oportunidades-en-el-acceso-al-empleo
+section: is-02/2.7
+order: 1
+name: Igualdad de oportunidades en el acceso al empleo
+definition: Objetivo prioritario de la Unión Europea para que las personas con discapacidad accedan al mercado de trabajo en las mismas condiciones de oportunidad que el resto de la población, lo que implica aumentar sus oportunidades laborales, garantizar su acceso y combatir su discriminación.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 39299552f43570923925cb585cb67ec013d526c29245a1a1db463256ff9554c3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/igualdad-de-oportunidades-en-el-acceso-al-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 19de1dc90effd63543493b4161c3046eb1178622344d5b470e147eb450e35db0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué recomienda la Unión Europea a los Estados miembros en relación con el empleo de las personas con discapacidad?
+          options:
+              - text: Aumentar sus oportunidades de trabajo
+                correct: true
+                explanation: Es una de las recomendaciones dirigidas a los Estados miembros.
+              - text: Luchar contra la discriminación que sufren
+                correct: true
+                explanation: La recomendación incluye garantizar su acceso al mercado laboral y combatir su discriminación.
+              - text: Orientarlas únicamente hacia entornos de trabajo separados del resto de la población
+                correct: false
+                explanation: Lo que se plantea es el acceso al mercado de trabajo con igualdad de oportunidades respecto al resto de la población.
+              - text: Dejar su contratación a la libre decisión de las empresas, sin intervenir
+                correct: false
+                explanation: Se pide a los Estados que actúen para aumentar las oportunidades y garantizar el acceso.
+    - id: is-02/igualdad-de-oportunidades-en-el-acceso-al-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 39299552f43570923925cb585cb67ec013d526c29245a1a1db463256ff9554c3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para la Unión Europea, que las personas con discapacidad accedan al empleo con las mismas oportunidades que el resto de la población es un objetivo secundario en sus estrategias.
+          correct: false
+          explanation: Es un objetivo prioritario de las estrategias de la Unión Europea, que además recomienda a los Estados miembros aumentar las oportunidades de trabajo de las personas con discapacidad, garantizar su acceso al mercado laboral y luchar contra su discriminación.
+    - id: is-02/igualdad-de-oportunidades-en-el-acceso-al-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 39299552f43570923925cb585cb67ec013d526c29245a1a1db463256ff9554c3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para la Unión Europea es prioritario que quienes tienen alguna discapacidad puedan incorporarse al empleo con {{1}} respecto a las demás personas.
+          gaps:
+              - igualdad de oportunidades
+          distractors:
+              - preferencia de contratación
+              - protección especial
+          explanation: Entre los objetivos prioritarios de las estrategias europeas está que las personas con discapacidad accedan al mercado de trabajo con igualdad de oportunidades respecto al resto de la población, no con ventaja ni con un trato aparte.

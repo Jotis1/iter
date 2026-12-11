@@ -1,0 +1,73 @@
+id: is-02/estado-emocional-en-el-proceso-migratorio
+section: is-02/2.5
+order: 4
+name: Estado emocional en el proceso migratorio
+definition: "Efecto que la migración tiene en la situación psicológica de la persona: cómo asume los nuevos roles y vive el cambio personal, y cómo las dificultades para encontrar empleo pueden mermar sus expectativas, generar ansiedad y afectar a su autoestima."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 217a15e6a5021026d2342d3021a0ca9a48c785d582fe7ff499d1c42753261c90
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/estado-emocional-en-el-proceso-migratorio/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 217a15e6a5021026d2342d3021a0ca9a48c785d582fe7ff499d1c42753261c90
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al valorar el estado emocional de una persona inmigrante, ¿qué es importante averiguar?
+          options:
+              - text: Si asume los nuevos roles
+                correct: true
+                explanation: Es uno de los puntos que conviene averiguar al analizar su estado emocional.
+              - text: Cómo está viviendo su proceso de cambio personal
+                correct: true
+                explanation: Los procesos migratorios influyen en la psicología, por lo que importa saber cómo vive el cambio.
+              - text: Qué titulación obtuvo en su país
+                correct: false
+                explanation: Es un dato sobre su formación, no sobre su estado emocional.
+              - text: Qué situación administrativa tiene
+                correct: false
+                explanation: Forma parte de su situación jurídica en el país de acogida, no del estado emocional.
+    - id: is-02/estado-emocional-en-el-proceso-migratorio/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 55ee085aeff07477818326a4a0d97f1335427c37e6fa511f7e5f0d387e8d74f3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las dificultades para acceder al mercado laboral pueden mermar las expectativas de una persona inmigrante y generarle ansiedad.
+          correct: true
+          explanation: En algunos casos las expectativas se ven mermadas por esas dificultades, y esto genera situaciones de ansiedad.
+    - id: is-02/estado-emocional-en-el-proceso-migratorio/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: cd2344427b4a36aa121a233b1bb2597015e139366b0bde570daec6f82597b2d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para quien emigró por motivos {{1}}, quedarse sin trabajo puede ser difícil de aceptar y terminar dañando su {{2}}.
+          gaps:
+              - económicos
+              - autoestima
+          distractors:
+              - culturales
+              - familiares
+              - movilidad
+          explanation: El empleo es la razón por la que dejó su país, así que el desempleo puede no aceptarse y afectar a la autoestima.

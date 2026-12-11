@@ -1,0 +1,73 @@
+id: is-02/situacion-en-el-pais-de-acogida
+section: is-02/2.5
+order: 3
+name: Situación en el país de acogida
+definition: "Conjunto de ocho aspectos que hacen variar el perfil de la persona inmigrante que busca empleo: situación jurídica o administrativa, estatus socioeconómico, conocimiento de la lengua, formación y calificación profesional, situación familiar, situación sanitaria, condiciones de la vivienda y red de relaciones sociales."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: a22729e5d080d0bc2dfa90bcf22981a164c6e993385221d334ce87423591dcf8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/situacion-en-el-pais-de-acogida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 5d4c390a04f597a3c34bec644709ccef574773ae888fe821d782fb943eb87cda
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos datos describen la situación de una persona inmigrante en el país de acogida?
+          options:
+              - text: Las condiciones de su vivienda
+                correct: true
+                explanation: La vivienda es uno de los aspectos que hacen variar el perfil en el país de acogida.
+              - text: Su nivel de comprensión de la lengua del país al que ha llegado
+                correct: true
+                explanation: El conocimiento y la comprensión de la lengua de acogida forman parte de esta situación.
+              - text: La situación económica general del país del que procede
+                correct: false
+                explanation: Pertenece a las características del país de origen, que son otro factor de análisis.
+              - text: Su red de relaciones sociales
+                correct: true
+                explanation: Es uno de los aspectos que se analizan sobre su situación en el país de acogida.
+    - id: is-02/situacion-en-el-pais-de-acogida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 8e997dba204abb14eed8f52b07bb4ead368de5d4c609a7de4facafb4d4c68ac4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Tras averiguar la situación de una persona inmigrante en el país de acogida, conviene intentar intervenir en los aspectos en los que sea posible.
+          correct: true
+          explanation: Se recomienda averiguar su situación en cada factor e intervenir donde se pueda, porque todos favorecen la inserción sociolaboral.
+    - id: is-02/situacion-en-el-pais-de-acogida/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 8e997dba204abb14eed8f52b07bb4ead368de5d4c609a7de4facafb4d4c68ac4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La vivienda, la salud o la red de relaciones de una persona inmigrante no solo se registran: cuando es posible, se procura {{1}} en esos aspectos, ya que favorecen su {{2}}."
+          gaps:
+              - intervenir
+              - inserción sociolaboral
+          distractors:
+              - delegar
+              - emancipación familiar
+              - regularización administrativa
+          explanation: Hay que intentar intervenir en los factores en los que se pueda, porque todos favorecen la inserción sociolaboral.

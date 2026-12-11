@@ -1,0 +1,75 @@
+id: is-02/beneficios-del-acceso-al-empleo
+section: is-02/1
+order: 2
+name: Beneficios del acceso al empleo
+definition: "Son seis beneficios que proporciona tener un empleo: recursos económicos, redes sociales que aportan relaciones personales significativas, posición o status, derechos, protección social y participación comunitaria."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 981aabe3980488db5453a7c74b0266d57c853d755260b93d92ffd06442f33416
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/beneficios-del-acceso-al-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 981aabe3980488db5453a7c74b0266d57c853d755260b93d92ffd06442f33416
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes opciones son beneficios que proporciona el acceso al empleo?
+          options:
+              - text: Redes sociales con relaciones personales significativas
+                correct: true
+                explanation: "Correcta: el empleo aporta redes que generan relaciones personales significativas."
+              - text: Posición o status
+                correct: true
+                explanation: "Correcta: la posición o status es uno de los beneficios del empleo."
+              - text: Protección social
+                correct: true
+                explanation: "Correcta: la protección social figura entre los beneficios del empleo."
+              - text: Exención de las responsabilidades familiares
+                correct: false
+                explanation: "Incorrecta: tener un empleo no figura como una forma de quedar libre de responsabilidades familiares."
+              - text: Garantía de conservar el mismo puesto de por vida
+                correct: false
+                explanation: "Incorrecta: la permanencia indefinida en un puesto no se cuenta entre los beneficios del empleo."
+    - id: is-02/beneficios-del-acceso-al-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 981aabe3980488db5453a7c74b0266d57c853d755260b93d92ffd06442f33416
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Además de ingresos, el acceso al empleo proporciona derechos, protección social y participación en la comunidad.
+          correct: true
+          explanation: "Es verdadera: los beneficios del empleo van más allá de lo económico e incluyen derechos, protección social y participación comunitaria."
+    - id: is-02/beneficios-del-acceso-al-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 981aabe3980488db5453a7c74b0266d57c853d755260b93d92ffd06442f33416
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien accede a un empleo obtiene recursos {{1}} y, además, gana vías de participación {{2}}.
+          gaps:
+              - económicos
+              - comunitaria
+          distractors:
+              - sanitarios
+              - electoral
+          explanation: Entre los beneficios del empleo están los recursos económicos y la participación comunitaria.

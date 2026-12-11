@@ -1,0 +1,73 @@
+id: is-02/concienciacion-del-mundo-empresarial
+section: is-02/2.8
+order: 5
+name: Concienciación del mundo empresarial
+definition: "Actuación frente a las reticencias de las empresas, con dos líneas: informar de la discapacidad concreta del candidato, sus dificultades reales y sus puntos fuertes, e informar de las bonificaciones y de la obligación de contratar que establece la ley."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: f16b8c8b3d42d21ae27877fda49ee4f964f452082f9128a6f1d62882b5494e34
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/concienciacion-del-mundo-empresarial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 8e3433e31f8ddea4da564bfc01f906aa8f02a02d146b5000b1854d319053f212
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al presentar a un candidato con discapacidad a una empresa, ¿cómo conviene valorar su perfil en relación con el puesto de trabajo?
+          options:
+              - text: Identificar las dificultades reales que presenta para desempeñar ese puesto
+                correct: true
+                explanation: Hay que concretar para cada caso qué dificultades reales tiene la persona al desempeñar el puesto.
+              - text: Realzar, en la medida de lo posible, sus puntos fuertes
+                correct: true
+                explanation: Además de concretar las dificultades, conviene destacar aquello en lo que el candidato es fuerte.
+              - text: Dar por supuestas las limitaciones que suelen atribuirse a su tipo de discapacidad
+                correct: false
+                explanation: El análisis se concreta para cada caso. Las ideas generales alimentan el estereotipo de la persona como menos válida.
+              - text: Evitar hablar de la discapacidad para que la empresa no tenga prejuicios
+                correct: false
+                explanation: "El material propone lo contrario: informar al empresario de la discapacidad concreta del candidato."
+    - id: is-02/concienciacion-del-mundo-empresarial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 18e5dfe2083407f42ec3927978dd2946d79be5bb11dfecbcfa7c19ee3081bade
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La concienciación empresarial incluye informar tanto de las bonificaciones por contratar a personas con discapacidad como de la obligación legal de hacerlo en ciertas empresas.
+          correct: true
+          explanation: "Es verdadero: se informa de las bonificaciones y de la obligatoriedad de contratar a partir de cierto tamaño de plantilla."
+    - id: is-02/concienciacion-del-mundo-empresarial/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 0ec6b3673047549fa0d9eac1ab16de2b6f2c7b0f15443bee84941e0f66748dba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las reticencias de las empresas suelen deberse al {{1}} sobre la discapacidad y a los {{2}} ligados a un estereotipo.
+          gaps:
+              - desconocimiento
+              - prejuicios
+          distractors:
+              - absentismo
+              - costes
+              - incentivos
+          explanation: Los impedimentos para contratar suelen ser fruto del desconocimiento y de los prejuicios que presentan a la persona como menos válida.

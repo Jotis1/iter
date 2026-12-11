@@ -1,0 +1,75 @@
+id: is-02/integracion-laboral-segun-el-tipo-de-discapacidad
+section: is-02/2.7
+order: 3
+name: Integración laboral según el tipo de discapacidad
+definition: "Cada tipo plantea retos propios: la física puede compensarse adaptando el puesto, la sensorial puede dificultar la comunicación, la psíquica requiere un aprendizaje adecuado de las funciones y el trastorno mental afronta fuertes prejuicios. Las discapacidades física y sensorial presentan menos dificultades que la psíquica y los problemas de salud mental."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 24
+    quote_sha256: fcddc8ad97b6f504f2770c8db491a3cd427e5adfcfd1229bd7963a16f84f802c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/integracion-laboral-segun-el-tipo-de-discapacidad/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 837b5775373a7a9ce3ed8599b69acd6947ceb3a1e8e5197f15962e5ce312ff71
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de discapacidad con lo que caracteriza su integración laboral.
+          pairs:
+              - left: Discapacidad física
+                right: La adaptación del puesto con nuevas tecnologías puede evitar que se resienta la productividad
+              - left: Discapacidad sensorial
+                right: Las dificultades de comunicación suelen influir en las relaciones personales en el trabajo
+              - left: Discapacidad psíquica
+                right: Las limitaciones intelectuales pueden compensarse aprendiendo adecuadamente las funciones
+              - left: Trastorno mental
+                right: Encuentra las mayores reticencias de la sociedad, con visiones estereotipadas de la conducta
+          explanation: El tipo de discapacidad condiciona qué obstáculos aparecen y qué medidas ayudan a la integración laboral.
+    - id: is-02/integracion-laboral-segun-el-tipo-de-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: fcddc8ad97b6f504f2770c8db491a3cd427e5adfcfd1229bd7963a16f84f802c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué personas tienen más dificultades para acceder al mercado de trabajo?
+          options:
+              - text: Las personas con discapacidad psíquica
+                correct: true
+                explanation: Están entre las que tienen más dificultades de acceso.
+              - text: Las personas con problemas de salud mental
+                correct: true
+                explanation: También están entre las que encuentran más dificultades.
+              - text: Las personas con discapacidad física
+                correct: false
+                explanation: Presentan menos dificultades para acceder a un empleo y conservarlo.
+              - text: Las personas con discapacidad sensorial
+                correct: false
+                explanation: Junto con la física, es de las que presentan menos dificultades.
+    - id: is-02/integracion-laboral-segun-el-tipo-de-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 4e29a7662185880897ee44b3bee4064f3c707787d913fd5e52da14a77de1859a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la discapacidad física, adaptar el puesto mediante nuevas tecnologías puede hacer que no se aprecie ninguna repercusión en la productividad.
+          correct: true
+          explanation: La discapacidad física puede quedar compensada gracias a la adaptación de los puestos de trabajo.

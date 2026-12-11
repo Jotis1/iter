@@ -1,0 +1,75 @@
+id: is-02/enclave-laboral
+section: is-02/2.10
+order: 3
+name: Enclave laboral
+definition: Contrato entre una empresa ordinaria, llamada colaboradora, y un Centro Especial de Empleo para realizar obras o servicios ligados a la actividad normal de la empresa. Un grupo de trabajadores del centro se desplaza a ella, pero el centro dirige el trabajo y mantiene la relación laboral.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: d3b56f5bd43f7a3d3b4b07f3722e08d910e66b34db064e514e9ca6e62086a436
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/enclave-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 46f83e92e72e7ee91ad4ad7b6320d5ff3e6d8fd33bf069bc16b6c48fe8acf551
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas situaciones corresponde a un enclave laboral?
+          options:
+              - text: Una empresa ordinaria envía a parte de su plantilla a formarse en un Centro Especial de Empleo
+                correct: false
+                explanation: "El desplazamiento es al revés: los trabajadores del CEE van al centro de trabajo de la empresa."
+              - text: Una persona con discapacidad firma un contrato directo con una empresa y recibe la ayuda de un preparador laboral
+                correct: false
+                explanation: Eso corresponde al empleo con apoyo en la empresa ordinaria, no a un contrato entre una empresa y un CEE.
+              - text: Una empresa contrata con un Centro Especial de Empleo un servicio ligado a su actividad, y un grupo de trabajadores del centro lo realiza en sus instalaciones
+                correct: true
+                explanation: "Reúne los elementos del enclave: contrato entre empresa y CEE, actividad relacionada con la empresa y desplazamiento de un grupo de trabajadores."
+              - text: Un centro ocupacional organiza actividades no productivas dentro de una empresa
+                correct: false
+                explanation: El enclave se acuerda con un CEE y sirve para realizar obras o servicios, no actividades sin producción.
+    - id: is-02/enclave-laboral/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: c181ab2d79047a19215ec40fa569cc55d7aff611dd90605cf74c2eeaabb76557
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento de un enclave laboral con el papel que le corresponde.
+          pairs:
+              - left: Empresa colaboradora
+                right: Empresa ordinaria en cuyo centro de trabajo se realiza la actividad
+              - left: Centro Especial de Empleo
+                right: Dirige y organiza el trabajo y mantiene la relación laboral
+              - left: Grupo de trabajadores con discapacidad
+                right: Se desplaza para ejecutar la obra o el servicio
+              - left: Real Decreto 290/2004
+                right: Norma que regula los enclaves
+          explanation: En el enclave, los trabajadores cambian de lugar de trabajo, pero siguen vinculados al Centro Especial de Empleo.
+    - id: is-02/enclave-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: c181ab2d79047a19215ec40fa569cc55d7aff611dd90605cf74c2eeaabb76557
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Durante un enclave laboral, la empresa colaboradora pasa a dirigir el trabajo y asume la relación laboral con los trabajadores desplazados.
+          correct: false
+          explanation: La dirección y la organización del trabajo corresponden al Centro Especial de Empleo, con el que los trabajadores mantienen su relación laboral.

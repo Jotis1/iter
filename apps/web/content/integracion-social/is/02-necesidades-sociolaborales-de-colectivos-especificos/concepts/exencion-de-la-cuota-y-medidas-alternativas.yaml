@@ -1,0 +1,74 @@
+id: is-02/exencion-de-la-cuota-y-medidas-alternativas
+section: is-02/2.9
+order: 4
+name: Exención de la cuota y medidas alternativas
+definition: Cuando se produce alguna de las situaciones que permiten a la empresa quedar exenta de la cuota de contratación de personas con discapacidad, la empresa debe realizar a cambio una medida alternativa.
+status: draft
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 7518baefdca2924acc4b1c05d89494c34bc69eeb720e54584cb0ad77cbc9390a
+review:
+    verdict: rejected
+    reasons:
+        - "La definición no nombra las situaciones que dan la exención: falta de demandantes de empleo e informe de la empresa con razones técnicas, económicas o administrativas."
+        - 'No se entiende sin leer el resto: remite a "alguna de las situaciones" sin decir cuáles, así que no define la exención.'
+activities:
+    - id: is-02/exencion-de-la-cuota-y-medidas-alternativas/test-1
+      type: test
+      status: draft
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: fbbc51dcba6ea2f25eff3924f5e67cb49d2da46f849e5d734a439b379f231f40
+      review:
+          verdict: rejected
+          reasons:
+              - 'La opción "Que la dirección decida no contratar y lo comunique sin justificarlo" no es plausible: se descarta por sentido común.'
+              - La coletilla "sin presentar ningún informe" delata que la cuarta opción es falsa y le quita plausibilidad.
+      data:
+          question: ¿Cuál de estas situaciones permite que una empresa obligada a cumplir la cuota de contratación de personas con discapacidad pueda quedar exenta de ella?
+          options:
+              - text: Que no haya demandantes de empleo para cubrir la oferta que ha presentado
+                correct: true
+                explanation: La falta de demandantes es una causa de exención, y la oficina pública de empleo debe certificar que la oferta se publicó y no hubo demanda.
+              - text: Que la dirección decida no contratar y lo comunique sin justificarlo
+                correct: false
+                explanation: La exención exige una causa acreditada, no basta con la decisión de la empresa.
+              - text: Que contrate en su lugar a personas de otros colectivos en riesgo de exclusión
+                correct: false
+                explanation: Contratar a personas de otros colectivos no figura entre las causas de exención.
+              - text: Que sus puestos de trabajo todavía no estén adaptados, sin presentar ningún informe
+                correct: false
+                explanation: Si la empresa alega razones técnicas, debe justificarlas con un informe, según lo que establece la ley.
+    - id: is-02/exencion-de-la-cuota-y-medidas-alternativas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 7518baefdca2924acc4b1c05d89494c34bc69eeb720e54584cb0ad77cbc9390a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una empresa que queda exenta de la cuota de contratación de personas con discapacidad ya no tiene ninguna otra obligación relacionada con esa cuota.
+          correct: false
+          explanation: En cualquiera de los casos de exención, la empresa debe realizar una medida alternativa.
+    - id: is-02/exencion-de-la-cuota-y-medidas-alternativas/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 357e02f785b4c6014f42478bf27ecd1c812b85b5224b7542ec1d8ca1bb13926a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los pasos para acreditar la exención por falta de demandantes de empleo, del primero al último.
+          items:
+              - La empresa presenta su oferta ante la oficina de empleo pública
+              - La oferta se publica, pero no hay demanda para cubrirla
+              - La oficina de empleo certifica lo ocurrido
+          explanation: Primero se hace la oferta ante la oficina pública y, si tras publicarse nadie la cubre, la oficina certifica que hubo publicación y no hubo demanda.

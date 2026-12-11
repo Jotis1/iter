@@ -1,0 +1,74 @@
+id: is-02/exclusion-social-origen-y-alcance
+section: is-02/1.2
+order: 1
+name: "Exclusión social: origen y alcance"
+definition: Expresión que empezó a usarse en Francia en los años sesenta para referirse, de modo poco preciso, a las personas en situación de pobreza. Los procesos de exclusión pueden afectar a cualquier persona, sin importar su sexo, edad, raza o nacionalidad.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: b5d901688105ee0344678184d00ef47949a5c44fe8f506bf715bc87dea9fd2a5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/exclusion-social-origen-y-alcance/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 0e8019943422eb26bd1338d585aecd9dc88237357dcc09a9809bd0d7201cc8a2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente a quiénes alcanzan los procesos de exclusión social?
+          options:
+              - text: Pueden alcanzar a la población nacional en la misma medida que a la extranjera.
+                correct: true
+                explanation: Según el material, estos procesos afectan de igual modo a personas nacionales y extranjeras.
+              - text: Inciden más en las mujeres que en los hombres, debido a la discriminación en el empleo.
+                correct: false
+                explanation: El material señala que afectan de igual modo a hombres y mujeres, aunque las mujeres sufran discriminaciones específicas en el mercado laboral.
+              - text: Una persona adulta puede verse afectada por ellos del mismo modo que una joven.
+                correct: true
+                explanation: "El material indica que la edad no marca diferencia: afectan de igual modo a jóvenes y adultos."
+              - text: Se dan en perfiles muy definidos, como las personas sin hogar o con consumo de drogas.
+                correct: false
+                explanation: "No se limitan a un perfil: el consumo de drogas es una razón frecuente de exclusión, pero no la única, y estos procesos pueden afectar a personas muy diversas."
+    - id: is-02/exclusion-social-origen-y-alcance/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: b5d901688105ee0344678184d00ef47949a5c44fe8f506bf715bc87dea9fd2a5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando empezó a usarse, el término exclusión social tenía un significado muy preciso y sin relación con la pobreza.
+          correct: false
+          explanation: Al principio se usaba de un modo poco preciso y se refería justamente a las personas en situación de pobreza.
+    - id: is-02/exclusion-social-origen-y-alcance/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: b5d901688105ee0344678184d00ef47949a5c44fe8f506bf715bc87dea9fd2a5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La expresión «exclusión social» surgió en {{1}} durante los años {{2}}, y al principio aludía a quienes vivían en situación de {{3}}.
+          gaps:
+              - Francia
+              - sesenta
+              - pobreza
+          distractors:
+              - Italia
+              - ochenta
+              - dependencia
+          explanation: El término empezó a emplearse en Francia en los años sesenta para hablar de las personas en situación de pobreza.

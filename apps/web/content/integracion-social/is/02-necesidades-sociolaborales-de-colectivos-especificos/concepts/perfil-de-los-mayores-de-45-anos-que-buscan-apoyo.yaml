@@ -1,0 +1,73 @@
+id: is-02/perfil-de-los-mayores-de-45-anos-que-buscan-apoyo
+section: is-02/2.11
+order: 1
+name: Perfil de los mayores de 45 años que buscan apoyo
+definition: "Las personas mayores de 45 años que acuden a los servicios de inserción sociolaboral presentan cinco rasgos: mayor presencia masculina (cada vez más igualada), responsabilidades familiares, formación baja o no adecuada a las necesidades actuales, dificultades para reciclarse por falta de cultura de formación continua y conciencia de que la edad dificulta su acceso al mercado."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: db0dfddab6273ddcde8ad237c4abb8fc265b20c583e64dbff00bf59312c739ff
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/perfil-de-los-mayores-de-45-anos-que-buscan-apoyo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: db0dfddab6273ddcde8ad237c4abb8fc265b20c583e64dbff00bf59312c739ff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos caracterizan a las personas mayores de 45 años que piden ayuda a los servicios de inserción sociolaboral?
+          options:
+              - text: Tienen responsabilidades familiares
+                correct: true
+                explanation: Es uno de los rasgos de su perfil.
+              - text: Su formación es baja o no se ajusta a las necesidades actuales
+                correct: true
+                explanation: La formación escasa o desactualizada forma parte de su perfil.
+              - text: Hay una presencia mayoritariamente femenina
+                correct: false
+                explanation: La presencia es mayor entre los hombres, aunque cada vez está más igualada.
+              - text: Tienen un hábito consolidado de formación continua
+                correct: false
+                explanation: "Ocurre lo contrario: les falta cultura de formación continua."
+    - id: is-02/perfil-de-los-mayores-de-45-anos-que-buscan-apoyo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 587446a786f7096ad545da5c065edf42fff00239773ede33baaff96d4f794bc8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas mayores de 45 años que acuden a los servicios de inserción no suelen ser conscientes de que su edad les dificulta acceder al empleo.
+          correct: false
+          explanation: Uno de los rasgos de su perfil es precisamente la conciencia de las dificultades de acceso al mercado debidas a la edad.
+    - id: is-02/perfil-de-los-mayores-de-45-anos-que-buscan-apoyo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 587446a786f7096ad545da5c065edf42fff00239773ede33baaff96d4f794bc8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A muchas personas mayores de 45 años les cuesta hacer cursos de {{1}} para actualizarse, porque les falta el hábito de una formación {{2}}.
+          gaps:
+              - reciclaje
+              - continua
+          distractors:
+              - posgrado
+              - inicial
+              - reglada
+          explanation: Su perfil incluye dificultades para realizar formación de reciclaje por falta de cultura de la formación continua.

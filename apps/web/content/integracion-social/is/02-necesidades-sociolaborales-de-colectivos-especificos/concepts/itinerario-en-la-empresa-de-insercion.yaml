@@ -1,0 +1,71 @@
+id: is-02/itinerario-en-la-empresa-de-insercion
+section: is-02/4.1
+order: 3
+name: Itinerario en la empresa de inserción
+definition: "Plan personalizado según las necesidades de cada trabajador, con tres momentos: sesión de acogida para el diagnóstico de necesidades, talleres para practicar habilidades e integración en la plantilla con un trabajo productivo en un entorno protegido."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 6fec177be2d5e6eb6e1e32f0d4edc040b77318f0817b691dd5fb5f7abfee09cd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/itinerario-en-la-empresa-de-insercion/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: c5cad1a13564957d7698c32d362b7ea6c2fb62e11e5c71d06f5106686da64cd7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena el recorrido de una persona en una empresa de inserción, desde su llegada hasta el objetivo final.
+          items:
+              - Sesión de acogida con diagnóstico de necesidades
+              - Talleres para practicar habilidades
+              - Trabajo productivo como parte de la plantilla de la empresa de inserción
+              - Integración en el mercado laboral ordinario
+          explanation: Primero se diagnostican las necesidades, después se practican habilidades, luego la persona preparada se integra en la plantilla y el fin último es que pase al mercado ordinario.
+    - id: is-02/itinerario-en-la-empresa-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 6fec177be2d5e6eb6e1e32f0d4edc040b77318f0817b691dd5fb5f7abfee09cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una empresa de inserción, la persona empieza directamente en el trabajo productivo, sin que antes se valoren sus necesidades.
+          correct: false
+          explanation: Lo primero es una sesión de acogida para establecer el diagnóstico de necesidades de cada persona.
+    - id: is-02/itinerario-en-la-empresa-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 19077eec234d6640566bd7bda175bb0b139fcb1a6ea91695a704a63400c63aa0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Cuando una persona ya está preparada dentro de su itinerario en una empresa de inserción, ¿qué paso se da?
+          options:
+              - text: Se integra en la plantilla y realiza un trabajo productivo en un entorno protegido
+                correct: true
+                explanation: Es lo que ocurre cuando la persona está preparada tras el diagnóstico y los talleres.
+              - text: Se le hace la sesión de acogida
+                correct: false
+                explanation: La acogida es el primer paso, anterior a la preparación.
+              - text: Obtiene un puesto indefinido en la empresa de inserción
+                correct: false
+                explanation: La permanencia es temporal y no se pretende crear puestos indefinidos.
+              - text: Pasa a un centro donde no se realiza actividad productiva
+                correct: false
+                explanation: En la empresa de inserción la persona realiza un trabajo productivo.

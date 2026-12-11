@@ -1,0 +1,72 @@
+id: is-02/el-empleo-como-elemento-clave-de-integracion
+section: is-02/1
+order: 1
+name: El empleo como elemento clave de integración
+definition: "Idea según la cual tener un empleo es fundamental para formar parte de la sociedad: permite sentirse miembro de ella y ciudadano contribuyente, y la Unión Europea lo considera la mejor protección contra la exclusión social."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: fd5c503951342320a2cc902da66e3cedbba8252949f519d01b6cb398fcd17e34
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/el-empleo-como-elemento-clave-de-integracion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: fd5c503951342320a2cc902da66e3cedbba8252949f519d01b6cb398fcd17e34
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué se considera el empleo un elemento clave de integración social?
+          options:
+              - text: Porque, además de ingresos, hace que la persona se sienta parte de la sociedad y contribuya a ella como ciudadana
+                correct: true
+                explanation: "Correcta: tener un empleo refuerza el sentimiento de pertenencia y la condición de ciudadano que contribuye a la sociedad."
+              - text: "Porque su aporte integrador es el dinero: con ingresos de cualquier origen se logra la misma pertenencia social"
+                correct: false
+                explanation: "Incorrecta: los recursos económicos son solo uno de sus beneficios. El empleo también aporta relaciones significativas, estatus, derechos y participación comunitaria."
+              - text: Porque el salario permite a cada persona costear su propia protección, sin necesitar derechos ni coberturas colectivas
+                correct: false
+                explanation: "Incorrecta: el material señala que el acceso al empleo proporciona precisamente derechos y protección social."
+              - text: Porque solo acceden a él las personas ya integradas, así que refleja la integración, pero no ayuda a lograrla
+                correct: false
+                explanation: "Incorrecta: el empleo es una vía de integración, y por eso se promueve el acceso de quienes tienen más dificultades, para evitar su exclusión."
+    - id: is-02/el-empleo-como-elemento-clave-de-integracion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: f4436f0e543996fec098ae7a2c5f3706eb9448cca01ffbbdd1a6b2437ddf7915
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para la Unión Europea, la mejor protección contra la exclusión social son las ayudas económicas desligadas del trabajo.
+          correct: false
+          explanation: "Es falsa: la Unión Europea considera que la mejor protección contra la exclusión social es el empleo."
+    - id: is-02/el-empleo-como-elemento-clave-de-integracion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: f4436f0e543996fec098ae7a2c5f3706eb9448cca01ffbbdd1a6b2437ddf7915
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Desde la perspectiva de la Unión Europea, nada protege mejor frente a la {{1}} social que tener un {{2}}.
+          gaps:
+              - exclusión
+              - empleo
+          distractors:
+              - movilidad
+              - subsidio
+          explanation: La Unión Europea sitúa el empleo como la mejor protección contra la exclusión social.

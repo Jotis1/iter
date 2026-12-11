@@ -1,0 +1,72 @@
+id: is-02/discriminacion-horizontal
+section: is-02/2.3
+order: 1
+name: Discriminación horizontal
+definition: Predominio de las mujeres en determinados sectores de producción, generalmente con menor retribución y escasa cualificación, como administración y comercio, atención a personas, textil y alimentación.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 109e300aefef80f4c8b34b644908a7575eee8d008abcfaad368890277e5c4232
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/discriminacion-horizontal/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 22915fa9da6e4aff8e25d205413466ea99a8c2f78143c0257f3d51ebbdc53487
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas situaciones son ejemplos de discriminación horizontal hacia las mujeres?
+          options:
+              - text: Una presencia mayoritaria de mujeres en la atención a personas
+                correct: true
+                explanation: Es uno de los sectores donde predominan las mujeres, ligado a la discriminación horizontal.
+              - text: Una escasa presencia de mujeres en los cargos directivos
+                correct: false
+                explanation: El menor acceso a puestos de dirección corresponde a la discriminación vertical.
+              - text: Una concentración de mujeres en los sectores textil y alimentario
+                correct: true
+                explanation: El textil y la alimentación figuran entre los sectores con predominio femenino.
+              - text: Una mayoría de mujeres en las profesiones con más prestigio social
+                correct: false
+                explanation: Las profesiones con más prestigio se han considerado tradicionalmente más adecuadas para los hombres.
+    - id: is-02/discriminacion-horizontal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 109e300aefef80f4c8b34b644908a7575eee8d008abcfaad368890277e5c4232
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La discriminación horizontal consiste en que las mujeres se concentran en los sectores con mayor retribución y más prestigio social.
+          correct: false
+          explanation: "Es al contrario: predominan en sectores generalmente peor retribuidos y de escasa cualificación profesional."
+    - id: is-02/discriminacion-horizontal/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 109e300aefef80f4c8b34b644908a7575eee8d008abcfaad368890277e5c4232
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Por la discriminación horizontal, muchas mujeres trabajan en sectores donde el nivel de retribución es más {{1}} y la cualificación profesional es {{2}}.
+          gaps:
+              - bajo
+              - escasa
+          distractors:
+              - elevado
+              - amplia
+          explanation: Los sectores con predominio femenino suelen tener un nivel retributivo más bajo y una escasa cualificación profesional.

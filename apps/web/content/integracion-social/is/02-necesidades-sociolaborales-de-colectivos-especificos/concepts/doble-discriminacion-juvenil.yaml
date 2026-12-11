@@ -1,0 +1,74 @@
+id: is-02/doble-discriminacion-juvenil
+section: is-02/2.1
+order: 5
+name: Doble discriminación juvenil
+definition: Discriminación que suma dos desventajas, la de ser joven y la de pertenecer además a un colectivo específico, como ocurre con los jóvenes de etnia gitana, los inmigrantes o los que precisan atención educativa especial. Hace necesaria una intervención directa con programas de orientación y formación adaptados.
+status: draft
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: fee7a255f076094fd7014385958613b4e30b6fc4c8b8face917a2d4392aed9ea
+review:
+    verdict: rejected
+    reasons:
+        - "La cita no respalda lo esencial: solo nombra los colectivos y no menciona la doble discriminación ni la intervención con programas de orientación y formación adaptados."
+        - "Ese respaldo está en la frase siguiente, que continúa en la página 10: «jóvenes sufren una doble discriminación que hace necesario la intervención directa a través de programas de orientación y formación adaptados a sus necesidades»."
+activities:
+    - id: is-02/doble-discriminacion-juvenil/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: fee7a255f076094fd7014385958613b4e30b6fc4c8b8face917a2d4392aed9ea
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos jóvenes se señalan como colectivos específicos que sufren una doble discriminación laboral?
+          options:
+              - text: Jóvenes de etnia gitana
+                correct: true
+                explanation: Es uno de los colectivos específicos mencionados.
+              - text: Jóvenes inmigrantes
+                correct: true
+                explanation: También figuran entre los colectivos específicos.
+              - text: Jóvenes que precisan atención educativa especial
+                correct: true
+                explanation: Son el tercer grupo que se menciona.
+              - text: Jóvenes con titulaciones superiores
+                correct: false
+                explanation: Presentan menos dificultades de acceso al mercado laboral.
+    - id: is-02/doble-discriminacion-juvenil/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 37bc260bab95f65e32cd8e3a6241f7ab665e61ce996ff456f390df3a4f77d750
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los jóvenes que sufren una doble discriminación pueden atenderse con los programas generales, sin necesidad de adaptarlos.
+          correct: false
+          explanation: Necesitan una intervención directa con programas de orientación y formación adaptados a sus necesidades.
+    - id: is-02/doble-discriminacion-juvenil/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 37bc260bab95f65e32cd8e3a6241f7ab665e61ce996ff456f390df3a4f77d750
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ante la {{1}} discriminación que viven algunos jóvenes, como los inmigrantes, hace falta una intervención {{2}} mediante programas ajustados a sus necesidades.
+          gaps:
+              - doble
+              - directa
+          distractors:
+              - triple
+              - indirecta
+          explanation: Estos jóvenes sufren una doble discriminación que hace necesaria la intervención directa con programas adaptados.

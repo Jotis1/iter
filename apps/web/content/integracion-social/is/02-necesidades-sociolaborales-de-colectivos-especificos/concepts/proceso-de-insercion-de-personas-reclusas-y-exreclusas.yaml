@@ -1,0 +1,70 @@
+id: is-02/proceso-de-insercion-de-personas-reclusas-y-exreclusas
+section: is-02/2.13
+order: 5
+name: Proceso de inserción de personas reclusas y exreclusas
+definition: "Proceso con tres momentos: comienza dentro del centro penitenciario, con experiencia laboral, formación y asesoramiento; permite iniciar itinerarios de inserción en el tercer grado; y, cumplida la condena, puede apoyarse en un subsidio por desempleo para personas liberadas de prisión."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 39
+    quote_sha256: 271b987e01b56329d7452262d923ad3a14795c365a561394d0839ed250529240
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/proceso-de-insercion-de-personas-reclusas-y-exreclusas/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 6e9c25127639a37d814a6fdb6ee4a55d4655b9302b1318b1a3f0c24f62e793e2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena, del primero al último, los momentos del camino de una persona presa hacia la inserción según avanza su condena.
+          items:
+              - Alcanza el tercer grado penitenciario, con dos tercios de la condena cumplidos
+              - Puede empezar a salir del centro en alguna de las distintas modalidades
+              - Con la condena ya cumplida, puede acceder al subsidio por desempleo para personas liberadas de prisión
+          explanation: El tercer grado llega al cumplir dos tercios de la condena y a partir de ahí se puede salir del centro. El subsidio es posterior, porque requiere haber cumplido toda la condena.
+    - id: is-02/proceso-de-insercion-de-personas-reclusas-y-exreclusas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 705c2509c4e4c184605d968dd74def1f7bc17ccdcb4eac26488ccc553518131d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué hacen los profesionales del centro penitenciario para favorecer la inserción laboral de las personas reclusas?
+          options:
+              - text: Asesorarlas para que establezcan sus objetivos laborales
+                correct: true
+                explanation: "Correcto: es una de las funciones de estos profesionales."
+              - text: Derivarlas a recursos externos para continuar el proceso
+                correct: true
+                explanation: "Correcto: las derivaciones permiten dar continuidad a lo iniciado en el centro."
+              - text: Esperar al fin de la condena para empezar a orientarlas
+                correct: false
+                explanation: "Incorrecto: el proceso de inserción empieza dentro del centro penitenciario."
+              - text: Mantener todo el proceso dentro del centro, sin conexión con recursos externos
+                correct: false
+                explanation: "Incorrecto: realizan derivaciones a recursos externos."
+    - id: is-02/proceso-de-insercion-de-personas-reclusas-y-exreclusas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 705c2509c4e4c184605d968dd74def1f7bc17ccdcb4eac26488ccc553518131d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El proceso de inserción sociolaboral de las personas reclusas comienza dentro del centro penitenciario y puede continuar después mediante la derivación a recursos externos.
+          correct: true
+          explanation: "Es verdadero: el proceso empieza en el centro penitenciario, donde se puede adquirir cierta experiencia laboral, recibir formación y definir objetivos laborales. Después, los profesionales del centro derivan a recursos externos para continuar la inserción iniciada."

@@ -1,0 +1,73 @@
+id: is-02/orientacion-sobre-el-sector-y-ajuste-de-expectativas
+section: is-02/2.4
+order: 3
+name: Orientación sobre el sector y ajuste de expectativas
+definition: Consiste en analizar los conocimientos, habilidades y destrezas de cada mujer para relacionarlos con distintos sectores de empleo, y en ajustar sus expectativas sobre el puesto, ya que tras tiempo sin trabajo asalariado puede tener una visión distorsionada.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: b3ba45734f7a4cf014445e56becff4ad3fcea69f76b916bc62f3f8e94cbdb7df
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/orientacion-sobre-el-sector-y-ajuste-de-expectativas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: b3ba45734f7a4cf014445e56becff4ad3fcea69f76b916bc62f3f8e94cbdb7df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una mujer alejada del mercado laboral no sabe en qué sector buscar empleo. ¿Cómo conviene orientarla?
+          options:
+              - text: Analizar sus conocimientos, habilidades y destrezas y relacionarlos con diferentes sectores
+                correct: true
+                explanation: Es la forma de orientar la búsqueda hacia sectores acordes con lo que sabe hacer.
+              - text: Dirigirla al sector con más presencia femenina, sin analizar su perfil
+                correct: false
+                explanation: El análisis debe hacerse sobre los conocimientos, habilidades y destrezas de cada mujer.
+              - text: Limitar la búsqueda al sector de su último empleo
+                correct: false
+                explanation: Se trata de relacionar sus capacidades con diferentes sectores, no de cerrarse a uno.
+              - text: Esperar a que ella elija un sector antes de revisar sus capacidades
+                correct: false
+                explanation: Precisamente el análisis de sus capacidades es el que ayuda a identificar posibles sectores.
+    - id: is-02/orientacion-sobre-el-sector-y-ajuste-de-expectativas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: fe40a9eed99144c69346a9242a71591ae259a016dc6de7bdbe9ea286667149d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una mujer que lleva tiempo sin un empleo asalariado conserva normalmente una imagen exacta de las condiciones y funciones de los puestos actuales.
+          correct: false
+          explanation: Es posible que tenga una visión distorsionada de las condiciones laborales, las funciones y las características de los puestos.
+    - id: is-02/orientacion-sobre-el-sector-y-ajuste-de-expectativas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 5a8ac685771eb7f6f7cc814377c7919f392456cf663a12228df9038c4b07868c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para ayudar a elegir sector a una usuaria alejada del mercado laboral, el insertor parte de sus {{1}}. Además, trabaja con ella para ajustar sus {{2}}, ya que quizá imagine de forma distorsionada cómo son hoy los puestos.
+          gaps:
+              - conocimientos y destrezas
+              - expectativas
+          distractors:
+              - gustos y aficiones
+              - necesidades formativas
+              - cargas familiares
+          explanation: Según el material, se analizan los conocimientos, habilidades y destrezas de cada mujer para relacionarlos con distintos sectores. También se ajustan sus expectativas, porque tras mucho tiempo sin un trabajo asalariado puede tener una visión distorsionada de las condiciones, las funciones y las características de los puestos.

@@ -1,0 +1,69 @@
+id: is-02/cronificacion-del-desempleo
+section: is-02/2.11
+order: 4
+name: Cronificación del desempleo
+definition: "El desempleo que se vuelve crónico puede desencadenar otros problemas, entre los que destacan seis: económicos, de relación familiar, de relación con el entorno social, baja autoestima y, en los casos más extremos, estados depresivos y consumo de drogas. Los hombres suelen vivir estas dificultades con más intensidad."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 35
+    quote_sha256: e425a8666d7ba74e3292e8091118cf932a909bf3c63e02d9510fa8a273eb242f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/cronificacion-del-desempleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: b6ac32ec6b1201cb387251540bcd0c66f9556dcf39adaeacf44a497ba00d0168
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué los hombres suelen vivir con más intensidad las dificultades derivadas del desempleo prolongado?
+          options:
+              - text: Porque tradicionalmente se les ha responsabilizado del sustento de la familia
+                correct: true
+                explanation: Ese papel tradicional de sustento familiar es la razón de que lo vivan con más intensidad.
+              - text: Porque suelen tener menos responsabilidades familiares que las mujeres
+                correct: false
+                explanation: "La razón apunta en sentido contrario: se les ha atribuido la responsabilidad de mantener a la familia."
+              - text: Porque son una minoría entre los mayores de 45 años que piden ayuda
+                correct: false
+                explanation: En ese colectivo hay mayor presencia masculina, y la mayor intensidad se explica por el rol de sustento.
+    - id: is-02/cronificacion-del-desempleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: ff792117e2346c6641a29544e8d1d330cbf4beb6039942f0438ec66c18e6415d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El desempleo cronificado puede afectar tanto a la economía de la persona como a sus relaciones familiares y sociales.
+          correct: true
+          explanation: Entre los problemas asociados están los económicos, los de relación familiar y los de relación con el entorno social.
+    - id: is-02/cronificacion-del-desempleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: f43b8d69c8f3c040ad258b2848ea955e40922017bfdb6f9f6996e772f116e474
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si el paro se cronifica y la persona no procura seguir vinculada al ámbito laboral, va bajando su {{1}} en el mercado. Para evitarlo puede colaborar con empresas o realizar acciones de {{2}}.
+          gaps:
+              - valor
+              - formación
+          distractors:
+              - salario
+              - orientación
+          explanation: Según el material, quien permanece en paro va perdiendo valor en el mercado si no se mantiene conectado con el mundo laboral, y las vías que menciona para ello son las colaboraciones con empresas o la formación.

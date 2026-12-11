@@ -1,0 +1,72 @@
+id: is-02/exclusion-de-las-personas-sin-hogar-causas-y-abordaje
+section: is-02/2.13
+order: 2
+name: "Exclusión de las personas sin hogar: causas y abordaje"
+definition: "La vida en la calle suele deberse a una combinación de problemas, entre los que destacan cinco: enfermedad mental, maltratos, drogodependencia, problemas laborales y problemas familiares. Estos factores pueden generar una espiral hacia la marginación, y la intervención empieza por cubrir las necesidades básicas."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: 0efc704f84f59d43f0f03b7bf258922fc63bca314fb1e1437f0177d603db6d8e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/exclusion-de-las-personas-sin-hogar-causas-y-abordaje/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: b43d0d6ee11bbee2d51839499b43ab8019c20e02deb4c2ad5f237b778a835e1b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona que lleva años viviendo en la calle quiere acceder a un empleo. ¿Qué debe abordarse en primer lugar?
+          options:
+              - text: Cubrir sus necesidades básicas
+                correct: true
+                explanation: "Correcto: primero se cubren las necesidades básicas y después se elabora progresivamente el plan de acción."
+              - text: Enviar su currículum al mayor número posible de empresas
+                correct: false
+                explanation: "Incorrecto: el acercamiento al mercado laboral es progresivo y llega después de cubrir lo básico."
+              - text: Matricularla en una especialización profesional avanzada
+                correct: false
+                explanation: "Incorrecto: antes de cualquier paso hacia el empleo hay que atender las necesidades básicas."
+              - text: Exigirle un objetivo laboral cerrado antes de prestarle cualquier apoyo
+                correct: false
+                explanation: "Incorrecto: el punto de partida son las necesidades básicas, no un objetivo laboral como condición."
+    - id: is-02/exclusion-de-las-personas-sin-hogar-causas-y-abordaje/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 0efc704f84f59d43f0f03b7bf258922fc63bca314fb1e1437f0177d603db6d8e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La situación de calle suele tener una única causa, que casi siempre es la pérdida del empleo.
+          correct: false
+          explanation: "Es falso: los motivos son muy variados y lo más habitual es que se combinen varios problemas."
+    - id: is-02/exclusion-de-las-personas-sin-hogar-causas-y-abordaje/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: b43d0d6ee11bbee2d51839499b43ab8019c20e02deb4c2ad5f237b778a835e1b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Aunque la meta sea el empleo, la intervención con una persona sin hogar empieza por atender sus {{1}}, y a partir de ahí se construye poco a poco su camino hacia el trabajo.
+          gaps:
+              - necesidades básicas
+          distractors:
+              - carencias formativas
+              - expectativas laborales
+              - competencias profesionales
+          explanation: Según el material, primero se cubren las necesidades básicas y, de forma progresiva, se elabora el plan de acción hacia el mercado laboral. La formación, el ajuste de expectativas y las competencias también se trabajan, pero no son el punto de partida.

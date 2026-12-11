@@ -1,0 +1,73 @@
+id: is-02/empleabilidad
+section: is-02/3
+order: 2
+name: Empleabilidad
+definition: "Características de las personas que buscan empleo, susceptibles de intervención: capacidades, habilidades, conocimientos y aptitudes para adaptarse a las ofertas de trabajo. Según cuáles sean, facilitan o dificultan el acceso al mercado laboral."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 42
+    quote_sha256: f79e5bd9c6ba25d3e425f638ef8013d8937aa4c117fc85716802a879f3147672
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/empleabilidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 42
+          quote_sha256: 426bfaa78b74a9d05b748687e15b73ad7bf52dda41457df82fbd1a4b0b8a7070
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos aspectos forman parte de la empleabilidad de una persona que busca trabajo?
+          options:
+              - text: Los conocimientos que tiene para responder a las ofertas
+                correct: true
+                explanation: Los conocimientos de la persona para adaptarse a las ofertas son parte de su empleabilidad.
+              - text: Las habilidades y aptitudes con las que se adapta a un puesto ofertado
+                correct: true
+                explanation: La empleabilidad incluye las habilidades y aptitudes para adaptarse a las ofertas de trabajo.
+              - text: La situación económica del momento
+                correct: false
+                explanation: El contexto económico determina la ocupabilidad, no es una característica de la persona.
+              - text: El contexto político que condiciona las oportunidades laborales
+                correct: false
+                explanation: El contexto político es un determinante de la ocupabilidad.
+    - id: is-02/empleabilidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 02d64141b44316df11610490c11c5ae42600b90c7d99df69cf2926a347d63e22
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las características que forman la empleabilidad de una persona son fijas, por lo que no tiene sentido intervenir sobre ellas.
+          correct: false
+          explanation: "Es falsa: son características susceptibles de intervención y modificables, mediante procesos de aprendizaje y adaptación."
+    - id: is-02/empleabilidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 592f8097f18e14692d520a1655df23188b8e2e4909edbe1bc6832112f365f315
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Mejorar la empleabilidad exige que quien busca trabajo tenga {{1}} de cambiar y que participe en procesos de {{2}} y adaptación.
+          gaps:
+              - voluntad
+              - aprendizaje
+          distractors:
+              - obligación
+              - reclutamiento
+              - intermediación
+          explanation: Para modificar sus características, la persona ha de tener voluntad de hacerlo y acceder a procesos de aprendizaje y adaptación.

@@ -1,0 +1,72 @@
+id: is-02/sensibilizacion-empresarial-y-social
+section: is-02/2.14
+order: 5
+name: Sensibilización empresarial y social
+definition: Necesidad de las personas sin hogar, la población penitenciaria y las personas drogodependientes que se atiende concienciando sobre la responsabilidad social de las empresas como generadoras de oportunidades y argumentando que el candidato es adecuado para el puesto.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 41
+    quote_sha256: 95e4cc044a89a958346c931ac65981cd3ebe826345c919baf572460796aa453e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/sensibilizacion-empresarial-y-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 95e4cc044a89a958346c931ac65981cd3ebe826345c919baf572460796aa453e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al intermediar con una empresa a favor de una persona exreclusa o sin hogar, ¿qué planteamientos son adecuados?
+          options:
+              - text: Hacer ver a la empresa su responsabilidad social como generadora de oportunidades
+                correct: true
+                explanation: Concienciar sobre la responsabilidad social de las empresas es una de las acciones señaladas.
+              - text: Argumentar por qué la persona candidata es adecuada para el puesto
+                correct: true
+                explanation: El material destaca la importancia de argumentar la adecuación del candidato al puesto.
+              - text: Pedir la contratación como un favor, sin tratar si la persona encaja en el puesto
+                correct: false
+                explanation: Es necesario defender precisamente la adecuación de la persona al puesto.
+              - text: Evitar hablar con empresas hasta que desaparezca el estigma
+                correct: false
+                explanation: El contacto con las empresas es necesario para establecer las acciones de intermediación.
+    - id: is-02/sensibilizacion-empresarial-y-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 4f4361027c7f84c11456153dfe2b07fe1153594882f05cc89299eb0004408973
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para proteger a estas personas del estigma, el profesional de la inserción debe evitar el contacto con las empresas.
+          correct: false
+          explanation: "Es falso: hay que estar en contacto con las empresas para establecer las acciones de intermediación laboral."
+    - id: is-02/sensibilizacion-empresarial-y-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 29a244ceaf574ea2c9f6b5a6472b9c5a0b839eecb9d6711f7409ce5362f38f3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A veces, para sensibilizar a una empresa, se le explican las {{1}} que puede obtener si incorpora a personas en riesgo de {{2}} social.
+          gaps:
+              - bonificaciones
+              - exclusión
+          distractors:
+              - sanciones
+              - promoción
+          explanation: En algunos casos se informa a las empresas de las bonificaciones por contratar a personas en riesgo de exclusión social.

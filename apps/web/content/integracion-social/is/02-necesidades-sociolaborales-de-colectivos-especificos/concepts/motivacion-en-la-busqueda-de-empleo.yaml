@@ -1,0 +1,76 @@
+id: is-02/motivacion-en-la-busqueda-de-empleo
+section: is-02/3.2
+order: 3
+name: Motivación en la búsqueda de empleo
+definition: "Factor de la actitud, muy influido por el significado que se da al trabajo, que se puede evaluar a través de tres aspectos: la disponibilidad que muestra la persona, su grado de aceptación de las condiciones de las ofertas y el ajuste de sus expectativas laborales."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 46
+    quote_sha256: dc2568a1672e4aa694a37bbc131f09ffe3d32e0229019e0ebe0e2aeed793f495
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/motivacion-en-la-busqueda-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: dc2568a1672e4aa694a37bbc131f09ffe3d32e0229019e0ebe0e2aeed793f495
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En cuáles de estos aspectos conviene fijarse para evaluar la motivación de una persona que busca empleo?
+          options:
+              - text: La disponibilidad que muestra
+                correct: true
+                explanation: Es una de las vías para evaluar el grado de motivación.
+              - text: Su grado de aceptación de las condiciones de las ofertas
+                correct: true
+                explanation: La aceptación de las condiciones permite valorar cuánta motivación tiene.
+              - text: El ajuste de sus expectativas laborales
+                correct: true
+                explanation: El ajuste de las expectativas es otro de los aspectos que se observan.
+              - text: La tasa de paro de su zona
+                correct: false
+                explanation: Es un índice del mercado de trabajo y no informa de la motivación de la persona.
+              - text: El número de títulos que posee
+                correct: false
+                explanation: Los títulos hablan de su formación, no de su motivación para buscar empleo.
+    - id: is-02/motivacion-en-la-busqueda-de-empleo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: f54d8455b36323dd471e69c8c4cf118b2e5ed6c4b1dc4e036e28e2cf8c3493c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de disponibilidad con la situación que describe.
+          pairs:
+              - left: Disponibilidad geográfica
+                right: Poder desplazarse para desarrollar el puesto
+              - left: Disponibilidad de jornada y horario
+                right: Poder trabajar en distintas jornadas o turnos
+              - left: Disponibilidad de incorporación
+                right: Empezar de inmediato o necesitar un tiempo de aviso
+          explanation: La disponibilidad abarca la movilidad, las jornadas y horarios y el momento en que la persona puede incorporarse.
+    - id: is-02/motivacion-en-la-busqueda-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 3ba13c97da87adedc101962f186b9309bacf815bebe9810c421e24a4f133e971
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La disponibilidad de una persona para desplazarse o asumir distintos horarios sirve como indicio de su motivación para buscar empleo, aunque debe valorarse teniendo en cuenta su situación familiar y social.
+          correct: true
+          explanation: "Según el material, la motivación puede evaluarse a través de la disponibilidad: a mayor disponibilidad, mayor motivación. Sin embargo, siempre hay que considerar la situación familiar y social de la persona, que puede condicionar esa disponibilidad."

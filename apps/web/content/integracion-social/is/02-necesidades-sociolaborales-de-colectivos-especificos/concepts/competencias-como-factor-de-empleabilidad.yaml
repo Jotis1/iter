@@ -1,0 +1,71 @@
+id: is-02/competencias-como-factor-de-empleabilidad
+section: is-02/3.3
+order: 1
+name: Competencias como factor de empleabilidad
+definition: "Habilidades y capacidades que una persona debe desarrollar para mejorar sus posibilidades de inserción sociolaboral y que puede modificar. Se dividen en tres grupos: competencias personales, competencias profesionales y conocimiento de las técnicas de búsqueda de empleo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 49
+    quote_sha256: ed7ec8d20499588abc7e9d2589bdd92bfbe27e5dcee826bc0690d9be71d0e1a8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/competencias-como-factor-de-empleabilidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: 2bcbba56fe168198488d0bce6d0631eaf7d504c167404aab5eab757fb0bfaba3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Las competencias son un factor de empleabilidad. ¿En cuáles de los siguientes tipos se dividen las competencias personales?
+          options:
+              - text: Competencias básicas
+                correct: true
+                explanation: "Son uno de los dos tipos de competencias personales: se refieren a las aptitudes verbales (lectoescritura) y numéricas (cálculo)."
+              - text: Competencias transversales
+                correct: true
+                explanation: "Son el otro tipo de competencias personales: habilidades comunes a cualquier puesto, como la responsabilidad o la iniciativa."
+              - text: Competencias profesionales
+                correct: false
+                explanation: "No forman parte de las personales: son un grupo aparte, referido a las habilidades técnicas propias de un puesto de trabajo."
+              - text: Conocimiento de las técnicas de búsqueda de empleo
+                correct: false
+                explanation: "No es un tipo de competencia personal: el material lo presenta como un grupo aparte."
+    - id: is-02/competencias-como-factor-de-empleabilidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: ed7ec8d20499588abc7e9d2589bdd92bfbe27e5dcee826bc0690d9be71d0e1a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las competencias son las oportunidades de empleo que el mercado de trabajo ofrece a una persona.
+          correct: false
+          explanation: Las competencias son habilidades y capacidades que la propia persona debe desarrollar para mejorar sus posibilidades de inserción, no oportunidades que ofrece el mercado.
+    - id: is-02/competencias-como-factor-de-empleabilidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: da4d42cb7367aab85152be3a9e0c8984c4066c43a0260049ef7980bbfad6ed70
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Competencias como el cálculo o la iniciativa pueden cambiar si la persona trabaja para ajustarlas a lo que piden las empresas; por eso se consideran factores de {{1}}.
+          gaps:
+              - empleabilidad
+          distractors:
+              - ocupabilidad
+              - intermediación
+          explanation: Las competencias son factores de empleabilidad porque la persona puede modificarlas para adaptarse al mercado laboral. La ocupabilidad se refiere a las oportunidades que ofrece el mercado, sobre las que no se puede intervenir, y la intermediación consiste en cubrir ofertas de trabajo con candidaturas de demandantes de empleo.

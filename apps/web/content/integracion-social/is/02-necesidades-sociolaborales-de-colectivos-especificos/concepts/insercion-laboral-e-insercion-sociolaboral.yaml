@@ -1,0 +1,75 @@
+id: is-02/insercion-laboral-e-insercion-sociolaboral
+section: is-02/4
+order: 4
+name: Inserción laboral e inserción sociolaboral
+definition: Ambas se logran habitualmente a través del empleo. La inserción laboral se centra en acceder a un puesto de trabajo. La inserción sociolaboral busca además autonomía personal y social y participación en la comunidad, y puede exigir cubrir antes las necesidades básicas.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 52
+    quote_sha256: cb4a52a7cf5dbc66e841a6aaa05be3f14aa21b9cb1570a1d1fd1624421fac2cc
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/insercion-laboral-e-insercion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 52
+          quote_sha256: 2097691ddc80b03556aae8f40efafa7bcaf6033c29453a219b70073cf8a5a355
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona busca trabajo, pero tiene necesidades básicas sin cubrir. ¿Qué actuaciones encajan en un itinerario de inserción sociolaboral?
+          options:
+              - text: Derivarla a otros servicios para cubrir primero esas necesidades
+                correct: true
+                explanation: "Correcta: el itinerario sociolaboral contempla la cobertura previa de necesidades básicas mediante la derivación a otros servicios."
+              - text: Incluir su participación en acciones relacionadas con el desarrollo personal
+                correct: true
+                explanation: "Correcta: la participación en acciones de desarrollo personal forma parte de este tipo de itinerario."
+              - text: Pasar directamente a acciones para conseguir empleo, dejando esas necesidades al margen
+                correct: false
+                explanation: "Incorrecta: pasar directamente a esas acciones es propio del itinerario de inserción laboral."
+              - text: Renunciar al objetivo del empleo, porque la inserción sociolaboral no se logra trabajando
+                correct: false
+                explanation: "Incorrecta: tanto la inserción laboral como la sociolaboral se logran habitualmente a través del empleo."
+    - id: is-02/insercion-laboral-e-insercion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: ae66b9e7033346d58828d70d2f828910ed684dffa839180d65782d9b647a514e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Aunque son conceptos distintos, la inserción laboral y la inserción sociolaboral se logran habitualmente a través del empleo.
+          correct: true
+          explanation: "Es verdadera: el empleo es la vía habitual para las dos, aunque la sociolaboral tiene un alcance más amplio."
+    - id: is-02/insercion-laboral-e-insercion-sociolaboral/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 52
+          quote_sha256: cb4a52a7cf5dbc66e841a6aaa05be3f14aa21b9cb1570a1d1fd1624421fac2cc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto de los dos tipos de inserción con lo que le corresponde.
+          pairs:
+              - left: Foco principal de la inserción laboral
+                right: Conseguir un puesto de trabajo
+              - left: Itinerario de inserción laboral
+                right: Va sin pasos previos a las acciones para mejorar las opciones de empleo
+              - left: Itinerario de inserción sociolaboral
+                right: Contempla antes la integración social y las necesidades básicas
+              - left: Alcance propio de la inserción sociolaboral
+                right: Autonomía personal y social y participación en la comunidad
+          explanation: La inserción laboral se centra en el acceso al empleo, mientras que la sociolaboral atiende además a la integración social y a la autonomía de la persona.

@@ -1,0 +1,73 @@
+id: is-02/centro-especial-de-empleo-cee
+section: is-02/2.10
+order: 1
+name: Centro Especial de Empleo (CEE)
+definition: Organización cuyo objetivo principal es la integración laboral de personas con discapacidad que tienen dificultades para acceder al mercado ordinario. Su plantilla tiene al menos un 70% de personas con una discapacidad de al menos el 33%.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 31
+    quote_sha256: bb778cf14c2b7c631c232001653015c3ff0953f49120f24f9674d05c61629177
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/centro-especial-de-empleo-cee/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: f52297f68cc315e55c009cbd35a1a090d5247cbe907ea9759a36ae82dcc27be2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Con qué finalidad se crean los Centros Especiales de Empleo?
+          options:
+              - text: Realizar actividades no productivas para personas que no pueden desarrollar ningún trabajo
+                correct: false
+                explanation: Las actividades no productivas son propias de los centros ocupacionales, no de los CEE.
+              - text: Dar empleo a personas que, por la naturaleza y el grado de su discapacidad, tienen dificultades para acceder al mercado ordinario
+                correct: true
+                explanation: "Esa es la finalidad de los CEE: proporcionar empleo a quienes encuentran difícil acceder al mercado ordinario."
+              - text: Ofrecer un subsidio económico a las personas con discapacidad mientras buscan trabajo
+                correct: false
+                explanation: Los CEE proporcionan empleo, no un subsidio durante la búsqueda.
+              - text: Sustituir a las empresas ordinarias en la contratación de cualquier persona desempleada
+                correct: false
+                explanation: Los CEE se dirigen a personas con discapacidad, no a cualquier persona desempleada.
+    - id: is-02/centro-especial-de-empleo-cee/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 6492eecc790338fa2786ff49f6b516ed719e43df5d553e5bbd2f3fcab4612c76
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En un Centro Especial de Empleo, como mínimo el {{1}} de la plantilla deben ser personas con discapacidad, y estas han de tener un grado de discapacidad de al menos el {{2}}.
+          gaps:
+              - 70%
+              - 33%
+          distractors:
+              - 50%
+              - 65%
+              - 2%
+          explanation: La plantilla debe estar formada al menos por un 70% de personas con una discapacidad de al menos un 33%.
+    - id: is-02/centro-especial-de-empleo-cee/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: f3669bae3fee5becc3d99b5ede6aa9dd886180024629f7d8b4295e7a78a59f36
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los Centros Especiales de Empleo se financian únicamente con ayudas públicas, porque no desarrollan una actividad económica propia.
+          correct: false
+          explanation: Reciben ayudas de la Administración Pública, pero también obtienen ingresos del desarrollo de su actividad económica.

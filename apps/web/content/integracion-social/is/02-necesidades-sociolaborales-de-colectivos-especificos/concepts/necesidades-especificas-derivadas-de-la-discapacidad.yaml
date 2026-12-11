@@ -1,0 +1,76 @@
+id: is-02/necesidades-especificas-derivadas-de-la-discapacidad
+section: is-02/2.8
+order: 3
+name: Necesidades específicas derivadas de la discapacidad
+definition: "Apoyos ligados a la discapacidad: adaptación del puesto en la física o sensorial, posible programa de trabajo con apoyo en la psíquica cuando el empleo es ordinario, y atención a la rehabilitación o el seguimiento médico durante todo el proceso."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: 01364ef4961ff9b97386056ea76dbb0e51ed661091d574df9a023820e11e3987
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/necesidades-especificas-derivadas-de-la-discapacidad/matching-1
+      type: matching
+      status: draft
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 1220de6b36b6a2172e2756a499c3fd69f58effa2579050689a808cf05d20a72e
+      review:
+          verdict: rejected
+          reasons:
+              - '"Discapacidad física o sensorial" encaja también con las otras dos opciones de la derecha: según el material, esa discapacidad exige igualmente revisar las barreras arquitectónicas y adaptar el lugar de trabajo.'
+              - La izquierda mezcla la condición (el tipo de discapacidad) con elementos del entorno, así que las parejas no son excluyentes. Solo los pronombres "las" y "lo" permiten distinguirlas.
+              - '"Puesto de trabajo" y "lugar de trabajo" se solapan como adaptaciones y hacen ambiguo el emparejamiento.'
+      data:
+          instruction: Relaciona cada elemento de la inserción laboral con lo que le corresponde cuando la discapacidad es física o sensorial.
+          pairs:
+              - left: Discapacidad física o sensorial
+                right: Hace necesario adaptar el puesto de trabajo
+              - left: Barreras arquitectónicas
+                right: Hay que asegurarse de que la empresa no las tenga
+              - left: Lugar de trabajo
+                right: Hay que revisar si la empresa precisa acondicionarlo
+          explanation: "La discapacidad física o sensorial genera una necesidad específica de adaptación: del puesto de trabajo y, si hace falta, del lugar de trabajo, cuidando que la empresa no tenga barreras arquitectónicas."
+    - id: is-02/necesidades-especificas-derivadas-de-la-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 88b4f88f1419b1bbddb1a315b0e960674987816c32e391cd4ee535590f0a34a6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un programa de trabajo con apoyo, ¿cuál es el papel del preparador laboral?
+          options:
+              - text: Facilitar la adaptación de la persona al puesto de trabajo
+                correct: true
+                explanation: Esa es su función dentro del programa.
+              - text: Realizar las tareas del puesto en lugar de la persona contratada
+                correct: false
+                explanation: Facilita la adaptación, no sustituye al trabajador.
+              - text: Prestar la rehabilitación y el seguimiento médico
+                correct: false
+                explanation: El material no le atribuye funciones sanitarias.
+              - text: Decidir qué bonificaciones recibe la empresa
+                correct: false
+                explanation: Las bonificaciones son un asunto del que se informa al empresario, no una función del preparador.
+    - id: is-02/necesidades-especificas-derivadas-de-la-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 0e6e4675318bc945fa4823c2a8d0f9290eeae7f157baed967c91b152de817e65
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La rehabilitación y el seguimiento médico de una persona con discapacidad quedan fuera del proceso de inserción laboral.
+          correct: false
+          explanation: "Es falso: si la persona los precisa, hay que tenerlos en cuenta durante todo el proceso y en el desarrollo del puesto."
