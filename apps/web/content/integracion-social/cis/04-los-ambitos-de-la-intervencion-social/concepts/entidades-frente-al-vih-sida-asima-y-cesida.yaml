@@ -1,0 +1,74 @@
+id: cis-04/entidades-frente-al-vih-sida-asima-y-cesida
+section: cis-04/3.6
+order: 2
+name: "Entidades frente al VIH/SIDA: Asima y Cesida"
+definition: Asima, la Asociación Ciudadana Anti-Sida de Málaga, es una ONG sin ánimo de lucro que responde a la problemática derivada del VIH/SIDA. Cesida, el Comité Estatal Anti Sida, es la organización de referencia del movimiento asociativo sobre VIH/sida en todo el Estado español.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: c05333e276e9203eb89386470d4120ccda717e06bfb58cb4bc3dee0860e82189
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/entidades-frente-al-vih-sida-asima-y-cesida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: c05333e276e9203eb89386470d4120ccda717e06bfb58cb4bc3dee0860e82189
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Entre las entidades que trabajan frente al VIH/sida, ¿qué papel desempeña Cesida?
+          options:
+              - text: Es la organización de referencia para las entidades del movimiento asociativo que aborda el VIH/sida en toda España
+                correct: true
+                explanation: El material la presenta como la organización de referencia para el movimiento asociativo que aborda el VIH/sida en todo el Estado español.
+              - text: Es una ONG vinculada a Málaga que responde a la problemática individual y colectiva derivada de la infección
+                correct: false
+                explanation: Esa descripción corresponde a Asima, la Asociación Ciudadana Anti-Sida de Málaga.
+              - text: Es una federación de asociaciones que coordina la respuesta al VIH/sida únicamente en Andalucía
+                correct: false
+                explanation: "El alcance de Cesida no se limita a una comunidad autónoma: abarca todo el Estado español."
+              - text: Es una fundación que lleva programas sobre VIH/sida a las prisiones mediante convenios con Instituciones Penitenciarias
+                correct: false
+                explanation: Los programas en prisión mediante convenios con Instituciones Penitenciarias se atribuyen a la Fundación Diagrama, no a Cesida.
+    - id: cis-04/entidades-frente-al-vih-sida-asima-y-cesida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: d4c77f22e6362c87eee4bd17371a5c15cd40426cf22082cd7abc2ca2ebd91c20
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Asociación Ciudadana Anti-Sida de Málaga busca responder a la problemática del VIH/SIDA tanto en su dimensión individual como en la colectiva.
+          correct: true
+          explanation: "Es verdadero: su objetivo es dar respuesta a la problemática individual y colectiva que se deriva de la infección."
+    - id: cis-04/entidades-frente-al-vih-sida-asima-y-cesida/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 5983107c924ce88cab5206b379c0d984863364f7cd50904b7dcd552ff3e52778
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La entidad conocida como {{1}} es una {{2}} sin ánimo de lucro, vinculada a {{3}}, que actúa ante el VIH/SIDA.
+          gaps:
+              - Asima
+              - ONG
+              - Málaga
+          distractors:
+              - Diagrama
+              - federación
+              - Alicante
+          explanation: Asima son las siglas de la Asociación Ciudadana Anti-Sida de Málaga, que es una organización no gubernamental sin ánimo de lucro.

@@ -1,0 +1,73 @@
+id: cis-04/poblacion-reclusa-y-ex-reclusa
+section: cis-04/2.8
+order: 1
+name: Población reclusa y ex reclusa
+definition: La población reclusa son las personas mayores de edad que cumplen condena en un Centro Penitenciario. La ex reclusa son quienes ya la cumplieron y están fuera de prisión con total libertad.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 94f137948161e6f4e4b7f82f5c107affe6b0a2faa19e17b8262e3637031bea7d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/poblacion-reclusa-y-ex-reclusa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 94f137948161e6f4e4b7f82f5c107affe6b0a2faa19e17b8262e3637031bea7d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas descripciones corresponde a una persona reclusa?
+          options:
+              - text: Una persona mayor de edad, nacional o extranjera, que cumple condena en un Centro Penitenciario por hechos punibles del Código Penal
+                correct: true
+                explanation: "Reúne los elementos de la definición: mayoría de edad, cualquier nacionalidad, cumplimiento de condena y hechos recogidos en el Código Penal."
+              - text: Una persona que ya dio por cumplida su condena y vive fuera de prisión con total libertad
+                correct: false
+                explanation: Esta descripción corresponde a una persona ex reclusa.
+              - text: Una persona de cualquier edad, incluida la minoría de edad, que ha cometido un hecho punible
+                correct: false
+                explanation: La definición se refiere a personas mayores de edad que cumplen condena en un Centro Penitenciario.
+              - text: Únicamente una persona de nacionalidad española que cumple condena en un Centro Penitenciario
+                correct: false
+                explanation: La definición incluye tanto a personas nacionales como extranjeras.
+    - id: cis-04/poblacion-reclusa-y-ex-reclusa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 94f137948161e6f4e4b7f82f5c107affe6b0a2faa19e17b8262e3637031bea7d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona extranjera mayor de edad que cumple condena en un Centro Penitenciario forma parte de la población reclusa.
+          correct: true
+          explanation: "Es verdadera: la población reclusa incluye a personas mayores de edad, tanto nacionales como extranjeras, que cumplen condena."
+    - id: cis-04/poblacion-reclusa-y-ex-reclusa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: f438808336a5c3e4b02f924112ba857305904e2ab0f53777fe95af4ac0741e66
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Se considera ex reclusa a la persona que estuvo en un Centro Penitenciario y que, con la condena ya {{1}}, se encuentra fuera con total {{2}}.
+          gaps:
+              - cumplida
+              - libertad
+          distractors:
+              - suspendida
+              - vigilancia
+              - recurrida
+          explanation: La persona ex reclusa ha dado por cumplida su condena y está fuera de prisión con total libertad.

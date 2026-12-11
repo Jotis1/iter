@@ -1,0 +1,73 @@
+id: cis-04/plena-inclusion
+section: cis-04/3.1
+order: 4
+name: Plena Inclusión
+definition: Movimiento asociativo, antes llamado FEAPS, que defiende los derechos de las personas con discapacidad intelectual o del desarrollo y de sus familias.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 545bee3e06b88fb9f6ad66b671855a0da9f2ff827edef5747d627b90e751f711
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/plena-inclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 545bee3e06b88fb9f6ad66b671855a0da9f2ff827edef5747d627b90e751f711
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué es Plena Inclusión?
+          options:
+              - text: Un movimiento asociativo abierto a la ciudadanía
+                correct: true
+                explanation: Así se define la entidad.
+              - text: Un organismo público reservado a profesionales de la sanidad
+                correct: false
+                explanation: Es un movimiento asociativo abierto a la ciudadanía.
+              - text: Una entidad centrada en las personas sordociegas
+                correct: false
+                explanation: Las personas sordociegas son el colectivo de ASOCIDE.
+              - text: Una confederación dedicada a la discapacidad física y orgánica
+                correct: false
+                explanation: Esa descripción corresponde a COCEMFE.
+    - id: cis-04/plena-inclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 545bee3e06b88fb9f6ad66b671855a0da9f2ff827edef5747d627b90e751f711
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Plena Inclusión defiende los derechos de las personas con discapacidad intelectual, pero deja fuera a sus familias.
+          correct: false
+          explanation: Defiende los derechos de las personas con discapacidad intelectual o del desarrollo y también los de sus familias.
+    - id: cis-04/plena-inclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 545bee3e06b88fb9f6ad66b671855a0da9f2ff827edef5747d627b90e751f711
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Plena Inclusión se ocupa de los derechos de quienes tienen discapacidad {{1}} o del {{2}}, así como de sus familias.
+          gaps:
+              - intelectual
+              - desarrollo
+          distractors:
+              - orgánica
+              - aprendizaje
+              - visual
+          explanation: Su colectivo son las personas con discapacidad intelectual o del desarrollo.

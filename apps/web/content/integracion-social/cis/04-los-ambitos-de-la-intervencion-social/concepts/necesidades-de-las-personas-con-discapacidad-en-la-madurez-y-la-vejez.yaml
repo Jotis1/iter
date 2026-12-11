@@ -1,0 +1,73 @@
+id: cis-04/necesidades-de-las-personas-con-discapacidad-en-la-madurez-y-la-vejez
+section: cis-04/2.5
+order: 4
+name: Necesidades de las personas con discapacidad en la madurez y la vejez
+definition: En la madurez y la vejez, las personas con discapacidad ven su mundo transformado por situaciones de pérdidas y requieren estructuras de cuidados sustitutivos que cubran sus necesidades asistenciales, terapéuticas, de ocio y de integración social.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 1dd2b7e556acdcc18e253e70df58701249189855d19cf8d31dae7181bf7349ab
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/necesidades-de-las-personas-con-discapacidad-en-la-madurez-y-la-vejez/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: ea0d4b65a61298ffdeb97f98ad11321c64b828c954a42b50be1449c3296218a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona adulta con discapacidad quiere acceder a un empleo para independizarse de su familia. ¿Qué explica las dificultades propias de esta situación?
+          options:
+              - text: La sociedad en la que busca trabajo convierte sus características en una barrera para llevar una vida normalizada
+                correct: true
+                explanation: Según el material, al buscar empleo aparecen problemas derivados de una sociedad en la que sus características se transforman en una barrera.
+              - text: Su propia deficiencia, que limita el acceso al empleo con independencia de cómo responda la sociedad
+                correct: false
+                explanation: "El material no atribuye estas dificultades solo a la deficiencia: las vincula con la sociedad, que transforma las características de la persona en una barrera."
+              - text: La falta de información de la familia sobre las terapias adecuadas para iniciar la atención temprana
+                correct: false
+                explanation: Es una necesidad que el material señala en las familias, pero no explica los problemas de la persona adulta que busca acceder al mundo laboral.
+              - text: Las situaciones de pérdida, que hacen necesarias estructuras de cuidados sustitutivos en el domicilio o en residencias
+                correct: false
+                explanation: El material sitúa estas pérdidas y cuidados sustitutivos en la madurez y la senectud, no en el acceso al empleo.
+    - id: cis-04/necesidades-de-las-personas-con-discapacidad-en-la-madurez-y-la-vejez/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 43c2ea527142f7e7bd8fbf4d236a15a303282e2c2f9ab9d896d36bdaf993720b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la vejez, las personas con discapacidad pueden requerir cuidados sustitutivos que también atiendan su ocio y su integración social.
+          correct: true
+          explanation: "Es verdadera: esos cuidados deben garantizar necesidades asistenciales, terapéuticas, de ocio y de integración social."
+    - id: cis-04/necesidades-de-las-personas-con-discapacidad-en-la-madurez-y-la-vejez/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 1dd2b7e556acdcc18e253e70df58701249189855d19cf8d31dae7181bf7349ab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al llegar la madurez y la vejez, las situaciones de {{1}} transforman la vida de las personas con discapacidad, que pasan a necesitar estructuras de cuidados {{2}}.
+          gaps:
+              - pérdidas
+              - sustitutivos
+          distractors:
+              - pobreza
+              - estrés
+              - preventivos
+          explanation: Según el material, en la madurez y senectud son las pérdidas las que transforman el mundo de la persona, y por eso requiere cuidados sustitutivos que cubran sus necesidades. La pobreza y el estrés se mencionan en relación con otras situaciones, no como el cambio propio de esta etapa.

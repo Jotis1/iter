@@ -1,0 +1,73 @@
+id: cis-04/principios-y-alcance-de-la-intervencion-social
+section: cis-04/2
+order: 2
+name: Principios y alcance de la intervención social
+definition: La intervención social se basa en la normalización y la universalización, busca sobre todo prevenir, rehabilitar y promocionar, además de asistir, y puede actuar a nivel individual, grupal o comunitario.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 8aac08ce74590150ad2c720ae045c684a5871e078b1f8864b2045b97963a08f1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/principios-y-alcance-de-la-intervencion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 3dfb5a9436f947662ffaff90cf46c3e84549375011d4c0605befcafcf1219967
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un equipo diseña un programa de intervención social para un barrio. ¿Qué decisiones son coherentes con el planteamiento de la intervención social?
+          options:
+              - text: Combinar la ayuda a quien la necesita con acciones de prevención y promoción
+                correct: true
+                explanation: La intervención no pretende solo asistir, sino sobre todo prevenir, rehabilitar y promocionar.
+              - text: Prever actuaciones con personas, con grupos y con la comunidad si hace falta
+                correct: true
+                explanation: La intervención puede requerir los niveles individual, grupal y comunitario.
+              - text: Esperar a que los problemas aparezcan y limitarse entonces a asistir
+                correct: false
+                explanation: Reduce la intervención a la asistencia y olvida la prevención.
+              - text: Descartar de antemano el trabajo comunitario y atender solo caso por caso
+                correct: false
+                explanation: El nivel comunitario es uno de los que puede requerir la intervención.
+    - id: cis-04/principios-y-alcance-de-la-intervencion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 8aac08ce74590150ad2c720ae045c684a5871e078b1f8864b2045b97963a08f1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La intervención social no se conforma con la asistencia: busca sobre todo la {{1}}, que actúa antes de que surja el problema, además de la rehabilitación y la {{2}}, que impulsa el desarrollo de todas las personas."
+          gaps:
+              - prevención
+              - promoción
+          distractors:
+              - detección
+              - tutela
+              - compensación
+          explanation: La intervención social pretende, además de asistir, y sobre todo, prevenir, rehabilitar y promocionar a todos los individuos. La detección, la tutela y la compensación no figuran entre esos fines.
+    - id: cis-04/principios-y-alcance-de-la-intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 8aac08ce74590150ad2c720ae045c684a5871e078b1f8864b2045b97963a08f1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención social reserva la promoción para unas pocas personas seleccionadas por la gravedad de su situación.
+          correct: false
+          explanation: Se basa en la universalización y pretende la prevención, la rehabilitación y la promoción de todos los individuos.

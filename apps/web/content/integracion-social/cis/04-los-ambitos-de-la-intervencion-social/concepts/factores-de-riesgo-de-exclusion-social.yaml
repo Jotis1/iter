@@ -1,0 +1,72 @@
+id: cis-04/factores-de-riesgo-de-exclusion-social
+section: cis-04/1
+order: 1
+name: Factores de riesgo de exclusión social
+definition: Circunstancias que sitúan a una persona en riesgo de exclusión, como el paro, la pobreza, la falta de vivienda, la desestructuración familiar, las dificultades educativas o tecnológicas y las necesidades básicas sin cubrir.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 15b0712f706be765078a275b33991df3c070913100a65cf97e1129a9959da440
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/factores-de-riesgo-de-exclusion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 0d564661447c4103b44c337afdf664d74415ef79d453c808ae3989bb3943edbf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En cuáles de estos casos aparecen factores de riesgo de exclusión social?
+          options:
+              - text: Una persona que carece de vivienda y cuya familia está desestructurada
+                correct: true
+                explanation: La carencia de vivienda y la desestructuración familiar figuran entre los factores de riesgo.
+              - text: Una persona que no tiene cubiertas la alimentación ni la higiene
+                correct: true
+                explanation: No tener cubiertas las necesidades básicas, como la alimentación y la higiene, es un factor de riesgo.
+              - text: Una persona de una minoría étnica con trabajo estable, vivienda y relaciones familiares sólidas
+                correct: false
+                explanation: "La exclusión no afecta a grupos predeterminados: pertenecer a una minoría no basta, y el trabajo estable y los vínculos sólidos son propios de la integración."
+              - text: Una persona que vive sola, con empleo estable y relaciones sólidas con su familia y sus vecinos
+                correct: false
+                explanation: "Vivir sola no equivale a estar aislada: el empleo estable y las relaciones sólidas caracterizan la zona de integración."
+    - id: cis-04/factores-de-riesgo-de-exclusion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: b1f1675ab5954274a53cf7c38bfea0376f1a9b88b7ea55aeb8366c90c81a7980
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Tener dificultades para acceder a las nuevas tecnologías y aprender a usarlas puede ser un factor de riesgo de exclusión social.
+          correct: true
+          explanation: "Es verdadera: el material incluye estas dificultades entre los factores de riesgo, junto a otros como la falta de vivienda o la desestructuración familiar."
+    - id: cis-04/factores-de-riesgo-de-exclusion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: b1f1675ab5954274a53cf7c38bfea0376f1a9b88b7ea55aeb8366c90c81a7980
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entre las circunstancias que ponen a una persona en riesgo de exclusión están no disponer de {{1}} y sufrir {{2}} familiar.
+          gaps:
+              - vivienda
+              - desestructuración
+          distractors:
+              - estudios universitarios
+              - sobreprotección
+          explanation: El material señala la carencia de vivienda y la desestructuración familiar como factores de riesgo. En educación se refiere a la dificultad para alcanzar unos mínimos educativos, no estudios universitarios, y no incluye la sobreprotección familiar.

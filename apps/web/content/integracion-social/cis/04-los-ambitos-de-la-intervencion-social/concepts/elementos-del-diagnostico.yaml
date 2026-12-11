@@ -1,0 +1,76 @@
+id: cis-04/elementos-del-diagnostico
+section: cis-04/4
+order: 6
+name: Elementos del diagnóstico
+definition: "Componentes que se estudian al diagnosticar: la persona, la institución o contexto social y la demanda."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: a1041e2e81c9d4ece02d30dd3035538b5a35bd62647381a12a2a9eb3f7e1a5b1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/elementos-del-diagnostico/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 85e15abdb0fc3a804f9ffc5adf721b2d837062a2373779b9b83b7ace9215f554
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento del diagnóstico con los aspectos que se estudian en él.
+          pairs:
+              - left: Persona
+                right: Capacidades físicas e intelectuales, motivaciones y aspiraciones
+              - left: Contexto social
+                right: Redes sociales, recursos disponibles y políticas de intervención
+              - left: Demanda
+                right: Ámbito, grado de relevancia, causas y efectos
+          explanation: El diagnóstico estudia a la persona, el contexto social que la rodea y las características de su demanda.
+    - id: cis-04/elementos-del-diagnostico/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 74b97d7967e37dabb8f39bbaf14f341038d45bf0cc53044a5d741150b42fe870
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un diagnóstico social, ¿qué aspectos se recogen al analizar la demanda?
+          options:
+              - text: El ámbito al que se refiere, como salud o vivienda
+                correct: true
+                explanation: El ámbito es uno de los aspectos de la demanda.
+              - text: Las causas y los efectos
+                correct: true
+                explanation: La demanda incluye el estudio de causas y efectos.
+              - text: El historial de resoluciones
+                correct: true
+                explanation: Forma parte de los aspectos de la demanda.
+              - text: Las capacidades físicas e intelectuales
+                correct: false
+                explanation: Corresponden al elemento persona.
+              - text: Las políticas de intervención
+                correct: false
+                explanation: Corresponden al contexto social.
+    - id: cis-04/elementos-del-diagnostico/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 1bbf612dc1188c863e32f8e1a4bf27b3028a8e6caf22603c2d612a5b0c0ebea1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un diagnóstico social atiende tanto a las características de la persona como a las redes sociales y los recursos disponibles en su contexto.
+          correct: true
+          explanation: "Es verdadero: la persona y el contexto social son elementos del diagnóstico."

@@ -1,0 +1,73 @@
+id: cis-04/familias-agregadas-monoparentales-y-hogares-monofiliales
+section: cis-04/2.2
+order: 3
+name: Familias agregadas, monoparentales y hogares monofiliales
+definition: "Formas de convivencia familiar: la familia agregada es una pareja que convive sin matrimonio; la monoparental, un solo progenitor con hijos no emancipados; y el hogar monofilial, hijos adultos que cuidan y mantienen a sus padres longevos."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 37e34ec2d41876826ef3e8dbf933393cc9b0f754df8f70923e9bad3a4e6aa753
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/familias-agregadas-monoparentales-y-hogares-monofiliales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 2f9621fa4674a1e555e4ef8c9115112fc14abcb1a91ef72151b7960c1b115286
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Marta y Luis conviven como pareja desde hace años, pero nunca han formalizado un matrimonio. ¿De qué forma de familia se trata?
+          options:
+              - text: Familia agregada
+                correct: true
+                explanation: Es la pareja que vive junta sin haber formalizado el matrimonio.
+              - text: Familia monoparental
+                correct: false
+                explanation: En ella convive un solo miembro de la pareja con hijos no emancipados.
+              - text: Hogar monofilial
+                correct: false
+                explanation: Se refiere a hijos adultos que cuidan y mantienen a sus padres longevos.
+              - text: Familia reconstruida
+                correct: false
+                explanation: Implica una separación y una nueva relación posterior, algo que el caso no menciona.
+    - id: cis-04/familias-agregadas-monoparentales-y-hogares-monofiliales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 37e34ec2d41876826ef3e8dbf933393cc9b0f754df8f70923e9bad3a4e6aa753
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando unos hijos adultos cuidan y mantienen a sus padres de edad avanzada, se habla de familia monoparental.
+          correct: false
+          explanation: Ese caso es un hogar monofilial. La familia monoparental es la convivencia de un solo miembro de la pareja con hijos no emancipados.
+    - id: cis-04/familias-agregadas-monoparentales-y-hogares-monofiliales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 299b8e8ec38d5a225ac706ad16b955cb0d04f42152547efdcb8eefbc4a49509e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En una familia {{1}}, un padre o una madre convive sin su pareja con hijos que todavía no se han {{2}}.
+          gaps:
+              - monoparental
+              - emancipado
+          distractors:
+              - agregada
+              - casado
+              - reconstruida
+          explanation: La familia monoparental es la convivencia de un solo miembro de la pareja con hijos no emancipados.

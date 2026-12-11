@@ -1,0 +1,77 @@
+id: cis-04/sintomas-al-dejar-de-consumir
+section: cis-04/2.7
+order: 5
+name: Síntomas al dejar de consumir
+definition: "Molestias que aparecen cuando la persona adicta intenta abandonar la droga: varían según la sustancia, con síntomas iniciales sobre todo físicos y otros posteriores como ansiedad, insomnio o percepciones irreales."
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 07b114d37dcc0579b5f528b3a3b9431bcd9c3c844d710e4f055d1837ee0c7795
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/sintomas-al-dejar-de-consumir/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: d3c7c0a5e0c02e8ea777ceadb0d135ce492a862f944f6e7a38f16771f95b97ad
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona adicta intenta dejar de consumir. ¿Cuáles de estas manifestaciones pueden aparecer ya al principio, y no más adelante?
+          options:
+              - text: Náuseas y vómitos
+                correct: true
+                explanation: Forman parte de los síntomas que pueden presentarse al principio.
+              - text: Imaginar o escuchar cosas que no existen
+                correct: false
+                explanation: Puede ocurrir, pero el material lo sitúa más adelante, no al principio.
+              - text: Convulsiones
+                correct: true
+                explanation: Aunque son un síntoma intenso, pueden aparecer desde el principio.
+              - text: Sentirse amenazada
+                correct: false
+                explanation: Esta sensación corresponde a un momento posterior del intento de abandono.
+              - text: Temblor y resequedad en la boca
+                correct: true
+                explanation: Se incluyen entre los síntomas iniciales, que varían según la droga consumida.
+    - id: cis-04/sintomas-al-dejar-de-consumir/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 07b114d37dcc0579b5f528b3a3b9431bcd9c3c844d710e4f055d1837ee0c7795
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los síntomas que aparecen al intentar dejar el consumo son idénticos, sea cual sea la droga que se tomaba.
+          correct: false
+          explanation: "Es falso: los síntomas cambian de acuerdo con la droga que se consumía."
+    - id: cis-04/sintomas-al-dejar-de-consumir/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 55b780c6034dff2376754694c6d5455ca9f96c86855d6e253a7c2aabc92875e0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En una fase posterior al abandono del consumo, la persona puede sentirse {{1}}, escuchar cosas que no {{2}} y ser incapaz de {{3}}.
+          gaps:
+              - amenazada
+              - existen
+              - dormir
+          distractors:
+              - protegida
+              - molestan
+              - comer
+          explanation: Más adelante aparecen la sensación de amenaza, las percepciones de cosas inexistentes y la dificultad para dormir.

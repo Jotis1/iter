@@ -1,0 +1,72 @@
+id: cis-04/factores-de-riesgo-en-el-microsistema-familiar
+section: cis-04/2.3
+order: 2
+name: Factores de riesgo en el microsistema familiar
+definition: Circunstancias del entorno familiar que pueden causar desadaptación social en el menor, como la desestructura, el maltrato, el conflicto, la negligencia o la falta de afecto.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: d565cc3725aaf3575c26557c6de90f5cc41f67ed76aca2957508505b332c3bce
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/factores-de-riesgo-en-el-microsistema-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: d565cc3725aaf3575c26557c6de90f5cc41f67ed76aca2957508505b332c3bce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes situaciones son factores de riesgo para un menor dentro del microsistema familiar?
+          options:
+              - text: La negligencia en el cuidado
+                correct: true
+                explanation: La negligencia figura entre los factores de riesgo familiares.
+              - text: La ausencia de lazos afectivos
+                correct: true
+                explanation: La falta de vínculos afectivos es uno de los factores de riesgo familiares.
+              - text: El diseño urbano que no tiene en cuenta a los menores
+                correct: false
+                explanation: Es un problema de otros contextos sociales, no del microsistema familiar.
+              - text: El acoso por parte de compañeros
+                correct: false
+                explanation: El maltrato entre iguales pertenece a contextos distintos de la familia.
+    - id: cis-04/factores-de-riesgo-en-el-microsistema-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 1611e0d8d09af2aec61acf9cdebec7881ae405fb951c82f6bda624a133166212
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la familia, tanto la falta de disciplina como su exceso pueden ser factores de riesgo para el menor.
+          correct: true
+          explanation: Entre los factores de riesgo familiares se cita la ausencia o el exceso de disciplina.
+    - id: cis-04/factores-de-riesgo-en-el-microsistema-familiar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: cc5316b219c6223ec0ffb54d46b9d2d39e96d14dfb2eae756ffa238222b497c8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Dentro del {{1}} familiar, una relación {{2}} entre progenitores e hijos es uno de los factores que pueden llevar al menor a la desadaptación.
+          gaps:
+              - microsistema
+              - conflictiva
+          distractors:
+              - macrosistema
+              - igualitaria
+          explanation: La dinámica conflictiva entre padres, madres e hijos es un factor de riesgo del microsistema familiar.

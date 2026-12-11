@@ -1,0 +1,73 @@
+id: cis-04/caracteristicas-de-la-persona-adicta
+section: cis-04/2.7
+order: 4
+name: Características de la persona adicta
+definition: Rasgos como el consumo creciente, la dedicación de gran parte del tiempo a la droga, los intentos inútiles de control y el deterioro físico, emocional, social y laboral.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: a5d04bacfbb88cd7244b17536ade8c14716c77092bf6f088d5894d81aad58c7b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/caracteristicas-de-la-persona-adicta/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 77f1a9ad1d52b7f8e0af2141c4c10b6ea5f4ce1bc1c165176b294162108f680c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones describen correctamente a una persona adicta a las drogas?
+          options:
+              - text: Con el tiempo consume en mayores cantidades o durante periodos más largos de lo que pretendía al principio
+                correct: true
+                explanation: "Es correcto: el consumo se vuelve más frecuente y supera en cantidad o duración lo que la persona pretendía inicialmente."
+              - text: Dedica la mayor parte de su tiempo a obtener la droga, consumirla o reponerse de sus efectos
+                correct: true
+                explanation: "Es correcto: la mayor parte de su tiempo gira en torno a conseguir la droga, consumirla o recuperarse de sus efectos."
+              - text: Su salud y su comportamiento se alteran siempre de inmediato y del mismo modo con cualquier droga
+                correct: false
+                explanation: "A veces las alteraciones no son inmediatas ni iguales: dependen del tipo de droga, la cantidad y la frecuencia de consumo."
+              - text: Queda necesariamente fuera de la vida social y estigmatizada, sea cual sea la sustancia que consuma
+                correct: false
+                explanation: Muchas personas adictas a sustancias como el alcohol o la cocaína siguen integradas en la sociedad, incluso sin ser estigmatizadas.
+    - id: cis-04/caracteristicas-de-la-persona-adicta/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 9a0de803864f179fb55be181b869652966604879a600581105b3c92a884768ac
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una persona adicta a las drogas se alteran la forma de ser, el comportamiento y la salud física y mental, aunque esos cambios no siempre son inmediatos ni se dan de la misma manera.
+          correct: true
+          explanation: "Es verdadero: la adicción altera la forma de ser, el comportamiento y la salud física y mental, pero no siempre de inmediato ni del mismo modo, ya que depende del tipo de droga, de la cantidad y de la frecuencia de consumo."
+    - id: cis-04/caracteristicas-de-la-persona-adicta/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: c1f8c4079b6ea1e1f8ec5299d6f260572bfc9b70c988cefd0f4c116db28c475b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada ámbito de la persona adicta con la consecuencia que sufre.
+          pairs:
+              - left: Cerebro, corazón e hígado
+                right: En general, resultan dañados de forma irreparable
+              - left: Vida emocional
+                right: Inestabilidad e inmadurez
+              - left: Actividades escolares y laborales
+                right: Se trastornan
+          explanation: La adicción tiene consecuencias físicas, emocionales y en las actividades cotidianas.

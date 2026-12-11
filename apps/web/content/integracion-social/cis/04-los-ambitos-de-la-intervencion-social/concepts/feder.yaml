@@ -1,0 +1,73 @@
+id: cis-04/feder
+section: cis-04/3.2
+order: 4
+name: FEDER
+definition: Federación de Enfermedades Raras, que trabaja de forma integral con las familias con enfermedades raras mediante proyectos y servicios para mejorar su calidad de vida.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: c10f4e85ca7c8f885544dd0686bfd4eb488b47eeb6410c347eee9c4087e75f9f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/feder/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: c10f4e85ca7c8f885544dd0686bfd4eb488b47eeb6410c347eee9c4087e75f9f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones describen correctamente la labor de la entidad FEDER?
+          options:
+              - text: Trabaja de forma integral con las familias
+                correct: true
+                explanation: Según el material, FEDER trabaja de forma integral con las familias con enfermedades raras.
+              - text: Desarrolla proyectos y servicios para mejorar la calidad de vida de quienes atiende
+                correct: true
+                explanation: Los proyectos y servicios son los medios que utiliza, y están destinados a mejorar la calidad de vida de las familias.
+              - text: Se dirige a las personas con enfermedad mental y a sus familias
+                correct: false
+                explanation: Ese es el ámbito de FEAFES. FEDER trabaja con las familias con enfermedades raras.
+              - text: Centra su intervención en la persona afectada y deja fuera a su familia
+                correct: false
+                explanation: "La familia está en el centro de su labor: FEDER trabaja de forma integral con las familias."
+    - id: cis-04/feder/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: c10f4e85ca7c8f885544dd0686bfd4eb488b47eeb6410c347eee9c4087e75f9f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: FEDER ofrece un trabajo de carácter {{1}} dirigido a las familias que conviven con enfermedades {{2}}.
+          gaps:
+              - integral
+              - raras
+          distractors:
+              - parcial
+              - mentales
+              - crónicas
+          explanation: FEDER trabaja de forma integral con las familias con enfermedades raras.
+    - id: cis-04/feder/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: c10f4e85ca7c8f885544dd0686bfd4eb488b47eeb6410c347eee9c4087e75f9f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: FEDER es la federación que centra su trabajo en las personas con discapacidad visual.
+          correct: false
+          explanation: "Es falso: FEDER es la Federación de Enfermedades Raras y trabaja con las familias afectadas por ellas."

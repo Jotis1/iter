@@ -1,0 +1,78 @@
+id: cis-04/la-drogadiccion-como-proceso
+section: cis-04/2.7
+order: 2
+name: La drogadicción como proceso
+definition: Transformación individual gradual en la que la persona va perdiendo el control sobre su consumo, este desplaza otras actividades y aparecen conductas antisociales y autodestructivas.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: fe5f53f8bbc9aed3769918ef94a13b348beb724ca85a7055ad5d56367d49ee90
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/la-drogadiccion-como-proceso/test-1
+      type: test
+      status: draft
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: fe5f53f8bbc9aed3769918ef94a13b348beb724ca85a7055ad5d56367d49ee90
+      review:
+          verdict: rejected
+          reasons:
+              - "La opción «El consumo ocupa cada vez más espacio, pero deja al margen el trabajo y la familia» es ambigua: «deja al margen» puede leerse como «aparta o desplaza el trabajo y la familia», que según el material es verdadero."
+              - Una opción marcada como incorrecta no es claramente falsa. Conviene redactarla, por ejemplo, como «no afecta al trabajo ni a la familia».
+      data:
+          question: ¿Cuáles de estas afirmaciones describen correctamente el proceso de la drogadicción?
+          options:
+              - text: Se va gestando como una transformación de la propia persona, no de un momento a otro
+                correct: true
+                explanation: "Es correcta: la drogadicción no aparece súbitamente, sino que conlleva una transformación individual."
+              - text: Puede desembocar en conductas contrarias a la convivencia y dañinas para uno mismo
+                correct: true
+                explanation: "Es correcta: la transformación termina haciendo que la persona desarrolle conductas antisociales y autodestructivas."
+              - text: Se desarrolla solo en quienes ya se encontraban en situación de exclusión social
+                correct: false
+                explanation: Muchas personas adictas a sustancias como el alcohol o la cocaína se encuentran integradas en la sociedad.
+              - text: El consumo ocupa cada vez más espacio, pero deja al margen el trabajo y la familia
+                correct: false
+                explanation: El consumo va desplazando otras actividades, entre ellas el trabajo, las relaciones familiares y personales y el ocio.
+              - text: La persona suele frenarlo por sí misma en cuanto se propone controlar el consumo
+                correct: false
+                explanation: La persona va perdiendo progresivamente el control y sus esfuerzos por controlar o interrumpir el consumo resultan inútiles.
+    - id: cis-04/la-drogadiccion-como-proceso/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: e837fb6767276b1563371f47cb30d8bbd5ad556f41a2119fa6ca4e8315260ef5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: A medida que avanza la adicción, el consumo va desplazando actividades como el trabajo, las relaciones familiares o el ocio.
+          correct: true
+          explanation: "Es verdadero: estas actividades resultan incompatibles con la adicción y el consumo las va desplazando."
+    - id: cis-04/la-drogadiccion-como-proceso/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 70218539c9e15da628e85c06d943e17f86f56d90b20ac880d91dd93bcb9874fc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien desarrolla una adicción va perdiendo de manera {{1}} el {{2}} sobre lo que consume.
+          gaps:
+              - progresiva
+              - control
+          distractors:
+              - repentina
+              - interés
+              - gasto
+          explanation: La adicción es un proceso en el que la persona pierde gradualmente el control sobre su consumo.

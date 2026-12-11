@@ -1,0 +1,73 @@
+id: cis-04/guia-practica-de-la-dependencia
+section: cis-04/3.3
+order: 4
+name: Guía práctica de la dependencia
+definition: Guía de la Comunidad de Madrid que informa sobre la implantación, desarrollo, ejecución, aplicación y cumplimiento de la Ley de la Dependencia para resolver dudas.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 24
+    quote_sha256: d80f09eb94725916c6086d1f143585f9a84e4711bba0c87588c83dcb24ac6950
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/guia-practica-de-la-dependencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: d80f09eb94725916c6086d1f143585f9a84e4711bba0c87588c83dcb24ac6950
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Con qué finalidad se diseñó la Guía práctica de la dependencia de la Comunidad de Madrid?
+          options:
+              - text: Para informar sobre cómo se aplica y se cumple la Ley de la Dependencia y resolver las dudas que surjan
+                correct: true
+                explanation: La guía informa de la implantación, desarrollo, ejecución, aplicación y cumplimiento de la ley, con el objetivo de disipar dudas.
+              - text: Para establecer normas propias de la Comunidad de Madrid que amplíen la Ley de la Dependencia
+                correct: false
+                explanation: "Es una guía informativa sobre la ley: el material no le atribuye la función de crear normas ni de ampliarla."
+              - text: Para desarrollar políticas de envejecimiento activo y de protección a las personas en situación de dependencia
+                correct: false
+                explanation: El material relaciona esas competencias con el IMSERSO, no con la guía.
+              - text: Para coordinar a las asociaciones que defienden los derechos de las personas en situación de dependencia
+                correct: false
+                explanation: "La guía no coordina entidades: su función es informar sobre la Ley de la Dependencia."
+    - id: cis-04/guia-practica-de-la-dependencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: d80f09eb94725916c6086d1f143585f9a84e4711bba0c87588c83dcb24ac6950
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La guía madrileña sobre dependencia informa tanto de la implantación de la ley como de su cumplimiento.
+          correct: true
+          explanation: "Es verdadero: abarca la implantación, el desarrollo, la ejecución, la aplicación y el cumplimiento de la Ley de la Dependencia."
+    - id: cis-04/guia-practica-de-la-dependencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 860354e52c23dd1efc31852d81562e9f4fb31b817ce12f1b2d40994ef0468a0e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La guía práctica elaborada en la {{1}} pretende resolver las {{2}} que puedan surgir en torno a la Ley de la Dependencia.
+          gaps:
+              - Comunidad de Madrid
+              - dudas
+          distractors:
+              - Comunidad de Andalucía
+              - denuncias
+              - subvenciones
+          explanation: Es la guía de la Comunidad de Madrid y su objetivo es disipar las dudas que puedan surgir sobre la ley.

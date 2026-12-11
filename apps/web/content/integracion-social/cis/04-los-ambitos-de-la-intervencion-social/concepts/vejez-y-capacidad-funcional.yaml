@@ -1,0 +1,73 @@
+id: cis-04/vejez-y-capacidad-funcional
+section: cis-04/2.1
+order: 1
+name: Vejez y capacidad funcional
+definition: La vejez es un proceso progresivo de cambios ligados al paso del tiempo que reduce la capacidad funcional de la persona, tanto en el plano fisiológico como en el intelectual.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 738cde2731e9fa65d0415bf33741ca073b7bb4874eab8631a96ffe26b5242bbd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/vejez-y-capacidad-funcional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 1f8a79696f2b5e278d6d0ff020d55ee83939f1f7c927fe2f6fc8bad7402824a2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos cambios propios de la vejez corresponden al nivel intelectual?
+          options:
+              - text: Déficits en el razonamiento aritmético
+                correct: true
+                explanation: El razonamiento aritmético figura entre los déficits de nivel intelectual.
+              - text: Déficits en la memoria visual inmediata
+                correct: true
+                explanation: La memoria visual inmediata es una de las capacidades intelectuales afectadas.
+              - text: Deterioro de las habilidades perceptivo-motrices
+                correct: false
+                explanation: Es un cambio de nivel fisiológico.
+              - text: Acentuación de enfermedades crónicas
+                correct: false
+                explanation: Pertenece al nivel fisiológico, no al intelectual.
+    - id: cis-04/vejez-y-capacidad-funcional/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 1f8a79696f2b5e278d6d0ff020d55ee83939f1f7c927fe2f6fc8bad7402824a2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "La pérdida de capacidades propia de la vejez es solo corporal: funciones como la percepción o la memoria no se ven afectadas."
+          correct: false
+          explanation: También hay déficits intelectuales, entre ellos en percepción y en memoria visual inmediata.
+    - id: cis-04/vejez-y-capacidad-funcional/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 9da0f08a9392f5b4daa8dcb8fb1cbfe81bfe0fa8d7a41ffbc363f0fc9bacbbe7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El envejecimiento reduce la capacidad {{1}} de la persona, con pérdidas tanto corporales como mentales. Dentro de ellas, el deterioro de las habilidades perceptivo-motrices corresponde al nivel {{2}}.
+          gaps:
+              - funcional
+              - fisiológico
+          distractors:
+              - económico
+              - cultural
+              - social
+          explanation: Según el material, la vejez supone una reducción de la capacidad funcional del individuo, y el deterioro de las habilidades perceptivo-motrices se sitúa en el nivel fisiológico.

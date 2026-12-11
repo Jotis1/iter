@@ -1,0 +1,73 @@
+id: cis-04/integracion-en-la-educacion-y-la-sanidad
+section: cis-04/2.4
+order: 2
+name: Integración en la educación y la sanidad
+definition: Acceso de la población inmigrante a la escuela, que puede requerir apoyos añadidos para sus hijos e hijas, y a la atención sanitaria en igualdad de condiciones que la población española.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: e6a3c6c558c1960a4228c98ce8d1eb6869c5a7c335e687f07a14f61fec533bf9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/integracion-en-la-educacion-y-la-sanidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 74eb47be21da30ec3b7a2bd701b82bbee5208d42e8e5fd3f17f2b71ab94621ae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué motivos pueden necesitar algunos hijos e hijas de inmigrantes un esfuerzo pedagógico suplementario?
+          options:
+              - text: Por los problemas con la lengua
+                correct: true
+                explanation: La lengua es una de las dos causas que señala el material.
+              - text: Por déficits en el ambiente cultural familiar
+                correct: true
+                explanation: Es la otra causa que justifica una dotación complementaria.
+              - text: Por tener menos capacidad intelectual que el resto del alumnado
+                correct: false
+                explanation: El material no atribuye la necesidad a la capacidad, sino a la lengua y al ambiente cultural familiar.
+              - text: Por estar obligados a asistir a escuelas separadas
+                correct: false
+                explanation: No se plantea ninguna separación, sino una escuela que eduque para la convivencia y la interculturalidad.
+    - id: cis-04/integracion-en-la-educacion-y-la-sanidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: e6a3c6c558c1960a4228c98ce8d1eb6869c5a7c335e687f07a14f61fec533bf9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas inmigrantes extranjeras han de tener derecho a la atención sanitaria en las mismas condiciones que las personas españolas.
+          correct: true
+          explanation: El material defiende la igualdad de condiciones en la atención sanitaria.
+    - id: cis-04/integracion-en-la-educacion-y-la-sanidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: c68b117663b5f17da5b0bd6391fa090e754722a747d407716c83ba2c744fb6dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La integración educativa requiere una escuela que eduque para la {{1}}, la tolerancia y el respeto a la {{2}}.
+          gaps:
+              - convivencia
+              - interculturalidad
+          distractors:
+              - competencia
+              - uniformidad
+              - segregación
+          explanation: El material pide una escuela eficaz que eduque para la convivencia, la tolerancia y el respeto a la interculturalidad.

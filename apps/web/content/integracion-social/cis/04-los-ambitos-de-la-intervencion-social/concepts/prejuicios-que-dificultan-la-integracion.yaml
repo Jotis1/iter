@@ -1,0 +1,74 @@
+id: cis-04/prejuicios-que-dificultan-la-integracion
+section: cis-04/2.4
+order: 4
+name: Prejuicios que dificultan la integración
+definition: Ideas que perjudican a todo el colectivo, como que las personas inmigrantes quitan empleos o que se identifican con la delincuencia, y que obstaculizan su inserción en la sociedad de acogida.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 9ada94a378ea080a4b504465363e3f01af299c819df3e593192969bc2cc9ebd6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/prejuicios-que-dificultan-la-integracion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 9ada94a378ea080a4b504465363e3f01af299c819df3e593192969bc2cc9ebd6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué consecuencias tiene la idea de que las personas inmigrantes restan puestos de trabajo a la población local?
+          options:
+              - text: Aumenta la xenofobia y el racismo
+                correct: true
+                explanation: Es uno de los efectos que el material atribuye a esta idea falsa.
+              - text: Dificulta el proceso de integración
+                correct: true
+                explanation: El rechazo que genera la idea obstaculiza la integración.
+              - text: Mejora la información sobre las oportunidades laborales
+                correct: false
+                explanation: Se trata de una idea falsa, que no aporta información transparente sobre el mercado laboral.
+              - text: Favorece que se les ofrezcan contratos estables
+                correct: false
+                explanation: El material no le atribuye ninguna mejora, sino más rechazo y dificultades.
+    - id: cis-04/prejuicios-que-dificultan-la-integracion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 5f2cbe6b7924d65697dbc60be80d3a7d525ff419193a538bc1fb5cb1480f4d37
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Es correcto identificar a todo el colectivo inmigrante con la delincuencia, ya que esa asociación facilita diseñar su inserción social.
+          correct: false
+          explanation: El material señala que esa identificación la promueven algunos grupos ultraderechistas o xenófobos y que dificulta la integración e inserción.
+    - id: cis-04/prejuicios-que-dificultan-la-integracion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 1ec360a7f2bbf133aa4cf79711b33d55bda593ccadac9b7ea80ac6f00158d10e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El prejuicio que vincula inmigración y delincuencia consiste en atribuir a {{1}} lo que corresponde solo a {{2}}, y con ello se perjudica la {{3}} de estas personas en la sociedad de acogida.
+          gaps:
+              - todo el colectivo
+              - algunos de sus miembros
+              - integración
+          distractors:
+              - quienes no tienen papeles
+              - las mafias organizadas
+              - regularización
+          explanation: Según el material, la relación se da entre algunos inmigrantes y la delincuencia, pero ciertos grupos ultraderechistas o xenófobos tienden a identificar con delincuentes a todo el colectivo, no solo a quienes carecen de papeles. El efecto que se señala es que dificulta su integración e inserción en la sociedad de acogida, no su regularización.

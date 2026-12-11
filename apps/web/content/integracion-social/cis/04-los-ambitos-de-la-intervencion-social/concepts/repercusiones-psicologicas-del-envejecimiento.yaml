@@ -1,0 +1,73 @@
+id: cis-04/repercusiones-psicologicas-del-envejecimiento
+section: cis-04/2.1
+order: 2
+name: Repercusiones psicológicas del envejecimiento
+definition: Reacciones que surgen cuando la persona mayor percibe sus pérdidas físicas e intelectuales, como inseguridad, depresión, regresión o dificultad para crear nuevas relaciones.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: f1f7c5a4537ac0fa75595affa76ddeef0a5277286fcb18171ddbe0bbb6831894
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/repercusiones-psicologicas-del-envejecimiento/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: ade891a1e4ff9858a48762753eae4554abcec658a0728685b8d1156931adbe66
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas reacciones puede presentar una persona mayor a raíz de sus pérdidas físicas e intelectuales?
+          options:
+              - text: Regresión
+                correct: true
+                explanation: Es una de las reacciones negativas ante la angustia y la frustración que provocan las pérdidas, junto con la depresión.
+              - text: Dificultad para entablar nuevas relaciones significativas
+                correct: true
+                explanation: Las pérdidas pueden hacer que le cueste crear vínculos nuevos e incluso que se resista a hacer amistades.
+              - text: Búsqueda activa de nuevas amistades para compensar lo que ha perdido
+                correct: false
+                explanation: El material señala que a veces aparece una fuerte resistencia a abordar nuevas amistades.
+              - text: Falta de conciencia del propio deterioro, que la protege de sentirse insegura
+                correct: false
+                explanation: La persona mayor sí tiene conciencia de sus pérdidas crecientes, y eso le produce un gran sentimiento de inseguridad.
+    - id: cis-04/repercusiones-psicologicas-del-envejecimiento/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: f1f7c5a4537ac0fa75595affa76ddeef0a5277286fcb18171ddbe0bbb6831894
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Parte del malestar psicológico en la vejez nace de que la persona se da cuenta de las capacidades que va perdiendo.
+          correct: true
+          explanation: Ser consciente de las pérdidas físicas e intelectuales crecientes provoca problemas psicológicos e inseguridad.
+    - id: cis-04/repercusiones-psicologicas-del-envejecimiento/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: f1f7c5a4537ac0fa75595affa76ddeef0a5277286fcb18171ddbe0bbb6831894
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando la persona mayor toma {{1}} de lo que va perdiendo en lo físico y lo intelectual, experimenta una gran {{2}}.
+          gaps:
+              - conciencia
+              - inseguridad
+          distractors:
+              - distancia
+              - autonomía
+              - indiferencia
+          explanation: Es la conciencia de las pérdidas la que produce un fuerte sentimiento de inseguridad.

@@ -1,0 +1,73 @@
+id: cis-04/necesidades-basicas-del-menor
+section: cis-04/2.3
+order: 4
+name: Necesidades básicas del menor
+definition: Necesidades físico-biológicas, cognitivas y emocionales y sociales que pueden quedar sin cubrir cuando el entorno presenta factores de riesgo.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: 8f761fbde6e6b47f96d2aa61af9b435ad46de92620578e855f8df905ad8cabff
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/necesidades-basicas-del-menor/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: dc7d59830528ccc08b88e21c7b61ac61e1cdbececcadfd1c1231dabc7e936942
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada necesidad del menor con el grupo al que pertenece.
+          pairs:
+              - left: Protección ante riesgos
+                right: Físico-biológicas
+              - left: Estimulación sensorial
+                right: Cognitivas
+              - left: Seguridad emocional
+                right: Emocionales y sociales
+          explanation: "Las necesidades básicas del menor se agrupan en tres tipos: las físico-biológicas, como la protección ante riesgos; las cognitivas, como la estimulación sensorial; y las emocionales y sociales, como la seguridad emocional."
+    - id: cis-04/necesidades-basicas-del-menor/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: a751cf366a5f537d7149e9f0550ce8f29d0229557f0d17ed8213c4280e916111
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes necesidades del menor son emocionales y sociales?
+          options:
+              - text: Interacción lúdica
+                correct: true
+                explanation: Figura entre las necesidades emocionales y sociales.
+              - text: Participación y autonomía progresiva
+                correct: true
+                explanation: Forma parte de las necesidades emocionales y sociales.
+              - text: Estimulación sensorial
+                correct: false
+                explanation: Es una necesidad cognitiva.
+              - text: Sueño
+                correct: false
+                explanation: Es una necesidad físico-biológica.
+    - id: cis-04/necesidades-basicas-del-menor/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 8f761fbde6e6b47f96d2aa61af9b435ad46de92620578e855f8df905ad8cabff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un menor que vive en un entorno con factores de riesgo está en riesgo social, entre otras razones porque puede no tener cubiertas sus necesidades básicas.
+          correct: true
+          explanation: La pertenencia a un entorno con factores de riesgo sitúa al menor en riesgo social, ya que sus necesidades básicas pueden quedar sin cubrir.

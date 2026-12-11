@@ -1,0 +1,73 @@
+id: cis-04/modelo-de-resolucion-de-problemas
+section: cis-04/4.1
+order: 2
+name: Modelo de resolución de problemas
+definition: Modelo de Kaufman (1988) que analiza las discrepancias entre lo real y lo ideal y explora los principales problemas percibidos por los destinatarios para orientar la intervención hacia su resolución.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: a53a8b56871d432bf4b42d027b36c96f203233f0c47e6799dea35e6908656c36
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/modelo-de-resolucion-de-problemas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 76649183b216f335728bb6e1fd6150922e4b0d5967419c69e8152cab4b1496f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es la finalidad del modelo de resolución de problemas de Kaufman?
+          options:
+              - text: Explorar los principales problemas que perciben los destinatarios, para orientar la intervención a resolverlos
+                correct: true
+                explanation: "Esa es su finalidad: partir de los problemas percibidos por los destinatarios y proveer estrategias para resolverlos."
+              - text: Hacer un inventario de los recursos de una organización, sin entrar en sus problemas
+                correct: false
+                explanation: El modelo se centra en explorar problemas y buscar estrategias para resolverlos, no solo en inventariar recursos.
+              - text: Describir la situación social sin proponer ninguna intervención posterior
+                correct: false
+                explanation: El diagnóstico busca que las intervenciones consiguientes se orienten a resolver los problemas.
+              - text: Explorar solo los problemas que perciben quienes realizan el diagnóstico
+                correct: false
+                explanation: Los problemas que se exploran son los percibidos por los destinatarios de la acción diagnóstica.
+    - id: cis-04/modelo-de-resolucion-de-problemas/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 89980d01b50ab80f82c9e9212cd7272d59f64a949aaef871648051b65f621368
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento de la determinación de necesidades en este modelo con lo que le corresponde.
+          pairs:
+              - left: Participantes en la planificación
+                right: Realizadores y destinatarios
+              - left: Discrepancias
+                right: Distancia entre lo que es y lo que debería ser
+              - left: Priorización de necesidades
+                right: Proceso que se desarrolla en varias fases
+          explanation: "En la determinación de necesidades surgen tres elementos: quiénes participan, qué discrepancias existen y cómo se priorizan las necesidades mediante fases."
+    - id: cis-04/modelo-de-resolucion-de-problemas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: a53a8b56871d432bf4b42d027b36c96f203233f0c47e6799dea35e6908656c36
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El modelo de Kaufman estudia solo la situación real, sin compararla con ninguna situación ideal o deseable.
+          correct: false
+          explanation: El modelo se fundamenta precisamente en analizar las discrepancias, entendidas como diferencias entre lo real y lo ideal.

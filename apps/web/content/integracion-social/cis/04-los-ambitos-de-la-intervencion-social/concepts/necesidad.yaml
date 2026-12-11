@@ -1,0 +1,73 @@
+id: cis-04/necesidad
+section: cis-04/4
+order: 2
+name: Necesidad
+definition: Todo aquello que difiere entre lo que realmente es y lo que se cree, se percibe o debería ser.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 749d0b8a966966ba79525c097b95f47907dc5640b359546e408c8b4d4a7b772a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/necesidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 749d0b8a966966ba79525c097b95f47907dc5640b359546e408c8b4d4a7b772a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Si una necesidad es una diferencia entre lo que es y lo que se percibe o debería ser, ¿en qué casos hay una necesidad?
+          options:
+              - text: Un barrio debería contar con transporte adaptado y no lo tiene
+                correct: true
+                explanation: Hay diferencia entre lo que realmente es y lo que debería ser.
+              - text: Los vecinos perciben una atención sanitaria distinta de la que realmente se presta
+                correct: true
+                explanation: La diferencia entre lo real y lo percibido también entra en la definición.
+              - text: Un servicio funciona tal como debería y así lo perciben sus usuarios
+                correct: false
+                explanation: No hay diferencia entre lo que es, lo que se percibe y lo que debería ser.
+              - text: Una entidad dispone de todos los recursos que debería tener
+                correct: false
+                explanation: La situación real coincide con la que debería darse, así que no hay discrepancia.
+    - id: cis-04/necesidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 749d0b8a966966ba79525c097b95f47907dc5640b359546e408c8b4d4a7b772a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una necesidad puede consistir en una diferencia entre la situación real y la forma en que se percibe, no solo respecto a cómo debería ser.
+          correct: true
+          explanation: "Es verdadero: la definición compara lo que realmente es con lo que se cree, se percibe o debería ser."
+    - id: cis-04/necesidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 749d0b8a966966ba79525c097b95f47907dc5640b359546e408c8b4d4a7b772a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Detectar una necesidad supone encontrar una {{1}} entre la situación {{2}} y la que se cree, se percibe o tendría que darse.
+          gaps:
+              - diferencia
+              - real
+          distractors:
+              - coincidencia
+              - imaginaria
+              - solución
+          explanation: La necesidad es aquello que difiere entre lo que realmente es y lo que se cree, percibe o debería ser.

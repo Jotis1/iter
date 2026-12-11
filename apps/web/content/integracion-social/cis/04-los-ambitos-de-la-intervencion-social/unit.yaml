@@ -1,0 +1,12 @@
+id: cis-04
+number: 4
+title: Los ámbitos de la intervención social
+material:
+    file: CIS_04_Contenidos_VI.pdf
+    sha256: 5a3767305d37f30a2d100b08aa090000a0433579a81881e1dedb60a088073e45
+generation:
+    model: claude-sonnet-5-5
+    verifier: claude-sonnet-5-5
+    claude_code: 2.1.345
+    pipeline: 0.2.0
+    date: 2026-12-11

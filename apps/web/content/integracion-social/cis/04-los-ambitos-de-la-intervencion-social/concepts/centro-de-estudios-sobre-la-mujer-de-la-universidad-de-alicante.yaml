@@ -1,0 +1,74 @@
+id: cis-04/centro-de-estudios-sobre-la-mujer-de-la-universidad-de-alicante
+section: cis-04/3.4
+order: 3
+name: Centro de estudios sobre la mujer de la Universidad de Alicante
+definition: Espacio universitario de reflexión y actuación sobre género, desde una perspectiva abierta, crítica y acorde con las necesidades sociales de igualdad entre los sexos.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 346ad9c66e924503f945edeaa376349ff3767367e8a7214e35fe35cf13c8c16d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/centro-de-estudios-sobre-la-mujer-de-la-universidad-de-alicante/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 346ad9c66e924503f945edeaa376349ff3767367e8a7214e35fe35cf13c8c16d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se define el Centro de estudios sobre la mujer de la Universidad de Alicante?
+          options:
+              - text: Como un espacio de reflexión y actuación sobre género
+                correct: true
+                explanation: Así se presenta el centro, con una perspectiva abierta y crítica.
+              - text: Como una federación de asociaciones que asesora en separaciones
+                correct: false
+                explanation: Esa descripción corresponde a la Federación de mujeres separadas y divorciadas.
+              - text: Como una federación centrada en las mujeres del ámbito rural
+                correct: false
+                explanation: Esa es la Federación de Asociaciones de Mujeres Rurales.
+              - text: Como una oficina de tramitación de ayudas económicas
+                correct: false
+                explanation: El material no le atribuye la gestión de ayudas económicas.
+    - id: cis-04/centro-de-estudios-sobre-la-mujer-de-la-universidad-de-alicante/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9ec1be6195de72e3a5ed32f4004d9f44ce6f1cec64fac6f94c1c8b46d5ee93a9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para el Centro de estudios sobre la mujer de la Universidad de Alicante, el avance de los derechos de las mujeres va ligado al de los derechos de toda la sociedad.
+          correct: true
+          explanation: "Es verdadero: el centro parte de que el desarrollo de los derechos de las mujeres pasa por el de los derechos de la sociedad en su conjunto."
+    - id: cis-04/centro-de-estudios-sobre-la-mujer-de-la-universidad-de-alicante/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 346ad9c66e924503f945edeaa376349ff3767367e8a7214e35fe35cf13c8c16d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Este centro universitario combina la {{1}} y la actuación en torno al {{2}}, con una mirada abierta y {{3}}.
+          gaps:
+              - reflexión
+              - género
+              - crítica
+          distractors:
+              - asistencia
+              - empleo rural
+              - neutral
+          explanation: El centro se define como un espacio de reflexión y actuación sobre género, desde una perspectiva abierta y crítica.

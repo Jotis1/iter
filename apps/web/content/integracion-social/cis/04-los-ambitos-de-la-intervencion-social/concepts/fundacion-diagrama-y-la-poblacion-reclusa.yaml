@@ -1,0 +1,73 @@
+id: cis-04/fundacion-diagrama-y-la-poblacion-reclusa
+section: cis-04/3.6
+order: 3
+name: Fundación Diagrama y la población reclusa
+definition: Entidad que desarrolla proyectos y programas de intervención en el ámbito penitenciario, en sus sedes, en las prisiones o en Centros de Inserción Social, en colaboración con Instituciones Penitenciarias.
+status: reviewed
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: a66573602f7702e228d176c471f4eec908deadbaba32f76e42233872c125321b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-04/fundacion-diagrama-y-la-poblacion-reclusa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: e4f32f98b6a1d783b810e7ddda462f5e626b6fa27c1164da953f51f66e1e0b2b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: La Fundación Diagrama desarrolla programas de intervención en el ámbito penitenciario. ¿Con qué organismo realiza siempre esta labor en estrecha colaboración y con el que ha establecido convenios?
+          options:
+              - text: La Secretaría General de Instituciones Penitenciarias, del Ministerio del Interior
+                correct: true
+                explanation: Es el organismo con el que la Fundación trabaja siempre en estrecha colaboración y con el que ha establecido distintos convenios.
+              - text: La Dirección General de Reinserción Penitenciaria, del Ministerio de Justicia
+                correct: false
+                explanation: El material sitúa al organismo colaborador en el Ministerio del Interior, no en el de Justicia.
+              - text: Los Juzgados de Vigilancia Penitenciaria, del Poder Judicial
+                correct: false
+                explanation: "El material no los señala como colaboradores: indica un organismo del Ministerio del Interior."
+              - text: La Fiscalía de Vigilancia Penitenciaria, de la Fiscalía General del Estado
+                correct: false
+                explanation: "El material no la menciona: la colaboración es con la Secretaría General de Instituciones Penitenciarias."
+    - id: cis-04/fundacion-diagrama-y-la-poblacion-reclusa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 919f628730958c8b6f36b9c341dccdae59a371640c718b6f86ea9b9cca55085a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Fundación Diagrama realiza sus programas penitenciarios exclusivamente en sus propias sedes, sin intervenir dentro de las prisiones.
+          correct: false
+          explanation: "Es falso: los programas se desarrollan en las sedes de la Fundación y también en las dependencias de prisión o en sus Centros de Inserción Social."
+    - id: cis-04/fundacion-diagrama-y-la-poblacion-reclusa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: a66573602f7702e228d176c471f4eec908deadbaba32f76e42233872c125321b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La intervención de la Fundación Diagrama se sitúa en el ámbito de las instituciones {{1}} y puede desarrollarse, entre otros lugares, en Centros de {{2}} Social.
+          gaps:
+              - penitenciarias
+              - Inserción
+          distractors:
+              - educativas
+              - Acogida
+              - sanitarias
+          explanation: Diagrama interviene en el ámbito de las instituciones penitenciarias, y uno de los lugares donde lo hace son los Centros de Inserción Social.

@@ -1,0 +1,68 @@
+id: cis-04/fases-de-la-priorizacion-de-necesidades
+section: cis-04/4.1
+order: 3
+name: Fases de la priorización de necesidades
+definition: "Pasos que se siguen para priorizar necesidades en el modelo de resolución de problemas: comienzan con la decisión de planificar una organización social determinada y continúan con la identificación de síntomas de problemas."
+status: draft
+source:
+    file: CIS_04_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: 28bddbffa8bdf94a5093b9f4cc48d2933779515919eb476143e761f1a0a95684
+review:
+    verdict: rejected
+    reasons:
+        - La definición solo recoge las dos primeras de las ocho fases (a-h) y no permite entender en qué consiste la priorización.
+        - "Omite lo central: determinar condiciones existentes y requeridas, conciliar discrepancias, asignar prioridades entre ellas y elegir sobre cuáles actuar."
+        - La cita corta la enumeración tras la fase b, a media idea.
+activities:
+    - id: cis-04/fases-de-la-priorizacion-de-necesidades/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 33e82a34cbaff07d1ad27cec8f0b2c46602500255cc0a9e8c61da59b00046675
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena las primeras fases de la priorización de necesidades, desde la que se realiza antes hasta la que se realiza después.
+          items:
+              - Decidir planificar una organización social determinada
+              - Identificar los síntomas de problemas
+              - Determinar el ámbito de la planificación en la organización elegida
+          explanation: Primero se toma la decisión de planificar, después se identifican los síntomas de problemas y a continuación se delimita el ámbito de la planificación.
+    - id: cis-04/fases-de-la-priorizacion-de-necesidades/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 8c962fc6e6bfc9e235f6d9ad4207fac8c87e9057857c4bcaf1d6a7e5c48967af
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo de resolución de problemas, tras elegir las prioridades se busca que el diagnóstico de necesidades se mantenga como un sistema constante.
+          correct: true
+          explanation: Después de asignar prioridades, la última fase consiste en garantizar que el proceso de diagnóstico sea un sistema constante.
+    - id: cis-04/fases-de-la-priorizacion-de-necesidades/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_04_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: c1486b82fc97acb9340ac4ddbfc65ead3bf5ad2dcf59e27d8795558af06c8453
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Antes de fijar prioridades, se establecen las condiciones que hay y las {{1}}, y después se procura {{2}} las posibles diferencias entre quienes participan en la planificación.
+          gaps:
+              - requeridas
+              - conciliar
+          distractors:
+              - heredadas
+              - ocultar
+              - presupuestadas
+          explanation: Primero se determinan las condiciones existentes y las requeridas, y luego se concilian las discrepancias entre los participantes.
