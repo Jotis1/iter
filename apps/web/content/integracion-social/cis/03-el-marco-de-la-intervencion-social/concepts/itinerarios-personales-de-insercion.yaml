@@ -1,0 +1,73 @@
+id: cis-03/itinerarios-personales-de-insercion
+section: cis-03/2.2
+order: 2
+name: Itinerarios personales de inserción
+definition: Marco de la intervención sociolaboral en el que se coordinan las actuaciones sociales y laborales y se combinan recursos para motivar a la persona, hacerla participar, aumentar su empleabilidad y lograr su inserción laboral.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: b879bd41f9085eae72ced8e4247e8d995d84f9ba152c587f26f8371400f784c5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/itinerarios-personales-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 8956a1c583c49acd4631aeb03c2b3b1c6943ae876cf38908159d0070b6199b40
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos tiene una intervención sociolaboral organizada en itinerarios personales?
+          options:
+              - text: Coordina las actuaciones sociales con las laborales
+                correct: true
+                explanation: En los itinerarios personales ambos tipos de intervención se coordinan.
+              - text: Promueve que la persona participe en su propio proceso de inserción
+                correct: true
+                explanation: La participación de la persona es uno de los elementos que se promueven.
+              - text: Utiliza un único recurso para evitar mezclar dispositivos
+                correct: false
+                explanation: Al contrario, se conjugan distintos recursos y dispositivos.
+              - text: Deja las decisiones en manos de los profesionales, con la persona como receptora pasiva
+                correct: false
+                explanation: El itinerario motiva para el cambio y promueve la participación activa de la persona.
+    - id: cis-03/itinerarios-personales-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 07cddf520c25e76f2b198c961a473479df82bc4296660e8d40c02d5d25226af9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En un itinerario personal de inserción, las intervenciones sociales y las laborales avanzan por separado, sin coordinarse entre sí.
+          correct: false
+          explanation: "Es falsa: en los itinerarios personales las intervenciones sociales y laborales se coordinan y conjugan recursos y dispositivos."
+    - id: cis-03/itinerarios-personales-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: c567f088f25002eb649c5b17b0cea243bdd6f7b24f5e4ed66f59b09e35c0618e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En un itinerario personal de inserción, las intervenciones sociales y las laborales se {{1}}, y con ellas se busca, además de mejorar la adaptación social, incrementar la {{2}} de la persona hasta que acceda al mercado de trabajo.
+          gaps:
+              - coordinan
+              - empleabilidad
+          distractors:
+              - suceden
+              - alternan
+              - especialización
+          explanation: "En el itinerario, las intervenciones sociales y laborales no se suceden ni se alternan: se coordinan, conjugando recursos y dispositivos. Lo que se quiere incrementar es la empleabilidad de la persona. La especialización es uno de los fines de la línea de formación, no lo que define el logro del itinerario."

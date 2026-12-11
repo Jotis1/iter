@@ -1,0 +1,72 @@
+id: cis-03/area-del-desarrollo-comunitario
+section: cis-03/11.3
+order: 4
+name: Área del desarrollo comunitario
+definition: "Área de funciones dirigida a potenciar el tejido social de la comunidad: apoyar a los grupos y asociaciones existentes, fomentar el nacimiento de otros nuevos y favorecer la participación."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 48
+    quote_sha256: ed5ad2d62cc1079765aec9e292171e2295ab0f54bc7115eb393fc2acbcd057f2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/area-del-desarrollo-comunitario/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: ed5ad2d62cc1079765aec9e292171e2295ab0f54bc7115eb393fc2acbcd057f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué actuaciones son propias del área del desarrollo comunitario?
+          options:
+              - text: Apoyar a las asociaciones que ya existen en la comunidad
+                correct: true
+                explanation: "Correcto: el apoyo y sostén a grupos y asociaciones existentes forma parte de esta área."
+              - text: Impulsar la creación de nuevos grupos y asociaciones
+                correct: true
+                explanation: "Correcto: fomentar el nacimiento de nuevos grupos es una de sus tareas."
+              - text: Favorecer procesos de participación
+                correct: true
+                explanation: "Correcto: potenciar el tejido social incluye favorecer la participación."
+              - text: Sustituir a las asociaciones existentes por servicios gestionados solo por el equipo
+                correct: false
+                explanation: "Incorrecto: el equipo apoya y sostiene a las asociaciones existentes para fomentar sus propias finalidades, no las reemplaza."
+    - id: cis-03/area-del-desarrollo-comunitario/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: ed5ad2d62cc1079765aec9e292171e2295ab0f54bc7115eb393fc2acbcd057f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el desarrollo comunitario, el apoyo a los grupos y asociaciones existentes busca fomentar las finalidades propias de esos grupos.
+          correct: true
+          explanation: "Es verdadero: el equipo apoya y sostiene a los grupos y asociaciones para el fomento de sus mismas finalidades."
+    - id: cis-03/area-del-desarrollo-comunitario/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: 37970671807db1fd600c819099c68da5822eee3ba4f3ffbe8e1be3376b263f39
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El área del desarrollo comunitario del equipo comunitario busca potenciar el {{1}} de la comunidad, para lo cual respalda a los grupos y {{2}} que ya existen, de modo que puedan impulsar sus propios fines.
+          gaps:
+              - tejido social
+              - asociaciones
+          distractors:
+              - aparato administrativo
+              - empresas privadas
+          explanation: El área del desarrollo comunitario se dirige a potenciar y desarrollar el tejido social de la comunidad, mediante el apoyo y sostén a los grupos y asociaciones existentes.

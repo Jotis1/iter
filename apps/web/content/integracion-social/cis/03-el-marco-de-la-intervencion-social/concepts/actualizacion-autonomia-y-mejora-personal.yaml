@@ -1,0 +1,74 @@
+id: cis-03/actualizacion-autonomia-y-mejora-personal
+section: cis-03/11.1
+order: 5
+name: Actualización, autonomía y mejora personal
+definition: Capacidad para adaptarse a nuevas situaciones mediante la formación continua, resolver problemas con iniciativa y autonomía, y mejorar aspectos personales como las habilidades sociales.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 44
+    quote_sha256: 7ee994a880eac1b7b4a936710460e60726ffd92f740c7315cad484ece63007b8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/actualizacion-autonomia-y-mejora-personal/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 7ee994a880eac1b7b4a936710460e60726ffd92f740c7315cad484ece63007b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Entre las competencias del título de Técnico Superior en Integración Social está la de adaptarse a las nuevas situaciones laborales. ¿Cuáles de estas actuaciones forman parte de esa competencia en concreto?
+          options:
+              - text: Mantener al día los conocimientos tecnológicos de su entorno profesional, además de los científicos y técnicos
+                correct: true
+                explanation: "La competencia pide actualizar los tres tipos de conocimientos: científicos, técnicos y tecnológicos."
+              - text: Gestionar los recursos existentes para el aprendizaje a lo largo de la vida
+                correct: true
+                explanation: La competencia incluye que el técnico gestione su formación y esos recursos de aprendizaje.
+              - text: Realizar el control y seguimiento de la intervención para corregir las desviaciones detectadas
+                correct: false
+                explanation: Es otra competencia del título, referida a la calidad de la intervención y no a la adaptación a nuevas situaciones laborales.
+              - text: Supervisar y aplicar procedimientos de gestión de calidad y de accesibilidad universal
+                correct: false
+                explanation: Pertenece a otra competencia, sobre las actividades profesionales en la producción o prestación de servicios.
+    - id: cis-03/actualizacion-autonomia-y-mejora-personal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 38ee7b98e8f4aca493d130b9e59504506887b33651eadfe848df8b34d8c8ffc0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las habilidades sociales poco desarrolladas pueden mejorarse si la persona toma conciencia de ello y dedica estudio, esfuerzo y práctica.
+          correct: true
+          explanation: "Es verdadero: el material sostiene que con conciencia, estudio, esfuerzo y práctica se puede mejorar aquello de lo que se carecía."
+    - id: cis-03/actualizacion-autonomia-y-mejora-personal/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 42a7259e876f22436dc9088c9edbd4b5d4cb51b6dc0334ffb24b5eb5457c0afb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ante una contingencia, se espera que el técnico superior en Integración Social actúe con iniciativa y {{1}} dentro del ámbito de su {{2}}, y que su afán de mejora alcance tanto a su propio trabajo como al de los miembros del {{3}}.
+          gaps:
+              - autonomía
+              - competencia
+              - equipo
+          distractors:
+              - liderazgo
+              - entidad
+              - colectivo
+          explanation: Según el material, las contingencias se resuelven con iniciativa y autonomía en el ámbito de la propia competencia, con creatividad, innovación y espíritu de mejora en el trabajo personal y en el de los miembros del equipo. El liderazgo se menciona al hablar de organizar y coordinar equipos, no en esta competencia.

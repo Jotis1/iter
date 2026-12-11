@@ -1,0 +1,75 @@
+id: cis-03/los-cuatro-modelos-sociales-europeos
+section: cis-03/5
+order: 1
+name: Los cuatro modelos sociales europeos
+definition: Clasificación que, aun reconociendo las particularidades de cada país, distingue en la Unión Europea los modelos nórdico, continental, anglosajón y mediterráneo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: aec7ece87bb346653c89421173cec5d1fd28a86b057e1cdb4145a2e8a581f0b8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/los-cuatro-modelos-sociales-europeos/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: ad36cc57b7e67e3dc111b0788232461473cf2f1fa4a0f467dcc07b1d7adf9b39
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada modelo social con los países que le corresponden.
+          pairs:
+              - left: Modelo nórdico
+                right: Dinamarca y Suecia
+              - left: Modelo continental
+                right: Francia y Alemania
+              - left: Modelo anglosajón
+                right: Irlanda y Gran Bretaña
+              - left: Modelo mediterráneo
+                right: Italia y Portugal
+          explanation: "Cada modelo agrupa a un conjunto concreto de países: el nórdico incluye a Dinamarca y Suecia, el continental a Francia y Alemania, el anglosajón a Irlanda y Gran Bretaña y el mediterráneo a Italia y Portugal."
+    - id: cis-03/los-cuatro-modelos-sociales-europeos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: ad36cc57b7e67e3dc111b0788232461473cf2f1fa4a0f467dcc07b1d7adf9b39
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos países pertenecen al modelo social continental?
+          options:
+              - text: Austria
+                correct: true
+                explanation: Austria forma parte del modelo continental.
+              - text: Bélgica
+                correct: true
+                explanation: Bélgica forma parte del modelo continental.
+              - text: Holanda
+                correct: false
+                explanation: Holanda se incluye en el modelo nórdico.
+              - text: Portugal
+                correct: false
+                explanation: Portugal se incluye en el modelo mediterráneo.
+    - id: cis-03/los-cuatro-modelos-sociales-europeos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: aec7ece87bb346653c89421173cec5d1fd28a86b057e1cdb4145a2e8a581f0b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Como cada país europeo tiene particularidades propias, no es posible agruparlos en modelos sociales comunes.
+          correct: false
+          explanation: Aunque cada país tiene particularidades propias, en la Unión Europea se pueden distinguir cuatro modelos sociales.

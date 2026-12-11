@@ -1,0 +1,73 @@
+id: cis-03/cualificaciones-completas-e-incompletas
+section: cis-03/11
+order: 3
+name: Cualificaciones completas e incompletas
+definition: El perfil reúne cuatro cualificaciones profesionales completas (autonomía personal y social, mediación comunitaria, inserción laboral y promoción socioeducativa de personas con discapacidad) y dos incompletas (atención al alumnado ACNEE y dinamización comunitaria).
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 42
+    quote_sha256: 5b8916995210a9d072c339a29923d1dd6dfdf9e4b9b3cf3cf117c5c528bcc2f1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/cualificaciones-completas-e-incompletas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 42
+          quote_sha256: 5b8916995210a9d072c339a29923d1dd6dfdf9e4b9b3cf3cf117c5c528bcc2f1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Sobre las cualificaciones profesionales del perfil del Técnico en Integración Social, ¿qué afirmaciones son correctas?
+          options:
+              - text: La atención al alumnado con necesidades específicas de apoyo educativo es una cualificación incompleta
+                correct: true
+                explanation: Es una de las dos cualificaciones incompletas, junto con la dinamización comunitaria.
+              - text: La dinamización comunitaria figura entre las cualificaciones incompletas
+                correct: true
+                explanation: Es la otra cualificación incompleta del perfil.
+              - text: La mediación comunitaria es una cualificación incompleta
+                correct: false
+                explanation: La mediación comunitaria es una de las cualificaciones completas.
+              - text: Todas las cualificaciones del perfil son completas
+                correct: false
+                explanation: Además de las completas, el perfil tiene dos cualificaciones incompletas.
+    - id: cis-03/cualificaciones-completas-e-incompletas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 527fe1a45626d26273b90d9cdc50f2ad816708fd958a0fc14e7f525340bd509a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Educación de habilidades de autonomía personal y social es una cualificación que el Técnico en Integración Social posee solo de forma incompleta.
+          correct: false
+          explanation: "Es falso: se trata de una de las cualificaciones profesionales completas del perfil."
+    - id: cis-03/cualificaciones-completas-e-incompletas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 42
+          quote_sha256: 5b8916995210a9d072c339a29923d1dd6dfdf9e4b9b3cf3cf117c5c528bcc2f1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El perfil suma a sus cualificaciones completas otras {{1}} que son incompletas; una de ellas es la {{2}} comunitaria.
+          gaps:
+              - dos
+              - Dinamización
+          distractors:
+              - cuatro
+              - Mediación
+              - tres
+          explanation: Las cualificaciones incompletas son dos, y una de ellas es la Dinamización comunitaria. La Mediación comunitaria, en cambio, es completa.

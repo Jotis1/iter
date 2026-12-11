@@ -1,0 +1,76 @@
+id: cis-03/objetivos-generales-del-area-sociosanitaria
+section: cis-03/2.4
+order: 5
+name: Objetivos generales del área sociosanitaria
+definition: "Metas del área: apoyar y atender a personas con problemas derivados del consumo de alcohol y otras drogas, cubrir las necesidades básicas de las personas en riesgo de exclusión social y con otras enfermedades de larga duración y generadoras de incapacidad, ofrecer atención psicosocial complementaria a personas reclusas con conductas adictivas, prestar el servicio de tutela y apoyar a diferentes colectivos con otras necesidades sociosanitarias."
+status: draft
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: 1646585851d498b8db3e3508f092779ff597993847bacffcbb0ce5f81aedfe3e
+review:
+    verdict: rejected
+    reasons:
+        - "La definición no es breve: enumera los cinco objetivos casi como en el material."
+        - La cita solo respalda uno de los cinco objetivos (necesidades básicas); los otros cuatro quedan sin respaldo.
+        - Dice «atención psicosocial complementaria» sin aclarar que complementa la que promueven los centros penitenciarios.
+activities:
+    - id: cis-03/objetivos-generales-del-area-sociosanitaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 1646585851d498b8db3e3508f092779ff597993847bacffcbb0ce5f81aedfe3e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué busca garantizar el área sociosanitaria a las personas en riesgo de exclusión social y con enfermedades de larga duración que generan incapacidad?
+          options:
+              - text: La cobertura de sus necesidades básicas
+                correct: true
+                explanation: Es el objetivo general planteado para este grupo de personas.
+              - text: Su inserción inmediata en el mercado laboral
+                correct: false
+                explanation: La inserción laboral es propia del sector sociolaboral y no es el objetivo fijado aquí.
+              - text: Su ingreso obligatorio en una Comunidad Terapéutica
+                correct: false
+                explanation: Las Comunidades Terapéuticas se mencionan para problemas de alcohol y otras drogas, sin hablar de ingreso obligatorio.
+              - text: Su integración en recursos escolares normalizados
+                correct: false
+                explanation: La integración en recursos normalizados de menores y jóvenes corresponde al sector socioeducativo.
+    - id: cis-03/objetivos-generales-del-area-sociosanitaria/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 52426216aa57a964cbd6f03e7891ca8a025fee561eb220dc285170f4749123ea
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para las personas {{1}} con conductas adictivas, los Programas de Atención Psicosocial aportan una atención {{2}} a la que ya promueven los centros penitenciarios.
+          gaps:
+              - reclusas
+              - complementaria
+          distractors:
+              - dependientes
+              - sustitutiva
+              - escolar
+          explanation: El objetivo es sumar atención a la de los centros penitenciarios para las personas reclusas con conductas adictivas.
+    - id: cis-03/objetivos-generales-del-area-sociosanitaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: a15809fe85a49cb89b22cdb3b0d10310a5bd635bc8dab20b1a6b9d2dcc5912c0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los objetivos del área sociosanitaria se limitan a las personas con adicciones y excluyen a colectivos con otras necesidades.
+          correct: false
+          explanation: Entre los objetivos figuran también el Servicio de Tutela y el apoyo a diferentes colectivos con otras necesidades sociosanitarias.

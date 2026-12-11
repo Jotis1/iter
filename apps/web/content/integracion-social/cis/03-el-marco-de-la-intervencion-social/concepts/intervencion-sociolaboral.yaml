@@ -1,0 +1,74 @@
+id: cis-03/intervencion-sociolaboral
+section: cis-03/2.2
+order: 1
+name: Intervención Sociolaboral
+definition: Intervención que desarrolla acciones de orientación, formación e inserción laboral para personas en riesgo de exclusión social, mediante asesoramiento sociolaboral y formativo, con el fin de facilitar su incorporación al mercado laboral.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 67ef8fc36e5e4aa1adb7360995b73705fbffc6e2a4ac76a8b7c920228eb8e699
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/intervencion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 67ef8fc36e5e4aa1adb7360995b73705fbffc6e2a4ac76a8b7c920228eb8e699
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el propósito principal de la Intervención Sociolaboral?
+          options:
+              - text: Facilitar la incorporación al mercado laboral de personas en riesgo de exclusión social
+                correct: true
+                explanation: "Es su objetivo: orientación, formación e inserción laboral de estas personas."
+              - text: Atender las necesidades sanitarias de personas en situación de dependencia
+                correct: false
+                explanation: Esa atención corresponde al ámbito sociosanitario, no al sociolaboral.
+              - text: Apoyar a padres y madres en el desarrollo de sus funciones parentales
+                correct: false
+                explanation: Es una tarea propia del sector socioeducativo.
+              - text: Entregar ayudas económicas a quienes no participan en el mercado de trabajo, sin buscar su inserción
+                correct: false
+                explanation: La intervención sociolaboral se orienta precisamente a la inserción en el mercado laboral.
+    - id: cis-03/intervencion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: b879bd41f9085eae72ced8e4247e8d995d84f9ba152c587f26f8371400f784c5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Intervención Sociolaboral se ocupa únicamente de los aspectos laborales de la persona, como su formación y su acceso a un empleo, y deja las intervenciones sociales fuera de su itinerario.
+          correct: false
+          explanation: "Es falsa: la Intervención Sociolaboral se enmarca en itinerarios personales en los que las intervenciones sociales y laborales se coordinan. Además de buscar la inserción en el mercado laboral, trabaja la adaptación social y la participación de la persona en su proceso."
+    - id: cis-03/intervencion-sociolaboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 8f86b4691f61e504c9ed1309bbdeaecb9e1f7dd5368489aeb3322dae97d1185c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para lograr que una persona en riesgo de exclusión consiga empleo, la intervención sociolaboral trabaja con {{1}}, en los que las actuaciones laborales y las {{2}} se {{3}}.
+          gaps:
+              - itinerarios personales
+              - sociales
+              - coordinan
+          distractors:
+              - itinerarios por colectivo
+              - sanitarias
+              - alternan
+          explanation: La intervención sociolaboral se enmarca en itinerarios personales, es decir, referidos a cada persona y no a todo un colectivo por igual. En ellos, las intervenciones sociales y laborales no se turnan, sino que se coordinan para lograr la inserción.

@@ -1,0 +1,75 @@
+id: cis-03/servicios-de-los-centros-de-servicios-sociales
+section: cis-03/9.2
+order: 4
+name: Servicios de los Centros de Servicios Sociales
+definition: Servicios comunitarios que se prestan en los Centros de Servicios Sociales. El primero de ellos, de información, valoración, orientación y asesoramiento, es la puerta de entrada a la red pública de Servicios Sociales.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: 52f332715e1be36933f7ff29d6546a61da2841d50651f2d4b69a6b215e1c3295
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/servicios-de-los-centros-de-servicios-sociales/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 1ffb336559f3cb0a52000acc2aafa6583b6540f923d015a2ca1a20d349f6c7a6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada servicio con lo que le caracteriza.
+          pairs:
+              - left: Información, valoración, orientación y asesoramiento
+                right: Puerta de entrada a la red pública, con las primeras atenciones
+              - left: Cooperación social
+                right: Impulso del asociacionismo y de la vida comunitaria
+              - left: Ayuda a domicilio
+                right: Atención doméstica, social y personal para lograr autonomía en el medio habitual
+              - left: Convivencia y reinserción social
+                right: Búsqueda de alternativas al internamiento
+          explanation: "Cada servicio de los Centros de Servicios Sociales cubre una función distinta: acceso al sistema, vida comunitaria, apoyo en el hogar e incorporación a la comunidad."
+    - id: cis-03/servicios-de-los-centros-de-servicios-sociales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 0688c731899deb3a6316b027db3c538269953753532f59cc18039af4961cdc7a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona acude por primera vez a un Centro de Servicios Sociales porque necesita apoyo en casa. ¿Por qué servicio debe pasar antes que por cualquier otro?
+          options:
+              - text: Información, valoración, orientación y asesoramiento.
+                correct: true
+                explanation: Es la puerta de entrada a la red pública y hay que pasar por él antes que por cualquier otro.
+              - text: Ayuda a domicilio.
+                correct: false
+                explanation: Presta apoyo en el medio habitual, pero no es la puerta de entrada al sistema.
+              - text: Convivencia y reinserción social.
+                correct: false
+                explanation: Busca la incorporación a la vida comunitaria y alternativas al internamiento, no es el acceso inicial.
+              - text: Cooperación social.
+                correct: false
+                explanation: Se centra en promover la vida comunitaria y el asociacionismo, no en las primeras atenciones.
+    - id: cis-03/servicios-de-los-centros-de-servicios-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: a69e53a082f446b60cd91cc9916662fa44512839f5093c1d90e98fa64cab149d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El servicio de convivencia y reinserción social puede remitir casos a los Servicios Sociales Especializados.
+          correct: true
+          explanation: "Es verdadera: este servicio contempla buscar alternativas al internamiento o remitir a los Servicios Sociales Especializados."

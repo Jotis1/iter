@@ -1,0 +1,71 @@
+id: cis-03/modelo-anglosajon
+section: cis-03/5
+order: 4
+name: Modelo anglosajón
+definition: Modelo de Irlanda y Gran Bretaña, con menor intervención del Estado, más peso de la asistencia social y subsidios orientados sobre todo a la población en edad de trabajar.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: a63a04632379f0d0dff3e73a8c6c4234538d1c7bc05c61d3e7444883ef14bf8f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/modelo-anglosajon/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ca5e52979cb1fab009ff2556441c5afaf8efea77efdb5cabba54a1bd65c40281
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué papel tienen el Estado y la asistencia social en el modelo anglosajón, comparado con el nórdico y el continental?
+          options:
+              - text: El Estado interviene menos y la asistencia social es más importante
+                correct: true
+                explanation: Son los dos rasgos que lo diferencian de los modelos anteriores.
+              - text: El Estado interviene más y la asistencia social es menos importante
+                correct: false
+                explanation: Es justo lo contrario de lo que caracteriza a este modelo.
+              - text: El Estado interviene menos y la asistencia social apenas tiene peso
+                correct: false
+                explanation: La intervención estatal es menor, pero la asistencia social es más importante.
+              - text: El Estado asegura una provisión universal por ciudadanía
+                correct: false
+                explanation: La provisión universal basada en la ciudadanía es propia del modelo nórdico.
+    - id: cis-03/modelo-anglosajon/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 671df06afa6c7ea8d86126d472131039b8bfc85db9d7e23dba2b37e9f5c77460
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo anglosajón, los subsidios se concentran más en las pensiones que en la población en edad de trabajar.
+          correct: false
+          explanation: Los subsidios se dirigen en mayor medida hacia la población en edad de trabajar y en menor medida hacia las pensiones.
+    - id: cis-03/modelo-anglosajon/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 4617fa97c678a0302d56b9de21c531cade2c60b2082217b62a7f7b5ebb19cb31
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En lo relativo al empleo, el modelo anglosajón destina un gasto relativamente importante a las políticas {{1}}.
+          gaps:
+              - activas
+          distractors:
+              - pasivas
+              - restrictivas
+          explanation: En el mercado de trabajo, los gastos en políticas activas son relativamente importantes en este modelo.

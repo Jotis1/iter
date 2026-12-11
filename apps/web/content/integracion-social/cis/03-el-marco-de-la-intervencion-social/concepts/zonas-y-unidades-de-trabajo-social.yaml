@@ -1,0 +1,75 @@
+id: cis-03/zonas-y-unidades-de-trabajo-social
+section: cis-03/9.2
+order: 2
+name: Zonas y Unidades de Trabajo Social
+definition: Las Zonas de Trabajo Social son demarcaciones territoriales donde se desarrollan los servicios comunitarios, y se dividen en Unidades de Trabajo Social (UTS), que facilitan el acceso de la ciudadanía a los Servicios Sociales.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: f0e3979813ee6ed215908161ffe9ae789feee082ece96798f014a22fdb8ec65c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/zonas-y-unidades-de-trabajo-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: e266c01e92cad8945d52cf6c9a893333131fdeda6559e067d1c71fc6a01de875
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento o situación de la organización territorial de los Servicios Sociales Comunitarios con lo que le corresponde.
+          pairs:
+              - left: Zonas de Trabajo Social
+                right: Demarcaciones que, en conjunto, dan cobertura a todo el territorio
+              - left: Unidades de Trabajo Social
+                right: Divisiones de las zonas que atienden a la ciudadanía en su acceso a los Servicios Sociales
+              - left: Extensión habitual de una Unidad
+                right: Un territorio inferior al municipio
+              - left: Unidad en una demarcación de gran dispersión
+                right: La agrupación de varios municipios
+          explanation: Los Servicios Comunitarios se organizan en Zonas de Trabajo Social que cubren todo el territorio y se dividen en Unidades. Estas suelen ser menores que un municipio, aunque donde hay gran dispersión pueden agrupar varios.
+    - id: cis-03/zonas-y-unidades-de-trabajo-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: fef0b2db79c43ab2add7790c66f854d00a1b8ae1a95da5d4e8ee93d4859b2c98
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué gestiones se realizan en las Unidades de Trabajo Social (UTS)?
+          options:
+              - text: Tramitar expedientes para obtener recursos, sean internos o externos al sistema público de servicios sociales.
+                correct: true
+                explanation: En las UTS se tramitan expedientes para conseguir ambos tipos de recursos.
+              - text: Derivar, cuando corresponde, hacia otros sistemas de protección social.
+                correct: true
+                explanation: La derivación hacia otros sistemas de protección es una de las gestiones propias de las UTS.
+              - text: Tramitar únicamente recursos que pertenezcan al sistema público de servicios sociales.
+                correct: false
+                explanation: Las UTS también tramitan la obtención de recursos externos a ese sistema.
+              - text: Atender solo a quienes ya han sido derivados desde un servicio especializado.
+                correct: false
+                explanation: Las UTS atienden a la ciudadanía en su acceso a los Servicios Sociales, como parte del primer nivel de atención.
+    - id: cis-03/zonas-y-unidades-de-trabajo-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: cd6eed7582eaf8f102391df06660ca407cdfdd043ca38c8096e9e926a39fc105
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En territorios con población muy dispersa, una sola Unidad de Trabajo Social puede abarcar varios municipios.
+          correct: true
+          explanation: "Es verdadera: aunque las UTS suelen tener un ámbito inferior al municipio, en demarcaciones de gran dispersión varios municipios agrupados forman una unidad."

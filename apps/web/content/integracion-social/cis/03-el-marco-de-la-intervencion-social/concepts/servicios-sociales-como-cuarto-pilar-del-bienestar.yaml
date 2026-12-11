@@ -1,0 +1,73 @@
+id: cis-03/servicios-sociales-como-cuarto-pilar-del-bienestar
+section: cis-03/9
+order: 1
+name: Servicios sociales como cuarto pilar del bienestar
+definition: Idea según la cual los servicios sociales son fundamentales para el bienestar social y forman uno de los cuatro pilares de los sistemas de bienestar, junto con la sanidad, la educación y las pensiones o prestaciones de garantía de ingresos.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 33c3ebf627555368e3cf7bab52645e8c3aebeee0fbe09cdfb5a48a42ad41f554
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/servicios-sociales-como-cuarto-pilar-del-bienestar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 5fa293437014dde18cf903a931871654be19862f18cca93a2fb14c8f28fe960c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se consideran los servicios sociales dentro de los sistemas de bienestar de una sociedad?
+          options:
+              - text: Como servicios fundamentales para el bienestar social, al igual que los educativos o los sanitarios
+                correct: true
+                explanation: El material los sitúa al mismo nivel de importancia que los servicios educativos y sanitarios.
+              - text: Como un complemento secundario de los servicios sanitarios
+                correct: false
+                explanation: "No dependen de la sanidad: constituyen un pilar propio del bienestar."
+              - text: Como una parte de las pensiones o prestaciones económicas
+                correct: false
+                explanation: Las pensiones y prestaciones de garantía de ingresos son un pilar distinto.
+              - text: Como una rama de los servicios educativos
+                correct: false
+                explanation: Los servicios educativos son otro de los pilares, diferenciado de los servicios sociales.
+    - id: cis-03/servicios-sociales-como-cuarto-pilar-del-bienestar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: cc04506d4060415c250151022bb8d7cbe6cf97995a59282c92f640614e12ae94
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando se llama a los servicios sociales el cuarto pilar del bienestar, los otros tres pilares son la sanidad, la vivienda y el empleo.
+          correct: false
+          explanation: Los otros tres pilares son los servicios sanitarios, los servicios educativos y las pensiones o prestaciones económicas de garantía de ingresos.
+    - id: cis-03/servicios-sociales-como-cuarto-pilar-del-bienestar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: cc04506d4060415c250151022bb8d7cbe6cf97995a59282c92f640614e12ae94
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los servicios sociales completan un conjunto de cuatro pilares en el que también están la sanidad, la {{1}} y las {{2}} que garantizan ingresos para subsistir.
+          gaps:
+              - educación
+              - pensiones
+          distractors:
+              - vivienda
+              - becas
+              - justicia
+          explanation: Junto a los servicios sociales, los pilares son la sanidad, la educación y las pensiones o prestaciones de garantía de ingresos.

@@ -1,0 +1,70 @@
+id: cis-03/protagonismo-de-la-persona
+section: cis-03/6
+order: 3
+name: Protagonismo de la persona
+definition: Principio por el cual la persona es protagonista en todas las intervenciones propuestas desde los servicios sociales que afecten a su propio interés, y también en la gestión de su propio cambio.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: d797b3cfdac4ad110fb302a71a876c0522905fd9ef167e62384817dd57bc3943
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/protagonismo-de-la-persona/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: d9d1b2ad2cf58022646c50d12e170b27b2dea06d54b83251b2fa13c7172d6a31
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una usuaria va a comenzar una intervención desde los servicios sociales. ¿Qué actuación respeta el principio de protagonismo de la persona?
+          options:
+              - text: Contar con ella en las propuestas que afectan a su interés y en la gestión de su propio cambio
+                correct: true
+                explanation: El principio sitúa a la persona como protagonista de las intervenciones que le afectan y de su cambio.
+              - text: Diseñar el plan entre profesionales y comunicárselo cuando ya esté cerrado
+                correct: false
+                explanation: Así la usuaria queda al margen de una intervención que afecta a su propio interés.
+              - text: Delegar en un familiar todas las decisiones sobre los cambios que ella debe hacer
+                correct: false
+                explanation: El protagonismo corresponde a la propia persona en la gestión de su cambio.
+    - id: cis-03/protagonismo-de-la-persona/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 301417caf9e174b05a4e9d57ce0c7cadeffd139103a1c9f49a00a63cd0e00143
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según el principio de solidaridad, las personas y los grupos sociales deben cooperar en el bienestar común.
+          correct: true
+          explanation: "Es verdadera: la solidaridad es el valor que inspira las relaciones entre personas y grupos, para la cooperación de todos en el bienestar común."
+    - id: cis-03/protagonismo-de-la-persona/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: a6c0e391f1e4f19e8004ea57c653941dfc0dc8dac52688cd24babdf10b32754c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El principio de participación impulsa que la ciudadanía intervenga de forma {{1}} en la {{2}} y el control de los servicios sociales.
+          gaps:
+              - democrática
+              - programación
+          distractors:
+              - financiación
+              - jerárquica
+              - privatización
+          explanation: Se promueve la participación democrática de los ciudadanos en la programación y el control de los servicios sociales.

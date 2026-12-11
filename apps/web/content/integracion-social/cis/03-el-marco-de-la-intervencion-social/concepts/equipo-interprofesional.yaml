@@ -1,0 +1,74 @@
+id: cis-03/equipo-interprofesional
+section: cis-03/11.4
+order: 1
+name: Equipo interprofesional
+definition: Equipo formado por personas con distinta formación y de diversas disciplinas, que aportan su visión y se coordinan y comunican para intervenir en un proceso social.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: 5ec62c04d77e5650dd7f8522cfd569efe886f6ae544ea88c0e08a7cf9374560d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/equipo-interprofesional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: b299f03b184891911aca3ade64ec6c2d8625d276db91ae28df504ebd342c7df7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo debe estar compuesto el equipo que requiere el ámbito de la intervención social?
+          options:
+              - text: Por personas con distinta formación, procedentes de diversas disciplinas
+                correct: true
+                explanation: La intervención social requiere equipos interprofesionales, integrados por personas de formaciones y disciplinas diferentes.
+              - text: Solo por especialistas en trabajo social, para unificar criterios
+                correct: false
+                explanation: "El trabajo social es una de las disciplinas posibles, pero no la única: también participan, por ejemplo, la psicología y la sociología."
+              - text: Por profesionales de la psicología, con el resto de disciplinas como apoyo ocasional
+                correct: false
+                explanation: "No se da prioridad a ninguna disciplina: lo que se requiere son equipos interprofesionales."
+              - text: Principalmente por personas voluntarias de la comunidad, sin exigir una formación concreta
+                correct: false
+                explanation: "El equipo que se requiere es interprofesional: sus integrantes aportan la formación propia de diversas disciplinas."
+    - id: cis-03/equipo-interprofesional/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 4f5df4afbf2149e829e96ffc4f275311d67437109e64560753ff9e0e160482d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En un equipo multidisciplinar basta con que cada profesional realice bien sus tareas por separado, sin necesidad de procesos de coordinación ni de comunicación.
+          correct: false
+          explanation: Además de que cada miembro aporte su visión y se sumen las tareas, deben existir procesos de coordinación y comunicación entre todos.
+    - id: cis-03/equipo-interprofesional/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 5ec62c04d77e5650dd7f8522cfd569efe886f6ae544ea88c0e08a7cf9374560d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para intervenir en una realidad social compleja se necesitan equipos {{1}}, cuyos integrantes tienen distinta {{2}} y proceden de varias {{3}}.
+          gaps:
+              - interprofesionales
+              - formación
+              - disciplinas
+          distractors:
+              - monodisciplinares
+              - antigüedad
+              - administraciones
+          explanation: El ámbito de la intervención social requiere equipos interprofesionales, con personas de distinta formación que proceden de diversas disciplinas.

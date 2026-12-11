@@ -1,0 +1,77 @@
+id: cis-03/fines-de-la-formacion
+section: cis-03/2.2
+order: 4
+name: Fines de la formación
+definition: La formación, como línea de actuación sociolaboral, puede buscar especialización, actualización y reciclaje, promoción, readaptación o crecimiento y mejora personal y social.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 64f1e1b8ef1f96a6072b28c97e5dc18081a40cd18b4bc55eb8815608c85ce57c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/fines-de-la-formacion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 07455021985e341aff729e8a6c85c5740433082431847a66361cc69581c018b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada fin de la formación con la descripción que le corresponde.
+          pairs:
+              - left: Especialización
+                right: Personas desempleadas o sin formación específica que buscan su primer empleo
+              - left: Actualización y reciclaje
+                right: Profesionales en activo que se ponen al día en nuevas técnicas o avances
+              - left: Promoción
+                right: Capacitación para tareas de mayor nivel y responsabilidad
+              - left: Readaptación
+                right: Sectores marginados que usan el trabajo como terapia o medio de inserción
+              - left: Crecimiento y mejora
+                right: Mayor autorrealización personal y mejora del estatus social
+          explanation: Cada fin de la formación responde a una necesidad y a un destinatario distintos.
+    - id: cis-03/fines-de-la-formacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 349327ac729abe6c12a8f9973be0fb4ba845ff102b14b1b7222a548e47d1c73d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a la formación cuyo fin es la readaptación?
+          options:
+              - text: Se dirige a sectores marginados de la población
+                correct: true
+                explanation: La readaptación está pensada para sectores de la población marginados.
+              - text: Utiliza el trabajo como medio de terapia, resocialización o inserción social
+                correct: true
+                explanation: Es el modo en que la readaptación emplea el trabajo.
+              - text: Pone al día a profesionales en activo en nuevos instrumentos
+                correct: false
+                explanation: Eso corresponde a la actualización y reciclaje.
+              - text: Prepara a profesionales para asumir más responsabilidad
+                correct: false
+                explanation: Eso corresponde a la promoción.
+    - id: cis-03/fines-de-la-formacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: acbf99f2919749d4b2c5cdaf614dde4c1cf6b00f6f2d78a02bd53516b77f217c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La formación sociolaboral puede perseguir también la autorrealización personal y la mejora del estatus social.
+          correct: true
+          explanation: "Es verdadera: el fin de crecimiento y mejora abarca lo personal, con mayor autorrealización, y lo social, con mejora del estatus."

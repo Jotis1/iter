@@ -1,0 +1,68 @@
+id: cis-03/grupos-sociales-segun-el-ambito-al-que-se-dirige
+section: cis-03/9
+order: 3
+name: Grupos sociales según el ámbito al que se dirige
+definition: "Clasificación de los grupos sociales en cuatro tipos, según el ámbito particular al que se dirige la actuación: por grupo de edad, por géneros, territorial y sectores específicos de población."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 1fb7af28c49455bbb22142c93233cff1eb60a4b8ebc4e84321634d0581b6f6d8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/grupos-sociales-segun-el-ambito-al-que-se-dirige/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 829d383d8e87a59f6f6a0cfff4549ba4fcfee9afd765474ff57b942eb0c7a880
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de grupo social con sus ejemplos.
+          pairs:
+              - left: Por grupo de edad
+                right: Jóvenes y tercera edad
+              - left: Territorial
+                right: Barriadas y pueblos
+              - left: Sectores específicos de población
+                right: Minorías y personas toxicómanas
+          explanation: "Cada tipo agrupa a las personas según un criterio distinto: la edad, el territorio o la pertenencia a un sector concreto de población."
+    - id: cis-03/grupos-sociales-segun-el-ambito-al-que-se-dirige/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 3568851370a95d7c58180660d2a881055081932df3f3a3a51f952b49d49253a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al clasificar los grupos sociales según el ámbito al que se dirige la actuación, las barriadas y los pueblos forman parte de los grupos por edad.
+          correct: false
+          explanation: Las barriadas, los pueblos y los territorios corresponden al tipo territorial. Los grupos de edad son, por ejemplo, niños, jóvenes o tercera edad.
+    - id: cis-03/grupos-sociales-segun-el-ambito-al-que-se-dirige/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: d4afa3777d69dc94c401a0d4f9e37b014eeffb9b3179eb9eaa69b4e7503de65c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una actuación pensada para los vecinos de una barriada atiende a un grupo de tipo {{1}}, mientras que una dirigida a minorías se encuadra en los {{2}} específicos de población.
+          gaps:
+              - territorial
+              - sectores
+          distractors:
+              - cultural
+              - niveles
+              - géneros
+          explanation: Las barriadas son un ejemplo del tipo territorial y las minorías pertenecen a los sectores específicos de población.

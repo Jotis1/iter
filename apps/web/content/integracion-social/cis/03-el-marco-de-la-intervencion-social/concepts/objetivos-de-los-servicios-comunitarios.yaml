@@ -1,0 +1,73 @@
+id: cis-03/objetivos-de-los-servicios-comunitarios
+section: cis-03/9.2
+order: 3
+name: Objetivos de los servicios comunitarios
+definition: Promover el desarrollo de personas, grupos y comunidades mediante la participación, fomentar el asociacionismo para impulsar el voluntariado y coordinar a organismos y profesionales de un mismo municipio o zona.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: 8e1e3141cec26e2e4922099ff7a9310d32ed237cd92c043564176f93ff914a17
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/objetivos-de-los-servicios-comunitarios/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 4d8c1ac0b80fc424474f5889c3df54ef660730b52361ef4665750f319178fbc2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada línea de objetivo con el elemento que la completa.
+          pairs:
+              - left: Promoción y desarrollo de individuos, grupos y comunidades
+                right: Potenciando los cauces de participación
+              - left: Fomento del asociacionismo
+                right: Como cauce para impulsar el voluntariado social
+              - left: Establecimiento de vías de coordinación
+                right: Entre organismos y profesionales de un mismo municipio o zona
+          explanation: Los objetivos comunitarios combinan la participación, el asociacionismo con voluntariado y la coordinación local.
+    - id: cis-03/objetivos-de-los-servicios-comunitarios/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 8e1e3141cec26e2e4922099ff7a9310d32ed237cd92c043564176f93ff914a17
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de las siguientes opciones es un objetivo de los servicios sociales comunitarios?
+          options:
+              - text: Establecer vías de coordinación entre los organismos y profesionales del trabajo social que actúan en un mismo municipio o zona.
+                correct: true
+                explanation: Es uno de los objetivos de los servicios sociales comunitarios, que se organizan por demarcaciones territoriales.
+              - text: Diagnosticar situaciones personales y sociales para plantear programas dirigidos a sectores de población con necesidades específicas.
+                correct: false
+                explanation: Estudiar y diagnosticar para plantear programas en esos sectores es un objetivo de los servicios sociales especializados.
+              - text: Lograr la rehabilitación personal y el tratamiento de la problemática de colectivos que precisan una atención específica.
+                correct: false
+                explanation: El tratamiento y la rehabilitación de sectores concretos corresponden a los servicios sociales especializados, no al primer nivel de atención.
+              - text: Investigar las circunstancias y problemas propios de un campo de actuación especializado, como el de las toxicomanías.
+                correct: false
+                explanation: La investigación sobre el objeto de actuación de un servicio especializado es un objetivo de ese nivel, no del comunitario.
+    - id: cis-03/objetivos-de-los-servicios-comunitarios/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: db3d46655a4503dc323d175e8a0998b79006e7e4fbe7750125151d527300bc2b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El impulso de las asociaciones queda fuera de los objetivos de los servicios sociales comunitarios, que se limitan a la atención individual.
+          correct: false
+          explanation: "Es falsa: fomentar el asociacionismo es un objetivo, como cauce para impulsar el voluntariado social, y además se promueve el desarrollo de grupos y comunidades."

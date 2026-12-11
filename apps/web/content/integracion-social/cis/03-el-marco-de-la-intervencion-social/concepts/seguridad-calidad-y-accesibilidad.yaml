@@ -1,0 +1,77 @@
+id: cis-03/seguridad-calidad-y-accesibilidad
+section: cis-03/11.1
+order: 4
+name: Seguridad, calidad y accesibilidad
+definition: Competencias para actuar ante emergencias, generar entornos seguros previniendo riesgos y aplicar procedimientos de calidad, accesibilidad universal y diseño para todos.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 45
+    quote_sha256: 11b5dcea40e6ac39d31c39d4be3521c24007b7d399950adfc32f7043f143fe74
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/seguridad-calidad-y-accesibilidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 4754fae06d43e4ae0d121c9eefedd821ac3154474cdcef5a9204a124acd5092f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una entidad va a abrir un servicio de orientación para familias. Según las competencias del título de Técnico Superior en Integración Social sobre calidad y accesibilidad, ¿qué planteamientos son adecuados al supervisar y aplicar los procedimientos del servicio?
+          options:
+              - text: Incorporar procedimientos de gestión de calidad en la prestación del servicio
+                correct: true
+                explanation: La competencia incluye supervisar y aplicar procedimientos de gestión de calidad en la prestación de servicios.
+              - text: Aplicar la accesibilidad universal en las actividades profesionales del servicio
+                correct: true
+                explanation: La accesibilidad universal figura entre los procedimientos que se deben supervisar y aplicar en las actividades profesionales.
+              - text: Seguir el «diseño para todos» en las actividades que forman parte del servicio
+                correct: true
+                explanation: El «diseño para todos» se exige junto con la gestión de calidad y la accesibilidad universal.
+              - text: Activar los procedimientos de accesibilidad solo para quienes acrediten una discapacidad
+                correct: false
+                explanation: El material habla de accesibilidad universal, por lo que no se limita a quienes acrediten una condición concreta.
+              - text: Diseñar el servicio para el usuario mayoritario y crear un circuito aparte para los demás
+                correct: false
+                explanation: El «diseño para todos» no parte de un usuario mayoritario con soluciones separadas para el resto.
+    - id: cis-03/seguridad-calidad-y-accesibilidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 955efcfe7de76d82b8bd84c93a7ff0a985388ca20e316a6a5b06cc6e9cddcb86
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Ante un accidente o una emergencia, al técnico le corresponde aplicar los protocolos establecidos en materia de primeros auxilios.
+          correct: true
+          explanation: "Es verdadero: aplicar estos protocolos en situaciones de accidente o emergencia es una de sus competencias."
+    - id: cis-03/seguridad-calidad-y-accesibilidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 1ec078373812dddbcb4e03978d3d227faa95d598c524925f93af16174aca740e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para trabajar en entornos seguros, el técnico previene riesgos laborales y {{1}}, siguiendo lo que marcan la {{2}} y los objetivos de la {{3}}.
+          gaps:
+              - ambientales
+              - normativa
+              - empresa
+          distractors:
+              - financieros
+              - costumbre
+              - familia
+          explanation: La prevención de riesgos laborales y ambientales se aplica de acuerdo con la normativa y los objetivos de la empresa.

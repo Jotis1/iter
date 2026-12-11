@@ -1,0 +1,75 @@
+id: cis-03/sectores-destinatarios
+section: cis-03/9.3
+order: 3
+name: Sectores destinatarios
+definition: Colectivos concretos a los que se dirige la atención especializada, como infancia, tercera edad, mujer, personas con deficiencias, toxicómanos, minorías étnicas o colectivos marginados.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 36
+    quote_sha256: 3d95c5031a599527fba6641148ec678f679502e11c1384077ae991003e16a009
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/sectores-destinatarios/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 3d95c5031a599527fba6641148ec678f679502e11c1384077ae991003e16a009
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué descripción refleja mejor a quién se dirigen los Servicios Sociales Especializados?
+          options:
+              - text: A colectivos concretos, como la infancia, la tercera edad, la mujer o las personas toxicómanas, entre otros
+                correct: true
+                explanation: Todos ellos figuran entre los sectores a los que se dirigen estos servicios.
+              - text: A toda la población por igual, sin distinguir colectivos
+                correct: false
+                explanation: Se dirigen a determinados sectores que necesitan una atención específica.
+              - text: Únicamente a la infancia y a la tercera edad
+                correct: false
+                explanation: La lista de sectores es mucho más amplia e incluye, por ejemplo, mujer, minorías étnicas y colectivos marginados.
+              - text: Solo a personas con deficiencias físicas, psíquicas o sensoriales
+                correct: false
+                explanation: Es uno de los sectores atendidos, pero no el único.
+    - id: cis-03/sectores-destinatarios/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: a81a0dbf75eb7b402df99624ee7017d5da547962847fd0a444e8b4c7197ffc42
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas refugiadas, asiladas o inmigrantes quedan fuera de los sectores a los que se dirigen los Servicios Sociales Especializados.
+          correct: false
+          explanation: Están incluidas en el apartado de otros colectivos, junto con las personas emigrantes.
+    - id: cis-03/sectores-destinatarios/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: e4d88afe3e31199656c8e9fd3a637197d30078f0e71531d8ba5be82ffa22b6d6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada sector de atención con el grupo que se menciona dentro de él.
+          pairs:
+              - left: Minorías étnicas
+                right: Especialmente la población gitana
+              - left: Grupos con conductas disociales
+                right: Presos y exreclusos
+              - left: Marginación y pobreza
+                right: Transeúntes
+              - left: Otros colectivos
+                right: Personas refugiadas y asiladas
+          explanation: Varios sectores especifican qué grupos de población quedan comprendidos en ellos.

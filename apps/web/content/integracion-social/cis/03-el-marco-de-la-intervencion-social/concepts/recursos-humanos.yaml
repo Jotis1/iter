@@ -1,0 +1,76 @@
+id: cis-03/recursos-humanos
+section: cis-03/10
+order: 2
+name: Recursos humanos
+definition: Personas que llevan a cabo la tarea para conseguir los objetivos, cuya participación se planifica. En ellos son importantes el trabajo en equipo, la comunicación y la labor del voluntariado social.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: 83d92f2ca97498a0a7dd069d5e99b68ee40040f1975099b16a250100a889b315
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/recursos-humanos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: ecebf5ed83a4ced6ad7b9b18e43fc1ecb15c3506a756ec8be91169f2b1f56c8c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al clasificar los recursos de la acción social, ¿cuáles de estos aspectos corresponden a los recursos humanos?
+          options:
+              - text: El trabajo en equipo de quienes llevan a cabo la tarea
+                correct: true
+                explanation: Al tratar los recursos humanos, el trabajo en equipo se señala como fundamental en la acción social.
+              - text: Una gestión participativa orientada a mejorar el rendimiento y la productividad
+                correct: true
+                explanation: Es uno de los aspectos fundamentales de los recursos humanos, junto con el trabajo en equipo.
+              - text: La comunicación entre los miembros
+                correct: true
+                explanation: Forma parte de los aspectos que se consideran fundamentales al hablar de las personas que realizan la tarea.
+              - text: El uso de las posibilidades que ofrece la Administración para que las actividades sigan un plan establecido
+                correct: false
+                explanation: Aunque se relaciona con la organización y la coordinación, corresponde a los recursos administrativos.
+              - text: Los fondos con los que se hace posible disponer del personal necesario
+                correct: false
+                explanation: Aunque permiten la provisión de recursos humanos, los fondos son recursos económicos.
+    - id: cis-03/recursos-humanos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 3984e42d2e32174d889c56834f077be63c7d973de22c2d29c7c1aeb85f170547
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El voluntariado social permite que la comunidad destinataria de las acciones colabore en ellas, con una planificación y organización.
+          correct: true
+          explanation: "Es verdadera: el voluntariado social es la forma en que la comunidad a la que van dirigidas las acciones colabora mediante una planificación y organización correspondiente."
+    - id: cis-03/recursos-humanos/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 83d92f2ca97498a0a7dd069d5e99b68ee40040f1975099b16a250100a889b315
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Gestionar los recursos humanos implica la {{1}} de las personas que harán el trabajo, siempre orientada a alcanzar los {{2}} previstos.
+          gaps:
+              - planificación
+              - objetivos
+          distractors:
+              - subvención
+              - presupuestos
+              - improvisación
+          explanation: Los recursos humanos suponen planificar las personas que llevarán a cabo la tarea con el fin de conseguir los objetivos.

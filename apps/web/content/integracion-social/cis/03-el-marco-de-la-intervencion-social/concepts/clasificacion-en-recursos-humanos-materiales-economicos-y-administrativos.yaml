@@ -1,0 +1,74 @@
+id: cis-03/clasificacion-en-recursos-humanos-materiales-economicos-y-administrativos
+section: cis-03/10
+order: 1
+name: Clasificación en recursos humanos, materiales, económicos y administrativos
+definition: "Forma común de organizar los recursos de la acción social según su tipo: las personas que realizan la tarea, los equipos e instalaciones, los fondos y las posibilidades que ofrece la Administración para desarrollar las actividades de forma ordenada."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: 7bbfcdd940401c905d65639a2fde2e7bbab90da774ccd229256f2058ba18e20b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/clasificacion-en-recursos-humanos-materiales-economicos-y-administrativos/matching-1
+      type: matching
+      status: draft
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: eb767369f8755b38769bb93517e11593489e3ce2e60912828ad03321557893cf
+      review:
+          verdict: rejected
+          reasons:
+              - "La cita no respalda la pareja de los recursos económicos: solo habla de recursos humanos y materiales, y no menciona los fondos que la hacen correcta."
+      data:
+          instruction: Relaciona cada tipo de recurso de la acción social con el caso que le corresponde.
+          pairs:
+              - left: Recursos humanos
+                right: Las personas encargadas de realizar la tarea para lograr los objetivos
+              - left: Recursos materiales
+                right: Las instalaciones de un centro de día y los equipos que necesita
+              - left: Recursos económicos
+                right: Los fondos con los que se consigue tanto personal como equipamiento
+          explanation: "La clasificación se basa en lo que aporta cada recurso: los humanos son las personas que llevan a cabo la tarea, los materiales son los equipos, el consumo y las instalaciones, y los económicos son los fondos que permiten proveer los dos anteriores."
+    - id: cis-03/clasificacion-en-recursos-humanos-materiales-economicos-y-administrativos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: e837f74b4cc5861f45ad803976dd90860bae27526127493be585bfebb3ba1217
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son ejemplos de recursos materiales de la acción social?
+          options:
+              - text: Las instalaciones y equipamientos de un centro de acogida
+                correct: true
+                explanation: Los recursos materiales incluyen las instalaciones necesarias, como las de los centros de acogida para atención directa.
+              - text: El equipamiento de un centro de día dedicado al ocio
+                correct: true
+                explanation: Las instalaciones y equipamientos de los centros de día para el desarrollo del ocio son recursos materiales.
+              - text: El voluntariado social que colabora en las actividades
+                correct: false
+                explanation: El voluntariado se incluye entre los recursos humanos, porque son personas que colaboran en la tarea.
+              - text: Los fondos que permiten contratar personal y comprar equipos
+                correct: false
+                explanation: Los fondos son recursos económicos, aunque sirvan para obtener recursos materiales.
+    - id: cis-03/clasificacion-en-recursos-humanos-materiales-economicos-y-administrativos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 92591a82e6052b27fb9b21300d37ad5eef869a8e2afca79f2b9893b91765d4ef
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la acción social, los recursos económicos sirven únicamente para adquirir recursos materiales, no para disponer de recursos humanos.
+          correct: false
+          explanation: "Es falsa: los recursos económicos son los fondos que permiten la provisión tanto de los recursos humanos como de los materiales."

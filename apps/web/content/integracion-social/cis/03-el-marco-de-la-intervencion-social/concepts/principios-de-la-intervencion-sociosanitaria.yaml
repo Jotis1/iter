@@ -1,0 +1,73 @@
+id: cis-03/principios-de-la-intervencion-sociosanitaria
+section: cis-03/2.4
+order: 4
+name: Principios de la intervención sociosanitaria
+definition: "Criterios que guían la actuación en este sector: individualización, flexibilidad, normalización, desarrollo de potencialidades, capacidad de elección, participación y colaboración entre profesionales."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: 680abd5a1835297595abf3ea6040257b806678789a82d88307b5e086a2bb32ff
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/principios-de-la-intervencion-sociosanitaria/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: b5d2e9970ab4af89dbc8d6e1e91c903b3f83122a11a6dc6feb0c3c04e579be8a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada principio de la intervención sociosanitaria con la actuación que le corresponde.
+          pairs:
+              - left: Normalización
+                right: Procurar que la persona siga lo más cercana e integrada posible en su entorno
+              - left: Capacidad de elección
+                right: Ofrecer a la persona distintas alternativas
+              - left: Desarrollo de potencialidades
+                right: Dar prioridad e impulso a las capacidades que la persona puede desplegar
+          explanation: La normalización se refiere a la integración en el entorno, la capacidad de elección a la diversidad de alternativas y el desarrollo de potencialidades a priorizar e incentivar las capacidades de la persona.
+    - id: cis-03/principios-de-la-intervencion-sociosanitaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 680abd5a1835297595abf3ea6040257b806678789a82d88307b5e086a2bb32ff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Dos personas del mismo colectivo tienen un problema parecido, pero el equipo adapta la atención a las diferencias de cada una. ¿Qué principio está aplicando?
+          options:
+              - text: Individualización
+                correct: true
+                explanation: Consiste en atender los problemas partiendo de las diferencias individuales dentro de cada colectivo.
+              - text: Normalización
+                correct: false
+                explanation: Se refiere a que la persona permanezca próxima e integrada en su entorno.
+              - text: Fomento de la participación
+                correct: false
+                explanation: Busca que las personas participen, no describe la adaptación a sus diferencias.
+              - text: Colaboración entre profesionales
+                correct: false
+                explanation: Se refiere al trabajo conjunto de quienes intervienen.
+    - id: cis-03/principios-de-la-intervencion-sociosanitaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 6df01acdb640e2d94def761080b2d7980ff1ab22facd101db097d5cb876fdfd6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el área sociosanitaria, los profesionales deben actuar de forma rígida, repitiendo el mismo esquema sin adaptarlo a las circunstancias.
+          correct: false
+          explanation: Uno de los principios es la flexibilidad que debe subyacer en la intervención de los profesionales.

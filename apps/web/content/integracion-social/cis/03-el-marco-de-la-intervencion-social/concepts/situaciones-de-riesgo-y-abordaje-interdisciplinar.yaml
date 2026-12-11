@@ -1,0 +1,74 @@
+id: cis-03/situaciones-de-riesgo-y-abordaje-interdisciplinar
+section: cis-03/2
+order: 3
+name: Situaciones de riesgo y abordaje interdisciplinar
+definition: En la intervención social, el riesgo es la falta de cobertura de necesidades humanas muy básicas, condicionadas por el entorno social. Se aborda de forma interdisciplinar, con ayuda mutua, solidaridad, participación ciudadana y trabajo en equipo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 586ff058e11a234453bf71f9d33e238fbd21cab3b5ba80152170453cd7f91663
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/situaciones-de-riesgo-y-abordaje-interdisciplinar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 586ff058e11a234453bf71f9d33e238fbd21cab3b5ba80152170453cd7f91663
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el ámbito de la intervención social, ¿qué caracteriza a una situación de riesgo?
+          options:
+              - text: Que hay necesidades humanas muy básicas sin cubrir, condicionadas directamente por el entorno social
+                correct: true
+                explanation: El riesgo se entiende como falta de cobertura de necesidades básicas ligadas al entorno social.
+              - text: Que existe una enfermedad que depende solo de factores biológicos
+                correct: false
+                explanation: Las necesidades a las que se refiere el riesgo están directamente condicionadas por el entorno social.
+              - text: Que una persona no puede cumplir deseos de consumo que no son esenciales
+                correct: false
+                explanation: Se habla de necesidades humanas muy básicas, no de deseos secundarios.
+              - text: Que hay un problema personal totalmente independiente del contexto en que se vive
+                correct: false
+                explanation: El entorno social condiciona directamente esas necesidades.
+    - id: cis-03/situaciones-de-riesgo-y-abordaje-interdisciplinar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 5b6b029cc726caf744045345ff0c20a874a4b55e4af25902305f6325b090074d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las situaciones de riesgo que atiende la intervención social se pueden resolver desde una sola disciplina, sin necesidad de un trabajo conjunto.
+          correct: false
+          explanation: "Es falsa: requieren un abordaje interdisciplinar y una metodología que incluye, entre otros elementos, la ayuda mutua y la participación ciudadana."
+    - id: cis-03/situaciones-de-riesgo-y-abordaje-interdisciplinar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 6084a9a8d583bffac8321da3531aad49eedbfafeda0b34820de2dce6e7e6d0be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La metodología para afrontar las situaciones de riesgo se apoya en la ayuda {{1}}, el desarrollo de la {{2}} y la participación {{3}}.
+          gaps:
+              - mutua
+              - solidaridad
+              - ciudadana
+          distractors:
+              - económica
+              - competitividad
+              - empresarial
+          explanation: La metodología se centra en la ayuda mutua, el desarrollo de la solidaridad y la participación ciudadana, entre otros elementos.

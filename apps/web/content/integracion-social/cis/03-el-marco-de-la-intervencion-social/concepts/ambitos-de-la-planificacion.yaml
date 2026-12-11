@@ -1,0 +1,69 @@
+id: cis-03/ambitos-de-la-planificacion
+section: cis-03/7
+order: 4
+name: Ámbitos de la planificación
+definition: Clasificación de la planificación en nacional, autonómica o local, global o integral (todas las necesidades de un colectivo) y sectorial (necesidades de un sector de población en un ámbito determinado), que deben ser coherentes entre sí.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: f11b3da07316ad288e5775bf7082ef0ee8f64151fd33fa94a60fb9fa70c16669
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/ambitos-de-la-planificacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9c569c8ab5c79a6dccaa8063acf942c543cc33555842705293eb2f21d8d9c93c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una planificación se ocupa únicamente de las necesidades de vivienda de las personas mayores. Según las necesidades que atiende, ¿de qué tipo es?
+          options:
+              - text: Sectorial, porque se limita a las necesidades de ese grupo en un ámbito concreto
+                correct: true
+                explanation: "Correcto: la planificación sectorial atiende las necesidades de un sector de población en un ámbito determinado, en este caso la vivienda."
+              - text: Global o integral, porque se dirige al colectivo de las personas mayores
+                correct: false
+                explanation: "Incorrecto: dirigirse a un colectivo no basta, la planificación global o integral debe abarcar todas sus necesidades y aquí solo se atiende la vivienda."
+              - text: No puede saberse sin conocer si es nacional, autonómica o local
+                correct: false
+                explanation: "Incorrecto: el nivel territorial no decide si es global o sectorial, eso depende de las necesidades que abarca, y aquí se limita a un ámbito determinado."
+    - id: cis-03/ambitos-de-la-planificacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: f11b3da07316ad288e5775bf7082ef0ee8f64151fd33fa94a60fb9fa70c16669
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La planificación sectorial y la integral, igual que la nacional y la autonómica o local, deben ser compatibles entre sí.
+          correct: true
+          explanation: "Es verdadero: todos estos tipos de planificación deben compatibilizarse y ser coherentes."
+    - id: cis-03/ambitos-de-la-planificacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9c569c8ab5c79a6dccaa8063acf942c543cc33555842705293eb2f21d8d9c93c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si se quiere responder al conjunto de necesidades de un colectivo, se elabora una planificación {{1}}; si el interés está en un sector de población dentro de un ámbito concreto, la planificación es {{2}}.
+          gaps:
+              - integral
+              - sectorial
+          distractors:
+              - nacional
+              - local
+          explanation: La planificación global o integral cubre todas las necesidades de un colectivo, y la sectorial las de un sector de población en un ámbito determinado.

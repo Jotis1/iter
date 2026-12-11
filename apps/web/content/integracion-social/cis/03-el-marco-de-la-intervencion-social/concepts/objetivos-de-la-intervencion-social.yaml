@@ -1,0 +1,76 @@
+id: cis-03/objetivos-de-la-intervencion-social
+section: cis-03/2
+order: 2
+name: Objetivos de la intervención social
+definition: Reducir o prevenir situaciones de riesgo social y personal, intervenir en la solución de problemas concretos de individuos, grupos o comunidades y aportar recursos materiales o profesionales para una mayor calidad de vida.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: f6d4b73aedb8f326ca10e28821db7453aa28536e74e434286d19e000d707e927
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/objetivos-de-la-intervencion-social/test-1
+      type: test
+      status: draft
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: f6d4b73aedb8f326ca10e28821db7453aa28536e74e434286d19e000d707e927
+      review:
+          verdict: rejected
+          reasons:
+              - "Las dos opciones incorrectas no son plausibles: niegan abiertamente la prevención o el desarrollo de habilidades."
+              - Las coletillas «sin tratar de prevenir» y «sin desarrollar sus habilidades» delatan la respuesta sin necesidad de conocer los objetivos.
+      data:
+          question: ¿Cuáles de las siguientes actuaciones responden a objetivos de la intervención social?
+          options:
+              - text: Intervenir para solucionar un problema concreto que afecta a una comunidad
+                correct: true
+                explanation: Uno de los objetivos es intervenir en la solución de problemas concretos que afectan a individuos, grupos o comunidades.
+              - text: Aportar profesionales que ayuden a lograr una mayor calidad de vida
+                correct: true
+                explanation: Otro de los objetivos es aportar recursos materiales o profesionales para una mayor calidad de vida.
+              - text: Esperar a que los problemas aparezcan para actuar, sin tratar de prevenir las situaciones de riesgo
+                correct: false
+                explanation: Entre los objetivos está reducir o prevenir situaciones de riesgo social y personal, y se busca una intervención proactiva y preventiva.
+              - text: Centrar la actuación en las carencias y patologías de las personas, sin desarrollar sus habilidades
+                correct: false
+                explanation: La intervención social busca superar los enfoques centrados en la carencia, el déficit y la patología, y desarrollar habilidades y competencias en personas, grupos y comunidades.
+    - id: cis-03/objetivos-de-la-intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 348b99c5d2cb9330548fe72e5a4bc37a1cd447f4614d6fda7022b88e7dd2ae6b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención social solo tiene como objetivo actuar cuando el riesgo social o personal ya ha causado un daño, no evitar que aparezca.
+          correct: false
+          explanation: "Es falsa: entre sus objetivos está tanto reducir como prevenir las situaciones de riesgo social y personal."
+    - id: cis-03/objetivos-de-la-intervencion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 072db64f19c4a61a5330fe84e5433d1cfcb351c6a63ea809838fb1243cb217e5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para reducir o prevenir el riesgo social y personal, se atienden cuestiones como el acceso a la {{1}}, la igualdad de {{2}} y la no {{3}}.
+          gaps:
+              - información
+              - oportunidades
+              - discriminación
+          distractors:
+              - propiedad
+              - resultados
+              - competencia
+          explanation: El acceso a la información y a los recursos sociales, la igualdad de oportunidades y la no discriminación figuran entre las necesidades ligadas a las situaciones de riesgo.

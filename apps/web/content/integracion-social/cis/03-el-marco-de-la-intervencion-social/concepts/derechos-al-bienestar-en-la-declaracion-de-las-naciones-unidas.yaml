@@ -1,0 +1,73 @@
+id: cis-03/derechos-al-bienestar-en-la-declaracion-de-las-naciones-unidas
+section: cis-03/3
+order: 4
+name: Derechos al bienestar en la Declaración de las Naciones Unidas
+definition: La Declaración sobre los Derechos Humanos (1948) garantiza los derechos económicos, sociales y culturales ligados a la dignidad (artículo 22) y un nivel de vida adecuado (artículo 25.1).
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: e31a922a89b878b4858f2789eefacc75251597d137e60980c1fa2f0a7ad8893a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/derechos-al-bienestar-en-la-declaracion-de-las-naciones-unidas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: e31a922a89b878b4858f2789eefacc75251597d137e60980c1fa2f0a7ad8893a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la Declaración de las Naciones Unidas sobre los Derechos Humanos, ¿cuáles de estas afirmaciones describen el derecho a un nivel de vida adecuado?
+          options:
+              - text: Debe asegurar la salud y el bienestar tanto de la persona como de su familia
+                correct: true
+                explanation: El artículo 25.1 reconoce ese nivel de vida a la persona y también a su familia.
+              - text: Comprende, además de la alimentación y la vivienda, los servicios sociales necesarios
+                correct: true
+                explanation: El artículo 25.1 incluye los servicios sociales necesarios junto con la alimentación, el vestido, la vivienda y la asistencia médica.
+              - text: Se limita a la subsistencia material, de modo que la asistencia médica queda fuera de este derecho
+                correct: false
+                explanation: El artículo 25.1 incluye expresamente la salud y la asistencia médica, no solo la subsistencia material.
+              - text: Se reconoce como una ayuda asistencial reservada a quienes demuestran carecer de recursos
+                correct: false
+                explanation: Los derechos sociales se garantizan universalmente a todos los ciudadanos, y no como mera caridad o política asistencial.
+    - id: cis-03/derechos-al-bienestar-en-la-declaracion-de-las-naciones-unidas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 467979617d4f45c5c15bd86109496243c02666cb7b7e8bc28fa6cdda97d9b6dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Declaración de las Naciones Unidas vincula los derechos económicos, sociales y culturales con la dignidad de las personas y el libre desarrollo de su personalidad.
+          correct: true
+          explanation: El artículo 22 los considera indispensables para la dignidad y el libre desarrollo de la personalidad.
+    - id: cis-03/derechos-al-bienestar-en-la-declaracion-de-las-naciones-unidas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: e31a922a89b878b4858f2789eefacc75251597d137e60980c1fa2f0a7ad8893a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Según la Declaración de 1948, toda persona debe contar con un {{1}} que garantice salud y bienestar, tanto para ella como para su {{2}}.
+          gaps:
+              - nivel de vida adecuado
+              - familia
+          distractors:
+              - salario mínimo
+              - comunidad
+              - empleo estable
+          explanation: "El artículo 25.1 no se limita a un salario o a un empleo: habla de un nivel de vida adecuado que asegure la salud y el bienestar a la persona y también a su familia."

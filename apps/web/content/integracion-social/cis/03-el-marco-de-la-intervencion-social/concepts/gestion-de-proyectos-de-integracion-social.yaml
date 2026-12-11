@@ -1,0 +1,73 @@
+id: cis-03/gestion-de-proyectos-de-integracion-social
+section: cis-03/11.1
+order: 1
+name: Gestión de proyectos de integración social
+definition: Conjunto de competencias para elaborar, dirigir, documentar y controlar proyectos y actividades de integración social, aplicando la normativa vigente y criterios de calidad.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 44
+    quote_sha256: c6d58031d86ff049e7e9bbb337280e1e1002cdb351e53a7d036ac87617c3b4be
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/gestion-de-proyectos-de-integracion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: dcfb130a06ca754b2b5317237615c156410a9edb9bbbc3e6852936714beebb4e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Durante el seguimiento de una intervención, un Técnico Superior en Integración Social detecta desviaciones respecto a lo previsto. ¿Cómo debe actuar según sus competencias?
+          options:
+              - text: Revisar con actitud autocrítica cómo se está desarrollando la intervención
+                correct: true
+                explanation: El control y seguimiento de la intervención se realiza con actitud autocrítica.
+              - text: Aplicar procedimientos de retroalimentación para corregir las desviaciones
+                correct: true
+                explanation: La retroalimentación, junto con los criterios de calidad, sirve para corregir las desviaciones detectadas.
+              - text: Anotar las desviaciones para la evaluación final y completar la intervención tal como se programó
+                correct: false
+                explanation: "El seguimiento no se limita a registrar lo ocurrido: busca corregir las desviaciones detectadas en la intervención."
+              - text: Dejar la corrección en manos de quien diseñó el proyecto, porque su función se limita a ejecutar las actividades
+                correct: false
+                explanation: Entre sus competencias están el control y seguimiento de la intervención y la corrección de desviaciones, no solo la ejecución de actividades.
+    - id: cis-03/gestion-de-proyectos-de-integracion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: c6d58031d86ff049e7e9bbb337280e1e1002cdb351e53a7d036ac87617c3b4be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La función del Técnico Superior en Integración Social en los proyectos se limita a ejecutar actividades, ya que dirigir su implementación no es competencia suya.
+          correct: false
+          explanation: "Es falso: entre sus competencias está dirigir la implementación de proyectos, coordinando las actuaciones y supervisando las actividades."
+    - id: cis-03/gestion-de-proyectos-de-integracion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 10b2aa26322d28d8a6c842cbd1d84c308dc370e7041b4100b052f6015fe976de
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al diseñar un proyecto de integración social, el técnico tiene que ajustarse a la {{1}} que esté en vigor y tener presente la perspectiva de {{2}}.
+          gaps:
+              - normativa legal
+              - género
+          distractors:
+              - costumbre local
+              - mercado
+              - rentabilidad
+          explanation: Los proyectos se elaboran aplicando la normativa legal vigente e incorporando la perspectiva de género.

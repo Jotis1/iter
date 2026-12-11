@@ -1,0 +1,73 @@
+id: cis-03/intervencion-y-apoyo-a-las-personas-usuarias
+section: cis-03/11.1
+order: 2
+name: Intervención y apoyo a las personas usuarias
+definition: "Competencias para diseñar, organizar y desarrollar actividades dirigidas a las personas: prevención de la violencia doméstica, apoyo doméstico y psicosocial, autonomía, comunicación, intervención socioeducativa e inserción laboral."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 44
+    quote_sha256: f6f5026bd3b22b975dadacd7a2b55a7bae0147baa7979b4ffc59f20b8fbe7309
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/intervencion-y-apoyo-a-las-personas-usuarias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 29d93bdd30289e2c14daf57afd601e492c5b7a66641f082f3050d4aa21d62404
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un técnico organiza e implementa un programa de inserción laboral y ocupacional. ¿Qué aspectos debe evaluar?
+          options:
+              - text: El desarrollo del programa
+                correct: true
+                explanation: La competencia incluye evaluar el desarrollo de los programas de inserción.
+              - text: El ajuste del programa al itinerario prefijado
+                correct: true
+                explanation: También se evalúa si el programa se ajusta al itinerario establecido de antemano.
+              - text: Únicamente el número de contratos firmados al finalizar
+                correct: false
+                explanation: La evaluación abarca el desarrollo del programa y su ajuste al itinerario, no solo un resultado final.
+              - text: Los beneficios económicos de las empresas colaboradoras
+                correct: false
+                explanation: El material no incluye este aspecto en la evaluación de los programas de inserción.
+    - id: cis-03/intervencion-y-apoyo-a-las-personas-usuarias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 525f6393de4cebb391e422d8eb799da3ec0e3baf52ff5183adea010e27b27e31
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El técnico puede entrenar habilidades de comunicación mediante sistemas alternativos o aumentativos y debe motivar a las personas usuarias para que los utilicen.
+          correct: true
+          explanation: "Es verdadero: la competencia une el entrenamiento en comunicación, el uso de estos sistemas y la motivación de las personas usuarias."
+    - id: cis-03/intervencion-y-apoyo-a-las-personas-usuarias/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: d543adb7405048fde9aedf61410a9e85736f52e4db5389f445191e769e88e428
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para planificar el apoyo a la gestión {{1}}, el técnico tiene en cuenta cómo es la unidad de {{2}} a la que va dirigido, y después controla y evalúa lo realizado.
+          gaps:
+              - doméstica
+              - convivencia
+          distractors:
+              - administrativa
+              - producción
+              - financiera
+          explanation: Las actividades de apoyo a la gestión doméstica se organizan según las características de la unidad de convivencia.

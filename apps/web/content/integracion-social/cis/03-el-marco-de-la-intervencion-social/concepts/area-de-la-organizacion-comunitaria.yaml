@@ -1,0 +1,72 @@
+id: cis-03/area-de-la-organizacion-comunitaria
+section: cis-03/11.3
+order: 3
+name: Área de la organización comunitaria
+definition: Área de funciones dedicada a organizar los recursos públicos, privados y voluntarios, institucionales o formales, para orientarlos al mejor servicio de la comunidad mediante coordinación, programación y planificación.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 48
+    quote_sha256: 1ef7e52c0f0ac379d1698c743798cda5c2d16c05250ac2947ae0e841af096fb1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/area-de-la-organizacion-comunitaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: 1ef7e52c0f0ac379d1698c743798cda5c2d16c05250ac2947ae0e841af096fb1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es la finalidad del trabajo del equipo comunitario en el área de la organización comunitaria?
+          options:
+              - text: Elaborar un diagnóstico de los problemas de la comunidad
+                correct: false
+                explanation: "Incorrecto: el diagnóstico comunitario corresponde al área del conocimiento y del estudio."
+              - text: Fomentar el nacimiento de nuevas asociaciones
+                correct: false
+                explanation: "Incorrecto: esa tarea pertenece al área del desarrollo comunitario."
+              - text: Organizar los recursos institucionales y formales para que sirvan mejor a la comunidad
+                correct: true
+                explanation: "Correcto: esta área organiza los recursos para orientarlos al mejor servicio de la comunidad."
+    - id: cis-03/area-de-la-organizacion-comunitaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: 1ef7e52c0f0ac379d1698c743798cda5c2d16c05250ac2947ae0e841af096fb1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El área de la organización comunitaria se ocupa únicamente de los recursos públicos y deja fuera los privados y los voluntarios.
+          correct: false
+          explanation: "Es falso: esta área organiza recursos públicos, privados y voluntarios de tipo institucional o formal."
+    - id: cis-03/area-de-la-organizacion-comunitaria/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: 3d66f5e07514386af393b780d662e1fabde34df625e5f04e9708ba14c1bac508
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto del área de la organización comunitaria, una de las funciones del equipo comunitario, con lo que le corresponde.
+          pairs:
+              - left: Trabajo al que se dedica
+                right: La organización de los recursos
+              - left: Procedencia de los recursos
+                right: Públicos, privados y voluntarios
+              - left: Tipo de recursos
+                right: Institucional y/o formal
+              - left: Finalidad que persigue
+                right: Orientar los recursos al mejor servicio de la comunidad
+          explanation: El área de la organización comunitaria se encarga de organizar los recursos públicos, privados y voluntarios, de tipo institucional y/o formal, para que se orienten al mejor servicio de la comunidad.

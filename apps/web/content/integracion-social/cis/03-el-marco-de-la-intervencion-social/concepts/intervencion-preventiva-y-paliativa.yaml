@@ -1,0 +1,69 @@
+id: cis-03/intervencion-preventiva-y-paliativa
+section: cis-03/9
+order: 5
+name: Intervención preventiva y paliativa
+definition: "Clasificación según el objetivo último de la intervención: la preventiva es previa a la situación de necesidad, y la paliativa busca solucionar problemas (secundaria) y que estos no empeoren (terciaria)."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 4fafc7a20912282b4ab6b19b460520b92159dfb6b499ca42eb327734251223e6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/intervencion-preventiva-y-paliativa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: d552e49d4573438a24e8faf521d315858a0e253998ee7c03d0c4d4ee6b5813c0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un equipo actúa con un colectivo antes de que se produzca una situación de necesidad. ¿Qué tipo de intervención realiza según su objetivo último?
+          options:
+              - text: Preventiva
+                correct: true
+                explanation: La intervención preventiva es la previa a la situación de necesidad.
+              - text: Paliativa secundaria
+                correct: false
+                explanation: La secundaria busca solucionar problemas que ya existen.
+              - text: Paliativa terciaria
+                correct: false
+                explanation: La terciaria busca que un problema ya existente no empeore.
+    - id: cis-03/intervencion-preventiva-y-paliativa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 448edf592c412731d4e6be25a4acd6b019fa82c1e490ff2e31c3de077c49829f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención paliativa abarca tanto la solución de los problemas como las actuaciones para que no empeoren.
+          correct: true
+          explanation: La paliativa incluye la intervención secundaria, que soluciona problemas, y la terciaria, que evita que empeoren.
+    - id: cis-03/intervencion-preventiva-y-paliativa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 448edf592c412731d4e6be25a4acd6b019fa82c1e490ff2e31c3de077c49829f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Cuando ya existe un problema, la intervención es {{1}}: se denomina {{2}} si pretende resolverlo y terciaria si pretende que no se agrave."
+          gaps:
+              - paliativa
+              - secundaria
+          distractors:
+              - preventiva
+              - primaria
+          explanation: La intervención paliativa se divide en secundaria, para solucionar el problema, y terciaria, para que no empeore.

@@ -1,0 +1,73 @@
+id: cis-03/beneficencia-publica
+section: cis-03/1.1
+order: 2
+name: Beneficencia pública
+definition: Etapa marcada por la filantropía, las ayudas públicas y la legislación, en la que se plantea la obligación del Estado a partir de los derechos del ciudadano.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 76bec9ba4a05b84797cb0a679058646afd76f134992243ba2ce61fd5d125e5d0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/beneficencia-publica/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: de213ce715ce6983f7b292d600a99a1c7fb16bb58489ea2dee184e597a74bfd8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aporta la Revolución francesa a la evolución de la Intervención Social?
+          options:
+              - text: El reconocimiento de los derechos del ciudadano y la idea de que el Estado tiene una obligación
+                correct: true
+                explanation: La Revolución francesa se asocia a los derechos del ciudadano y a la obligación del Estado.
+              - text: La defensa de la fraternidad, la igualdad y la libertad
+                correct: true
+                explanation: Estos tres principios aparecen vinculados a la Revolución francesa.
+              - text: La creación de cuotas para proteger solo a los miembros de un gremio
+                correct: false
+                explanation: La protección de los integrantes del gremio corresponde a la época medieval.
+              - text: La defensa de la caridad cristiana basada en el teocentrismo
+                correct: false
+                explanation: La caridad cristiana y el teocentrismo son anteriores y pertenecen a la beneficencia privada.
+    - id: cis-03/beneficencia-publica/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 76bec9ba4a05b84797cb0a679058646afd76f134992243ba2ce61fd5d125e5d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la beneficencia pública, la ayuda se vincula a la {{1}} y se apoya en las ayudas públicas y en la {{2}}.
+          gaps:
+              - filantropía
+              - legislación
+          distractors:
+              - limosna
+              - cuota gremial
+              - caridad cristiana
+          explanation: La beneficencia pública se caracteriza por la filantropía, las ayudas públicas y la legislación. La limosna, la cuota gremial y la caridad cristiana pertenecen a la etapa de beneficencia privada.
+    - id: cis-03/beneficencia-publica/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: de213ce715ce6983f7b292d600a99a1c7fb16bb58489ea2dee184e597a74bfd8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La beneficencia pública rechaza que el Estado tenga cualquier obligación de ayuda hacia los ciudadanos.
+          correct: false
+          explanation: "Es falsa: en esta etapa, con la Revolución francesa, se plantean los derechos del ciudadano y la obligación del Estado, además de las ayudas públicas."

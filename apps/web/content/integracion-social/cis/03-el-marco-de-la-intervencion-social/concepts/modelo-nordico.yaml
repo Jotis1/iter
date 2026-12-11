@@ -1,0 +1,73 @@
+id: cis-03/modelo-nordico
+section: cis-03/5
+order: 2
+name: Modelo nórdico
+definition: Modelo con el nivel más alto de protección social, basado en la provisión universal por ciudadanía y con un fuerte gasto en políticas activas de empleo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 6d8c21b2a2a1c08990d92f4d55bbbf99a4d6db224f28c05cdeb515ec4599fd14
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/modelo-nordico/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 6d8c21b2a2a1c08990d92f4d55bbbf99a4d6db224f28c05cdeb515ec4599fd14
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué se basa principalmente la provisión de prestaciones en el modelo social nórdico?
+          options:
+              - text: En el principio de ciudadanía, con una provisión universal
+                correct: true
+                explanation: La característica principal del modelo nórdico es la provisión universal basada en la ciudadanía.
+              - text: En el principio de seguridad, con subsidios no condicionados a la empleabilidad
+                correct: false
+                explanation: Esa es la base del modelo continental.
+              - text: En la asistencia social, con una menor intervención del Estado
+                correct: false
+                explanation: Esos rasgos corresponden al modelo anglosajón.
+              - text: En derechos segmentados, con un acceso muy condicionado
+                correct: false
+                explanation: Esto caracteriza al modelo mediterráneo.
+    - id: cis-03/modelo-nordico/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 086ec24b382de4c65361e9806c42b9bafa7e35a81668a2d99f5b7bdcc9a92f27
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo nórdico apenas se invierte en políticas activas de empleo, porque no se busca la reinserción rápida de las personas desempleadas.
+          correct: false
+          explanation: "Ocurre lo contrario: los países nórdicos realizan importantes gastos en políticas activas para reinsertar rápidamente a las personas desempleadas."
+    - id: cis-03/modelo-nordico/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 8da9684c3bdb589472c76ee06af79262faa89dce1b318ee90b662fbabd0cfd27
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El modelo nórdico ofrece el nivel de protección social más {{1}} y permite acceder a las prestaciones con {{2}} condiciones.
+          gaps:
+              - alto
+              - menos
+          distractors:
+              - bajo
+              - muchas
+              - limitado
+          explanation: Es el modelo con el nivel más alto de protección social y con un acceso más generalizado, con menos condiciones.

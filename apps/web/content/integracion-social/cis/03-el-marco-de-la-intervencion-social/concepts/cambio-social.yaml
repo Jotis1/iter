@@ -1,0 +1,70 @@
+id: cis-03/cambio-social
+section: cis-03/1
+order: 3
+name: Cambio social
+definition: Modificación intencional, planificada y organizada de la estructura de un sistema social y de las normas y relaciones que lo gobiernan, de forma que sus resultados sean previsibles.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 2fc9b209fa53a82ee7d336fe2a60da5462efea1fc03f3d7884399d48a6fa76c6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/cambio-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 4ebbfbccb4b0f841629659623874d828fdb3c013a0f79e2b9f56ba0d9c4e9c7a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto del cambio social con lo que le corresponde según su definición.
+          pairs:
+              - left: Cómo se lleva a cabo la modificación
+                right: De manera racionalmente planificada y organizada
+              - left: Qué se modifica
+                right: La estructura de un sistema social y sus sistemas normativos y relacionales
+              - left: A qué afectan los sistemas que gobiernan la sociedad
+                right: A la vida y las relaciones de sus miembros
+              - left: Cómo deben ser los resultados
+                right: Previsibles
+          explanation: "El cambio social no ocurre al azar: es una modificación planificada de la estructura de un sistema social y de las normas y relaciones que afectan a sus miembros, con resultados que se puedan prever."
+    - id: cis-03/cambio-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 07e7c4894b1d4fdfb9eb72e5a048fccf82e4d840ba84eadae16928079db90d07
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El cambio social modifica la estructura de un sistema social, pero deja intactos los sistemas normativos y relacionales que lo gobiernan.
+          correct: false
+          explanation: "Es falsa: la modificación que supone el cambio social abarca la estructura del sistema social y también los sistemas normativos y relacionales que lo gobiernan."
+    - id: cis-03/cambio-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: b8658f836623c6e9dd067ec97d2a408cf5f2af82c5b0ab7e380ae1e055eb04f4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando se produce un cambio social, lo que se modifica es la {{1}} de un sistema social, y se busca hacerlo de tal forma que los resultados sean {{2}}.
+          gaps:
+              - estructura
+              - previsibles
+          distractors:
+              - cultura
+              - inmediatos
+              - reversibles
+          explanation: El cambio social modifica la estructura de un sistema social, con los sistemas normativos y relacionales que lo gobiernan, de forma que sus resultados sean previsibles. El material no lo define por actuar sobre la cultura ni exige que sus resultados sean inmediatos o reversibles.

@@ -1,0 +1,73 @@
+id: cis-03/unidades-de-competencia-de-las-cualificaciones
+section: cis-03/11
+order: 4
+name: Unidades de competencia de las cualificaciones
+definition: Son las tareas concretas que comprende cada cualificación profesional, como prevenir conflictos en mediación comunitaria o aplicar sistemas alternativos de comunicación en la educación de habilidades de autonomía.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 41
+    quote_sha256: 95a521bd697bba6e7a4b840b3b35db9dd1e133dddad84bef38c17a2f64289e22
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/unidades-de-competencia-de-las-cualificaciones/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 580fdfd5da8fcb4fe22d28eff014c28bdfb26cee92ad89662624ebc2d9a1cfe3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: En la cualificación profesional de Mediación comunitaria, relaciona cada acción con aquello sobre lo que recae en sus unidades de competencia.
+          pairs:
+              - left: Identificar y concretar
+                right: Las características y necesidades del contexto social de la intervención
+              - left: Prevenir
+                right: Conflictos entre distintas personas, actores y colectivos sociales
+              - left: Organizar e implementar
+                right: El proceso de gestión de conflictos
+          explanation: "Estas unidades de competencia de Mediación comunitaria muestran una línea de trabajo: conocer el contexto social de la intervención, prevenir los conflictos y organizar su gestión."
+    - id: cis-03/unidades-de-competencia-de-las-cualificaciones/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 95a521bd697bba6e7a4b840b3b35db9dd1e133dddad84bef38c17a2f64289e22
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas tareas son unidades de competencia de la cualificación de Mediación comunitaria?
+          options:
+              - text: Identificar y concretar las características y necesidades del contexto social de la intervención
+                correct: true
+                explanation: Es una de las unidades de competencia de la Mediación comunitaria.
+              - text: Prevenir conflictos entre distintas personas, actores y colectivos sociales
+                correct: true
+                explanation: La prevención de conflictos forma parte de la Mediación comunitaria.
+              - text: Establecer, adaptar y aplicar sistemas alternativos de comunicación
+                correct: false
+                explanation: Pertenece a la Educación de habilidades de autonomía personal y social.
+              - text: Apoyar en el proceso de inserción sociolaboral de personas con discapacidad
+                correct: false
+                explanation: Corresponde a la Inserción laboral de personas con discapacidad.
+    - id: cis-03/unidades-de-competencia-de-las-cualificaciones/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 0d5b7734082880cbdbe2ce18488024b26395fb6c6c614bea30de85c4c1226938
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El manejo de sistemas alternativos de comunicación está incluido en las unidades de competencia relacionadas con la autonomía personal y social.
+          correct: true
+          explanation: "Es verdadero: establecer, adaptar y aplicar sistemas alternativos de comunicación es una unidad de competencia de la cualificación de Educación de habilidades de autonomía personal y social."

@@ -1,0 +1,12 @@
+id: cis-03
+number: 3
+title: El marco de la intervención social
+material:
+    file: CIS_03_Contenidos_VI.pdf
+    sha256: 47f9587f295dbaeb199c07dce04190b917166508205b0c607deb6b8b71ebfe8a
+generation:
+    model: claude-sonnet-5-5
+    verifier: claude-sonnet-5-5
+    claude_code: 2.1.345
+    pipeline: 0.2.0
+    date: 2026-12-11

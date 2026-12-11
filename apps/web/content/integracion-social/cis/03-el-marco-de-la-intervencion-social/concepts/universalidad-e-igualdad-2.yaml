@@ -1,0 +1,72 @@
+id: cis-03/universalidad-e-igualdad-2
+section: cis-03/9.1
+order: 1
+name: Universalidad e igualdad
+definition: Principios por los que las prestaciones básicas de los Servicios Sociales deben llegar a toda la población, sin discriminación entre ciudadanos.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 31
+    quote_sha256: db015f9f427a3ad9196be81a82342b0c51a95a76ac80b073f94b74e1c608e346
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/universalidad-e-igualdad-2/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 72de389a59fec502605b8e81bbf64e2c958295f0bd450bd6f17b4e7814e12e96
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué ideas corresponden a los principios de universalidad e igualdad de los Servicios Sociales?
+          options:
+              - text: Las prestaciones básicas deben extenderse a toda la población.
+                correct: true
+                explanation: "Es el objetivo que expresa la universalidad: atención a todos."
+              - text: No debe haber discriminación entre ciudadanos.
+                correct: true
+                explanation: Es la idea en la que pone el acento el principio de igualdad.
+              - text: Solo son usuarias las personas que ya viven en situación de marginación.
+                correct: false
+                explanation: El material afirma que todas las personas son usuarias en algún momento de su vida.
+              - text: Cada colectivo accede únicamente a prestaciones distintas y separadas de las del resto.
+                correct: false
+                explanation: El material habla de universalizar las prestaciones básicas y de no discriminar entre ciudadanos.
+    - id: cis-03/universalidad-e-igualdad-2/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: db015f9f427a3ad9196be81a82342b0c51a95a76ac80b073f94b74e1c608e346
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según el principio de universalidad, las prestaciones básicas de los Servicios Sociales se reservan a las personas que se encuentran en situación de marginación.
+          correct: false
+          explanation: "Es falsa: la universalidad pretende que las prestaciones básicas alcancen a la totalidad de la población."
+    - id: cis-03/universalidad-e-igualdad-2/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 72de389a59fec502605b8e81bbf64e2c958295f0bd450bd6f17b4e7814e12e96
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Gracias a la {{1}}, las prestaciones básicas buscan llegar a toda la ciudadanía, y el principio de {{2}} exige que no haya discriminación entre unas personas y otras.
+          gaps:
+              - universalidad
+              - igualdad
+          distractors:
+              - descentralización
+              - prevención
+          explanation: La universalidad se refiere a la atención a todos y la igualdad, a la ausencia de discriminación.

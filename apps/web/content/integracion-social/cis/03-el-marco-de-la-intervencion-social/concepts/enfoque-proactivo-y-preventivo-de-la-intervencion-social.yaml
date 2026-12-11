@@ -1,0 +1,75 @@
+id: cis-03/enfoque-proactivo-y-preventivo-de-la-intervencion-social
+section: cis-03/2
+order: 1
+name: Enfoque proactivo y preventivo de la intervención social
+definition: Forma de intervenir que supera la mirada centrada en la carencia, el déficit y la patología, para prevenir, mejorar la calidad de vida y desarrollar competencias en personas, grupos y comunidades, atendiendo también a las estructuras sociales.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 02df767089341f3fed0fcc505c6b6b230288a6a573ba81263b1d51e9e4f32ec1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/enfoque-proactivo-y-preventivo-de-la-intervencion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 6521e088aad2fd338d7a16754b43615d5a5ea35aeeb84610e57a78a999d3599b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Desde un enfoque proactivo y preventivo, ¿qué busca la intervención social en las personas, grupos y comunidades?
+          options:
+              - text: Que desarrollen habilidades y competencias para analizar su realidad social y buscar soluciones adecuadas
+                correct: true
+                explanation: La intervención persigue ese desarrollo, de modo que puedan comprender mejor su realidad y buscar respuestas.
+              - text: Que sus carencias y patologías queden clasificadas como eje principal de la actuación
+                correct: false
+                explanation: Los enfoques centrados en la carencia, el déficit y la patología son precisamente los que se quieren superar.
+              - text: Que dependan de los profesionales para que estos decidan las soluciones a sus problemas
+                correct: false
+                explanation: Se busca que desarrollen sus propias competencias para analizar la realidad y encontrar soluciones.
+              - text: Que esperen a que el problema aparezca para recibir una respuesta
+                correct: false
+                explanation: La intervención es proactiva y preventiva, no se limita a reaccionar.
+    - id: cis-03/enfoque-proactivo-y-preventivo-de-la-intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 3f31afd0944913c82955e7e3c8e456b48a32e174b9d96b051df90efacef7ac55
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención social aborda el componente individual y grupal de los problemas y también las estructuras sociales, políticas y económicas, entre otras.
+          correct: true
+          explanation: "Es verdadera: sus procedimientos e instrumentos no se limitan a las personas o los grupos, sino que atienden también a las estructuras que los rodean."
+    - id: cis-03/enfoque-proactivo-y-preventivo-de-la-intervencion-social/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 02df767089341f3fed0fcc505c6b6b230288a6a573ba81263b1d51e9e4f32ec1
+      review:
+          verdict: rejected
+          reasons:
+              - "El distractor «bienestar» no es plausible: es positivo y no encaja en la serie «la carencia, el ... o la patología»."
+              - Los otros distractores son adjetivos y no caben en el primer hueco, así que «déficit» se acierta por descarte sin dominar el concepto.
+      data:
+          text: La intervención social actual ya no se centra en la carencia, el {{1}} o la patología, sino que busca mejorar la calidad de vida mediante una actuación {{2}} y preventiva.
+          gaps:
+              - déficit
+              - proactiva
+          distractors:
+              - bienestar
+              - reactiva
+              - paliativa
+          explanation: Según el material, se superan los enfoques centrados en la carencia, el déficit y la patología para pasar a una intervención proactiva, preventiva y de mejora de la calidad de vida.
