@@ -1,0 +1,71 @@
+id: is-02/programas-formativos-para-jovenes
+section: is-02/2.1
+order: 3
+name: Programas formativos para jóvenes
+definition: "Opciones a las que accede parte de los jóvenes fuera del sistema reglado: los programas de Formación Ocupacional (Casas de Oficios y Escuelas Taller) y la Formación Profesional Básica. Aumentan sus posibilidades de empleo y suelen incluir periodos de prácticas."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 33521c75b4d8313d4f26d91b62f75aa6fd0a76c586a0ee61d9e7adbd336221b4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/programas-formativos-para-jovenes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 33521c75b4d8313d4f26d91b62f75aa6fd0a76c586a0ee61d9e7adbd336221b4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A cuáles de estas opciones formativas accede una parte de los jóvenes que han quedado fuera del sistema educativo reglado?
+          options:
+              - text: Casas de Oficios
+                correct: true
+                explanation: Son parte de los programas de Formación Ocupacional.
+              - text: Escuelas Taller
+                correct: true
+                explanation: También forman parte de la Formación Ocupacional.
+              - text: Formación Profesional Básica
+                correct: true
+                explanation: Es la otra vía formativa que se menciona junto a la Formación Ocupacional.
+              - text: Estudios universitarios
+                correct: false
+                explanation: No figuran entre los programas señalados para estos jóvenes, que son de Formación Ocupacional o Profesional Básica.
+    - id: is-02/programas-formativos-para-jovenes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 7a28d3d92c0faa1921573baeb1d95fc3bbd3f301e6f2194b96ec001616f649f0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de Orientación para jóvenes promueven el acceso a las Casas de Oficios y Escuelas Taller porque mejoran sus posibilidades de entrar en el mercado laboral.
+          correct: true
+          explanation: La Orientación fomenta estos programas porque proporcionan una formación laboral adecuada y aumentan las posibilidades de acceso.
+    - id: is-02/programas-formativos-para-jovenes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: f5ff3c648c8111bab3aea714cdf6da1bbaf9348f47a02f6d98c98d26fe9cc6cc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En las Escuelas Taller y programas similares, el primer acercamiento de muchos jóvenes al trabajo se produce durante las {{1}}.
+          gaps:
+              - prácticas
+          distractors:
+              - vacaciones
+              - entrevistas
+          explanation: Los jóvenes suelen tener sus primeras incursiones en el mercado laboral a través de los periodos de prácticas de estos programas.

@@ -1,0 +1,74 @@
+id: is-02/poblacion-penitenciaria-y-sus-dificultades-de-insercion
+section: is-02/2.13
+order: 4
+name: Población penitenciaria y sus dificultades de inserción
+definition: "Colectivo muy heterogéneo, compuesto sobre todo por hombres jóvenes. Quienes tienen más dificultades comparten, entre otros, cuatro rasgos: cualificación muy baja, escasa experiencia laboral, falta de un objetivo laboral definido y desconocimiento de las vías de acceso al mercado."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: e773c931bb122ba46c8dda220615843671fb6ad9e383fc8610442c2b7f720b3d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/poblacion-penitenciaria-y-sus-dificultades-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: e773c931bb122ba46c8dda220615843671fb6ad9e383fc8610442c2b7f720b3d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Dentro de la población penitenciaria, ¿qué rasgos suelen compartir las personas con mayores dificultades de inserción laboral?
+          options:
+              - text: No tienen definido qué objetivo laboral quieren alcanzar
+                correct: true
+                explanation: "Correcto: la falta de un objetivo laboral definido es una de sus características comunes."
+              - text: Su cualificación es de nivel medio, pero se ha quedado desactualizada durante la condena
+                correct: false
+                explanation: "Incorrecto: lo que comparten es un nivel de cualificación muy bajo, no una cualificación media desactualizada."
+              - text: Desconocen por qué vías se puede acceder al mercado laboral
+                correct: true
+                explanation: "Correcto: el desconocimiento de las vías de acceso al mercado laboral es otro de sus rasgos comunes."
+              - text: Acumulan una larga experiencia laboral, aunque en oficios que ya tienen poca demanda
+                correct: false
+                explanation: "Incorrecto: lo que caracteriza a estas personas es una escasa experiencia laboral."
+    - id: is-02/poblacion-penitenciaria-y-sus-dificultades-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 89ea2589b28adc1675e9a17ec8efac6d1226df7928013504ea67eacd5b71d586
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las dificultades laborales de la población penitenciaria no tienen relación con las de los jóvenes ni con las de otros colectivos en riesgo de exclusión.
+          correct: false
+          explanation: "Es falso: gran parte de este colectivo comparte esas dificultades, aunque acentuadas por su situación particular."
+    - id: is-02/poblacion-penitenciaria-y-sus-dificultades-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: d7e6381fa39614b393b86012468bfc8706e9084e88e8a1d90444a586c50ba6e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quienes están en prisión son principalmente de sexo {{1}} y menores de {{2}} años, y entre ellos suele ser elevada la proporción de personas {{3}}.
+          gaps:
+              - masculino
+              - "25"
+              - inmigrantes
+          distractors:
+              - femenino
+              - "45"
+              - cualificadas
+          explanation: Según el material, la población penitenciaria está compuesta principalmente por hombres menores de 25 años, y normalmente un porcentaje elevado son inmigrantes. Además, quienes presentan mayores dificultades de inserción tienen un nivel de cualificación muy bajo.

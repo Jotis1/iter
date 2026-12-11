@@ -1,0 +1,73 @@
+id: is-02/necesidades-de-formacion-de-las-mujeres
+section: is-02/2.4
+order: 4
+name: Necesidades de formación de las mujeres
+definition: "Varían según cada perfil y buscan mejorarlo y dar más autonomía. Se distinguen tres: formación básica (lectoescritura o cálculo elemental), formación profesional superior (Ciclos Formativos o estudios universitarios) y conocimiento de las técnicas de búsqueda de empleo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: aeee7b94be6d6fc887cf2ba7b33adc6a2269bd3334af753a3aad7382a24a37c9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/necesidades-de-formacion-de-las-mujeres/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 43b2416355d8809e87adee31f4b205c75444e679dd85d7bee3dfd6d10394d7f7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada necesidad formativa con la respuesta que le corresponde.
+          pairs:
+              - left: Dificultades de lectoescritura o cálculo elemental
+                right: Escuela de adultos o formación básica
+              - left: Necesidad de formación profesional superior
+                right: Ciclos Formativos o estudios universitarios
+              - left: Desconocimiento de los canales para buscar trabajo
+                right: Sesiones sobre técnicas de búsqueda de empleo
+          explanation: Cada perfil presenta necesidades distintas y a cada una le corresponde un recurso formativo.
+    - id: is-02/necesidades-de-formacion-de-las-mujeres/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 2ff7f403724a256d6a65b742a68b9229590080f49d3f4a52c91f9f828745cc81
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente la formación en la inserción sociolaboral de las mujeres?
+          options:
+              - text: Sirve para mejorar el perfil de la mujer y darle mayor autonomía
+                correct: true
+                explanation: Es la función de la formación de cara a afrontar los procesos de inserción.
+              - text: Las necesidades pueden ser muy distintas según cada perfil
+                correct: true
+                explanation: Pueden ir desde la formación básica hasta la superior.
+              - text: Se limita a reforzar la lectoescritura y el cálculo
+                correct: false
+                explanation: También puede requerirse formación profesional superior y conocer las técnicas de búsqueda de empleo.
+              - text: Todas las usuarias deben empezar por el mismo curso básico
+                correct: false
+                explanation: La formación se ajusta a cada perfil y la básica solo se necesita en algunas ocasiones.
+    - id: is-02/necesidades-de-formacion-de-las-mujeres/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 4957b15f6ae83527054905ee2e848fb912a15855ce96c41acad5e202a37368fc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Trabajar en grupo las técnicas de búsqueda de empleo puede ayudar a las participantes a crear relaciones sociales, además de aprender esas técnicas.
+          correct: true
+          explanation: Las sesiones grupales permiten conocer las técnicas y relacionarse con otras mujeres con características similares.

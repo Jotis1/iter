@@ -1,0 +1,73 @@
+id: is-02/cobertura-de-necesidades-basicas
+section: is-02/2.14
+order: 3
+name: Cobertura de necesidades básicas
+definition: Atención asistencial, que suele ser la primera necesidad porque hay problemas al margen del desempleo (salud, falta de vínculos familiares o de integración social). Puede requerir trabajo en red, derivaciones y acompañamiento.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 40
+    quote_sha256: 4808eed3fee3b1b6ca4d093f182f361a089748b8b2e0fe4c78155056ca8a4cb6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/cobertura-de-necesidades-basicas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 164a69f9a061ba6ac0de823740226a849dd8c733bfd495ecc4c00ff2bf074645
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona sin hogar con problemas de salud y sin vínculos familiares acude a un servicio de inserción laboral. ¿Qué actuaciones son adecuadas?
+          options:
+              - text: Trabajar en red con instituciones asistenciales y derivarla a ellas
+                correct: true
+                explanation: El material plantea el trabajo en red con otras instituciones asistenciales para realizar derivaciones.
+              - text: Centrarse solo en la búsqueda de empleo, porque lo demás no afecta a la inserción
+                correct: false
+                explanation: La primera necesidad suele ser asistencial, por problemas que van más allá del desempleo.
+              - text: Realizar acciones de acompañamiento cuando sea conveniente
+                correct: true
+                explanation: El acompañamiento es una de las actuaciones previstas, además de las derivaciones.
+              - text: Posponer toda atención hasta que resuelva esos problemas por su cuenta
+                correct: false
+                explanation: El servicio puede intervenir derivando e incluso acompañando, sin dejar sola a la persona.
+    - id: is-02/cobertura-de-necesidades-basicas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 4808eed3fee3b1b6ca4d093f182f361a089748b8b2e0fe4c78155056ca8a4cb6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En las personas sin hogar, la población penitenciaria y las personas con drogodependencias, la primera necesidad suele ser de tipo asistencial.
+          correct: true
+          explanation: "Es verdadero: suelen presentar problemas al margen del desempleo, como los de salud o la falta de vínculos familiares."
+    - id: is-02/cobertura-de-necesidades-basicas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 164a69f9a061ba6ac0de823740226a849dd8c733bfd495ecc4c00ff2bf074645
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando los problemas de la persona van más allá del empleo, el profesional puede trabajar en {{1}} con entidades asistenciales y hacer {{2}} hacia ellas.
+          gaps:
+              - red
+              - derivaciones
+          distractors:
+              - competencia
+              - reclamaciones
+              - auditorías
+          explanation: El trabajo en red con otras instituciones permite derivar a la persona para atender sus necesidades asistenciales.

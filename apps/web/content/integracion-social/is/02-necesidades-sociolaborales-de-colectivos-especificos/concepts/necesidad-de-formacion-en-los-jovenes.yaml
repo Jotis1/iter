@@ -1,0 +1,76 @@
+id: is-02/necesidad-de-formacion-en-los-jovenes
+section: is-02/2.2
+order: 2
+name: Necesidad de formación en los jóvenes
+definition: Necesidad más acuciante en jóvenes sin formación ni capacitación laboral, que puede requerir formación básica, formación adaptada a sus demandas (ocupacional o profesional) y formación en competencias transversales.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 4899da674f6d2364d1b591a80824fdbdda4194e51302a4e7b42d107f533a9ade
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/necesidad-de-formacion-en-los-jovenes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 2421cbdd5be7b62903c56fe64d7a9af593ffa6e3c862a55fbc894b1091e55fde
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Algunos jóvenes no han completado con éxito la educación obligatoria y precisan formación básica. ¿Qué problemas presentan básicamente?
+          options:
+              - text: Dificultades de lectoescritura
+                correct: true
+                explanation: Es uno de los problemas básicos que el material señala en estos jóvenes.
+              - text: Dificultades de cálculo
+                correct: true
+                explanation: El cálculo figura junto a la lectoescritura entre sus principales problemas.
+              - text: Dificultades de comprensión de textos
+                correct: true
+                explanation: La comprensión de textos es otro de los problemas que se señalan en estos jóvenes.
+              - text: Desconocimiento de la lengua del país de acogida
+                correct: false
+                explanation: El material destaca esta necesidad en las personas inmigrantes, no como problema básico de estos jóvenes.
+              - text: Dificultades para manejar las nuevas tecnologías
+                correct: false
+                explanation: El material asocia esta dificultad a los mayores de 45 años y desempleados de larga duración, no a estos jóvenes.
+    - id: is-02/necesidad-de-formacion-en-los-jovenes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 35aab42fa5626ad3905527bbb4f37bec19f14e802bb7a1d4852fae848aea41dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La formación básica puede ser necesaria sobre todo para los jóvenes que no completaron con éxito la educación obligatoria.
+          correct: true
+          explanation: "Es verdadero: el material señala esos casos como los que más pueden precisar formación básica."
+    - id: is-02/necesidad-de-formacion-en-los-jovenes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: a096febdacd890771b608182cc27c18362d8bc3a2fa2dafac6b0d5dd99ad0b44
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A quienes dejaron los estudios sin terminarlos les puede servir la formación {{1}}, con la que adquieren competencias {{2}} y hábitos de trabajo.
+          gaps:
+              - ocupacional
+              - profesionales
+          distractors:
+              - universitaria
+              - digitales
+              - lingüísticas
+          explanation: La formación adaptada a sus demandas suele ser ocupacional, y permite adquirir competencias profesionales y hábitos de trabajo.

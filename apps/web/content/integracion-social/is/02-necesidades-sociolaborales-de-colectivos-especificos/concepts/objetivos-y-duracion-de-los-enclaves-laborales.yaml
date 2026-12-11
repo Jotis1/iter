@@ -1,0 +1,72 @@
+id: is-02/objetivos-y-duracion-de-los-enclaves-laborales
+section: is-02/2.10
+order: 4
+name: Objetivos y duración de los enclaves laborales
+definition: "Tienen cuatro objetivos: favorecer el paso del Centro Especial de Empleo al empleo ordinario, garantizar la actividad de los trabajadores en una empresa ordinaria, permitir que las empresas conozcan sus capacidades reales y ofrecerles una fórmula para cumplir la cuota de reserva. Duran entre tres meses y tres años."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: 3e8e9be7b734785b3173792f8f4799f42d942d64943e62616e6a7d026cc914f1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/objetivos-y-duracion-de-los-enclaves-laborales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 2c0e7456c8bf066b7cd8e17e50dbcd0e45965e1fbd461055a07a96426fab400d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se pretende conseguir con los enclaves laborales?
+          options:
+              - text: Facilitar que las personas pasen del Centro Especial de Empleo al empleo ordinario
+                correct: true
+                explanation: "Es uno de los objetivos de los enclaves: favorecer ese tránsito."
+              - text: Mantener a las personas de forma indefinida en el empleo protegido
+                correct: false
+                explanation: "Los enclaves no son un destino final: buscan el paso a la empresa ordinaria."
+              - text: Que los trabajadores del centro desarrollen su actividad en una empresa ordinaria
+                correct: true
+                explanation: Los enclaves quieren garantizar esa actividad laboral dentro de una empresa ordinaria.
+              - text: Derivar a los trabajadores de la empresa ordinaria a un centro ocupacional
+                correct: false
+                explanation: Los enclaves acercan a las personas al empleo ordinario, no al centro ocupacional.
+    - id: is-02/objetivos-y-duracion-de-los-enclaves-laborales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 8ddf2bd884da5148d88b74b55d3db5488bdbde5e010e251cd6670173956c62e5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La ley fija límites de tiempo para un enclave laboral: no puede durar menos de {{1}} ni más de {{2}}."
+          gaps:
+              - tres meses
+              - tres años
+          distractors:
+              - dos trimestres
+              - cuatro semestres
+          explanation: La duración mínima del enclave es de tres meses y la máxima de tres años.
+    - id: is-02/objetivos-y-duracion-de-los-enclaves-laborales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 1f564188e5cb96f34892915ca7411b7f4a4a54b78e3f7063b0e3947960f511fe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La meta de un enclave laboral es que las personas contratadas por esta vía acaben formando parte de la plantilla de la empresa ordinaria.
+          correct: true
+          explanation: "Los enclaves no son recursos finalistas: se busca la incorporación a la empresa ordinaria en igualdad de condiciones."

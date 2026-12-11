@@ -1,0 +1,73 @@
+id: is-02/consecuencias-del-desempleo
+section: is-02/1.1
+order: 1
+name: Consecuencias del desempleo
+definition: "El desempleo genera una pérdida social e individual, en la que destacan dos efectos: la pérdida de poder adquisitivo y la pérdida de calidad de vida. Sus consecuencias son devastadoras porque tener una ocupación es un pilar fundamental de participación en la sociedad."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: b0d6827ba81a24f555e91e63ef9b64dc02cdd5817fb05747fb4eb156a2e42091
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/consecuencias-del-desempleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: b0d6827ba81a24f555e91e63ef9b64dc02cdd5817fb05747fb4eb156a2e42091
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones sobre las consecuencias del desempleo son correctas?
+          options:
+              - text: Provoca una pérdida de poder adquisitivo
+                correct: true
+                explanation: Es uno de los dos efectos que el material destaca principalmente.
+              - text: Supone una pérdida de calidad de vida
+                correct: true
+                explanation: El material la señala, junto con el poder adquisitivo, como efecto principal.
+              - text: Es una pérdida exclusivamente económica
+                correct: false
+                explanation: El material habla de una pérdida social e individual, que incluye también la calidad de vida.
+              - text: Perjudica a la persona, pero no tiene ninguna repercusión social
+                correct: false
+                explanation: La pérdida se produce desde el punto de vista tanto social como individual.
+    - id: is-02/consecuencias-del-desempleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 144e34f4e89770b6cd3283fa127ee2405c8ff4bfb6235de0b131c482670de135
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Tener una ocupación es un elemento secundario para participar en la sociedad, por lo que perderla tiene consecuencias leves.
+          correct: false
+          explanation: "Es falso: disponer de una ocupación es uno de los pilares fundamentales de participación en la sociedad y las consecuencias del desempleo son devastadoras."
+    - id: is-02/consecuencias-del-desempleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 56cc1c84a8025b9a8539663de3c4fe8e2313a518aa27a5fe4a7b88a553fe3a72
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quedarse sin empleo reduce el poder {{1}} de la persona, es decir, lo que puede comprar con sus ingresos, y además empeora su {{2}} de vida.
+          gaps:
+              - adquisitivo
+              - calidad
+          distractors:
+              - productivo
+              - negociador
+              - esperanza
+          explanation: El material destaca como principales efectos del desempleo la pérdida de poder adquisitivo, que es la capacidad de compra, y de calidad de vida.

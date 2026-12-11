@@ -1,0 +1,73 @@
+id: is-02/colectivos-con-mayores-dificultades-de-insercion
+section: is-02/2
+order: 2
+name: Colectivos con mayores dificultades de inserción
+definition: "Son 9 colectivos que, por sus características o circunstancias personales, suman inconvenientes a los de la población en general, en parte por prejuicios del entorno empresarial: jóvenes, mujeres, personas mayores de 45 años, desocupados de larga duración, personas inmigrantes, personas con discapacidad, personas que han cumplido condena en prisión, personas sin hogar y personas exdrogodependientes."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 08e7c5bbf47e90f30df8299b41cb67bad62a74d40302ce274a3eef496fc5c39e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/colectivos-con-mayores-dificultades-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: abf15177041bf29b7d19f095c079c404f7fffe6cba9648bfd71dbb59b92d448c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes grupos forman parte de los colectivos que, por sus características o circunstancias, encuentran inconvenientes añadidos a los de la población general para incorporarse al mercado laboral?
+          options:
+              - text: Personas mayores de 45 años
+                correct: true
+                explanation: Es uno de los colectivos señalados por tener inconvenientes añadidos a la hora de incorporarse al mercado laboral.
+              - text: Personas que han cumplido condena en prisión
+                correct: true
+                explanation: Figuran entre los colectivos con mayores dificultades de inserción sociolaboral.
+              - text: Personas de entre 30 y 44 años que llevan pocos meses en desempleo
+                correct: false
+                explanation: "Ni esa franja de edad ni un desempleo reciente definen un colectivo de los señalados: el que se menciona es el de desocupados de larga duración."
+              - text: Personas que residen en zonas rurales
+                correct: false
+                explanation: El lugar de residencia rural no figura en la relación de colectivos con inconvenientes añadidos.
+    - id: is-02/colectivos-con-mayores-dificultades-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: a91f5e5513a1e2617f44abe43bfc29dc34c5a8e8726dbc7b3e03102dd07171d7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Parte de las dificultades de inserción de colectivos como las personas con discapacidad o las personas sin hogar se debe a prejuicios consolidados en el entorno empresarial.
+          correct: true
+          explanation: "Es verdadero: además de otras razones, sobre estos colectivos se han consolidado diversos prejuicios en el entorno empresarial."
+    - id: is-02/colectivos-con-mayores-dificultades-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: a91f5e5513a1e2617f44abe43bfc29dc34c5a8e8726dbc7b3e03102dd07171d7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los jóvenes, las mujeres o las personas inmigrantes tienen más dificultades para emplearse, en parte porque pesan sobre estos grupos varios {{1}} asentados en el mundo {{2}}.
+          gaps:
+              - prejuicios
+              - empresarial
+          distractors:
+              - reglamentos
+              - convenios
+              - educativo
+          explanation: Según el material, estos colectivos encuentran inconvenientes añadidos, entre otras razones, porque sobre ellos se han consolidado diversos prejuicios en el entorno empresarial.

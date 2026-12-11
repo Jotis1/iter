@@ -1,0 +1,73 @@
+id: is-02/primer-empleo-de-los-jovenes
+section: is-02/2.1
+order: 4
+name: Primer empleo de los jóvenes
+definition: Suele llegar mediante contratos temporales, de formación o de prácticas, con remuneración baja y una categoría profesional inferior a la formación. Además, las empresas alegan la falta de experiencia para justificar su reticencia a contratar jóvenes.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 43b6725528d939edf9dec10eb5358a3604307fef61d41a5b28857b70e89f6d16
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/primer-empleo-de-los-jovenes/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 1c1b436fcb62f9c27321f76ec8910f77b4e80dfb524bbedd560a7dc5c951ca78
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto del primer empleo de los jóvenes con lo que suele ocurrir.
+          pairs:
+              - left: Tipo de contrato
+                right: Temporal, de formación o de prácticas
+              - left: Remuneración
+                right: Suele ser baja
+              - left: Categoría profesional
+                right: Inferior al nivel de formación
+          explanation: El primer contacto con el mundo laboral suele darse en condiciones poco favorables en contrato, sueldo y categoría.
+    - id: is-02/primer-empleo-de-los-jovenes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: f4b76f70d3089cca6f25908b767ead60d8b74fa6b4f2f35d2c7fc038b1f5d82d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué dificultad propia de su edad utilizan los empresarios para justificar sus reticencias a contratar jóvenes?
+          options:
+              - text: La falta de experiencia laboral
+                correct: true
+                explanation: Es la dificultad propia de la edad que los empresarios usan como argumento.
+              - text: Un nivel de formación demasiado alto para el puesto
+                correct: false
+                explanation: Aunque la categoría suele ser inferior a la formación, no es el argumento que se atribuye a los empresarios.
+              - text: La necesidad de atender responsabilidades familiares
+                correct: false
+                explanation: No se señala como dificultad propia de la edad de los jóvenes.
+              - text: La falta de interés por los contratos de prácticas
+                correct: false
+                explanation: Las prácticas son una de las vías habituales de primer contacto, y no se menciona ese argumento.
+    - id: is-02/primer-empleo-de-los-jovenes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 1c1b436fcb62f9c27321f76ec8910f77b4e80dfb524bbedd560a7dc5c951ca78
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Lo habitual es que los jóvenes entren por primera vez en el mundo laboral con un contrato indefinido y bien remunerado.
+          correct: false
+          explanation: Suelen entrar con contratos temporales, de formación o de prácticas, y con una remuneración baja.

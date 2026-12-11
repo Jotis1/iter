@@ -1,0 +1,67 @@
+id: is-02/necesidades-de-formacion-2
+section: is-02/2.14
+order: 2
+name: Necesidades de formación
+definition: "Se concretan en tres líneas: formación básica, para mejorar la relación con el entorno; formación ocupacional, para especializarse con un objetivo laboral claro; e información sobre las técnicas de búsqueda de empleo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 40
+    quote_sha256: 631590613794e6f2b479264814450d01ce17624c2b0c82edf1322af2fdaa546c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/necesidades-de-formacion-2/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 21edafcb7a59f67e390587d932159dfc144645f84be88948bb2a13be9ba06c0e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento sobre la formación de las personas sin hogar, la población penitenciaria y las personas drogodependientes con lo que le corresponde.
+          pairs:
+              - left: Formación básica
+                right: Mejorar la relación con el entorno
+              - left: Formación ocupacional
+                right: Especializarse con un objetivo laboral claro
+              - left: Expectativas de estas personas
+                right: No suelen incluir el formarse
+          explanation: La formación básica y la ocupacional cubren finalidades distintas. Además, hay que tener en cuenta que formarse no es una de las expectativas de estas personas.
+    - id: is-02/necesidades-de-formacion-2/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: dd09a296dff25cbbfeccbebb18b55f3b86b40dadf5ba35167157a2a782c9ddb3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas de estos colectivos suelen tener la formación entre sus principales expectativas cuando inician un itinerario de inserción.
+          correct: false
+          explanation: "Es falso: la formación no es una de sus expectativas y hay que orientarles sobre su importancia para mejorar el perfil profesional."
+    - id: is-02/necesidades-de-formacion-2/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 631590613794e6f2b479264814450d01ce17624c2b0c82edf1322af2fdaa546c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para especializar a estas personas con una meta de empleo clara se recurre a la formación {{1}}, mientras que la formación {{2}} ayuda a mejorar su relación con el entorno.
+          gaps:
+              - ocupacional
+              - básica
+          distractors:
+              - universitaria
+              - directiva
+          explanation: La formación ocupacional busca una especialización con un objetivo laboral claro y la básica, mejorar la relación con el entorno.

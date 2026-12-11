@@ -1,0 +1,73 @@
+id: is-02/perfiles-de-mujeres-con-mayores-dificultades-de-acceso-al-empleo
+section: is-02/2.3
+order: 3
+name: Perfiles de mujeres con mayores dificultades de acceso al empleo
+definition: "Son tres: mujeres en situación de reinserción laboral, mujeres con poca formación y mujeres que trabajan en la economía sumergida y quieren regularizar su situación laboral."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 95ba2c2ed53d80794075cccd822d4bb28f2e81ef4d9b0e63b31e145d36f53296
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/perfiles-de-mujeres-con-mayores-dificultades-de-acceso-al-empleo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 6c95bf905eeeaa026ac01c694415a55ffd53c4c6520edaa4f108047234e4db8d
+      review:
+          verdict: approved
+          by: person
+      data:
+          instruction: Relaciona cada perfil de mujer con la situación que lo caracteriza.
+          pairs:
+              - left: Mujer en reinserción laboral
+                right: Dejó su empleo por responsabilidades familiares y quiere volver
+              - left: Mujer con poca formación
+                right: Está dispuesta a aceptar condiciones precarias y trabajos de baja cualificación
+              - left: Mujer que trabaja en la economía sumergida
+                right: Pretende regularizar su situación mediante un contrato
+          explanation: "Los tres perfiles tienen dificultades de acceso al empleo, pero parten de situaciones distintas: volver tras dedicarse a la familia, contar con poca formación o querer regularizar un trabajo que ya realizan."
+    - id: is-02/perfiles-de-mujeres-con-mayores-dificultades-de-acceso-al-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: fa91221de19efc488e492a554ae82be8e3e3c1272a60c9ac6737b3981ec47744
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a las mujeres que trabajan en la economía sumergida y quieren regularizar su situación laboral?
+          options:
+              - text: Mantienen el contacto con el mundo laboral y tienen hábitos de trabajo
+                correct: true
+                explanation: No han perdido el contacto con el mundo laboral y conservan hábitos laborales.
+              - text: Llevan mucho tiempo desconectadas de cualquier actividad laboral
+                correct: false
+                explanation: Al contrario, siguen trabajando, aunque sin la situación regularizada.
+              - text: Quieren asegurarse una pensión de jubilación o una prestación por desempleo
+                correct: true
+                explanation: Ese es uno de los motivos por los que buscan un trabajo remunerado con contrato.
+              - text: Pueden dirigirse a cualquier sector sin que influya su experiencia
+                correct: false
+                explanation: Los sectores a los que pueden dirigirse dependen mucho de la experiencia previa.
+    - id: is-02/perfiles-de-mujeres-con-mayores-dificultades-de-acceso-al-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 85887c5378e491151173f7ee3d8ca95a653317d581f7d11831b99b01f77e4997
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las mujeres que desean reincorporarse tras atender responsabilidades familiares suelen carecer de experiencia laboral y mostrar poca motivación.
+          correct: false
+          explanation: Suelen tener experiencia laboral previa y una gran motivación por realizar las acciones propuestas.

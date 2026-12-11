@@ -1,0 +1,73 @@
+id: is-02/empresa-de-insercion
+section: is-02/4.1
+order: 1
+name: Empresa de inserción
+definition: Iniciativa empresarial con objetivos productivos que compite en el mercado y ofrece un recurso protegido y temporal, donde personas con dificultades de inserción trabajan y entrenan competencias para pasar después al empleo ordinario.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 0a84211da38733616d787b50200c4a7c207c1afe55a441774ab39cd4626fd1d5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/empresa-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 0a84211da38733616d787b50200c4a7c207c1afe55a441774ab39cd4626fd1d5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué distingue a una empresa de inserción de una empresa ordinaria?
+          options:
+              - text: Aplica metodologías de inserción laboral y ofrece un recurso protegido a personas con dificultades de inserción
+                correct: true
+                explanation: "Esa es la diferencia: combina el trabajo productivo con el entrenamiento de competencias laborales en un entorno protegido."
+              - text: No tiene objetivos productivos, solo realiza actividades formativas
+                correct: false
+                explanation: Es una iniciativa empresarial con objetivos productivos, y sus trabajadores realizan un trabajo productivo.
+              - text: Queda fuera de la competencia del mercado de trabajo
+                correct: false
+                explanation: Compite en el mercado con otras empresas ordinarias.
+              - text: Garantiza a sus trabajadores un puesto indefinido
+                correct: false
+                explanation: "No es un recurso finalista: la permanencia de las personas es temporal."
+    - id: is-02/empresa-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 77e9226bfaaefb14b1c2dad68f41ce30bf9850d8475ed2f58665f6acb1d51abe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las empresas de inserción pretenden que las personas contratadas permanezcan en ellas de forma definitiva.
+          correct: false
+          explanation: "No son recursos finalistas: el objetivo es que las personas puedan dejarlas para integrarse en entornos laborales ordinarios."
+    - id: is-02/empresa-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: f69b93c6b722784a1488510ff77dfc212e775f32edcdf19b4c3697f0cb9d9a22
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una empresa de inserción tiene fines {{1}} y compite en el mercado de trabajo con las empresas {{2}}.
+          gaps:
+              - productivos
+              - ordinarias
+          distractors:
+              - asistenciales
+              - públicas
+              - recreativos
+          explanation: Son iniciativas empresariales con objetivos productivos que compiten con otras empresas ordinarias.

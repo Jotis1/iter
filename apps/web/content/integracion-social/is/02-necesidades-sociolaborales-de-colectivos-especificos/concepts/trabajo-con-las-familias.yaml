@@ -1,0 +1,73 @@
+id: is-02/trabajo-con-las-familias
+section: is-02/2.8
+order: 4
+name: Trabajo con las familias
+definition: "Aspecto específico de este colectivo: la familia suele sobreproteger al miembro con discapacidad y preocuparse por su integración en la empresa, por lo que su apoyo y colaboración son necesarios para una inserción exitosa."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 6287eabc0a22f787d10086ce4bf2bd98f46fb77ab7d611e64252bd5673552588
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/trabajo-con-las-familias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: d1576b9ca7ded1440ccf82d63bc6a8aaf934a69331bc185d8beb02c0fd60e62e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué es importante trabajar con la familia en la inserción laboral de una persona con discapacidad?
+          options:
+              - text: Porque su apoyo y colaboración son necesarios para que el proceso de inserción tenga éxito
+                correct: true
+                explanation: El material señala que debemos contar con el apoyo y la colaboración de la familia para lograr una inserción exitosa.
+              - text: Porque la familia suele proteger en exceso a la persona y preocuparse por su integración en la empresa
+                correct: true
+                explanation: Según el material, el contexto familiar suele mostrar una protección excesiva y preocupación por la integración en el entorno empresarial.
+              - text: Porque la familia suele desentenderse del futuro laboral de la persona
+                correct: false
+                explanation: "Ocurre lo contrario: la familia suele proteger en exceso y preocuparse por la integración."
+              - text: Porque la familia es quien debe encargarse de la intermediación con la empresa
+                correct: false
+                explanation: "El material no asigna a la familia la intermediación: lo que se busca en ella es apoyo y colaboración."
+    - id: is-02/trabajo-con-las-familias/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: ae78ebcb40ef5ecbd276f3ab91143cceeca9b2a660e89b467c6f3408447cb4b1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Es frecuente que la familia muestre una excesiva {{1}} hacia su miembro con discapacidad, y el profesional necesita ganarse su apoyo y {{2}}.
+          gaps:
+              - protección
+              - colaboración
+          distractors:
+              - exigencia
+              - indiferencia
+              - distancia
+          explanation: El contexto familiar suele ser sobreprotector y su colaboración es necesaria para el éxito de la inserción.
+    - id: is-02/trabajo-con-las-familias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 202d39e2182814e92bef9957ec399909a704f7c53f7135cb6a08d09e6e17dc0f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para lograr una buena inserción de una persona con discapacidad conviene mantener a su familia al margen del proceso.
+          correct: false
+          explanation: "Es falso: si se quiere un proceso exitoso hay que contar con el apoyo y la colaboración de la familia."

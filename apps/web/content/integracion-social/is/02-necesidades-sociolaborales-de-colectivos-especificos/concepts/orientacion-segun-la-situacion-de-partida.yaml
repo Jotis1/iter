@@ -1,0 +1,72 @@
+id: is-02/orientacion-segun-la-situacion-de-partida
+section: is-02/2.4
+order: 1
+name: Orientación según la situación de partida
+definition: "Las necesidades de orientación de cada mujer pueden situarse en distintos niveles según dos factores: si ya ha trabajado o no, y si tiene identificados sus intereses profesionales o necesita ser orientada sobre sus posibilidades."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 8142f72754fc6daad747521f91501a57b9cdacf9db62a5d375e496123cfb1d72
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/orientacion-segun-la-situacion-de-partida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 8142f72754fc6daad747521f91501a57b9cdacf9db62a5d375e496123cfb1d72
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la inserción laboral de mujeres, ¿qué aspectos de la situación de partida de una usuaria determinan a qué nivel se plantea su necesidad de orientación?
+          options:
+              - text: Si ya ha trabajado antes o nunca lo ha hecho
+                correct: true
+                explanation: La trayectoria laboral previa es uno de los dos aspectos que marcan los distintos niveles de orientación.
+              - text: Si tiene identificados sus intereses profesionales
+                correct: true
+                explanation: "Es el otro aspecto: quien no los tiene identificados precisa que se le oriente sobre las posibilidades que tiene."
+              - text: Si ha cursado estudios universitarios
+                correct: false
+                explanation: Los estudios universitarios se mencionan como una opción dentro de la formación, no como criterio que fije el nivel de orientación.
+              - text: Si ya domina las técnicas de búsqueda de empleo
+                correct: false
+                explanation: Conocer estas técnicas se plantea como una necesidad de formación, no como el criterio que distingue los niveles de orientación.
+    - id: is-02/orientacion-segun-la-situacion-de-partida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: c0a5deec6c532755aafbe69b1923ba1babf317e34dac8c6d4530cd63e80a51bb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la inserción laboral de mujeres se aplica la misma orientación a todas las usuarias, hayan tenido empleo antes o no.
+          correct: false
+          explanation: La orientación se da a diferentes niveles según si la mujer ha trabajado y si tiene identificados sus intereses profesionales.
+    - id: is-02/orientacion-segun-la-situacion-de-partida/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 8142f72754fc6daad747521f91501a57b9cdacf9db62a5d375e496123cfb1d72
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para ajustar la orientación a una usuaria conviene saber si cuenta con {{1}} de trabajo previa y si ya tiene claros sus {{2}} profesionales.
+          gaps:
+              - experiencia
+              - intereses
+          distractors:
+              - titulación
+              - contactos
+          explanation: El nivel de orientación depende de si la mujer ha trabajado antes y de si tiene identificados sus intereses profesionales.

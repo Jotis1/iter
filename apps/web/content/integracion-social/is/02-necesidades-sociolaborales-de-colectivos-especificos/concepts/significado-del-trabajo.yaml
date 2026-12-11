@@ -1,0 +1,70 @@
+id: is-02/significado-del-trabajo
+section: is-02/3.2
+order: 2
+name: Significado del trabajo
+definition: Sentido que cada persona da al desempeño de un puesto de trabajo. Si es la culminación de una formación orientada a objetivos profesionales se habla de inserción profesional, y si es una vía para obtener una remuneración, sea cual sea el trabajo, de inserción laboral. Condiciona la actitud ante la búsqueda de empleo.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 46
+    quote_sha256: f365f1cc90a9d3fa2d5e9ed11efb44895179656dc6745585ecb6a294f4244a2a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/significado-del-trabajo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: ed915e5b8ad7877f7686a9171af8ef0a92f0010e7a65801a6a634d294e178b53
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Andrés quiere un empleo para cobrar un sueldo y le es indiferente el tipo de trabajo que tenga que hacer. ¿De qué se habla en su caso?
+          options:
+              - text: De inserción laboral
+                correct: true
+                explanation: Se usa este término cuando el empleo se busca por la remuneración, independientemente del trabajo a realizar.
+              - text: De inserción profesional
+                correct: false
+                explanation: La inserción profesional se refiere al empleo que culmina una formación orientada a objetivos profesionales.
+              - text: De trabajo con apoyo
+                correct: false
+                explanation: El trabajo con apoyo es una modalidad dirigida a personas con discapacidad, no un significado que se da al trabajo.
+    - id: is-02/significado-del-trabajo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: c5e2ba2b443fec60e891220f66287e4386aa6599eeba9e292ca70ddc81c4fb3a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Todas las personas atribuyen el mismo significado al hecho de desempeñar un puesto de trabajo.
+          correct: false
+          explanation: "Cada persona le da un significado diferente: para unas culmina un proyecto profesional y para otras es sobre todo una fuente de ingresos."
+    - id: is-02/significado-del-trabajo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 1403751d67e7962a5e351c5d1492462411476f76aad1255f2af3d811c5dae3ae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando un empleo corona una etapa de {{1}} enfocada en metas concretas de carrera, se habla de inserción {{2}}.
+          gaps:
+              - formación
+              - profesional
+          distractors:
+              - selección
+              - laboral
+              - sociolaboral
+          explanation: La inserción profesional es la que culmina un proceso de formación orientado a objetivos profesionales determinados.

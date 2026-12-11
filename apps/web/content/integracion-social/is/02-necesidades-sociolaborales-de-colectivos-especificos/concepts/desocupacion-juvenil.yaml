@@ -1,0 +1,72 @@
+id: is-02/desocupacion-juvenil
+section: is-02/2.1
+order: 1
+name: Desocupación juvenil
+definition: Desempleo que se da en la franja de edad comprendida entre los 16 y los 25 años. Sus dificultades de acceso al empleo retrasan la emancipación de los jóvenes.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: da43a008cde1acba60e3e6eea33f1f83d4252c131ecf4036c328057e0f231eba
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/desocupacion-juvenil/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 0e88a8f751778d8f34ada42e03e7099c176400bcbe9c9bbe0a5b086f693c5adb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué consecuencia tienen las dificultades de los jóvenes para acceder al mercado laboral?
+          options:
+              - text: Se retrasa su emancipación
+                correct: true
+                explanation: Las dificultades de acceso al empleo conllevan un retraso en la emancipación.
+              - text: Permanecen más tiempo en el hogar familiar
+                correct: true
+                explanation: Se prolonga la permanencia en el hogar familiar.
+              - text: Se independizan antes para buscar trabajo en otros lugares
+                correct: false
+                explanation: "Ocurre lo contrario: la emancipación se retrasa."
+              - text: Obtienen categorías profesionales superiores a su formación al encontrar empleo
+                correct: false
+                explanation: La categoría profesional del primer empleo suele ser inferior a su nivel de formación.
+    - id: is-02/desocupacion-juvenil/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 389de70fb56b9ee99a7d807c0038d395d4b9e9914ad62f6927b81bda28b64c23
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En los últimos años, los jóvenes menores de 21 años se han incorporado cada vez más al mundo laboral.
+          correct: false
+          explanation: La tendencia es decreciente en la incorporación de los jóvenes al mundo laboral, sobre todo entre los menores de 21 años.
+    - id: is-02/desocupacion-juvenil/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: da43a008cde1acba60e3e6eea33f1f83d4252c131ecf4036c328057e0f231eba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Se habla de desocupación juvenil cuando la falta de empleo afecta a personas que tienen desde {{1}} hasta {{2}} años.
+          gaps:
+              - "16"
+              - "25"
+          distractors:
+              - "18"
+              - "30"
+          explanation: La franja de edad de la desocupación juvenil va de los 16 a los 25 años.

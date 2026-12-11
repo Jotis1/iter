@@ -1,0 +1,73 @@
+id: is-02/cambios-en-el-perfil-de-las-personas-sin-hogar
+section: is-02/1.2
+order: 4
+name: Cambios en el perfil de las personas sin hogar
+definition: "Desde los años noventa ha crecido mucho el número de personas sin hogar en Europa y su perfil ha cambiado: más del 70% son menores de 45 años y hay cada vez más inmigrantes, mujeres y niños. El consumo de drogas es una causa frecuente de exclusión, aunque no la única."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 08ae304c6d8a70ff5e0480ede18ca2564cce955d5535d54f4307e180c9361926
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/cambios-en-el-perfil-de-las-personas-sin-hogar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 2efd00805422a0951886d4840dd314ba5e6432407aa0eea852c7121196674ec5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos describen la evolución del perfil de las personas sin hogar en Europa?
+          options:
+              - text: La gran mayoría supera los 45 años
+                correct: false
+                explanation: Más del 70% son menores de 45 años.
+              - text: Hay cada vez más presencia de inmigrantes
+                correct: true
+                explanation: La presencia de inmigrantes va en aumento.
+              - text: La presencia de mujeres es cada vez menor
+                correct: false
+                explanation: El material señala que cada vez hay más mujeres.
+              - text: Hay cada vez más niños y niñas
+                correct: true
+                explanation: La presencia de niños y niñas también aumenta.
+    - id: is-02/cambios-en-el-perfil-de-las-personas-sin-hogar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: bcde2e648b1e92fb0299b8e41f6ef279f35563de6eba6a8b546be44d63ec76b0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El consumo de drogas es una razón frecuente para entrar en procesos de exclusión, aunque no es la única.
+          correct: true
+          explanation: El material lo presenta como una de las razones más frecuentes y aclara que existen otras.
+    - id: is-02/cambios-en-el-perfil-de-las-personas-sin-hogar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 2efd00805422a0951886d4840dd314ba5e6432407aa0eea852c7121196674ec5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "El perfil de las personas sin hogar en Europa está cambiando: más de siete de cada diez tienen menos de {{1}} años y, además de inmigrantes y niños, entre ellas hay cada vez más {{2}}."
+          gaps:
+              - "45"
+              - mujeres
+          distractors:
+              - "30"
+              - hombres
+              - personas jubiladas
+          explanation: Según el material, más del 70% son menores de 45 años y cada vez hay más presencia de inmigrantes, mujeres y niños. El cambio que se señala no es un aumento de hombres ni de personas jubiladas.

@@ -1,0 +1,76 @@
+id: is-02/mejora-de-la-actitud
+section: is-02/2.12
+order: 3
+name: Mejora de la actitud
+definition: Necesidad de actuar sobre la frustración y los estados depresivos que puede causar la falta de empleo, trabajando la motivación para buscarlo y la confianza en uno mismo, con apoyo de sesiones grupales.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 36
+    quote_sha256: 8413eea4215d0204b9ceaf6150f3f8f2386dd7c02df49feda02fe38ac35614fb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/mejora-de-la-actitud/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 8413eea4215d0204b9ceaf6150f3f8f2386dd7c02df49feda02fe38ac35614fb
+      review:
+          verdict: approved
+          by: person
+      data:
+          question: Una persona mayor de 45 años lleva mucho tiempo sin empleo, se siente frustrada y desanimada, y debe presentarse a procesos de selección. ¿Qué conviene hacer para mejorar su actitud?
+          options:
+              - text: Reactivar su motivación para seguir buscando empleo
+                correct: true
+                explanation: Ante la frustración por la falta de empleo, uno de los aspectos que hay que trabajar es la motivación para la búsqueda.
+              - text: Reforzar su confianza en sí misma ante la selección
+                correct: true
+                explanation: La confianza en uno mismo es necesaria para poder afrontar los procesos de selección.
+              - text: Animarla a esperar las mismas condiciones de su último empleo
+                correct: false
+                explanation: "El material indica lo contrario: es necesario adaptar las expectativas a las condiciones laborales actuales."
+              - text: Proponerle un curso de alfabetización digital
+                correct: false
+                explanation: Es una necesidad de formación, que el material trata aparte de la mejora de la actitud.
+              - text: Reorientarla hacia sectores emergentes del mercado
+                correct: false
+                explanation: Es una acción de orientación, no de mejora de la actitud.
+    - id: is-02/mejora-de-la-actitud/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 748847c1da635f97d97a1549502c976e4cc8c9d9f71eb58fadf8bf11e7c07211
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La falta de empleo no llega a afectar al estado de ánimo de las personas de este colectivo, por lo que no hace falta trabajar su actitud.
+          correct: false
+          explanation: En algunos casos aparecen situaciones de frustración que generan estados anímicos depresivos, por lo que la mejora de la actitud es una de las necesidades.
+    - id: is-02/mejora-de-la-actitud/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 5ba8a4762ca189076c59ccfb93ed2c624b636d3720f3e27f2f571d31aeca826d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En las actividades de grupo, intercambiar vivencias con sus {{1}} ayuda a estas personas a reforzar su {{2}}.
+          gaps:
+              - iguales
+              - autoestima
+          distractors:
+              - empleadores
+              - cualificación
+              - remuneración
+          explanation: Compartir experiencias entre iguales mejora la autoestima, y por eso las sesiones grupales favorecen el trabajo de las actitudes.

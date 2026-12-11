@@ -1,0 +1,74 @@
+id: is-02/la-insercion-sociolaboral-como-proceso-continuo-y-activo
+section: is-02/4
+order: 3
+name: La inserción sociolaboral como proceso continuo y activo
+definition: "Proceso con tres rasgos: es transversal, porque atraviesa toda la vida de las personas, continuo y permanente. Además, requiere que la persona sea agente activo y busca su integración en la sociedad."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 51
+    quote_sha256: 476bbdbb25383c1e1f7380949ae34ea9382fdec211eb09cbf0581dab86fe2bbd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/la-insercion-sociolaboral-como-proceso-continuo-y-activo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: b1302e3f0cf621b6e4b1804e1f50554f6aa052b7d35a354259a9ea21fad02fe9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un usuario cree que su única tarea es esperar a que el servicio de inserción le encuentre un contrato. ¿Qué habría que explicarle sobre el proceso de inserción sociolaboral?
+          options:
+              - text: Que necesita convertirse en agente activo de su propio proceso
+                correct: true
+                explanation: "Correcta: el material señala que es necesario que el sujeto sea agente activo del proceso."
+              - text: Que se busca su integración en la sociedad, además de que consiga un trabajo
+                correct: true
+                explanation: "Correcta: las iniciativas procuran no solo la inserción laboral, sino también una adecuada integración sociolaboral."
+              - text: Que el protagonismo corresponde al profesional y a él le toca seguir esperando
+                correct: false
+                explanation: "Incorrecta: la persona no es un receptor pasivo, debe ser agente activo."
+              - text: Que el proceso se da por cerrado para siempre en cuanto firme un contrato
+                correct: false
+                explanation: "Incorrecta: son procesos continuos y permanentes que atraviesan toda la vida."
+    - id: is-02/la-insercion-sociolaboral-como-proceso-continuo-y-activo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 476bbdbb25383c1e1f7380949ae34ea9382fdec211eb09cbf0581dab86fe2bbd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La inserción sociolaboral es una actuación puntual, limitada a una única etapa de la vida de la persona.
+          correct: false
+          explanation: "Es falsa: se trata de procesos transversales que atraviesan toda la vida de las personas, de forma continua y permanente."
+    - id: is-02/la-insercion-sociolaboral-como-proceso-continuo-y-activo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: f7df764decbfaa1469b9b14e3c1f81215965cd4b9ff5bb73fc4b3130f3d1cc7f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Como la inserción sociolaboral acompaña a la persona durante {{1}}, se considera un proceso {{2}}, en el que ella debe asumir un papel {{3}}.
+          gaps:
+              - toda su vida
+              - transversal
+              - activo
+          distractors:
+              - su etapa escolar
+              - puntual
+              - pasivo
+          explanation: Son procesos transversales que atraviesan toda la vida y en los que la persona debe ser agente activo.

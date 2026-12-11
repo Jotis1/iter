@@ -1,0 +1,73 @@
+id: is-02/competencias-personales
+section: is-02/3.3
+order: 2
+name: Competencias personales
+definition: "Grupo de competencias que se divide en dos tipos: básicas, que son las aptitudes verbales (lectoescritura) y numéricas (cálculo), y transversales, que son habilidades comunes a cualquier puesto de trabajo, como la responsabilidad o la iniciativa."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 49
+    quote_sha256: 6744a1c36a118fc19301edd4a488f6cb5bc957a1d65bfc2c0e0554c65cac5606
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/competencias-personales/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: b6a7a4e63926c51edd1ad1dedf1bd38fb4c8b845aaef204eddb866584ac00291
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento de las competencias personales con lo que le corresponde.
+          pairs:
+              - left: Aptitudes verbales
+                right: Lectoescritura
+              - left: Aptitudes numéricas
+                right: Cálculo
+              - left: Competencias transversales
+                right: Habilidades comunes a cualquier puesto de trabajo
+          explanation: "Las competencias personales se dividen en básicas y transversales: las básicas son las aptitudes verbales (lectoescritura) y numéricas (cálculo), mientras que las transversales son habilidades comunes a cualquier puesto de trabajo."
+    - id: is-02/competencias-personales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: f201ce5bd630b4eecbeb03c38540d4a0a54c1408d1b650123d3fb7904965f61d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas capacidades son competencias transversales?
+          options:
+              - text: El trabajo en equipo
+                correct: true
+                explanation: Es una habilidad común a cualquier puesto de trabajo.
+              - text: La iniciativa
+                correct: true
+                explanation: Es una habilidad común a cualquier puesto de trabajo.
+              - text: El cálculo
+                correct: false
+                explanation: Es una aptitud numérica, por lo que pertenece a las competencias básicas.
+              - text: El dominio de la técnica específica de un oficio
+                correct: false
+                explanation: Es una habilidad propia de un puesto concreto, es decir, una competencia profesional.
+    - id: is-02/competencias-personales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: cfe7b268404196abfd65bf29e221ccbb1ad22550cfdf7879eba73c9e72e0a192
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las competencias básicas, como la lectoescritura y el cálculo, pueden haberse adquirido tanto mediante la formación como mediante la experiencia.
+          correct: true
+          explanation: El material señala que las aptitudes verbales y numéricas se han podido adquirir a través de la formación o la experiencia.

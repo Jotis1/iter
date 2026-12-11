@@ -1,0 +1,69 @@
+id: is-02/diseno-de-la-intervencion-para-la-insercion-laboral
+section: is-02/1
+order: 3
+name: Diseño de la intervención para la inserción laboral
+definition: "Forma de planificar las actuaciones de inserción partiendo de las necesidades y capacidades de cada persona. Debe cumplir cuatro rasgos: ser flexible, ser participativo, estar adaptado a las necesidades y ser capaz de adaptarse a cada situación."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 1182000d2ef42e7a01fb28fe86e60f963cbc852c9984dce5003ca87e93ebc997
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/diseno-de-la-intervencion-para-la-insercion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 1182000d2ef42e7a01fb28fe86e60f963cbc852c9984dce5003ca87e93ebc997
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una técnica de inserción va a diseñar la intervención para una persona usuaria. ¿Qué planteamiento es adecuado?
+          options:
+              - text: Contar con la participación de la persona y ajustar las actuaciones a sus necesidades y a su situación
+                correct: true
+                explanation: "Correcta: la intervención debe ser participativa, flexible y adaptada a las necesidades."
+              - text: Aplicar el mismo programa cerrado que se usa con todas las personas usuarias
+                correct: false
+                explanation: "Incorrecta: el diseño debe ser flexible y capaz de adaptarse a cada situación."
+              - text: Decidir todas las actuaciones sin la persona y comunicárselas cuando estén cerradas
+                correct: false
+                explanation: "Incorrecta: el diseño de la intervención debe ser participativo."
+    - id: is-02/diseno-de-la-intervencion-para-la-insercion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 3f6d39afc0c6e9057eb805ac44b8b054979d54e8b672c941a3c34c02eed64924
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la intervención para la inserción basta con tener en cuenta las carencias de la persona, sin considerar sus capacidades.
+          correct: false
+          explanation: "Es falsa: se debe partir tanto de las necesidades como de las capacidades de cada persona."
+    - id: is-02/diseno-de-la-intervencion-para-la-insercion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 1182000d2ef42e7a01fb28fe86e60f963cbc852c9984dce5003ca87e93ebc997
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una intervención que admite cambios según las circunstancias es {{1}}, y una en la que la persona toma parte es {{2}}.
+          gaps:
+              - flexible
+              - participativa
+          distractors:
+              - uniforme
+              - directiva
+          explanation: El diseño de la intervención para la inserción laboral debe ser flexible y participativo.

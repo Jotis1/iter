@@ -1,0 +1,75 @@
+id: is-02/necesidades-de-formacion-de-las-personas-inmigrantes
+section: is-02/2.6
+order: 2
+name: Necesidades de formación de las personas inmigrantes
+definition: "Comprenden cuatro aspectos: el conocimiento de la lengua del país de acogida (la prioridad), la mejora de la formación básica en algunos casos, la orientación para reconocer titulaciones extracomunitarias y la formación en técnicas de búsqueda de empleo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 4e2d1df754b8aa26f95f489120ed248905fcd6e8c99250ca2bf43376cf94d764
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/necesidades-de-formacion-de-las-personas-inmigrantes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 4e2d1df754b8aa26f95f489120ed248905fcd6e8c99250ca2bf43376cf94d764
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Dentro de las necesidades de formación de las personas inmigrantes, ¿cuál es la prioritaria?
+          options:
+              - text: Conocer la lengua del país de acogida.
+                correct: true
+                explanation: "Correcta: es la necesidad prioritaria, porque las habilidades comunicativas son primordiales para una buena inserción."
+              - text: Cursar estudios universitarios en el país de acogida.
+                correct: false
+                explanation: "Incorrecta: no se señala como necesidad prioritaria, y parte de este colectivo ya llega con un buen nivel formativo."
+              - text: Aprender a elaborar el currículum vitae.
+                correct: false
+                explanation: "Incorrecta: es una ayuda que a veces se necesita dentro de la búsqueda de empleo, pero no es la prioridad."
+              - text: Completar la formación básica en todos los casos.
+                correct: false
+                explanation: "Incorrecta: la formación básica debe mejorarse solo en algunos casos, en especial en jóvenes y mujeres."
+    - id: is-02/necesidades-de-formacion-de-las-personas-inmigrantes/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 0e639a00639825a5930f46e1331983f7706ec165b507b80f3bb37f38fa538e80
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada situación de una persona inmigrante con la respuesta formativa o de orientación que le corresponde.
+          pairs:
+              - left: No domina el idioma del país de acogida
+                right: Aprendizaje de la lengua para poder comunicarse
+              - left: Tiene un título de una institución extracomunitaria
+                right: Orientación sobre los organismos que gestionan su reconocimiento
+              - left: Accede por primera vez al mercado de trabajo
+                right: Formación en técnicas de búsqueda de empleo
+              - left: Es una persona joven con carencias en estudios elementales
+                right: Mejora de la formación básica
+          explanation: "Las necesidades de formación varían según el caso: lengua, formación básica, reconocimiento de titulaciones y técnicas de búsqueda de empleo."
+    - id: is-02/necesidades-de-formacion-de-las-personas-inmigrantes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 6475f6991147d71540408e8d0cb7a9e063b50df8dfb1193d89ee4337bbbc9190
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La capacidad de comunicarse de una persona inmigrante influye en los procesos de selección, además de en su desempeño en entornos laborales.
+          correct: true
+          explanation: "Es verdadera: los entornos laborales son eminentemente comunicativos y en la selección se tienen muy en cuenta las capacidades comunicativas."

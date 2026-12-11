@@ -1,0 +1,73 @@
+id: is-02/desempleo-de-larga-duracion
+section: is-02/2.11
+order: 2
+name: Desempleo de larga duración
+definition: Situación de las personas que llevan más de un año sin empleo. Sus características son muy variadas, pero el tiempo de inactividad las coloca en desventaja frente a quienes acaban de quedar desempleados.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: 912e2a4032fd9c348f4a784333d7f961b811783a84be078409bb929fbcb0a8e5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/desempleo-de-larga-duracion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 912e2a4032fd9c348f4a784333d7f961b811783a84be078409bb929fbcb0a8e5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A partir de cuánto tiempo sin empleo se considera que una persona está en paro de larga duración?
+          options:
+              - text: Más de tres meses
+                correct: false
+                explanation: Es un plazo muy inferior al que se establece, que es de más de un año.
+              - text: Más de seis meses
+                correct: false
+                explanation: "Seis meses no bastan: se requiere más de un año."
+              - text: Más de un año
+                correct: true
+                explanation: Quienes llevan más de un año en desempleo se consideran parados de larga duración.
+              - text: Más de dos años
+                correct: false
+                explanation: "No hace falta llegar a dos años: basta con superar uno."
+    - id: is-02/desempleo-de-larga-duracion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 54d7241db8b2d78b7623350a1e5443048c52a7e737258fc789aee2e5c0b5c50f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas desempleadas de larga duración forman un grupo muy homogéneo, con características prácticamente iguales entre sí.
+          correct: false
+          explanation: Las características de quienes están en esta situación llegan a ser muy variadas.
+    - id: is-02/desempleo-de-larga-duracion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 37ce0bd9bf9d1c40f7d8e5d84e919607c9519f73542ad3dc97d6431d51d4047d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Quien lleva más de un año sin empleo carga con una dificultad propia: el tiempo de {{1}} acumulado lo deja peor situado que los {{2}} a la hora de competir por un puesto."
+          gaps:
+              - inactividad
+              - nuevos desempleados
+          distractors:
+              - adaptación
+              - jóvenes sin experiencia
+              - mayores de 45 años
+          explanation: Según el material, una de las dificultades del desempleo de larga duración es el propio tiempo de inactividad, que coloca a la persona en desventaja respecto a los nuevos desempleados. La comparación no se hace con otros colectivos, como los jóvenes o los mayores de 45 años.

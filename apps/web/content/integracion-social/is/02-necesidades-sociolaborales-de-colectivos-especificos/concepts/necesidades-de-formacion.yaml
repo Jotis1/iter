@@ -1,0 +1,73 @@
+id: is-02/necesidades-de-formacion
+section: is-02/2.12
+order: 2
+name: Necesidades de formación
+definition: "Necesidades muy amplias que se valoran en cada caso. Destacan tres: alfabetización digital, formación ocupacional para reciclar el perfil profesional y conocimiento de las técnicas de búsqueda de empleo."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 36
+    quote_sha256: 8c6c991871077af62131641ddcef34dee17c20c1125c3a6e80c79e3c0c9d16db
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/necesidades-de-formacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: dbdfc10408f432a856bf4c583863569b6870cb16bc69ac92e90fa433ce85f54a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un hombre de 52 años, desempleado desde hace tiempo, conoce bien su oficio, que todavía tiene demanda, pero no sabe buscar ofertas ni inscribirse en ellas por internet. ¿Qué formación responde directamente a esta dificultad?
+          options:
+              - text: Alfabetización digital, para que aprenda a manejar las nuevas tecnologías
+                correct: true
+                explanation: La alfabetización digital mejora la competencia laboral y permite acceder a los canales telemáticos de búsqueda de empleo.
+              - text: Formación ocupacional para reciclar su perfil hacia un sector emergente
+                correct: false
+                explanation: El reciclaje cobra especial importancia cuando se plantea una reorientación. Su oficio aún tiene demanda y cambiar de sector no le enseña a buscar por internet.
+              - text: Un curso de actualización en las técnicas propias de su oficio
+                correct: false
+                explanation: Puede adaptar su perfil a las necesidades del mercado, pero la dificultad descrita está en el uso de las vías telemáticas, no en el dominio del oficio.
+              - text: Un taller para preparar las entrevistas de los procesos de selección
+                correct: false
+                explanation: "Ayuda a afrontar la selección, que es un momento distinto: no le enseña a localizar ofertas ni a inscribirse en ellas por internet."
+    - id: is-02/necesidades-de-formacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: f534d56d60cbd581ebefd3457c4b0a3a8bf1326cf372c142ef609af594d41346
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas de este colectivo suelen desconocer las técnicas de búsqueda de empleo, entre otras razones porque consiguieron trabajos anteriores a través de redes personales.
+          correct: true
+          explanation: El desconocimiento es frecuente porque los empleos anteriores se consiguieron hace mucho tiempo o mediante redes personales.
+    - id: is-02/necesidades-de-formacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: c9f1d0f5c5b8cdaf172b6207b303e00b1fddcc34482b91d2c5069fd6613f99f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si una persona va a cambiar de orientación profesional, los programas de formación {{1}} son muy útiles porque facilitan el {{2}} de su perfil.
+          gaps:
+              - ocupacional
+              - reciclaje
+          distractors:
+              - universitaria
+              - mantenimiento
+              - básica
+          explanation: La formación ocupacional permite reciclar el perfil profesional, en especial cuando se ha planteado una reorientación.

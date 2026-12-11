@@ -1,0 +1,78 @@
+id: is-02/caracteristicas-clave-de-los-centros-especiales-de-empleo
+section: is-02/2.10
+order: 2
+name: Características clave de los Centros Especiales de Empleo
+definition: "Son cuatro: personal mayoritariamente con discapacidad, adaptación de puestos de trabajo, apoyo y formación, y contratación preferente."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 31
+    quote_sha256: fd870197d3be84111b32a42f617e7d735df36fe6bacef4991202a34e0defa60f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/caracteristicas-clave-de-los-centros-especiales-de-empleo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 7c064f9ee15eb7ffc716fbd48f82a5451de3e69e72a058a44e13cda33857e10a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada característica de los Centros Especiales de Empleo con su descripción.
+          pairs:
+              - left: Personal mayoritariamente con discapacidad
+                right: La mayor parte de la plantilla son personas con discapacidad
+              - left: Adaptación de puestos de trabajo
+                right: Se ajustan las tareas y el entorno a las necesidades y capacidades
+              - left: Apoyo y formación
+                right: Se capacita a los trabajadores para aumentar su empleabilidad
+              - left: Contratación preferente
+                right: Puede haber incentivos para que las empresas contraten sus productos o servicios
+          explanation: Son las cuatro características clave de los CEE, orientadas a dar empleo a las personas con discapacidad.
+    - id: is-02/caracteristicas-clave-de-los-centros-especiales-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 60a283242b3145d687a46e2e4de20b0f3e0f9b954841b38b21cab9c1b6146d0e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas medidas son ejemplos de la adaptación de puestos de trabajo en un Centro Especial de Empleo?
+          options:
+              - text: Proporcionar ayudas técnicas
+                correct: true
+                explanation: La provisión de ayudas técnicas es una de las formas de adaptar el puesto en un CEE.
+              - text: Sustituir la actividad productiva por actividades de ajuste personal y social
+                correct: false
+                explanation: Las actividades de ajuste personal y social son un servicio de los centros ocupacionales, donde no se realiza actividad productiva.
+              - text: Introducir cambios en el entorno de trabajo
+                correct: true
+                explanation: Modificar el entorno de trabajo forma parte de la adaptación del puesto.
+              - text: Hacer ajustes en las tareas
+                correct: true
+                explanation: Ajustar las tareas a las necesidades y capacidades de la persona es una forma de adaptar el puesto.
+              - text: Desplazar a un grupo de trabajadores al centro de trabajo de una empresa colaboradora
+                correct: false
+                explanation: Ese desplazamiento define el enclave laboral, un contrato entre una empresa ordinaria y un CEE, no una adaptación del puesto.
+    - id: is-02/caracteristicas-clave-de-los-centros-especiales-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 70fb4a309cb9081a57dd9f18db309721c7af9dbb8161f21a7b3ea90ba24cdfa9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Además de dar empleo, los Centros Especiales de Empleo suelen ofrecer a sus trabajadores apoyo y capacitación para que mejoren sus habilidades.
+          correct: true
+          explanation: El apoyo y la formación son una característica clave de los CEE y buscan mejorar las habilidades y la empleabilidad.

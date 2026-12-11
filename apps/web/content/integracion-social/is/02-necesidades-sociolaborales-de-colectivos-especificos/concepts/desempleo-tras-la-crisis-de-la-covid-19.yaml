@@ -1,0 +1,71 @@
+id: is-02/desempleo-tras-la-crisis-de-la-covid-19
+section: is-02/1.1
+order: 2
+name: Desempleo tras la crisis de la Covid-19
+definition: La crisis de la pandemia generó altas tasas de desempleo, a pesar del "escudo social" y de los ERTE, que afectaron principalmente a las personas más vulnerables. Por ello es preciso promover estrategias de intervención para reducir la tasa de desempleo.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 57445864b2103071d9d738af2628c4ae22d70dc50680af7436988c3d80c61b8b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/desempleo-tras-la-crisis-de-la-covid-19/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: eb3e2f480c2b12444cf5feb3674b0a51f760a443af712afcbc93e2ec4ce2a802
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Ante el desempleo derivado de la crisis de la Covid-19, ¿qué se considera preciso hacer?
+          options:
+              - text: Promover estrategias de intervención dirigidas a reducir la tasa de desempleo
+                correct: true
+                explanation: Es la necesidad que plantea el material, sobre todo a raíz de las consecuencias de la crisis de la pandemia.
+              - text: Prolongar los ERTE como respuesta principal, sin impulsar nuevas estrategias de intervención
+                correct: false
+                explanation: A pesar del escudo social y de los ERTE se generaron altas tasas de desempleo, por lo que se pide promover estrategias de intervención.
+              - text: Reforzar las ayudas económicas a las personas desempleadas en lugar de actuar sobre la tasa de paro
+                correct: false
+                explanation: El material sitúa la necesidad en estrategias dirigidas a reducir la tasa de desempleo, no en sustituirlas por ayudas económicas.
+              - text: Aplicar las mismas medidas a toda la población, sin dar prioridad a ningún colectivo
+                correct: false
+                explanation: El material pide un foco de atención preferente para los colectivos en riesgo de exclusión social.
+    - id: is-02/desempleo-tras-la-crisis-de-la-covid-19/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: a30c6ed68d44a03dcfabc82566dae4474b8130d8e8428cf787ea2bdb7db3da83
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Fondo Monetario Internacional prevé que España no recupere la situación de empleabilidad previa a la pandemia hasta el año 2026.
+          correct: true
+          explanation: "Es verdadero: el material recoge esa previsión del Fondo Monetario Internacional."
+    - id: is-02/desempleo-tras-la-crisis-de-la-covid-19/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 57445864b2103071d9d738af2628c4ae22d70dc50680af7436988c3d80c61b8b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ni el escudo social ni los ERTE evitaron que la pandemia elevara el desempleo, que golpeó sobre todo a las personas más {{1}}.
+          gaps:
+              - vulnerables
+          distractors:
+              - cualificadas
+              - protegidas
+          explanation: Las altas tasas de desempleo afectaron principalmente a quienes eran más vulnerables.

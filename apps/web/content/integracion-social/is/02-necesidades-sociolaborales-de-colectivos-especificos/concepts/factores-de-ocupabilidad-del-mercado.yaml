@@ -1,0 +1,72 @@
+id: is-02/factores-de-ocupabilidad-del-mercado
+section: is-02/3.1
+order: 1
+name: Factores de ocupabilidad del mercado
+definition: "Entre los factores de ocupabilidad, cuatro se refieren al mercado: la coyuntura económica, los índices económicos, la política laboral y el estado del mercado laboral."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 44
+    quote_sha256: 2bcd6af45c3f5a82369041ffa5b6a72de2ae8116c7548cb20930e10e88ced94e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/factores-de-ocupabilidad-del-mercado/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 4e8c34894bb6c6a74fb6b43acc13974511ed2c76fc647378616c98ef2a2a4c38
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada factor de ocupabilidad con la información que incluye.
+          pairs:
+              - left: Coyuntura económica
+                right: Sectores que generan más empleo y sectores emergentes
+              - left: Índices económicos
+                right: Tasas de actividad, de ocupación y de paro
+              - left: Política laboral
+                right: Legislación y protección frente al desempleo
+              - left: Estado del mercado laboral
+                right: Ofertas disponibles, sus requisitos y las demandas de empleo
+          explanation: "Cada factor aporta un tipo distinto de información sobre las oportunidades de empleo: la situación económica, sus indicadores, las normas y recursos, y el encuentro entre ofertas y demandas."
+    - id: is-02/factores-de-ocupabilidad-del-mercado/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: bedc2dfd416eac9d4d72db53ff89378e3a00c86257d7c24aa586145e9a008000
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una técnica de inserción necesita saber qué proporción de personas está trabajando y cuál está en paro. ¿Qué factor de ocupabilidad le ofrece directamente esos datos?
+          options:
+              - text: Los índices económicos
+                correct: true
+                explanation: Las tasas de actividad, ocupación y paro informan sobre qué índice de personas trabajan o buscan trabajo.
+              - text: La coyuntura económica
+                correct: false
+                explanation: Se refiere a la situación económica del momento, como los sectores que generan más empleo y los sectores emergentes, no a las tasas de ocupación y paro.
+              - text: La política laboral
+                correct: false
+                explanation: Comprende la legislación, los recursos para fomentar la ocupación y la protección frente al desempleo, no la medición de cuántas personas trabajan o están en paro.
+    - id: is-02/factores-de-ocupabilidad-del-mercado/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 44
+          quote_sha256: 8b174e9f8abdd4a3ab2893ae79c8b7d6de4ce54a7652f43383f2ff06d2518516
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La política laboral es un factor de ocupabilidad que describe una característica personal de quien busca empleo.
+          correct: false
+          explanation: La política laboral abarca la legislación, los recursos para fomentar la ocupación y la protección frente al desempleo. Los únicos factores de ocupabilidad referidos a las personas son la edad y el sexo.

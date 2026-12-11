@@ -1,0 +1,73 @@
+id: is-02/claves-de-inclusion-para-los-jovenes
+section: is-02/1.2
+order: 5
+name: Claves de inclusión para los jóvenes
+definition: "Para favorecer la inserción de los jóvenes y evitar su exclusión destacan cuatro claves: la prevención, la formación, el acompañamiento y la orientación en los procesos de inserción, y el reconocimiento de su valía profesional para evitar la pérdida de autoestima."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: be6439f710e65b45635abed3318bfc719cd448732c1a7923bb9d8f14c9efa4a2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/claves-de-inclusion-para-los-jovenes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 412f6bc6ff6b5995b499ceedab54f0628d9ba37b25e11823edd34d07563a1d34
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: La orientación es una clave en la inserción de los jóvenes. ¿En qué consiste la desorientación de la mayoría de ellos respecto al acceso al mercado laboral?
+          options:
+              - text: No saben cuáles son sus posibilidades ante el empleo
+                correct: true
+                explanation: El material señala que la mayoría ignora cuáles son sus posibilidades.
+              - text: Sus dudas se limitan a las técnicas de búsqueda, como elaborar el currículum
+                correct: false
+                explanation: "La desorientación que describe el material es más amplia: afecta a sus posibilidades y a las condiciones que ofrece el mercado."
+              - text: No conocen las condiciones que el mercado ofrece para sus perfiles
+                correct: true
+                explanation: El material incluye este desconocimiento como parte de la desorientación de los jóvenes.
+              - text: Saben qué posibilidades tienen, pero no dónde se publican las ofertas
+                correct: false
+                explanation: Según el material, la mayoría ignora precisamente cuáles son sus posibilidades.
+    - id: is-02/claves-de-inclusion-para-los-jovenes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 34efb2bba21160f3aeb2920e84fb916bc220111dcd09354ffc4aa81ac5fb3b9a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Trabajar con los jóvenes el reconocimiento de su valía profesional ayuda a evitar que pierdan autoestima.
+          correct: true
+          explanation: El material lo considera un aspecto fundamental precisamente para evitar la pérdida de autoestima.
+    - id: is-02/claves-de-inclusion-para-los-jovenes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 2087553c25571a813a6bafce939db5bc02f115c85ceb55e9e0d5467126e87106
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ante el riesgo de exclusión de la población joven, resulta clave trabajar desde la {{1}}. A la vez, la {{2}} favorece su inclusión social, porque mejora la situación con la que llegan al empleo.
+          gaps:
+              - prevención
+              - formación
+          distractors:
+              - reinserción
+              - intermediación
+              - sensibilización
+          explanation: En los jóvenes, la prevención es fundamental para evitar situaciones de exclusión, y la formación es una herramienta de inclusión social que les permite acceder al mercado de trabajo en mejores condiciones.

@@ -1,0 +1,73 @@
+id: is-02/cuota-de-reserva-para-personas-con-discapacidad
+section: is-02/2.9
+order: 2
+name: Cuota de reserva para personas con discapacidad
+definition: "Obligación que fija la Ley General de Discapacidad: las empresas de 50 o más trabajadores deben contratar un 2% de trabajadores con discapacidad, y en las Administraciones Públicas se reserva una cuota de plazas para estas personas."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: 7d9eee22f21a8f8b54b874c7bd94d7084484fa75cea07b9b1bf4b15ee95a6573
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/cuota-de-reserva-para-personas-con-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 7d9eee22f21a8f8b54b874c7bd94d7084484fa75cea07b9b1bf4b15ee95a6573
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la cuota de reserva de la Ley General de Discapacidad, ¿cuántos trabajadores con discapacidad corresponde contratar a una empresa con 200 trabajadores?
+          options:
+              - text: 2 trabajadores
+                correct: false
+                explanation: "La cuota es un porcentaje de la plantilla, no un número fijo: el 2% de 200 son 4."
+              - text: 4 trabajadores
+                correct: true
+                explanation: La empresa supera los 50 trabajadores, así que debe aplicar el 2%, que sobre 200 son 4.
+              - text: 10 trabajadores
+                correct: false
+                explanation: Equivaldría a un 5% de la plantilla, y la cuota es del 2%.
+              - text: Ninguno, porque la reserva solo afecta a las Administraciones Públicas
+                correct: false
+                explanation: La obligación del 2% recae sobre las empresas de 50 o más trabajadores, y las Administraciones Públicas tienen además su cuota de plazas.
+    - id: is-02/cuota-de-reserva-para-personas-con-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: ab54373685a8a07977bd3f2b2a839c3054cea5f3dfe59385cddbee34f0f5cdd0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley General de Discapacidad establece reservas para personas con discapacidad en las empresas privadas, pero no en las Administraciones Públicas.
+          correct: false
+          explanation: La ley también establece una cuota de reserva de plazas en las Administraciones Públicas.
+    - id: is-02/cuota-de-reserva-para-personas-con-discapacidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 7d9eee22f21a8f8b54b874c7bd94d7084484fa75cea07b9b1bf4b15ee95a6573
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La obligación de reservar empleo alcanza a las empresas a partir de {{1}} trabajadores, que deben destinar a personas con discapacidad el {{2}} de la contratación.
+          gaps:
+              - "50"
+              - 2%
+          distractors:
+              - "25"
+              - 5%
+              - "100"
+          explanation: La Ley General de Discapacidad fija la obligación en las empresas de 50 o más trabajadores, con una cuota del 2%.

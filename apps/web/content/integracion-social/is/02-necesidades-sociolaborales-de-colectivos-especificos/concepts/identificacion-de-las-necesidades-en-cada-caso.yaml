@@ -1,0 +1,72 @@
+id: is-02/identificacion-de-las-necesidades-en-cada-caso
+section: is-02/2
+order: 3
+name: Identificación de las necesidades en cada caso
+definition: Agrupar a los colectivos por sus características permite reconocer necesidades generales que sirven de orientación, pero es necesario identificar las necesidades concretas de cada persona, independientemente del colectivo al que pertenezca.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 9fccad2ca2a632813d081aa806732df94ff8fc99ad34b41ac3313393797d7f99
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/identificacion-de-las-necesidades-en-cada-caso/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 9fccad2ca2a632813d081aa806732df94ff8fc99ad34b41ac3313393797d7f99
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una técnica de inserción atiende a una persona mayor de 45 años y conoce las necesidades generales de ese colectivo. ¿Cómo debe usar esa información?
+          options:
+              - text: Como orientación, e identificar además las necesidades concretas de esa persona
+                correct: true
+                explanation: La información general orienta, pero hay que identificar las necesidades concretas en cada caso.
+              - text: Como diagnóstico definitivo, sin necesidad de analizar su situación particular
+                correct: false
+                explanation: Las necesidades generales no sustituyen el análisis de cada caso.
+              - text: No debe usarla, porque las necesidades generales de un colectivo no aportan nada
+                correct: false
+                explanation: Esa información sí es útil, ya que puede servir de orientación.
+              - text: Debe aplicar las mismas acciones que a cualquier otra persona de su edad
+                correct: false
+                explanation: "Compartir colectivo no basta: hay que atender a las necesidades concretas de la persona."
+    - id: is-02/identificacion-de-las-necesidades-en-cada-caso/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 9fccad2ca2a632813d081aa806732df94ff8fc99ad34b41ac3313393797d7f99
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Saber a qué colectivo pertenece una persona es suficiente para determinar sus necesidades de inserción, sin analizar su caso particular.
+          correct: false
+          explanation: "Es falso: la información sobre el colectivo solo orienta, y es necesario identificar las necesidades concretas en cada caso."
+    - id: is-02/identificacion-de-las-necesidades-en-cada-caso/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 9fccad2ca2a632813d081aa806732df94ff8fc99ad34b41ac3313393797d7f99
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Las necesidades generales de un colectivo solo sirven como {{1}}: después hay que averiguar las necesidades {{2}} de cada persona."
+          gaps:
+              - orientación
+              - concretas
+          distractors:
+              - garantía
+              - comunes
+          explanation: La información general orienta la intervención, pero en cada caso deben identificarse las necesidades concretas.

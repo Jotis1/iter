@@ -1,0 +1,73 @@
+id: is-02/destinatarios-de-las-empresas-de-insercion
+section: is-02/4.1
+order: 2
+name: Destinatarios de las empresas de inserción
+definition: "Personas en situación de exclusión, desempleadas y con dificultades para acceder a un empleo ordinario, incluidas en alguno de nueve colectivos: jóvenes sin titulación ni cualificación, personas con discapacidad mayor del 33 %, destinatarias de rentas mínimas de inserción, mayores de 45 años y paradas de larga duración, personas en desintoxicación, ex-reclusos, inmigrantes, personas con responsabilidades familiares no compartidas y personas en exclusión social."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 3b8565695e237eff8317d04f3188971e6be4f60f2df09d318e1ca5adb484d9da
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/destinatarios-de-las-empresas-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 3b8565695e237eff8317d04f3188971e6be4f60f2df09d318e1ca5adb484d9da
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas personas cumplen las condiciones para ser destinatarias de una empresa de inserción?
+          options:
+              - text: Una persona joven sin titulación ni cualificación profesional, desempleada, en situación de exclusión y con dificultades para acceder a un empleo ordinario
+                correct: true
+                explanation: "Está desempleada, en exclusión, tiene dificultades de acceso al empleo ordinario y pertenece a un colectivo destinatario: jóvenes sin titulación ni cualificación."
+              - text: Una persona exreclusa, desempleada, en situación de exclusión y con dificultades para acceder a un empleo ordinario
+                correct: true
+                explanation: Cumple las condiciones generales y además las personas exreclusas en desempleo son uno de los colectivos destinatarios.
+              - text: Una persona con una discapacidad superior al 33 % que ya tiene un empleo estable en una empresa ordinaria
+                correct: false
+                explanation: Aunque la discapacidad superior al 33 % define uno de los colectivos, los destinatarios deben estar desempleados.
+              - text: Una persona desempleada mayor de 45 años, sin situación de exclusión ni dificultades para acceder a un empleo ordinario
+                correct: false
+                explanation: "La edad y el desempleo no bastan: también se exige estar en situación de exclusión y tener dificultades para acceder al empleo ordinario."
+    - id: is-02/destinatarios-de-las-empresas-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 52b92f688c1b6369a37fac49d7c1331ae5ca262e3d0134630e75049dec3b1c17
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas con responsabilidades familiares no compartidas están entre los colectivos a los que se dirigen las empresas de inserción.
+          correct: true
+          explanation: Es uno de los colectivos recogidos, junto con las personas inmigrantes o en situación de exclusión social, entre otros.
+    - id: is-02/destinatarios-de-las-empresas-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 3b8565695e237eff8317d04f3188971e6be4f60f2df09d318e1ca5adb484d9da
+      review:
+          verdict: approved
+          by: person
+      data:
+          text: Para ser destinataria de una empresa de inserción, una persona desempleada de alguno de los colectivos previstos debe además estar en situación de {{1}} y tener dificultades para acceder a un empleo {{2}}.
+          gaps:
+              - exclusión
+              - ordinario
+          distractors:
+              - discapacidad
+              - dependencia
+              - protegido
+          explanation: Los destinatarios son personas desocupadas en situación de exclusión, con dificultades de acceso a un empleo ordinario y pertenecientes a alguno de los colectivos previstos. La discapacidad es la condición de uno de esos colectivos, no un requisito para todos, y el empleo protegido corresponde a los centros especiales de empleo y los enclaves laborales.

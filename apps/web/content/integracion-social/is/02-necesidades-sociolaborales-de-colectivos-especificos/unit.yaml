@@ -1,0 +1,12 @@
+id: is-02
+number: 2
+title: Necesidades sociolaborales de colectivos específicos
+material:
+    file: IS_IS02_Contenidos_VI.pdf
+    sha256: afe09a536080fcbb70fe8083462a8ec07991790d65927eccad58e19c9e9ba093
+generation:
+    model: claude-sonnet-5-5
+    verifier: claude-sonnet-5-5
+    claude_code: 2.1.345
+    pipeline: 0.2.0
+    date: 2026-12-11

@@ -1,0 +1,73 @@
+id: is-02/autoestima
+section: is-02/3.2
+order: 4
+name: Autoestima
+definition: Conjunto de percepciones, pensamientos, sentimientos y acciones dirigidas hacia uno mismo, hacia los rasgos del propio cuerpo y carácter. Es la percepción evaluativa de uno mismo y puede influir en cómo se vive el desempleo.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 47
+    quote_sha256: df7c10d4a1814428a3679393d2935ee2baab906df3a26d6794cf799b33c5261a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/autoestima/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 7a3f3580aea79eb680a52651ed750d1231d55b6388a244084b595e84908fd50d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué hay que tener en cuenta la autoestima en un proceso de inserción?
+          options:
+              - text: Porque la manera de vivir el desempleo puede depender de cómo se percibe la persona
+                correct: true
+                explanation: Esta relación entre la percepción de uno mismo y la vivencia del desempleo es la razón que se da.
+              - text: Porque es la habilidad técnica propia de cada puesto de trabajo
+                correct: false
+                explanation: Las habilidades técnicas de un puesto son competencias profesionales, no autoestima.
+              - text: Porque depende del mercado laboral y no se puede intervenir sobre ella
+                correct: false
+                explanation: La autoestima es un factor de empleabilidad, propio de la persona, no del mercado.
+              - text: Porque determina por sí sola las ofertas de empleo disponibles
+                correct: false
+                explanation: Las ofertas disponibles dependen del estado del mercado laboral.
+    - id: is-02/autoestima/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: df7c10d4a1814428a3679393d2935ee2baab906df3a26d6794cf799b33c5261a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La autoestima abarca lo que una persona percibe y siente tanto sobre los rasgos de su cuerpo como sobre los de su carácter.
+          correct: true
+          explanation: La autoestima se dirige hacia uno mismo, incluidos los rasgos del cuerpo y del carácter.
+    - id: is-02/autoestima/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 818b32fd4dc8c8ddd650304e5692e07067411c5a96e0fb4b95226093c833f923
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La autoestima puede entenderse como la mirada {{1}} sobre uno mismo, y de ella puede depender cómo se experimenta el {{2}}.
+          gaps:
+              - evaluativa
+              - desempleo
+          distractors:
+              - objetiva
+              - salario
+              - externa
+          explanation: La autoestima es la percepción evaluativa de uno mismo, y la vivencia del desempleo puede depender de esa percepción.

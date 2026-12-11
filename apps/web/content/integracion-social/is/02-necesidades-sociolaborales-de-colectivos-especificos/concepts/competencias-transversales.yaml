@@ -1,0 +1,76 @@
+id: is-02/competencias-transversales
+section: is-02/2.2
+order: 3
+name: Competencias transversales
+definition: Competencias necesarias para desarrollar cualquier puesto de trabajo, como la iniciativa, la capacidad de resolución de conflictos, la comunicación o la responsabilidad.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: e56454737f570b85d946429aed6304fbeb06672dd19b92206b00b644cc518d7d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/competencias-transversales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: e56454737f570b85d946429aed6304fbeb06672dd19b92206b00b644cc518d7d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes son competencias transversales?
+          options:
+              - text: La iniciativa
+                correct: true
+                explanation: Es necesaria para desarrollar cualquier puesto de trabajo.
+              - text: La capacidad de resolver conflictos
+                correct: true
+                explanation: Figura entre los ejemplos de competencias transversales.
+              - text: La responsabilidad
+                correct: true
+                explanation: Es una competencia útil en cualquier puesto y aparece entre los ejemplos.
+              - text: El manejo de una herramienta propia de un único oficio
+                correct: false
+                explanation: Solo sirve para un oficio concreto, y las transversales son necesarias en cualquier puesto.
+              - text: El dominio de las técnicas de una sola especialidad
+                correct: false
+                explanation: Es un saber específico de un campo, no común a todos los puestos.
+    - id: is-02/competencias-transversales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 31c1847ca65cb74770150882c6e9e82c9aa462ed147570277a165f6280db1cc9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El sector empresarial considera que los jóvenes que se incorporan a las empresas ya tienen bien adquiridas las competencias transversales.
+          correct: false
+          explanation: "Es falso: precisamente el sector empresarial critica la ausencia de estas competencias en los perfiles jóvenes."
+    - id: is-02/competencias-transversales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 73cf6eb0a650142e2cb960e5182d9f643ccdef3912eb79bdb0625ce90cd7742c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si a un joven le cuesta acceder al empleo por no tener formación ni {{1}}, las competencias {{2}} pasan a ser decisivas.
+          gaps:
+              - experiencia
+              - transversales
+          distractors:
+              - disponibilidad
+              - técnicas
+              - específicas
+          explanation: Cuando la falta de formación y experiencia impide el acceso al mercado laboral, las competencias transversales adquieren un papel clave.

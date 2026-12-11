@@ -1,0 +1,73 @@
+id: is-02/centros-ocupacionales
+section: is-02/2.10
+order: 5
+name: Centros ocupacionales
+definition: Recurso para la integración social de personas con una discapacidad mínima del 65% que no pueden acceder a una empresa ordinaria ni a un Centro Especial de Empleo. No realizan actividad productiva y ofrecen servicios como terapia ocupacional y actividades de ajuste personal y social.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: e6f314e8eccb3ba6672f7c70ac8759d6db67b6a8eef7b4d0a8a83b5decd67635
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/centros-ocupacionales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: c497d4e85ddff9cd694d7e3ac98ac86a7efde0317eda5efabf28dd9c4c46d4a2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué describe mejor lo que se hace en un centro ocupacional?
+          options:
+              - text: Producir bienes para venderlos en el mercado, con un contrato laboral ordinario
+                correct: false
+                explanation: En los centros ocupacionales no se realiza una actividad productiva.
+              - text: Integrar a las personas en un entorno social con horario, responsabilidades y relaciones, sin actividad productiva
+                correct: true
+                explanation: "Eso es lo que pretenden: la integración en un entorno social, no la producción."
+              - text: Ejecutar obras o servicios para una empresa colaboradora en sus instalaciones
+                correct: false
+                explanation: Eso es lo propio de un enclave laboral con un Centro Especial de Empleo.
+              - text: Intermediar en ofertas de empleo para que la persona se incorpore de inmediato a una empresa ordinaria
+                correct: false
+                explanation: Se dirigen a personas que no pueden acceder a una empresa ordinaria ni a un CEE.
+    - id: is-02/centros-ocupacionales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: e6f314e8eccb3ba6672f7c70ac8759d6db67b6a8eef7b4d0a8a83b5decd67635
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los centros ocupacionales están pensados para personas con discapacidad que ya pueden trabajar en una empresa ordinaria o en un Centro Especial de Empleo.
+          correct: false
+          explanation: Se dirigen a personas con una discapacidad mínima del 65% que no pueden acceder a ninguna de esas dos opciones.
+    - id: is-02/centros-ocupacionales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 45dc551a677a60e1dd81fe58bf1129831e82dcbaa4b2cf70b7c5a955230c4703
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien asiste a un centro ocupacional puede obtener allí {{1}} que necesitará si más adelante trabaja, lo que favorece su paso hacia el trabajo {{2}}.
+          gaps:
+              - habilidades
+              - productivo
+          distractors:
+              - titulaciones
+              - bonificaciones
+              - voluntario
+          explanation: Según el material, estos centros permiten entrenar habilidades necesarias para desarrollar más adelante un trabajo, y así favorecen el tránsito hacia el trabajo productivo.

@@ -1,0 +1,76 @@
+id: is-02/factores-que-determinan-el-acceso-al-empleo
+section: is-02/4
+order: 1
+name: Factores que determinan el acceso al empleo
+definition: Son producto de la interacción bidireccional entre el individuo y su medio. En ella intervienen dos tipos de variables, individuales y sociales, como las competencias personales, profesionales y actitudinales, los entornos laborales y familiares o el mercado de trabajo.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 51
+    quote_sha256: 2f4711ada6600087a47ececf5fb323dcfc387d6d442c53227f44e28151c9eb5e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/factores-que-determinan-el-acceso-al-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: eb530475716c566435a22265b5b890370066f80b657d6001fc46a667e8502d70
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una técnica de inserción quiere explicar por qué un usuario tiene dificultades para acceder a un empleo. ¿Qué planteamientos son coherentes con la forma en que se entienden los factores que determinan ese acceso?
+          options:
+              - text: Entender que la persona y su medio se influyen mutuamente, y que de esa relación surgen los factores que afectan a su acceso
+                correct: true
+                explanation: "Correcta: los factores que determinan el acceso al empleo son producto de una interacción bidireccional entre el individuo y el medio."
+              - text: Analizar en conjunto sus actitudes y competencias, su situación familiar, los entornos laborales y el mercado de trabajo
+                correct: true
+                explanation: "Correcta: en la interacción intervienen tanto variables individuales como sociales."
+              - text: Centrar la explicación en sus competencias personales y profesionales, y tratar la familia y el mercado como un simple contexto que no determina el acceso
+                correct: false
+                explanation: "Incorrecta: los entornos familiares y el mercado de trabajo también son variables que intervienen en los factores que determinan el acceso."
+              - text: "Considerar que la influencia va en un solo sentido: el medio determina las posibilidades y la persona se limita a recibirlas"
+                correct: false
+                explanation: "Incorrecta: la interacción es bidireccional, por lo que no se reduce a la acción del medio sobre la persona."
+              - text: Estudiar las variables individuales y las sociales como bloques independientes, ya que cada uno actúa sobre el empleo sin relación con el otro
+                correct: false
+                explanation: "Incorrecta: ambos tipos de variables intervienen en una misma interacción entre el individuo y el medio."
+    - id: is-02/factores-que-determinan-el-acceso-al-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 2f4711ada6600087a47ececf5fb323dcfc387d6d442c53227f44e28151c9eb5e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El acceso de una persona al empleo depende exclusivamente de sus características individuales.
+          correct: false
+          explanation: "Es falsa: los factores que determinan el acceso al empleo son producto de la interacción en dos direcciones entre el individuo y el medio, por lo que también intervienen variables sociales."
+    - id: is-02/factores-que-determinan-el-acceso-al-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 2f4711ada6600087a47ececf5fb323dcfc387d6d442c53227f44e28151c9eb5e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las posibilidades de acceder a un empleo surgen de una relación {{1}}, en la que la persona y {{2}} se influyen mutuamente.
+          gaps:
+              - bidireccional
+              - el medio
+          distractors:
+              - unidireccional
+              - el azar
+              - el currículum
+          explanation: El material explica que los factores de acceso al empleo son producto de la interacción bidireccional del individuo con el medio.

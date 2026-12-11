@@ -1,0 +1,73 @@
+id: is-02/requisitos-de-una-empresa-de-insercion
+section: is-02/4.1
+order: 4
+name: Requisitos de una empresa de inserción
+definition: "Son tres: al menos un 51 % del capital social participado por una organización social o entidad sin ánimo de lucro; un porcentaje de la plantilla (entre el 30 % y el 60 %, según la Comunidad Autónoma) formado por personas de colectivos con dificultades de inserción; y al menos el 80 % de los beneficios reinvertido en las estructuras productivas y de inserción."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 54
+    quote_sha256: 59c2188068f602f06130b9489376fe21f425310211fbcd431d7a440a10611785
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/requisitos-de-una-empresa-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 59c2188068f602f06130b9489376fe21f425310211fbcd431d7a440a10611785
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué condición debe cumplir el capital social de una empresa de inserción?
+          options:
+              - text: Al menos el 51 % debe estar participado por una organización social o entidad sin ánimo de lucro
+                correct: true
+                explanation: Es el requisito de participación mínima en el capital social.
+              - text: Al menos el 51 % debe pertenecer a una empresa ordinaria
+                correct: false
+                explanation: La participación exigida es de una organización social o entidad sin ánimo de lucro.
+              - text: Al menos el 80 % debe estar en manos de la Administración Pública
+                correct: false
+                explanation: El 80 % se refiere a los beneficios que deben reinvertirse, no al capital.
+              - text: No se exige ninguna participación concreta en el capital
+                correct: false
+                explanation: Se exige un mínimo del 51 %.
+    - id: is-02/requisitos-de-una-empresa-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 4bf4d87023fc12cd1905bfc1b92af5f91a0244d390f856a508b36606f2da351b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una empresa de inserción debe reservar parte de su plantilla a personas de colectivos con dificultades específicas de inserción.
+          correct: true
+          explanation: "Es uno de los requisitos: la plantilla debe incluir un porcentaje de estas personas, que depende de la Comunidad Autónoma."
+    - id: is-02/requisitos-de-una-empresa-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 5ab432989c2bc871386334268e05d667e9b0045ce0681d7fd8b9ee6d5e310bcc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En cada ejercicio, una empresa de inserción tiene que destinar como mínimo el {{1}} de sus {{2}} a mejorar o ampliar sus estructuras productivas y de inserción.
+          gaps:
+              - 80 %
+              - beneficios
+          distractors:
+              - 51 %
+              - ingresos
+              - 30 %
+          explanation: La obligación de reinversión es de al menos el 80 % de los beneficios económicos de cada ejercicio.

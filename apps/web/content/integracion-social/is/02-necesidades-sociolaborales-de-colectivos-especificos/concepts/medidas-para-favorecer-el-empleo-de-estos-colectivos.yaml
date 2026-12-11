@@ -1,0 +1,75 @@
+id: is-02/medidas-para-favorecer-el-empleo-de-estos-colectivos
+section: is-02/2
+order: 4
+name: Medidas para favorecer el empleo de estos colectivos
+definition: "Las Administraciones tienen programas e iniciativas basados en 4 tipos de acciones: orientación, formación, intermediación laboral y prospección de empresas. Además, las empresas disponen de modalidades de contratación con ventajas económicas para fomentar que contraten a personas de colectivos con dificultades."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: fbdc38c9d1148f2523649ac97a2c2d84681ea97733bb9270121ff2d49cce60c2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/medidas-para-favorecer-el-empleo-de-estos-colectivos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: fbdc38c9d1148f2523649ac97a2c2d84681ea97733bb9270121ff2d49cce60c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En cuáles de las siguientes acciones se basan los programas de las Administraciones para favorecer el empleo de los colectivos con más dificultades?
+          options:
+              - text: Intermediación laboral
+                correct: true
+                explanation: Es uno de los tipos de acciones en que se basan estos programas.
+              - text: Prospección de empresas
+                correct: true
+                explanation: Forma parte de las acciones previstas, junto con la orientación, la formación y la intermediación.
+              - text: Formación
+                correct: true
+                explanation: La formación es una de las acciones en las que se apoyan los programas e iniciativas.
+              - text: Asignación obligatoria de un puesto a cada demandante
+                correct: false
+                explanation: No figura entre las acciones de estos programas.
+              - text: Contratación directa de todos los demandantes por la Administración
+                correct: false
+                explanation: Los programas se basan en orientación, formación, intermediación y prospección, no en contratar a todos los demandantes.
+    - id: is-02/medidas-para-favorecer-el-empleo-de-estos-colectivos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 8d47ba6eba8f7fa1a51c7192d3199d7838e1f265262afa585b37b95b26f4c34a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las empresas pueden obtener ventajas económicas mediante ciertas modalidades de contratación destinadas a colectivos con dificultades de acceso al empleo.
+          correct: true
+          explanation: "Es verdadero: existen diversas modalidades de contratación con ventajas económicas para fomentar la contratación de estos colectivos."
+    - id: is-02/medidas-para-favorecer-el-empleo-de-estos-colectivos/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: fbdc38c9d1148f2523649ac97a2c2d84681ea97733bb9270121ff2d49cce60c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Además de orientar y formar, los programas públicos para estos colectivos incluyen acciones de {{1}} laboral y de {{2}} de empresas.
+          gaps:
+              - intermediación
+              - prospección
+          distractors:
+              - certificación
+              - supervisión
+          explanation: Los programas de las Administraciones se basan en orientación, formación, intermediación laboral y prospección de empresas.

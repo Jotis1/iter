@@ -1,0 +1,73 @@
+id: is-02/orientacion-de-las-personas-con-discapacidad
+section: is-02/2.8
+order: 1
+name: Orientación de las personas con discapacidad
+definition: "Acción que responde al desconocimiento del mercado laboral y de los itinerarios formativos: analiza los intereses ocupacionales, formula un itinerario personal, informa de las posibilidades formativas y de las ofertas laborales y valora si conviene un entorno ordinario o protegido."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: 064be7b3bb0de0919c8e7d0c8c1bb717912037664582abbc8cc797fd3327584c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/orientacion-de-las-personas-con-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 1f48be6109025fa7bb4969a37a90d3695ca9320816bb733b2a925831610285d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué actuaciones forman parte de la orientación laboral a una persona con discapacidad?
+          options:
+              - text: Analizar sus intereses ocupacionales y formular un itinerario personal
+                correct: true
+                explanation: Es una de las tareas centrales de la orientación con este colectivo.
+              - text: Informar sobre posibilidades formativas y ofertas del mercado laboral
+                correct: true
+                explanation: La orientación debe cubrir el desconocimiento sobre la formación y el mercado.
+              - text: Aplicar el mismo itinerario a todas las personas con igual grado de discapacidad
+                correct: false
+                explanation: El itinerario es personal y parte de los intereses de cada demandante.
+              - text: Descartar de entrada la inserción en empresas ordinarias
+                correct: false
+                explanation: Hay que valorar en cada caso si conviene un entorno ordinario o uno protegido.
+    - id: is-02/orientacion-de-las-personas-con-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 3eb5b728701eeb19ce8e72b72b42cb7da0cdedde1d1e476bee65202f89b6a99a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al orientar a personas con discapacidad se da por hecho que su inserción laboral debe realizarse en un entorno protegido.
+          correct: false
+          explanation: "Es falso: hay que considerar y valorar en cada caso si es más adecuado un entorno ordinario o un entorno protegido."
+    - id: is-02/orientacion-de-las-personas-con-discapacidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 064be7b3bb0de0919c8e7d0c8c1bb717912037664582abbc8cc797fd3327584c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al orientar a una persona con discapacidad se estudian sus {{1}} ocupacionales y, a partir de ahí, se diseña un itinerario {{2}}.
+          gaps:
+              - intereses
+              - personal
+          distractors:
+              - antecedentes
+              - grupal
+              - estándar
+          explanation: La orientación parte de los intereses ocupacionales del demandante para formular un itinerario personal.

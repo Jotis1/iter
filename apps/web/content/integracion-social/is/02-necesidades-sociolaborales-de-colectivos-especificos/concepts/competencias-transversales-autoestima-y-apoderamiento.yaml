@@ -1,0 +1,73 @@
+id: is-02/competencias-transversales-autoestima-y-apoderamiento
+section: is-02/2.4
+order: 2
+name: Competencias transversales, autoestima y apoderamiento
+definition: "La orientación trabaja tres aspectos relacionados: reconocer las competencias laborales transversales de cada mujer para defender su perfil, reforzar su autoestima y apoderarla para que afronte de forma autónoma sus procesos de inserción."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: df4d8e576cf8830fe101b4a3ec165cfd1107dd958d7d9186b53d778d9d0678bc
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/competencias-transversales-autoestima-y-apoderamiento/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: df4d8e576cf8830fe101b4a3ec165cfd1107dd958d7d9186b53d778d9d0678bc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una usuaria que nunca ha tenido un empleo cree que no tiene nada que ofrecer a una empresa. ¿Qué actuación es adecuada desde la orientación?
+          options:
+              - text: Ayudarle a reconocer sus competencias transversales para que las use como argumento en los procesos de selección
+                correct: true
+                explanation: Estas competencias deben reconocerse en cada mujer y servir para defender su perfil.
+              - text: Aplazar la identificación de sus competencias hasta que consiga un primer empleo
+                correct: false
+                explanation: La mayoría de las mujeres dispone de competencias transversales aunque no haya ocupado un puesto de trabajo previo.
+              - text: Defender su perfil en su lugar para que no tenga que intervenir en la selección
+                correct: false
+                explanation: El apoderamiento busca que afronte sus procesos de inserción de forma autónoma.
+              - text: Valorar solo las competencias técnicas adquiridas en empleos anteriores
+                correct: false
+                explanation: La orientación considera fundamental trabajar las competencias transversales, también sin experiencia laboral previa.
+    - id: is-02/competencias-transversales-autoestima-y-apoderamiento/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: acb7c804b8a7faed6d50ef4402114845f2df44b92b3b86b3816b45fe2c20544f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada actuación de orientación con aquello que se busca con ella.
+          pairs:
+              - left: Indagar sobre las habilidades laborales de cada mujer
+                right: Contribuir a la configuración de su autoconcepto
+              - left: Reconocer sus competencias transversales
+                right: Disponer de argumentos para defender su perfil en la selección
+              - left: Apoderarla
+                right: Que afronte de forma autónoma sus procesos de inserción
+          explanation: La orientación ayuda a la mujer a conocerse, a hacer valer sus competencias y a actuar con autonomía.
+    - id: is-02/competencias-transversales-autoestima-y-apoderamiento/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 6b605e6157f9433848d67b0cbe6aa7c33dcc16d60eb657b7f50e1632693a0816
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Saber que el mercado de trabajo tiene necesidades que pueden cubrir personas con sus características refuerza la autoestima de la mujer.
+          correct: true
+          explanation: La autoestima se ve reforzada cuando la mujer comprueba que su perfil puede responder a necesidades del mercado.

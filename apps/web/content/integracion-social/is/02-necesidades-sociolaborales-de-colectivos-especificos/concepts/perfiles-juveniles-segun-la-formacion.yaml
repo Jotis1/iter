@@ -1,0 +1,69 @@
+id: is-02/perfiles-juveniles-segun-la-formacion
+section: is-02/2.1
+order: 2
+name: Perfiles juveniles según la formación
+definition: "El nivel de formación diferencia a los jóvenes: quienes quedaron fuera del sistema educativo reglado tienen las mayores dificultades y empleos precarios, mientras que quienes tienen titulaciones medias o superiores encuentran menos dificultades, según su especialidad."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: c4effb6fc25a58d06e34e04544d7f4139820bec14f6cd5884c565984908cf7d0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/perfiles-juveniles-segun-la-formacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: c6f7070e9bbfffc494f0b16ea9fe1e9d765073083dd3d6a5f6240a14d6d4e43e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué grupo de jóvenes presenta las mayores dificultades para acceder al mercado de trabajo según su formación?
+          options:
+              - text: Los que han quedado fuera del sistema educativo reglado
+                correct: true
+                explanation: Es el grupo con más dificultades y, si trabaja, lo hace en condiciones muy precarias.
+              - text: Los que tienen titulaciones medias
+                correct: false
+                explanation: Las titulaciones medias suponen menos dificultades de acceso.
+              - text: Los que tienen titulaciones superiores
+                correct: false
+                explanation: También presentan menos dificultades, aunque depende de la especialidad.
+    - id: is-02/perfiles-juveniles-segun-la-formacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: ff166320cd26218c4a6d6d56cac015d7157b834579774224ae0b737e6c2815d5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para un joven con titulación superior, la especialidad que ha estudiado influye en las dificultades que tendrá para acceder al empleo.
+          correct: true
+          explanation: Los titulados medios o superiores tienen menos dificultades, pero esto depende de la especialidad de sus estudios.
+    - id: is-02/perfiles-juveniles-segun-la-formacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 0bf2fc4d5dc8b08da91fdb873e7c4c6a654466d8ba7fb0c0fc832f6b607c1472
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un joven que ha salido del sistema educativo {{1}} suele tener muchas barreras para trabajar y, si encuentra empleo, este se caracteriza por su {{2}}.
+          gaps:
+              - reglado
+              - precariedad
+          distractors:
+              - universitario
+              - estabilidad
+          explanation: Los jóvenes fuera del sistema educativo reglado son los que tienen más dificultades y sus condiciones laborales son de considerable precariedad.

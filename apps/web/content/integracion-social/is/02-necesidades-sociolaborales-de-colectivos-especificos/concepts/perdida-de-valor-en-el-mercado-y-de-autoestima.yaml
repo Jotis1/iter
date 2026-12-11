@@ -1,0 +1,72 @@
+id: is-02/perdida-de-valor-en-el-mercado-y-de-autoestima
+section: is-02/2.11
+order: 3
+name: Pérdida de valor en el mercado y de autoestima
+definition: Al prolongarse el desempleo, el valor de la persona en el mercado disminuye si no se mantiene conectada con el mundo laboral. Además, el paso del tiempo y los intentos fallidos pueden afectar gravemente su autoestima y hacerle creer que la reinserción es imposible.
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: bbf3c4bd99985bc23cad6c76d9c2a885f08fcb9f500fbb9fb9d7390ed5b45d7e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/perdida-de-valor-en-el-mercado-y-de-autoestima/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: f43b8d69c8f3c040ad258b2848ea955e40922017bfdb6f9f6996e772f116e474
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para frenar la pérdida de valor en el mercado laboral, una persona desempleada necesita mantenerse conectada con el mundo del trabajo, por ejemplo formándose.
+          correct: true
+          explanation: El valor en el mercado disminuye si la persona no se esfuerza por seguir conectada, mediante formación o colaboraciones con empresas.
+    - id: is-02/perdida-de-valor-en-el-mercado-y-de-autoestima/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: bbf3c4bd99985bc23cad6c76d9c2a885f08fcb9f500fbb9fb9d7390ed5b45d7e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué puede provocar en una persona el paso del tiempo en desempleo, unido a intentos sin éxito de volver a trabajar?
+          options:
+              - text: Un daño grave en su autoestima
+                correct: true
+                explanation: La prolongación del paro y los esfuerzos infructuosos pueden afectar gravemente la autoestima.
+              - text: La creencia de que ya no podrá reinsertarse laboralmente
+                correct: true
+                explanation: La persona puede llegar a pensar que la reinserción será imposible.
+              - text: Un aumento de su valor en el mercado por la práctica acumulada en la búsqueda
+                correct: false
+                explanation: Su valor en el mercado tiende a disminuir si no se mantiene conectada con el mundo laboral.
+              - text: Una posición de ventaja frente a quienes acaban de quedarse sin empleo
+                correct: false
+                explanation: El tiempo de inactividad produce desventaja, no ventaja.
+    - id: is-02/perdida-de-valor-en-el-mercado-y-de-autoestima/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: f43b8d69c8f3c040ad258b2848ea955e40922017bfdb6f9f6996e772f116e474
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si una persona sin empleo no procura seguir vinculada al mundo laboral, con el tiempo se reduce su {{1}} en el mercado; para evitarlo, le ayudan las colaboraciones con empresas o la {{2}}.
+          gaps:
+              - valor
+              - formación
+          distractors:
+              - salario
+              - prestación por desempleo
+          explanation: Lo que va disminuyendo es el valor de la persona en el mercado cuando no hace esfuerzos por mantenerse conectada con el mundo laboral, y esos esfuerzos pueden ser colaboraciones con empresas o formación.

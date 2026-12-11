@@ -1,0 +1,72 @@
+id: is-02/locus-de-control
+section: is-02/3.2
+order: 5
+name: Locus de control
+definition: "Atribución que hace una persona sobre lo que determina el rumbo de su vida. Tiene dos extremos: interno, cuando cree que los hechos son consecuencia de sus propios actos, y externo, cuando cree que se deben al azar, al destino o al poder y las decisiones de otros."
+status: reviewed
+source:
+    file: IS_IS02_Contenidos_VI.pdf
+    page: 47
+    quote_sha256: ebecb4509047a96ef150614032a8b4b28bcff42220ca483ffcdd80c9ad1f8de1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-02/locus-de-control/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 8781902bea97e2bf155cb39dec49f29e04d43cc0d64f22ea1107fc49daadedf8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: "Una usuaria afirma: «Encontrar trabajo es cuestión de suerte y de lo que decidan las empresas». ¿Qué refleja esta frase?"
+          options:
+              - text: Un locus de control externo
+                correct: true
+                explanation: Atribuye lo que le ocurre al azar y a las decisiones de otros.
+              - text: Un locus de control interno
+                correct: false
+                explanation: Con un locus interno pensaría que el resultado depende sobre todo de sus propios actos.
+              - text: Un locus de control real, que combina factores internos y externos
+                correct: false
+                explanation: Solo menciona factores ajenos a ella y no reconoce ninguno sobre el que pueda intervenir.
+              - text: Una falta de disponibilidad geográfica
+                correct: false
+                explanation: La disponibilidad geográfica se refiere a la posibilidad de desplazarse, no a las causas que atribuye a lo que le pasa.
+    - id: is-02/locus-de-control/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 2265dcb295719c3ef29102df632fda5836ab868abe73fae5f396b60f954ab8e9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Quien tiene un locus de control externo piensa que puede mejorar sus posibilidades de inserción esforzándose más y cambiando su perfil.
+          correct: false
+          explanation: Con un locus externo la persona considera que no puede hacer nada para mejorar sus posibilidades. La idea de esforzarse y cambiar es propia del locus interno.
+    - id: is-02/locus-de-control/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS02_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: f9c6c97ef4eecb4930bc64fb71b5f8a00ddc75eb0327d698d577d9355ce36f1b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un locus de control realista reconoce factores {{1}}, en los que cabe actuar para mejorar la inserción, y factores {{2}}, como los rasgos del mercado, que quedan fuera de la intervención.
+          gaps:
+              - internos
+              - externos
+          distractors:
+              - heredados
+              - académicos
+          explanation: Sobre los factores internos se puede intervenir, mientras que sobre los externos, propios del mercado laboral, no.
