@@ -12,27 +12,34 @@ review:
     verdict: approved
     reasons: []
 activities:
-    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/ordering-1
-      type: ordering
-      status: draft
+    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/test-1
+      type: test
+      status: reviewed
       source:
           file: CIS_05_Contenidos_VI.pdf
           page: 22
-          quote_sha256: b21171708accdff3cc1014c5b9756bd0112243053f6d6d2cfabd25bca0532f4f
-      review:
-          verdict: rejected
-          reasons:
-              - El material enumera los pasos en una lista sin numerar y no establece una secuencia clara entre ellos.
-              - "No hay un único orden correcto: la participación, la sensibilización o la transversalidad no dependen unas de otras."
+          quote_sha256: e7e0603eae65ad42b6d31a2ca9e5cd0297d6b1c5bfc78f0084e1dfb678b76dd8
       data:
-          instruction: Ordena los pasos para diseñar una intervención con el pueblo gitano, del primero al último.
-          items:
-              - Aproximación a necesidades, carencias, potencialidades e identidad cultural
-              - Transversalidad e integralidad de las actuaciones
-              - Actuaciones complementarias o de discriminación positiva
-              - Intervenciones participadas
-              - Sensibilización de la opinión pública
-          explanation: Se parte de conocer la realidad del colectivo, se plantean actuaciones integrales y de discriminación positiva, se impulsa la participación y se sensibiliza a la opinión pública.
+          question: ¿Cuáles de los siguientes son pasos para diseñar una intervención con el pueblo gitano?
+          options:
+              - text: Aproximarse a sus necesidades, carencias, potencialidades y rasgos de identidad cultural
+                correct: true
+                explanation: Es uno de los pasos que recoge el material.
+              - text: Plantear intervenciones participadas, fomentando el asociacionismo y la participación política y social
+                correct: true
+                explanation: La participación del colectivo es uno de los pasos.
+              - text: Sensibilizar a la opinión pública para superar estereotipos y actitudes excluyentes
+                correct: true
+                explanation: También figura entre los pasos, para promover el respeto, la solidaridad y la tolerancia.
+              - text: Concentrar las actuaciones en un único sistema, como el educativo, para no dispersar los recursos
+                correct: false
+                explanation: "El material pide lo contrario: transversalidad e integralidad, coordinando los recursos existentes."
+              - text: Evitar las medidas de discriminación positiva, para tratar igual a todo el colectivo
+                correct: false
+                explanation: Las actuaciones complementarias o de discriminación positiva son uno de los pasos, para favorecer la normalización.
+      review:
+          verdict: approved
+          by: person
     - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/matching-1
       type: matching
       status: reviewed

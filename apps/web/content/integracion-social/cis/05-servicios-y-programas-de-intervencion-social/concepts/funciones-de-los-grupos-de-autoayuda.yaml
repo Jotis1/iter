@@ -2,17 +2,15 @@ id: cis-05/funciones-de-los-grupos-de-autoayuda
 section: cis-05/1.4
 order: 5
 name: Funciones de los grupos de autoayuda
-definition: Entre las funciones que se dan en estos grupos están el apoyo emocional, que consiste en saber acompañar y entender a otro miembro, y el apoyo instrumental o material, en el que se intercambian ayudas para resolver problemas prácticos y cotidianos.
-status: draft
+definition: "Son tres: el apoyo emocional, por el que las personas comparten experiencias y se sienten aceptadas, y quien lo da sabe acompañar y entender al otro; el apoyo instrumental o material, en el que se intercambian ayudas para resolver problemas prácticos y cotidianos; y el apoyo informacional, por el que reciben información y guía."
+status: reviewed
 source:
     file: CIS_05_Contenidos_VI.pdf
     page: 11
     quote_sha256: 9ea49e62bfc62707d163b355fa2f0c3508cdd8d71673c1fd638dc55431f9a265
 review:
-    verdict: rejected
-    reasons:
-        - El concepto es una lista y la definición no nombra todos sus elementos.
-        - "Falta la función de apoyo informacional (página 12): recibir información y guía."
+    verdict: approved
+    by: person
 activities:
     - id: cis-05/funciones-de-los-grupos-de-autoayuda/test-1
       type: test

@@ -56,22 +56,20 @@ activities:
           explanation: "Falsa: las actuaciones se organizan en planes individuales de intervención, con los apoyos psicosociales y socioeducativos adecuados."
     - id: cis-05/programa-de-intervencion-con-poblacion-gitana/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: CIS_05_Contenidos_VI.pdf
           page: 21
           quote_sha256: 77001dcbe69bcdf93ca8885018488a6b7aeaf77d0bd3dbdac9df7709a6a5b177
       review:
-          verdict: rejected
-          reasons:
-              - "Los distractores «adicciones» y «dependencias» no son plausibles: el material no los vincula con este colectivo y la respuesta se deduce sin dominar el concepto."
-              - Ofrecer esos distractores en una frase sobre la población gitana puede reforzar estereotipos, que el propio material pide superar.
+          verdict: approved
+          by: person
       data:
           text: Al intervenir con la población gitana, las actuaciones de apoyo social y escolar, de salud y de empleo buscan reducir las {{1}} que este colectivo sufre de forma añadida por factores estructurales y de marginación.
           gaps:
               - desigualdades
           distractors:
-              - enfermedades
-              - adicciones
-              - dependencias
-          explanation: Según el material, el programa pretende paliar las desigualdades añadidas que sufre la población gitana por condiciones estructurales y de marginación. La mejora de los hábitos sanitarios es una de sus actuaciones, pero el objetivo que las reúne no se centra en enfermedades, adicciones ni dependencias.
+              - diferencias
+              - demandas
+              - tensiones
+          explanation: Según el material, el programa pretende paliar las desigualdades añadidas que sufre la población gitana por condiciones estructurales y de marginación.

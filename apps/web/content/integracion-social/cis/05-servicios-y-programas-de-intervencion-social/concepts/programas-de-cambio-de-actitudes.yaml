@@ -53,22 +53,21 @@ activities:
           explanation: "Es verdadero: intervienen las administraciones públicas, los movimientos asociativos y las ONG."
     - id: cis-05/programas-de-cambio-de-actitudes/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: CIS_05_Contenidos_VI.pdf
           page: 23
           quote_sha256: a0183e384e9480ea99b656b61a0589cae9ada17d7dd6bdda3382c8638dc8e75d
       review:
-          verdict: rejected
-          reasons:
-              - El hueco 2 se resuelve por la expresión hecha «en general», sin dominar el concepto.
-              - "El distractor «particular» no es plausible: «la población en particular» no tiene sentido en esa frase."
+          verdict: approved
+          by: person
       data:
-          text: Para favorecer la {{1}} de las personas con discapacidad, hay programas que buscan cambiar las actitudes de la población en {{2}}.
+          text: Los programas de cambio de actitudes se dirigen a toda la población y buscan posibilitar la {{1}} de la persona con discapacidad mediante la difusión y la {{2}}.
           gaps:
               - integración
-              - general
+              - sensibilización
           distractors:
               - tutela
-              - particular
-          explanation: Los programas de cambio de actitudes se dirigen a la población en general y pretenden posibilitar la integración de la persona con discapacidad en los ámbitos laboral, escolar y comunitario, entre otros.
+              - rehabilitación
+              - institucionalización
+          explanation: Estos programas pretenden posibilitar la integración de la persona con discapacidad en los ámbitos laboral, escolar y comunitario, a través de la difusión y la sensibilización de la población en general.

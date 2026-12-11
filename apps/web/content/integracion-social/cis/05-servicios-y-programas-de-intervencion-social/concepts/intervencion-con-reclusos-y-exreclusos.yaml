@@ -53,16 +53,14 @@ activities:
           explanation: El material incluye estos programas, junto con otros de atención a reclusos e inserción de exreclusos.
     - id: cis-05/intervencion-con-reclusos-y-exreclusos/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: CIS_05_Contenidos_VI.pdf
           page: 27
           quote_sha256: cd2c7aa299fddac9adc315bc42b4945ebe9696fe79ec66e2797a242986e40614
       review:
-          verdict: rejected
-          reasons:
-              - "Distractores poco plausibles: «mejorar sus capacidades y obligaciones» y «favorecer su patrimonio personal» se descartan sin conocer el concepto."
-              - "El hueco 2 se delata: solo «habilidades» y «obligaciones» son plurales, y «obligaciones» no tiene sentido con «mejorar»."
+          verdict: approved
+          by: person
       data:
           text: Con las personas reclusas o exreclusas, las actividades de intervención buscan promoverlas y favorecer su {{1}} personal, además de mejorar sus capacidades y {{2}} sociales y laborales.
           gaps:
@@ -70,6 +68,6 @@ activities:
               - habilidades
           distractors:
               - control
-              - patrimonio
-              - obligaciones
-          explanation: Según el material, las actividades con reclusos y exreclusos se orientan a su promoción y crecimiento personal y a la mejora de sus capacidades y habilidades sociales y laborales. No plantea como finalidad el control, el patrimonio ni las obligaciones.
+              - rutinas
+              - expectativas
+          explanation: Según el material, las actividades con reclusos y exreclusos se orientan a su promoción y crecimiento personal y a la mejora de sus capacidades y habilidades sociales y laborales.

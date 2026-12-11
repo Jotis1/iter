@@ -14,16 +14,14 @@ review:
 activities:
     - id: cis-05/valoracion-social-de-la-discapacidad/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_05_Contenidos_VI.pdf
           page: 23
           quote_sha256: 99c24fa6be2e23904a77846266581b831506095fff51a05bce9ad015f28c5c48
       review:
-          verdict: rejected
-          reasons:
-              - "La opción incorrecta sobre los recursos individuales no es plausible: su justificación, que los familiares no forman parte de la situación del sujeto, se descarta sin conocer el material."
-              - Esa opción es además la negación directa de la opción correcta sobre los recursos de la persona y su familia, y delata la respuesta.
+          verdict: approved
+          by: person
       data:
           question: Un equipo quiere conocer las repercusiones sociales de la discapacidad de una persona. ¿Qué planteamientos son adecuados para esa valoración?
           options:
@@ -39,9 +37,9 @@ activities:
               - text: Deducir las repercusiones sociales a partir del tipo de patología y de su gravedad clínica
                 correct: false
                 explanation: "Conocer la discapacidad va más allá de la patología individual: las repercusiones sociales requieren su propia valoración rigurosa."
-              - text: Centrar el análisis en los recursos individuales, porque los familiares no forman parte de la situación del sujeto
+              - text: Valorar solo su situación laboral, porque la educación y las relaciones no influyen en su integración
                 correct: false
-                explanation: El material pide valorar los recursos personales y también los familiares.
+                explanation: Hay que valorar el impacto de la discapacidad sobre sus posibilidades educativas, laborales y de relación.
     - id: cis-05/valoracion-social-de-la-discapacidad/true-false-1
       type: true-false
       status: reviewed

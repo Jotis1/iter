@@ -14,26 +14,24 @@ review:
 activities:
     - id: cis-05/intervencion-en-materia-de-drogas/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: CIS_05_Contenidos_VI.pdf
           page: 27
-          quote_sha256: 95513d98bf7fa6c068db106d55d04b4f6a8beb25a8153e834bd87e81fe307bdb
+          quote_sha256: 9dabe2b87aa9bb35a529a90ecd0aa0d295427309c3f7f581e0847fcc949713b6
       review:
-          verdict: rejected
-          reasons:
-              - «Los riesgos y daños asociados al consumo» también encaja con «Prevención, para que no llegue a producirse», porque el material propone prevenirlos.
-              - Las dos primeras respuestas se solapan en «Prevención».
+          verdict: approved
+          by: person
       data:
-          instruction: Relaciona cada aspecto con lo que se propone la intervención en materia de drogas respecto a él.
+          instruction: Relaciona cada aspecto con lo que se propone respecto a él la intervención en materia de drogas.
           pairs:
               - left: El inicio en el consumo de drogas
-                right: Prevención, para que no llegue a producirse
-              - left: Los riesgos y daños asociados al consumo
-                right: Prevención y, además, reducción
-              - left: La dinámica personal y social
-                right: Reordenación
-          explanation: "Los objetivos específicos en materia de drogas abarcan distintos momentos: evitar que el consumo se inicie, prevenir y reducir sus riesgos y daños, y reordenar la dinámica personal y social de la persona."
+                right: Prevenirlo
+              - left: La dinámica personal y social de la persona
+                right: Reordenarla
+              - left: El lugar de la persona en la sociedad
+                right: Su incorporación, normalización e integración
+          explanation: Entre los objetivos específicos en materia de drogas están prevenir el inicio en el consumo, reordenar la dinámica personal y social, y lograr la incorporación social de la persona y su normalización e integración en la sociedad.
     - id: cis-05/intervencion-en-materia-de-drogas/test-1
       type: test
       status: reviewed

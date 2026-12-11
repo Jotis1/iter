@@ -34,35 +34,32 @@ activities:
           explanation: La reforma de las instituciones de protección a la infancia prefiere la estabilidad, el entorno familiar y el acuerdo.
     - id: cis-05/ley-26-2015-de-proteccion-a-la-infancia-y-a-la-adolescencia/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_05_Contenidos_VI.pdf
           page: 38
-          quote_sha256: 6da1b2c449047615a78f1a8a803941a692a83aaa99f004c5e65ea9e78713b02d
+          quote_sha256: f0c23d578c03e57a6f936d84125c8852400d5476174b14b1010d82a4cc280b4c
       review:
-          verdict: rejected
-          reasons:
-              - "Las opciones incorrectas no son claramente falsas según el material: solo no se mencionan, y nada en él las contradice."
-              - '"Abandono y absentismo escolar" es discutible: el material dice que la ley también reforma las instituciones de protección a la infancia, que podrían abarcar esas situaciones.'
-              - Las explicaciones de las opciones incorrectas se limitan a decir que el material no las incluye, lo que no demuestra que sean falsas.
+          verdict: approved
+          by: person
       data:
-          question: ¿Frente a cuáles de las siguientes situaciones refuerza la Ley 26/2015 la posición del menor?
+          question: ¿Qué novedades introduce la Ley 26/2015 en la protección a la infancia y la adolescencia?
           options:
-              - text: Delitos contra la libertad e indemnidad sexual
+              - text: Refuerza la posición del menor frente a los delitos contra la libertad e indemnidad sexual
                 correct: true
-                explanation: Es una de las situaciones frente a las que la ley refuerza la posición del menor.
-              - text: Trata de seres humanos
+                explanation: Es una de las novedades de la ley.
+              - text: Refuerza la posición del menor frente a la trata de seres humanos y la explotación
                 correct: true
-                explanation: La ley la incluye de forma expresa entre sus novedades.
-              - text: Explotación de los menores
+                explanation: La ley las incluye de forma expresa.
+              - text: Da prioridad a las medidas estables frente a las temporales
                 correct: true
-                explanation: También figura entre las situaciones que recoge la novedad de la ley.
-              - text: Impago de las pensiones de alimentos
+                explanation: Forma parte de la reforma de las instituciones de protección a la infancia.
+              - text: Da prioridad a las medidas residenciales frente a las familiares
                 correct: false
-                explanation: El material no incluye esta situación entre las novedades de la Ley 26/2015.
-              - text: Abandono y absentismo escolar
+                explanation: "Es al revés: prioriza las medidas familiares frente a las residenciales."
+              - text: Regula la responsabilidad penal de los menores que trasgreden las normas penales
                 correct: false
-                explanation: El material no lo menciona entre las novedades de la ley, que se refieren a delitos sexuales, trata y explotación.
+                explanation: Eso corresponde a la Ley Orgánica 5/2000.
     - id: cis-05/ley-26-2015-de-proteccion-a-la-infancia-y-a-la-adolescencia/true-false-1
       type: true-false
       status: reviewed

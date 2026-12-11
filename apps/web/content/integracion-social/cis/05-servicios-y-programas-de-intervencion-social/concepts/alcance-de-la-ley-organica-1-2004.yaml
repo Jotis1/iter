@@ -2,18 +2,15 @@ id: cis-05/alcance-de-la-ley-organica-1-2004
 section: cis-05/4.3
 order: 2
 name: Alcance de la Ley Orgánica 1/2004
-definition: Actúa contra la violencia que, como manifestación de la discriminación, la desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre ellas por parte de quienes son o han sido sus cónyuges, o están o han estado ligados a ellas por una relación de afectividad similar, aun sin convivencia. Establece una jurisdicción especial y busca coordinar a los agentes implicados, que deben recibir formación específica.
-status: draft
+definition: Según su artículo 1, la ley actúa contra la violencia que, como manifestación de la discriminación, la desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre ellas por parte de quienes son o han sido sus cónyuges, o de quienes están o han estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.
+status: reviewed
 source:
     file: CIS_05_Contenidos_VI.pdf
     page: 40
-    quote_sha256: ffc9a7a7b63c4f578dce925dbe30d3279bd309b9b718552a6194c364d5b4c145
+    quote_sha256: aca22cd7452ad0e46d1a7ca66afa5e3f668154dd98d89076aeb27966f10a8139
 review:
-    verdict: rejected
-    reasons:
-        - "La cita se corta a media idea, en «cónyuges», y deja fuera el resto del alcance: relaciones similares de afectividad, aun sin convivencia."
-        - La cita no respalda la jurisdicción especial, la coordinación de agentes ni la formación específica.
-        - "La definición no es breve: mezcla el alcance de la ley con medidas de jurisdicción, coordinación y formación."
+    verdict: approved
+    by: person
 activities:
     - id: cis-05/alcance-de-la-ley-organica-1-2004/test-1
       type: test

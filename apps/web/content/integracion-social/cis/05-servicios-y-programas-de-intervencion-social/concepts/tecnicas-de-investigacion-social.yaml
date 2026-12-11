@@ -2,17 +2,15 @@ id: cis-05/tecnicas-de-investigacion-social
 section: cis-05/1.2
 order: 4
 name: Técnicas de investigación social
-definition: Uno de los tipos de técnicas que se utilizan en la intervención grupal. Entre ellas están las entrevistas, las encuestas, los cuestionarios, las técnicas de observación sistemática y los tests e instrumentos de evaluación.
-status: draft
+definition: "Uno de los tipos de técnicas que se utilizan en la intervención grupal. Son cuatro: el DAFO, que analiza una situación social en una matriz de debilidades, amenazas, fortalezas y oportunidades; las entrevistas; las encuestas o cuestionarios; y las técnicas de observación sistemática."
+status: reviewed
 source:
     file: CIS_05_Contenidos_VI.pdf
     page: 7
-    quote_sha256: 3baf9f64a903f8f2c577a440cb882aa254e86a7beef8c8fa7502269c8960033d
+    quote_sha256: 85905419a11f4ab82dfe7174fa410c3f8c25296de926234b9e29600e9522778d
 review:
-    verdict: rejected
-    reasons:
-        - "La lista está incompleta: omite el análisis DAFO, que el material desarrolla dentro del apartado B, «Técnicas de Investigación Social» (página 7)."
-        - La fórmula «Entre ellas están» presenta solo una parte de los elementos, y un concepto que es una lista debe nombrarlos todos.
+    verdict: approved
+    by: person
 activities:
     - id: cis-05/tecnicas-de-investigacion-social/test-1
       type: test

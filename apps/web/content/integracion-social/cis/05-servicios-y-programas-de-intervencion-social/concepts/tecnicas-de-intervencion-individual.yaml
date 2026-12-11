@@ -2,17 +2,15 @@ id: cis-05/tecnicas-de-intervencion-individual
 section: cis-05/1.4
 order: 2
 name: Técnicas de intervención individual
-definition: Son las técnicas que utiliza el Técnico en Integración Social en la intervención social individual, como la ventilación, que tiende a mantener la ansiedad dentro de límites tolerables.
-status: draft
+definition: "Técnicas que usa el Técnico en Integración Social en la intervención individual. Son cuatro: la ventilación, que mantiene la ansiedad dentro de límites tolerables; el desahogo, por el que la persona, una vez se siente apoyada, expresa sentimientos y pensamientos que suele reprimir; la clarificación, que promueve la comprensión de sí misma, de su relación con otras personas significativas y de su situación; y la confrontación, que la enfrenta con la realidad de un sentimiento, conducta o situación para pararla."
+status: reviewed
 source:
     file: CIS_05_Contenidos_VI.pdf
     page: 11
     quote_sha256: 046209db5be42bd174aea014a74cd650d3d256f5543466b42f22af08fa32424e
 review:
-    verdict: rejected
-    reasons:
-        - El concepto es una lista y la definición solo nombra la ventilación.
-        - Faltan el desahogo, la clarificación y la confrontación.
+    verdict: approved
+    by: person
 activities:
     - id: cis-05/tecnicas-de-intervencion-individual/matching-1
       type: matching
