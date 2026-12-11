@@ -42,12 +42,14 @@ La concepción actual de la IS parte de una ciudadanía participativa y diversa,
 
 - **Época medieval (gremios):** una cuota servía para proteger a los integrantes del gremio.
 - **Caridad cristiana (siglo XV):** marcada por el teocentrismo, ayuda a las personas marginadas mediante limosnas, albergues, hospitales y casas de misericordia.
-- **Humanismo:** con el comercio y la concentración urbana se cuestiona el teocentrismo. Aparecen la beneficencia pública, la filantropía, las ayudas públicas y la legislación.
+**De la beneficencia privada a la pública: el Humanismo**
+
+Con el comercio y la concentración urbana se cuestiona el teocentrismo. Surge la beneficencia pública, con la filantropía, y sus recursos son las ayudas públicas y la legislación.
 
 **2. Beneficencia estatal**
 
-- **Revolución francesa:** se afirman los derechos del ciudadano y los principios de libertad, igualdad y fraternidad. La ayuda pasa a ser una obligación del Estado.
-- **Industrialización (siglo XIX):** en un contexto de migraciones, a las ayudas estatales se suman instituciones privadas de acción benéfico asistencial, que resultan insuficientes. Con el movimiento obrero, el Estado asume el papel benéfico y surgen los primeros intentos de profesionalización.
+- **Revolución francesa (1798):** se afirman los derechos del ciudadano y los principios de fraternidad, igualdad y libertad. La ayuda pasa a ser una obligación del Estado, que la presta con ayudas estatales.
+- **Industrialización (siglo XIX):** en un contexto de migración e industrialización, las ayudas estatales resultan insuficientes y se mantiene la beneficencia privada, con instituciones privadas de acción benéfico asistencial. Con el movimiento obrero, el Estado asume el papel benéfico y surgen los primeros intentos de profesionalización.
 
 En este periodo conviven posturas distintas: los liberales rechazan la intervención del Estado, la religión defiende la caridad privada y los obreros reclaman ayudas sociales. El **modelo asistencial** consiste en servicios mínimos regulados por el Estado.
 
