@@ -1,0 +1,76 @@
+id: cis-05/tecnicas-de-investigacion-social
+section: cis-05/1.2
+order: 4
+name: Técnicas de investigación social
+definition: "Uno de los tipos de técnicas que se utilizan en la intervención grupal. Son cuatro: el DAFO, que analiza una situación social en una matriz de debilidades, amenazas, fortalezas y oportunidades; las entrevistas; las encuestas o cuestionarios; y las técnicas de observación sistemática."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: 85905419a11f4ab82dfe7174fa410c3f8c25296de926234b9e29600e9522778d
+review:
+    verdict: approved
+    by: person
+activities:
+    - id: cis-05/tecnicas-de-investigacion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 3baf9f64a903f8f2c577a440cb882aa254e86a7beef8c8fa7502269c8960033d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes son técnicas de investigación social?
+          options:
+              - text: Entrevistas
+                correct: true
+                explanation: "Es correcta: figuran entre las técnicas de investigación social."
+              - text: Observación sistemática
+                correct: true
+                explanation: "Es correcta: es una técnica de investigación social que atiende a los detalles de la realidad."
+              - text: Mesa redonda
+                correct: false
+                explanation: "Es incorrecta: es una técnica de grupo en la que dialogan varios expertos."
+              - text: Sociodrama
+                correct: false
+                explanation: "Es incorrecta: es una técnica de grupo basada en la representación de roles."
+              - text: Cuestionarios
+                correct: true
+                explanation: "Es correcta: recogen información mediante preguntas planteadas en un documento."
+    - id: cis-05/tecnicas-de-investigacion-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: f78856c1d912a929b24c6d210ad3cb0bd42fb4e527210d7d06b317d0668cfec4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada técnica de investigación social con la forma en que recoge la información.
+          pairs:
+              - left: Entrevista
+                right: Diálogo en el que se pregunta a una persona sobre una situación social.
+              - left: Encuesta o cuestionario
+                right: Documento en el que se plantea una serie de preguntas.
+              - left: Observación sistemática
+                right: Atención a los detalles, registrados en notas sencillas.
+          explanation: "Las tres técnicas recogen información sobre la realidad social, pero por vías distintas: el diálogo, un documento con preguntas y la observación."
+    - id: cis-05/tecnicas-de-investigacion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 3b83e2e176de9058505fa69d27fcecc79ca1496a526578ae20d8519e8a91a2cc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La observación sistemática sirve para completar la visión de la realidad social que se obtiene con otros instrumentos de investigación.
+          correct: true
+          explanation: "Es verdadera: su información complementa la visión general que aportan otros instrumentos."

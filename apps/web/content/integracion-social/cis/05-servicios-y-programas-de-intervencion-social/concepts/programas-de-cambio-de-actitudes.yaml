@@ -1,0 +1,73 @@
+id: cis-05/programas-de-cambio-de-actitudes
+section: cis-05/2.4
+order: 5
+name: Programas de cambio de actitudes
+definition: Programas dirigidos a la población en general que, mediante la difusión y la sensibilización, pretenden posibilitar la integración laboral, escolar y comunitaria de las personas con discapacidad.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: a0183e384e9480ea99b656b61a0589cae9ada17d7dd6bdda3382c8638dc8e75d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programas-de-cambio-de-actitudes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: f0e5c0c30e027d2dccb8e6fbfccfea45ef6909ec1333add99da7a4ee0d700a00
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a los programas de cambio de actitudes sobre la discapacidad?
+          options:
+              - text: Buscan posibilitar la integración laboral, escolar y comunitaria
+                correct: true
+                explanation: Pretenden la integración de la persona en distintos niveles.
+              - text: Utilizan la difusión y la sensibilización
+                correct: true
+                explanation: Son los medios que se señalan para lograr la integración.
+              - text: Califican el grado de discapacidad de cada persona
+                correct: false
+                explanation: Esa función corresponde a los Centros de Valoración y Orientación.
+              - text: Ofrecen alojamiento a quien no puede ser atendido por su familia
+                correct: false
+                explanation: Esa es la finalidad de los Centros Residenciales.
+    - id: cis-05/programas-de-cambio-de-actitudes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: fb4f90dcead693235cca6f240667aedb3e89a3816f0a718da3b3c9558703781c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En los programas de cambio de actitudes pueden participar tanto las administraciones públicas como las asociaciones y las ONG.
+          correct: true
+          explanation: "Es verdadero: intervienen las administraciones públicas, los movimientos asociativos y las ONG."
+    - id: cis-05/programas-de-cambio-de-actitudes/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: a0183e384e9480ea99b656b61a0589cae9ada17d7dd6bdda3382c8638dc8e75d
+      review:
+          verdict: approved
+          by: person
+      data:
+          text: Los programas de cambio de actitudes se dirigen a toda la población y buscan posibilitar la {{1}} de la persona con discapacidad mediante la difusión y la {{2}}.
+          gaps:
+              - integración
+              - sensibilización
+          distractors:
+              - tutela
+              - rehabilitación
+              - institucionalización
+          explanation: Estos programas pretenden posibilitar la integración de la persona con discapacidad en los ámbitos laboral, escolar y comunitario, a través de la difusión y la sensibilización de la población en general.

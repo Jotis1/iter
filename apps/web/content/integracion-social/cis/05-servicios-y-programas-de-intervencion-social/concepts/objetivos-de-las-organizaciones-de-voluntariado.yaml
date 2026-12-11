@@ -1,0 +1,73 @@
+id: cis-05/objetivos-de-las-organizaciones-de-voluntariado
+section: cis-05/3
+order: 4
+name: Objetivos de las organizaciones de voluntariado
+definition: "Son cinco: luchar contra la pobreza, la injusticia y la discriminación; defender los derechos humanos, sobre todo de los colectivos desfavorecidos; defender la salud y la educación para todos; respetar las diferencias individuales y grupales; y respetar y proteger el medio ambiente con un desarrollo sostenible."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 739fe3b12d2d421b73b55e963a2acc9aab0075e162d801117a7bc016423e0378
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/objetivos-de-las-organizaciones-de-voluntariado/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: fe356610e6a5f48abbb687a078783c6f573d7758a573a1af49b4cb97d301e7c8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes fines figuran entre los principales objetivos de las organizaciones de voluntariado y del tercer sector?
+          options:
+              - text: Defender los derechos humanos, en especial los de los colectivos más desfavorecidos.
+                correct: true
+                explanation: Es uno de los objetivos principales de estas organizaciones.
+              - text: Promover el respeto a las diferencias individuales y grupales.
+                correct: true
+                explanation: El respeto a las diferencias figura entre los objetivos principales, tanto en lo individual como en lo grupal.
+              - text: Asumir la formación integral de los jóvenes mediante la creación y difusión de conocimiento.
+                correct: false
+                explanation: El material atribuye esta labor a la Universidad, que es uno de los ámbitos donde se fomenta la participación, y no la incluye entre estos objetivos.
+              - text: Responder de la calidad del tratamiento informativo sobre participación ciudadana y voluntariado.
+                correct: false
+                explanation: Según el material, esta responsabilidad corresponde a los medios de comunicación.
+    - id: cis-05/objetivos-de-las-organizaciones-de-voluntariado/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 7b5ebbe8bac4a903c1076a258f061edb169792be32b4dc5c87288f7dbd61042c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El respeto a las diferencias, tanto de las personas como de los grupos, es uno de los objetivos de las organizaciones de voluntariado.
+          correct: true
+          explanation: "Es verdadero: entre sus objetivos principales está el respeto a las diferencias individuales y grupales."
+    - id: cis-05/objetivos-de-las-organizaciones-de-voluntariado/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: d17fb4f5b91ab4a2d429b170bf530dc100fc1bf2e993797e403485046d6d0c21
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El tercer sector quiere que la salud y la {{1}} lleguen a todas las personas, y que el medio ambiente se proteja mediante un desarrollo {{2}}.
+          gaps:
+              - educación
+              - sostenible
+          distractors:
+              - vivienda
+              - industrial
+              - ilimitado
+          explanation: Entre sus objetivos están la defensa de la salud y la educación para todos y la protección del medio ambiente a través de un desarrollo sostenible.

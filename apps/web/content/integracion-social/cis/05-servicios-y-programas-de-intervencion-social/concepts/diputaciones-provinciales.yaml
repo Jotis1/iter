@@ -1,0 +1,73 @@
+id: cis-05/diputaciones-provinciales
+section: cis-05/5
+order: 3
+name: Diputaciones provinciales
+definition: "Tercer nivel de concreción de la intervención social: concretan a nivel provincial las medidas de integración social y lucha contra la exclusión, y también se encargan de estas políticas en los municipios de menos de 20.000 habitantes."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 45
+    quote_sha256: 4a04bd96bbf21fdf393e4cdcb3c1955b21249fda8d03300815674aca10d307a3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/diputaciones-provinciales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: e9f128e6c1366bf18844c92c62708dd0584661d966ea89355e49f243e87d157b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a las diputaciones provinciales en la organización de la intervención social?
+          options:
+              - text: Concretan a nivel provincial las medidas de integración social y lucha contra la exclusión
+                correct: true
+                explanation: "Correcta: es su función como tercer nivel de concreción."
+              - text: Se encargan de estas políticas en los municipios de menos de 20.000 habitantes
+                correct: true
+                explanation: "Correcta: además del ámbito provincial, asumen estas políticas en esos municipios."
+              - text: Son el último nivel de la clasificación
+                correct: false
+                explanation: "Incorrecta: el último nivel son los ayuntamientos."
+              - text: Concretan las políticas a través de las consejerías de cada comunidad autónoma
+                correct: false
+                explanation: "Incorrecta: las consejerías pertenecen al nivel autonómico, no al provincial."
+    - id: cis-05/diputaciones-provinciales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 4a04bd96bbf21fdf393e4cdcb3c1955b21249fda8d03300815674aca10d307a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las diputaciones provinciales son el primer nivel de concreción de las medidas de integración social, situado por encima de las consejerías autonómicas.
+          correct: false
+          explanation: "Es falso: las diputaciones son el tercer nivel de concreción, después de los ministerios y de las consejerías."
+    - id: cis-05/diputaciones-provinciales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 4ba88dbb0a236c74c242ae4d54587cf79fbcd19c46d0b9354593ecbeb014f529
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si un pueblo no llega a los {{1}} habitantes, de las políticas de integración social se encarga también la {{2}} provincial.
+          gaps:
+              - "20.000"
+              - diputación
+          distractors:
+              - "50.000"
+              - "5.000"
+              - consejería
+          explanation: Las diputaciones provinciales concretan las medidas de integración social en la provincia y se encargan de estas políticas en los municipios de menos de 20.000 habitantes.

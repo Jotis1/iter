@@ -1,0 +1,72 @@
+id: cis-05/la-igualdad-en-el-articulo-14
+section: cis-05/4
+order: 3
+name: La igualdad en el artículo 14
+definition: "Principio constitucional con dos significados: la igualdad ante la ley, al margen de las condiciones particulares, y la igualdad como no discriminación por ninguna circunstancia concreta del individuo (igualdad compensatoria). Fundamenta la intervención política y administrativa a favor de grupos en situación objetiva de desigualdad."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 33
+    quote_sha256: 33852764786bb54f45213c7d33d47d3f74205671ab990e398f981904ae7c40e0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/la-igualdad-en-el-articulo-14/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 33852764786bb54f45213c7d33d47d3f74205671ab990e398f981904ae7c40e0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En relación con el artículo 14 de la Constitución, ¿a qué se llama igualdad compensatoria?
+          options:
+              - text: A la no discriminación por ninguna circunstancia concreta del individuo
+                correct: true
+                explanation: Es el significado de la igualdad que el material identifica como igualdad compensatoria.
+              - text: A la igualdad ante la ley, al margen de las condiciones particulares de cada persona
+                correct: false
+                explanation: Es el otro significado de la igualdad, que el material distingue de la igualdad compensatoria.
+              - text: A un trato idéntico para todos, sin intervenir a favor de los grupos en desigualdad
+                correct: false
+                explanation: "El material señala lo contrario: el artículo 14 fundamenta la intervención política y administrativa a favor de grupos en situación objetiva de desigualdad."
+              - text: A la no discriminación solo por nacimiento, raza, sexo, religión u opinión, y por ningún otro motivo
+                correct: false
+                explanation: "El artículo 14 no se limita a esos motivos: incluye cualquier otra condición o circunstancia personal o social."
+    - id: cis-05/la-igualdad-en-el-articulo-14/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: b13d31379a315fdc156177017620c2bcf1e6ec22e409924746b3015e372d22af
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El artículo 14 de la Constitución sirve de base para que las administraciones actúen a favor de colectivos que se encuentran en una situación objetiva de desigualdad.
+          correct: true
+          explanation: "Es verdadera: este artículo fundamenta la intervención política y administrativa a favor de grupos en desigualdad por cualquier causa."
+    - id: cis-05/la-igualdad-en-el-articulo-14/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: b13d31379a315fdc156177017620c2bcf1e6ec22e409924746b3015e372d22af
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La igualdad que recoge el artículo 14 sirve de base para una intervención política y {{1}} en beneficio de los grupos que, por la causa que sea, se encuentran objetivamente en situación de {{2}}.
+          gaps:
+              - administrativa
+              - desigualdad
+          distractors:
+              - judicial
+              - dependencia
+          explanation: Según el material, el artículo 14 fundamenta la intervención política y administrativa a favor de grupos en situación objetiva de desigualdad, cualquiera que sea la causa. No se limita a la dependencia ni se refiere a una intervención judicial.

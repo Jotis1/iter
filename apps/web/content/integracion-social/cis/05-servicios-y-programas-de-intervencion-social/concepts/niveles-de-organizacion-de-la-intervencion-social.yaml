@@ -1,0 +1,68 @@
+id: cis-05/niveles-de-organizacion-de-la-intervencion-social
+section: cis-05/5
+order: 1
+name: Niveles de organización de la intervención social
+definition: "Las organizaciones de la intervención social se clasifican en cuatro niveles: estatal (ministerios), autonómico (consejerías), provincial (diputaciones) y municipal (ayuntamientos)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 45
+    quote_sha256: 5806b0bae11e41324750c99bbc29aa3061c8e66cea1b4ba646923ba71c6f65fc
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/niveles-de-organizacion-de-la-intervencion-social/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 4a04bd96bbf21fdf393e4cdcb3c1955b21249fda8d03300815674aca10d307a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena las organizaciones de la intervención social según los niveles de la clasificación, desde el estatal hasta el más cercano a la ciudadanía.
+          items:
+              - Ministerios
+              - Consejerías
+              - Diputaciones provinciales
+              - Ayuntamientos
+          explanation: La clasificación empieza en el nivel estatal (ministerios), sigue con el autonómico (consejerías), continúa con las diputaciones, que son el tercer nivel, y termina en los ayuntamientos.
+    - id: cis-05/niveles-de-organizacion-de-la-intervencion-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 12bb7f31b7752f6d5496c0dc178f432afd5aee73103609f9df2f29370558f852
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada organización con lo que la caracteriza.
+          pairs:
+              - left: Ministerios
+                right: Actúan en el nivel estatal y ejecutan la política del Gobierno
+              - left: Consejerías
+                right: Concretan las políticas sociales y sanitarias en cada comunidad autónoma
+              - left: Diputaciones
+                right: Asumen estas políticas en municipios de menos de 20.000 habitantes
+              - left: Ayuntamientos
+                right: Sus medidas son las que más se ajustan a la realidad de las personas en riesgo de exclusión
+          explanation: Cada nivel de la clasificación tiene su propio organismo, y las medidas se van concretando desde el Estado hasta el municipio.
+    - id: cis-05/niveles-de-organizacion-de-la-intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 6af6ba88a055708e3dd2e12fc36d0f1af5d85825bf5c81b5f0fb2db59c474954
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: De todos los niveles de organización de la intervención social, el autonómico es el que más ajusta sus medidas a la realidad de las personas en riesgo de exclusión.
+          correct: false
+          explanation: "Es falso: el nivel cuyas medidas y propuestas se ajustan más a esa realidad es el de los ayuntamientos."

@@ -1,0 +1,73 @@
+id: cis-05/observatorio-estatal-de-familias
+section: cis-05/6.3
+order: 3
+name: Observatorio Estatal de Familias
+definition: "Órgano integrado en el Consejo Estatal de Familias, del que es Comisión Permanente. Tiene ocho funciones: conocer la situación y calidad de vida de las familias, seguir las políticas sociales que les afectan, recomendar sobre políticas públicas, hacer estudios y publicaciones, velar por los acuerdos del Consejo, resolver cuestiones urgentes, elevar propuestas al Consejo y cumplir los cometidos que este le delegue o asigne."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 55
+    quote_sha256: 94e4324c7a44db64fd02c37f9bc8610439558e32f50993fbe58d226e8f4feecb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/observatorio-estatal-de-familias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 2a52fdc0d0b3ed42e65acf5736211c5016cb053fd06d6fd7e327883037f21072
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas tareas son funciones del Observatorio Estatal de Familias?
+          options:
+              - text: Realizar el seguimiento de las políticas sociales que afectan a las familias
+                correct: true
+                explanation: El seguimiento de esas políticas es una de sus funciones específicas.
+              - text: Hacer recomendaciones en relación con las políticas públicas
+                correct: true
+                explanation: Formular recomendaciones sobre políticas públicas figura entre sus funciones.
+              - text: Visitar los domicilios para enseñar a las familias a organizar el hogar
+                correct: false
+                explanation: Esa labor la realiza el educador familiar en el programa de educación familiar.
+              - text: Mediar entre parejas que se separan para que acuerden los temas económicos
+                correct: false
+                explanation: Es la tarea del servicio de mediación familiar.
+    - id: cis-05/observatorio-estatal-de-familias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 94e4324c7a44db64fd02c37f9bc8610439558e32f50993fbe58d226e8f4feecb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Observatorio Estatal de Familias es un órgano independiente, sin vinculación con el Consejo Estatal de Familias.
+          correct: false
+          explanation: "Es falso: está integrado en el seno del Consejo Estatal de Familias y opera como su Comisión Permanente."
+    - id: cis-05/observatorio-estatal-de-familias/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 94e4324c7a44db64fd02c37f9bc8610439558e32f50993fbe58d226e8f4feecb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "El Observatorio Estatal de Familias no funciona de forma aislada: está integrado en el {{1}} Estatal de Familias, donde actúa como {{2}}."
+          gaps:
+              - Consejo
+              - Comisión Permanente
+          distractors:
+              - Instituto
+              - Secretaría Ejecutiva
+              - Oficina Técnica
+          explanation: Según el material, el Observatorio es un órgano integrado en el seno del Consejo Estatal de Familias y opera como Comisión Permanente del mismo.

@@ -1,0 +1,73 @@
+id: cis-05/niveles-de-prevencion-del-sida
+section: cis-05/2.6
+order: 5
+name: Niveles de prevención del SIDA
+definition: "Son tres: prevención primaria (difusión y sensibilización para evitar conductas de riesgo), secundaria (dirigida a población que desarrolla prácticas de riesgo) y terciaria (aplicada a personas afectadas, para evitar una evolución más rápida y atenuar los efectos negativos)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 28
+    quote_sha256: 17f3bff7ed91d4d07a5e4f9a9dbbe0d7f41f7053dbb92e547bc942c8af9f9398
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/niveles-de-prevencion-del-sida/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 7c0822cc6b69e3ed79af3954c31b65f0278fe36b7f1cec3585dd9134f0f56f89
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada nivel de prevención del SIDA con la actuación o población que le corresponde.
+          pairs:
+              - left: Prevención primaria
+                right: Difusión y sensibilización para evitar conductas de riesgo
+              - left: Prevención secundaria
+                right: Programas para población que ya desarrolla prácticas de riesgo
+              - left: Prevención terciaria
+                right: Programas para personas afectadas por la enfermedad
+          explanation: "El nivel cambia según la situación de la población: evitar el riesgo, actuar cuando ya hay prácticas de riesgo o atender a quienes tienen la enfermedad."
+    - id: cis-05/niveles-de-prevencion-del-sida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 08ca0066743bbc943a069f931d3a416e8fd0db51a17cb51ad03dd041ea2873e4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se busca con la prevención terciaria del SIDA?
+          options:
+              - text: Evitar que la enfermedad evolucione más rápido
+                correct: true
+                explanation: Es uno de los fines de la prevención terciaria en la población afectada.
+              - text: Atenuar los efectos negativos que van apareciendo
+                correct: true
+                explanation: La prevención terciaria también busca reducir estos efectos.
+              - text: Informar a la población para que no adopte conductas de riesgo
+                correct: false
+                explanation: La difusión y sensibilización para evitar conductas de riesgo es prevención primaria.
+              - text: Intervenir con quienes tienen prácticas de riesgo, como grupo diferenciado de las personas afectadas
+                correct: false
+                explanation: Los programas para población con prácticas de riesgo son de prevención secundaria.
+    - id: cis-05/niveles-de-prevencion-del-sida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: 08ca0066743bbc943a069f931d3a416e8fd0db51a17cb51ad03dd041ea2873e4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La prevención del SIDA deja de tener sentido cuando una persona ya está afectada por la enfermedad.
+          correct: false
+          explanation: Existe la prevención terciaria, aplicada a la población afectada para evitar una evolución más rápida y atenuar los efectos negativos.

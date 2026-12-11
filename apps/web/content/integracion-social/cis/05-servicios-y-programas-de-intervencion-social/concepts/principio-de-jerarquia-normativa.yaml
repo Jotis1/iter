@@ -1,0 +1,69 @@
+id: cis-05/principio-de-jerarquia-normativa
+section: cis-05/4
+order: 1
+name: Principio de jerarquía normativa
+definition: "Principio según el cual las normas no tienen todas el mismo rango y unas están supeditadas a otras. La jerarquía que presenta el material tiene seis elementos: Constitución, leyes orgánicas, leyes ordinarias, decretos, órdenes y normativa de las Comunidades Autónomas, de la Unión Europea, etc."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: 7a18678493602a74c818d4b0f75ceb47a24c3e7c9dbb7fbe8431e049946023a7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/principio-de-jerarquia-normativa/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 830d740e9afa429c1c0db3e4cfd4cb75df04f9d75be9a97d27c7aa5165da3240
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena estas normas de mayor a menor rango.
+          items:
+              - Constitución
+              - Leyes orgánicas
+              - Leyes ordinarias
+              - Decretos
+              - Órdenes
+          explanation: La Constitución es la norma suprema y después se sitúan, en este orden, las leyes orgánicas, las leyes ordinarias, los decretos y las órdenes.
+    - id: cis-05/principio-de-jerarquia-normativa/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 404affcfb74a7196746f908d947a310708b614d675d2be53619dda6b7b896cc9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de norma con el rasgo que la caracteriza.
+          pairs:
+              - left: Constitución
+                right: Norma suprema a la que se supeditan las demás
+              - left: Leyes orgánicas
+                right: Regulan los estatutos de autonomía y el régimen electoral
+              - left: Decretos
+                right: Desarrollan las leyes y los elabora el Consejo de Ministros
+              - left: Órdenes
+                right: Las emiten los ministerios
+          explanation: Cada nivel de la jerarquía se distingue por su posición, por las materias que regula o por quién lo elabora.
+    - id: cis-05/principio-de-jerarquia-normativa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 830d740e9afa429c1c0db3e4cfd4cb75df04f9d75be9a97d27c7aa5165da3240
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el ordenamiento español, una orden emitida por un ministerio tiene un rango superior al de una ley ordinaria.
+          correct: false
+          explanation: "Es falsa: las leyes ordinarias ocupan el tercer nivel de la jerarquía, mientras que las órdenes de los ministerios están en el quinto, por debajo también de los decretos."

@@ -1,0 +1,73 @@
+id: cis-05/servicio-de-intervencion-familiar
+section: cis-05/2.2
+order: 2
+name: Servicio de Intervención Familiar
+definition: Conjunto de atenciones, organizado por un equipo multidisciplinar, que favorece la convivencia y la integración social ante situaciones de crisis, riesgo o vulnerabilidad en una familia o en algún miembro de una unidad de convivencia.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 7d64272757dcc12af58440f5c33bea7e7510afcb2f1840682d4d0e5310cecc03
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/servicio-de-intervencion-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 096658366ea7cf4e25b8d16c55d06b99cd49f27e99b4428bacad122f0ecf1624
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas características corresponden al Servicio de Intervención Familiar?
+          options:
+              - text: Lo organiza un equipo multidisciplinar
+                correct: true
+                explanation: El servicio está organizado por un equipo de varias disciplinas.
+              - text: Fomenta habilidades básicas y hábitos de conducta, en lo personal y en lo relacional
+                correct: true
+                explanation: Esa adquisición se trabaja tanto en las capacidades personales como en el ámbito relacional.
+              - text: Se limita a conceder ayudas económicas a las familias
+                correct: false
+                explanation: El servicio ofrece un conjunto de atenciones para favorecer la convivencia y la integración, no solo dinero.
+              - text: Solo actúa cuando ya se ha producido un caso de maltrato
+                correct: false
+                explanation: También atiende situaciones de riesgo, crisis o vulnerabilidad.
+    - id: cis-05/servicio-de-intervencion-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: c272ace21cbf46445c2bdb0125cfe541127f9fcaa43ec2c5797a12e6294e598e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Servicio de Intervención Familiar presta especial atención a las situaciones de riesgo de maltrato, tanto hacia menores como hacia personas mayores.
+          correct: true
+          explanation: "Es verdadera: se dirige especialmente a situaciones de riesgo de maltrato y violencia infantil, hacia personas mayores, de sexo, de etnia o de otra índole."
+    - id: cis-05/servicio-de-intervencion-familiar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 866ae05cb29e152e8ec366a5677ca2df5c350b970fc238fa02192be151223d30
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El Servicio de Intervención Familiar, a cargo de un equipo {{1}}, busca favorecer la convivencia cuando una familia o alguno de sus miembros atraviesa una situación de crisis, de riesgo o de {{2}}.
+          gaps:
+              - multidisciplinar
+              - vulnerabilidad
+          distractors:
+              - voluntario
+              - dependencia
+              - pobreza
+          explanation: Según el material, el servicio está organizado por un equipo multidisciplinar y favorece la convivencia y la integración social en situaciones de crisis, riesgo o vulnerabilidad.

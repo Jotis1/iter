@@ -1,0 +1,73 @@
+id: cis-05/informacion-asesoramiento-y-sensibilizacion
+section: cis-05/2.5
+order: 2
+name: Información, asesoramiento y sensibilización
+definition: "Comprende dos recursos: los Centros de Información y Asesoramiento a la Mujer, que informan sobre derechos y recursos y asesoran ante problemáticas específicas, y las campañas de concienciación y sensibilización de la comunidad, que buscan prevenir esas problemáticas."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 815eb9e0270541661a62182d6048dd0b27523a7961625aadc810bd3b7a6d75d8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/informacion-asesoramiento-y-sensibilizacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: fc386f833388cbf53a76bde049bda9b47406888b946c0b78afd35aaf68d01051
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué ofrecen los Centros de Información y Asesoramiento a la Mujer?
+          options:
+              - text: Información sobre los derechos legales de las mujeres
+                correct: true
+                explanation: Informan sobre los derechos legales y sobre los recursos disponibles.
+              - text: Asesoramiento especializado ante situaciones como los malos tratos o las agresiones sexuales
+                correct: true
+                explanation: El asesoramiento especializado ante problemáticas específicas es una de sus funciones.
+              - text: Alojamiento a las mujeres que sufren malos tratos
+                correct: false
+                explanation: La acogida corresponde a las Casas de Acogida.
+              - text: Talleres de manualidades y yoga
+                correct: false
+                explanation: Estos talleres forman parte de los programas de ocio y tiempo libre.
+    - id: cis-05/informacion-asesoramiento-y-sensibilizacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 815eb9e0270541661a62182d6048dd0b27523a7961625aadc810bd3b7a6d75d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las campañas de concienciación sobre los problemas que afectan a las mujeres se dirigen a la comunidad con la intención de evitar que esos problemas aparezcan.
+          correct: true
+          explanation: "Es verdadero: son campañas de sensibilización de la comunidad destinadas a prevenir la aparición de dichas problemáticas."
+    - id: cis-05/informacion-asesoramiento-y-sensibilizacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: fc386f833388cbf53a76bde049bda9b47406888b946c0b78afd35aaf68d01051
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En un Centro de Información y Asesoramiento a la Mujer se puede consultar sobre derechos {{1}} y recibir un asesoramiento {{2}} ante problemas concretos.
+          gaps:
+              - legales
+              - especializado
+          distractors:
+              - políticos
+              - genérico
+              - telefónico
+          explanation: Estos centros informan sobre los derechos legales y ofrecen asesoramiento especializado ante problemáticas específicas.

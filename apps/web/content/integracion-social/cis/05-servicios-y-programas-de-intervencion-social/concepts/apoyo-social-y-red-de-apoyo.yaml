@@ -1,0 +1,76 @@
+id: cis-05/apoyo-social-y-red-de-apoyo
+section: cis-05/1.4
+order: 3
+name: Apoyo social y red de apoyo
+definition: "El apoyo social puede definirse según cuatro rasgos de la red de apoyo: tamaño (número de relaciones), densidad (interconexión entre las personas), reciprocidad (equilibrio o desequilibrio de los intercambios) y homogeneidad (semejanza o congruencia entre sus miembros)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: d767682a768f3f02e8479af648aa9e1ee7cb81bbd922c4b6add7f85e15242b34
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/apoyo-social-y-red-de-apoyo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 018758d18bfcecd70dc99765fe9ba51a8405617073e4bc5cbd83bcb865ec371f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada rasgo de la red de apoyo social con lo que describe.
+          pairs:
+              - left: Densidad
+                right: Interconexión entre las personas con las que se relaciona el sujeto
+              - left: Reciprocidad
+                right: Equilibrio o desequilibrio en los intercambios
+              - left: Homogeneidad
+                right: Semejanza o congruencia entre los miembros de la red
+          explanation: "Estos rasgos permiten describir cómo es la red de apoyo social: la densidad se refiere a la interconexión, la reciprocidad a los intercambios y la homogeneidad a la semejanza entre sus miembros."
+    - id: cis-05/apoyo-social-y-red-de-apoyo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: b498a2b0c7dae270eb94adca4ad11d6ac944071ce2b49942fab6e53abf3f4754
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Crear grupos de autoayuda tiene sentido cuando se detecta que una persona carece de una red social estable y recíproca.
+          correct: true
+          explanation: "Es verdadera: estos grupos ayudan a crear o ampliar una parte de la red social que dé a la persona el apoyo que necesita."
+    - id: cis-05/apoyo-social-y-red-de-apoyo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: a49ff269d3ac90ab78aeffcfec814274343bcfe24b8ded753ca545fa15fb4b29
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aspectos se tienen en cuenta para definir el apoyo social de una persona?
+          options:
+              - text: El número de relaciones que mantiene
+                correct: true
+                explanation: Es el tamaño de la red.
+              - text: El equilibrio o desequilibrio de sus intercambios
+                correct: true
+                explanation: Se refiere a la reciprocidad de la red.
+              - text: El nivel de ingresos económicos de la persona
+                correct: false
+                explanation: Los ingresos no forman parte de esta definición, centrada en las relaciones.
+              - text: La semejanza entre los miembros de la red
+                correct: true
+                explanation: Corresponde a la homogeneidad de la red.
+              - text: El número de técnicas profesionales aplicadas
+                correct: false
+                explanation: El apoyo social se define por las relaciones de la persona, no por las técnicas del profesional.

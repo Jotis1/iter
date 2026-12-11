@@ -1,0 +1,74 @@
+id: cis-05/solidaridad-y-participacion-social
+section: cis-05/1.1
+order: 4
+name: Solidaridad y participación social
+definition: "Dos conceptos propios de cualquier intervención comunitaria: se promueve la solidaridad y la responsabilidad social ante las situaciones de necesidad haciendo partícipes a los ciudadanos de los problemas y soluciones de su entorno."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 1a1b74f002f35eba445688cf700c34a13a27bf4f07f01a8c075b9b2d9f752f8a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/solidaridad-y-participacion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: c3bf208181286f7a401d8b659a285c1b27ef15226c39a134b2d01c1443cfaeaa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se trabaja la solidaridad y la responsabilidad social en una intervención comunitaria?
+          options:
+              - text: Haciendo partícipes a los ciudadanos de los problemas y soluciones de su entorno
+                correct: true
+                explanation: Es la forma en que se trabaja este objetivo.
+              - text: Procurando que los ciudadanos se identifiquen con los objetivos
+                correct: true
+                explanation: Esa identificación permite lograr una mayor eficacia.
+              - text: Dejando las soluciones exclusivamente en manos de las administraciones
+                correct: false
+                explanation: Los ciudadanos deben participar en los problemas y en las soluciones.
+              - text: Informando a los ciudadanos solo cuando el problema ya está resuelto
+                correct: false
+                explanation: Se les hace siempre partícipes, tanto de los problemas como de las soluciones.
+    - id: cis-05/solidaridad-y-participacion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: ae3b0c1544dbd403f101ca34155bde3a8e1405229b0374b782dd4db7148efaa0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las intervenciones de animación, promoción y desarrollo comunitario buscan cambios cualitativos en la comunidad potenciando la solidaridad y el asociacionismo.
+          correct: true
+          explanation: "Es verdadero: se dirigen a lograr cambios cualitativos potenciando la solidaridad, el asociacionismo y la responsabilidad y cooperación social."
+    - id: cis-05/solidaridad-y-participacion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: ae3b0c1544dbd403f101ca34155bde3a8e1405229b0374b782dd4db7148efaa0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para potenciar la solidaridad y la participación social, la intervención comunitaria recurre a la animación, la promoción y el {{1}} comunitario, con los que busca cambios {{2}} en la comunidad y fomenta el {{3}}, además de la responsabilidad y la cooperación social.
+          gaps:
+              - desarrollo
+              - cualitativos
+              - asociacionismo
+          distractors:
+              - diagnóstico
+              - cuantitativos
+              - asistencialismo
+          explanation: Según el material, las intervenciones de animación, promoción y desarrollo comunitario buscan cambios cualitativos en la comunidad y potencian la solidaridad, el asociacionismo, la responsabilidad y la cooperación social. El asistencialismo no encaja, porque genera dependencia y considera a la persona un sujeto pasivo.

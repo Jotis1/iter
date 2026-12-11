@@ -1,0 +1,73 @@
+id: cis-05/principales-planes-del-instituto-de-las-mujeres
+section: cis-05/6.2
+order: 2
+name: Principales planes del Instituto de las Mujeres
+definition: "Son tres: el Plan Integral de lucha contra la trata de mujeres y niñas con fines de explotación sexual (2015-2018), el Plan estratégico de igualdad de oportunidades (2014-2016) y el Plan nacional de sensibilización y prevención de la violencia de género."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 5e34053ec9ba76548863edd5e1b154da5c7eece6f4624b7bccb34436f34d52d8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/principales-planes-del-instituto-de-las-mujeres/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 5e34053ec9ba76548863edd5e1b154da5c7eece6f4624b7bccb34436f34d52d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada plan del Instituto de las Mujeres con el tema del que se ocupa.
+          pairs:
+              - left: Plan Integral
+                right: Trata de mujeres y niñas con fines de explotación sexual
+              - left: Plan estratégico
+                right: Igualdad de oportunidades
+              - left: Plan nacional
+                right: Sensibilización y prevención de la violencia de género
+          explanation: Cada uno de los tres principales planes aborda un problema o meta distinta en el ámbito de la mujer.
+    - id: cis-05/principales-planes-del-instituto-de-las-mujeres/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 5e34053ec9ba76548863edd5e1b154da5c7eece6f4624b7bccb34436f34d52d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos temas son objeto de alguno de los principales planes del Instituto de las Mujeres?
+          options:
+              - text: La lucha contra la trata de mujeres y niñas para su explotación sexual
+                correct: true
+                explanation: Es el objeto del Plan Integral.
+              - text: La prevención de la violencia de género
+                correct: true
+                explanation: Lo aborda el Plan nacional de sensibilización y prevención.
+              - text: La mediación entre parejas que han decidido separarse
+                correct: false
+                explanation: "No figura entre los tres principales planes del Instituto: la mediación familiar es un servicio del ámbito de familia y menores."
+              - text: La prevención de la transmisión del VIH/sida en mujeres
+                correct: false
+                explanation: Es un programa de salud dirigido a mujeres, pero no figura entre los tres principales planes del Instituto.
+    - id: cis-05/principales-planes-del-instituto-de-las-mujeres/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 56451d547187d0eaf98878039f2178defc990fa1bf7f084d35c20a03b6f1f759
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Entre los principales planes del Instituto de las Mujeres hay uno dirigido a combatir la trata de mujeres y niñas con fines de explotación sexual.
+          correct: true
+          explanation: Es el Plan Integral de lucha contra la trata, previsto para el periodo 2015-2018.

@@ -1,0 +1,73 @@
+id: cis-05/tecnicas-de-intervencion-individual
+section: cis-05/1.4
+order: 2
+name: Técnicas de intervención individual
+definition: "Técnicas que usa el Técnico en Integración Social en la intervención individual. Son cuatro: la ventilación, que mantiene la ansiedad dentro de límites tolerables; el desahogo, por el que la persona, una vez se siente apoyada, expresa sentimientos y pensamientos que suele reprimir; la clarificación, que promueve la comprensión de sí misma, de su relación con otras personas significativas y de su situación; y la confrontación, que la enfrenta con la realidad de un sentimiento, conducta o situación para pararla."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 046209db5be42bd174aea014a74cd650d3d256f5543466b42f22af08fa32424e
+review:
+    verdict: approved
+    by: person
+activities:
+    - id: cis-05/tecnicas-de-intervencion-individual/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: a973a6c7646eecc0dae7b7521767c5fe677a427d419ff0cdc84fc159758ee883
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada técnica con lo que persigue o permite.
+          pairs:
+              - left: Ventilación
+                right: Mantener la ansiedad en niveles tolerables
+              - left: Desahogo
+                right: Expresar, al sentirse apoyado, lo que suele reprimirse
+              - left: Clarificación
+                right: Favorecer que la persona se comprenda a sí misma
+          explanation: "Cada técnica cumple un papel distinto: regular la ansiedad, dar salida a sentimientos y pensamientos o promover la autocomprensión."
+    - id: cis-05/tecnicas-de-intervencion-individual/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 9d1c66fe68113123944fc8f900bc96d7c8605ac4becda5cac0817c5b208c1be1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué distingue a la confrontación de la interpretación en la intervención individual?
+          options:
+              - text: La confrontación analiza en profundidad el significado de la conducta
+                correct: false
+                explanation: La confrontación no tiene que ver con el significado de la conducta.
+              - text: La confrontación trata de parar la conducta, sin ocuparse de su significado
+                correct: true
+                explanation: "Es la diferencia que se señala: no se centra en el significado, sino en detener la conducta."
+              - text: La confrontación busca solo que la ansiedad se mantenga en niveles tolerables
+                correct: false
+                explanation: Eso es lo propio de la ventilación.
+              - text: La confrontación espera a que la persona exprese libremente lo que suele reprimir
+                correct: false
+                explanation: Eso corresponde al desahogo.
+    - id: cis-05/tecnicas-de-intervencion-individual/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 4db92493c428d46bd42bca338ce32f309b56f9a143f9f1d020ecfdef07982b55
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La clarificación busca que la persona se comprenda a sí misma de forma aislada, sin considerar su situación ni a otras personas significativas.
+          correct: false
+          explanation: "Es falsa: la clarificación promueve la comprensión de sí mismo en relación con otras personas significativas y con la propia situación."

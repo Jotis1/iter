@@ -1,0 +1,73 @@
+id: cis-05/programa-de-orientacion-y-o-mediacion-familiar
+section: cis-05/6.3
+order: 2
+name: Programa de orientación y/o mediación familiar
+definition: "Programa de los servicios sociales con tres tipos de actuaciones: el servicio de orientación familiar (problemas de relación y educación de los hijos), el servicio de mediación familiar (parejas que deciden separarse) y los puntos de encuentro (espacio neutral para ver a los hijos tras una separación o divorcio)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 55
+    quote_sha256: 4631d0304a4936bb2dc2ac2e3b1cabddbe5645ab42f72539565520a5d4e28d7b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programa-de-orientacion-y-o-mediacion-familiar/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: e0797f5d1010e34cec1fd762797ac8b0823a60f8265713dd2bce7763af4251d7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada actuación del programa con la situación a la que responde.
+          pairs:
+              - left: Servicio de orientación familiar
+                right: Problemas entre padres e hijos que conviene frenar antes de que se agraven
+              - left: Servicio de mediación familiar
+                right: Pareja que ha decidido separarse y necesita llegar a acuerdos
+              - left: Puntos de encuentro
+                right: Visitas a un hijo en un espacio neutral cuando hay conflictos tras la separación
+          explanation: "Las tres actuaciones atienden momentos distintos: la orientación previene conflictos graves, la mediación facilita acuerdos al separarse y los puntos de encuentro permiten cumplir las visitas."
+    - id: cis-05/programa-de-orientacion-y-o-mediacion-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 5271b3f110f76204d12b7980b4074693d20f03e9acb496ec257eb058d35cad25
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un padre divorciado no logra ver a su hija porque, por los conflictos con la madre, no es posible un régimen de visitas de mutuo acuerdo. ¿Qué recurso está pensado para este caso?
+          options:
+              - text: Los puntos de encuentro
+                correct: true
+                explanation: Ofrecen un espacio neutral para que el progenitor que no vive con el hijo pueda verlo según lo establecido por el Juez.
+              - text: El servicio de orientación familiar
+                correct: false
+                explanation: Orienta sobre problemas de relación y educación de los hijos, pero no es el espacio previsto para las visitas.
+              - text: El programa de educación familiar
+                correct: false
+                explanation: Se centra en superar situaciones de dificultad social, con formación laboral o visitas del educador al domicilio.
+              - text: El Observatorio Estatal de Familias
+                correct: false
+                explanation: Es un órgano que estudia la situación de las familias y las políticas que les afectan, no gestiona visitas.
+    - id: cis-05/programa-de-orientacion-y-o-mediacion-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 3214cc258e0b5b6a1d590ce93476961d9a44d7438dbc9b1c4a91a511e218f516
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La orientación familiar pretende evitar que los problemas de relación entre padres e hijos o en la pareja terminen en conflictos graves dentro de la familia.
+          correct: true
+          explanation: "Es verdadero: este servicio orienta a las familias precisamente para que esos problemas no deriven en una conflictividad grave."

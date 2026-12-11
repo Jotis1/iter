@@ -1,0 +1,72 @@
+id: cis-05/papel-del-profesional-en-los-grupos-de-autoayuda
+section: cis-05/1.4
+order: 6
+name: Papel del profesional en los grupos de autoayuda
+definition: "El profesional ejerce tres tareas: asesoramiento, formación y apoyo a los líderes. No le corresponde liderar ni coordinar los grupos, en los que la persona se responsabiliza de su situación y reduce su dependencia institucional."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: e48739234b9fb2e87955d0a12c779cbd0e851a03934f5a6449dbf407e7669acd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/papel-del-profesional-en-los-grupos-de-autoayuda/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 882349516509d9ffbe8f86e2f78eed3783524759ab24b1bece6e89e565e62b33
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué actuaciones son adecuadas para un profesional que colabora con un grupo de autoayuda?
+          options:
+              - text: Asesorar al grupo
+                correct: true
+                explanation: El asesoramiento forma parte de su papel.
+              - text: Dirigir las reuniones como líder del grupo
+                correct: false
+                explanation: Su papel no es de liderazgo.
+              - text: Formar y apoyar a los líderes del grupo
+                correct: true
+                explanation: La formación y el apoyo de líderes son tareas propias del profesional.
+              - text: Asumir la coordinación del grupo
+                correct: false
+                explanation: El profesional no debe coordinar los grupos de autoayuda.
+    - id: cis-05/papel-del-profesional-en-los-grupos-de-autoayuda/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 882349516509d9ffbe8f86e2f78eed3783524759ab24b1bece6e89e565e62b33
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para que un grupo de autoayuda funcione, el profesional debe ser quien lo lidere y coordine.
+          correct: false
+          explanation: "Es falsa: el profesional asesora, forma y apoya a los líderes, pero no lidera ni coordina el grupo."
+    - id: cis-05/papel-del-profesional-en-los-grupos-de-autoayuda/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: d3962ced9a6cb5dd75b5ce975f1d95eec7ddcb2d0fb05785e8c5e8d76af5a16b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En un grupo de autoayuda disminuye la dependencia {{1}} cuando la persona se {{2}} de su situación y dispone de un espacio para decidir sobre ella.
+          gaps:
+              - institucional
+              - responsabiliza
+          distractors:
+              - familiar
+              - desentiende
+          explanation: La dependencia de las instituciones se reduce cuando la persona se responsabiliza y puede tomar decisiones sobre su situación.

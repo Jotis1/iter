@@ -1,0 +1,73 @@
+id: cis-05/telefono-016
+section: cis-05/6.2
+order: 4
+name: Teléfono 016
+definition: Servicio telefónico de información y asesoramiento jurídico en materia de violencia de género, con atención gratuita y profesional las 24 horas de los 365 días del año.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 736e7ef726d792bd7b46e2ac7e8e5d31517262306f593eaf634146ec703f155a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/telefono-016/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: ff63ca44028ebe7159f6542c143271488c84ce9f0003094fec49a2892dcc8809
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas características corresponden al servicio telefónico 016?
+          options:
+              - text: Atiende las 24 horas del día todos los días del año
+                correct: true
+                explanation: Su atención es permanente durante los 365 días.
+              - text: Deriva al 112 las llamadas de emergencia
+                correct: true
+                explanation: Es uno de los servicios que ofrece este teléfono.
+              - text: Solo atiende consultas de la Comunidad Autónoma desde la que se gestiona
+                correct: false
+                explanation: Atiende consultas procedentes de todo el territorio.
+              - text: Cobra una tarifa por el asesoramiento jurídico
+                correct: false
+                explanation: La atención es gratuita y profesional.
+    - id: cis-05/telefono-016/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: a3fdc1a8ca82f8dda6c168afedf60890f843d81d54e567cfbe499bb7f2a5886f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El teléfono 016 informa sobre qué hacer en caso de maltrato tanto a las mujeres víctimas como a las personas de su entorno.
+          correct: true
+          explanation: La información sobre cómo actuar se dirige a las víctimas de violencia de género y también a su entorno.
+    - id: cis-05/telefono-016/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: ff63ca44028ebe7159f6542c143271488c84ce9f0003094fec49a2892dcc8809
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien llama al 016 recibe una atención {{1}} y profesional, y si se trata de una emergencia, la llamada se deriva al {{2}}.
+          gaps:
+              - gratuita
+              - "112"
+          distractors:
+              - voluntaria
+              - automatizada
+              - "091"
+          explanation: Según el material, el 016 ofrece atención gratuita y profesional, no voluntaria ni automatizada, y deriva las llamadas de emergencia al 112.

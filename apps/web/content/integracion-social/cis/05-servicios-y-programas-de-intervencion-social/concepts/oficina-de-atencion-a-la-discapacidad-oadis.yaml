@@ -1,0 +1,73 @@
+id: cis-05/oficina-de-atencion-a-la-discapacidad-oadis
+section: cis-05/6.1
+order: 3
+name: Oficina de Atención a la Discapacidad (OADIS)
+definition: Órgano dependiente del Consejo Nacional de la Discapacidad que promueve la igualdad de oportunidades, la no discriminación y la accesibilidad universal, y que recibe consultas, quejas y denuncias por discriminación.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: 80c7a0190ce9044966bdec40cfda80159f52b46aef7de7e3e5fbac4c029cda10
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/oficina-de-atencion-a-la-discapacidad-oadis/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 6da2703a417cb0094e664f94e04401a35139346b04674a98fe293dff003fcd2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas situaciones corresponde atender a la Oficina de Atención a la Discapacidad (OADIS)?
+          options:
+              - text: Una persona denuncia haber sido discriminada porque se incumplieron las obligaciones de accesibilidad que marca la ley
+                correct: true
+                explanation: La OADIS recibe consultas, quejas y denuncias por discriminación derivada del incumplimiento de esa ley.
+              - text: Una persona sorda necesita hacer una llamada a un servicio con teléfono convencional
+                correct: false
+                explanation: De eso se ocupa el Centro de intermediación telefónica.
+              - text: Una persona necesita atención recuperadora para su integración sociolaboral
+                correct: false
+                explanation: Esa atención la ofrecen los Centros de Recuperación de Personas con Discapacidad Física.
+              - text: Una persona quiere consultar en una web bibliografía y estadísticas sobre discapacidad
+                correct: false
+                explanation: Esos contenidos se encuentran en el Servicio de Información sobre Discapacidad (SID).
+    - id: cis-05/oficina-de-atencion-a-la-discapacidad-oadis/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 6da2703a417cb0094e664f94e04401a35139346b04674a98fe293dff003fcd2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La OADIS solo admite quejas presentadas a título individual por personas con discapacidad, nunca por asociaciones o instituciones.
+          correct: false
+          explanation: También pueden dirigirse a ella asociaciones e instituciones relacionadas con las personas con discapacidad.
+    - id: cis-05/oficina-de-atencion-a-la-discapacidad-oadis/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 80c7a0190ce9044966bdec40cfda80159f52b46aef7de7e3e5fbac4c029cda10
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La oficina conocida como OADIS depende del {{1}} y su labor busca evitar la discriminación, favorecer la igualdad de oportunidades y lograr la {{2}} para las personas con discapacidad.
+          gaps:
+              - Consejo Nacional de la Discapacidad
+              - accesibilidad universal
+          distractors:
+              - Defensor del Pueblo
+              - integración sociolaboral
+              - autonomía personal
+          explanation: La OADIS depende del Consejo Nacional de la Discapacidad y promueve la igualdad de oportunidades, la no discriminación y la accesibilidad universal. La integración sociolaboral es la finalidad de los Centros de Recuperación de Personas con Discapacidad Física.

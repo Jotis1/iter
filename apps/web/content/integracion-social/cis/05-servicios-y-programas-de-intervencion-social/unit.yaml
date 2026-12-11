@@ -1,0 +1,12 @@
+id: cis-05
+number: 5
+title: Servicios y programas de intervención social
+material:
+    file: CIS_05_Contenidos_VI.pdf
+    sha256: 81379c84ded47829606bbb83b3408e2219180d0760beace57c8fa5de5f7c1587
+generation:
+    model: claude-sonnet-5-5
+    verifier: claude-sonnet-5-5
+    claude_code: 2.1.345
+    pipeline: 0.2.0
+    date: 2026-12-11

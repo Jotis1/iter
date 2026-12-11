@@ -1,0 +1,76 @@
+id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano
+section: cis-05/2.3
+order: 5
+name: Pasos para diseñar la intervención con el pueblo gitano
+definition: "Son cinco: aproximación a sus necesidades, carencias, potencialidades e identidad cultural; transversalidad e integralidad de las actuaciones; actuaciones complementarias o de discriminación positiva; intervenciones participadas; y sensibilización de la opinión pública."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: b21171708accdff3cc1014c5b9756bd0112243053f6d6d2cfabd25bca0532f4f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: e7e0603eae65ad42b6d31a2ca9e5cd0297d6b1c5bfc78f0084e1dfb678b76dd8
+      data:
+          question: ¿Cuáles de los siguientes son pasos para diseñar una intervención con el pueblo gitano?
+          options:
+              - text: Aproximarse a sus necesidades, carencias, potencialidades y rasgos de identidad cultural
+                correct: true
+                explanation: Es uno de los pasos que recoge el material.
+              - text: Plantear intervenciones participadas, fomentando el asociacionismo y la participación política y social
+                correct: true
+                explanation: La participación del colectivo es uno de los pasos.
+              - text: Sensibilizar a la opinión pública para superar estereotipos y actitudes excluyentes
+                correct: true
+                explanation: También figura entre los pasos, para promover el respeto, la solidaridad y la tolerancia.
+              - text: Concentrar las actuaciones en un único sistema, como el educativo, para no dispersar los recursos
+                correct: false
+                explanation: "El material pide lo contrario: transversalidad e integralidad, coordinando los recursos existentes."
+              - text: Evitar las medidas de discriminación positiva, para tratar igual a todo el colectivo
+                correct: false
+                explanation: Las actuaciones complementarias o de discriminación positiva son uno de los pasos, para favorecer la normalización.
+      review:
+          verdict: approved
+          by: person
+    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: fd23f12611b928b5b8e0a2e1ba31be07d13a6c63655406c53ee850a9128d7081
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada paso del diseño de la intervención con el pueblo gitano con lo que se busca en él.
+          pairs:
+              - left: Transversalidad e integralidad de actuaciones
+                right: Coordinar y aprovechar al máximo los recursos que ya existen
+              - left: Actuaciones complementarias o de discriminación positiva
+                right: Favorecer la normalización
+              - left: Intervenciones participadas
+                right: Impulsar el asociacionismo y la implicación política y social
+          explanation: "Cada paso tiene un propósito propio: la transversalidad coordina y rentabiliza los recursos existentes, la discriminación positiva favorece la normalización y las intervenciones participadas fomentan el asociacionismo y la participación política y social."
+    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 5ce56733bf706c351e768c369e5906ea97256591e668a8fb2acbebeb22f571ec
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al diseñar una intervención con el pueblo gitano se descartan las medidas de discriminación positiva porque impiden la normalización.
+          correct: false
+          explanation: "Falsa: se prevén actuaciones complementarias o de discriminación positiva justamente para favorecer la normalización."

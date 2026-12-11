@@ -1,0 +1,73 @@
+id: cis-05/el-cambio-social-como-fin-primordial
+section: cis-05/1
+order: 3
+name: El cambio social como fin primordial
+definition: Lo que diferencia a la intervención social de otras, como la educativa, la sanitaria o la económica, es que su fin primordial es transformar una realidad social determinada, es decir, el cambio social.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 126586d1e9b19329584569e2c1970997fa78f4d4e7489b5bcb3316a34df3c3b3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/el-cambio-social-como-fin-primordial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 126586d1e9b19329584569e2c1970997fa78f4d4e7489b5bcb3316a34df3c3b3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué diferencia a la intervención social de otros tipos de intervención, como la educativa o la sanitaria?
+          options:
+              - text: Su fin primordial es transformar una realidad social determinada, es decir, lograr un cambio social
+                correct: true
+                explanation: Según el material, el cambio social es el fin primordial que distingue a la intervención social de otras intervenciones.
+              - text: Su fin primordial es asistir ante las necesidades inmediatas, sin pretender modificar la situación que las origina
+                correct: false
+                explanation: "La intervención social no se limita a asistir: busca transformar la realidad social de partida."
+              - text: Es un proceso planificado, con objetivos y tiempos definidos, mientras que las otras intervenciones no se planifican
+                correct: false
+                explanation: "La planificación no es exclusiva de la intervención social: el material señala rasgos comunes a muchos tipos de intervención planificada."
+              - text: Su fin primordial es estudiar y diagnosticar los problemas sociales, sin necesidad de actuar sobre ellos
+                correct: false
+                explanation: El diagnóstico es parte del análisis previo, pero la intervención supone acción y persigue un cambio social.
+    - id: cis-05/el-cambio-social-como-fin-primordial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 126586d1e9b19329584569e2c1970997fa78f4d4e7489b5bcb3316a34df3c3b3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención social y la sanitaria tienen el mismo fin primordial y solo se distinguen por los profesionales que las realizan.
+          correct: false
+          explanation: "Es falsa: lo que diferencia a la intervención social es precisamente su fin primordial, la transformación de una realidad social."
+    - id: cis-05/el-cambio-social-como-fin-primordial/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 126586d1e9b19329584569e2c1970997fa78f4d4e7489b5bcb3316a34df3c3b3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Frente a la intervención educativa, sanitaria o económica, la intervención social se distingue porque su meta principal es {{1}} una realidad social concreta, es decir, lograr el {{2}} social.
+          gaps:
+              - transformar
+              - cambio
+          distractors:
+              - diagnosticar
+              - control
+              - equilibrio
+          explanation: El fin primordial de la intervención social es la transformación de una realidad social determinada, es decir, el cambio social. El diagnóstico forma parte del análisis del que parte la intervención, pero no es su meta principal.

@@ -1,0 +1,76 @@
+id: cis-05/programas-de-ocio-y-de-salud-para-mujeres
+section: cis-05/2.5
+order: 5
+name: Programas de ocio y de salud para mujeres
+definition: "Son dos tipos de programas: los de ocio y tiempo libre, con talleres de manualidades y yoga que favorecen la integración, las relaciones sociales y la creatividad, y los de salud, centrados en problemas prevalentes en las mujeres."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: ad3d65198e0e1c29196d7829aaff5b8ff4d385ee8f9129fb6d46e93bf5bb71df
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programas-de-ocio-y-de-salud-para-mujeres/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: ad3d65198e0e1c29196d7829aaff5b8ff4d385ee8f9129fb6d46e93bf5bb71df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se busca con los programas de ocio y tiempo libre dirigidos a mujeres?
+          options:
+              - text: Favorecer su integración con iguales
+                correct: true
+                explanation: Es una de las finalidades de estos talleres.
+              - text: Fomentar sus relaciones sociales
+                correct: true
+                explanation: Los talleres pretenden fomentar las relaciones sociales.
+              - text: Aumentar su creatividad
+                correct: true
+                explanation: El aumento de la creatividad figura entre sus fines.
+              - text: Prestar asesoramiento sobre sus derechos legales
+                correct: false
+                explanation: Esa función corresponde a los Centros de Información y Asesoramiento a la Mujer.
+              - text: Diseñar itinerarios ocupacionales para buscar empleo
+                correct: false
+                explanation: Esto es propio de los programas de apoyo a la inserción laboral.
+    - id: cis-05/programas-de-ocio-y-de-salud-para-mujeres/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 2ea3893b47ca16f39087a956ebb16d4b5e9503bd22422ced70422b1f6fa26089
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de salud para mujeres abordan problemas frecuentes en ellas e incluyen intervenciones de tipo psicológico y biopsicosocial.
+          correct: true
+          explanation: "Es verdadero: se ocupan de problemas de salud prevalentes en las mujeres, con intervención psicológica y atención biopsicosocial."
+    - id: cis-05/programas-de-ocio-y-de-salud-para-mujeres/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: aec40816251d0756abd5a5c742a69bf5864dd2376aa778a47845bbbc14fa67d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En los programas de salud, a las mujeres inmigrantes se les ofrece una atención {{1}}. Además, se busca que las mujeres en general ganen participación y {{2}} en los procesos que afectan a su salud.
+          gaps:
+              - biopsicosocial
+              - empoderamiento
+          distractors:
+              - biomédica
+              - farmacológica
+              - seguimiento
+          explanation: El material plantea para las mujeres inmigrantes una atención biopsicosocial, que considera lo biológico, lo psicológico y lo social, y no solo lo médico o los fármacos. También propone la participación y el empoderamiento de las mujeres en los procesos de salud, es decir, un papel activo que va más allá de ser objeto de seguimiento.

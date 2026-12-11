@@ -1,0 +1,73 @@
+id: cis-05/ley-de-promocion-de-la-autonomia-personal-y-atencion-a-la-dependencia
+section: cis-05/4.1
+order: 4
+name: Ley de Promoción de la Autonomía Personal y Atención a la Dependencia
+definition: "Ley que reconoce el derecho de las personas mayores o con discapacidad que no puedan valerse por sí mismas a ser atendidas por las administraciones públicas. Sus prestaciones son de dos tipos: servicios, que tienen carácter prioritario, y prestaciones económicas."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 35
+    quote_sha256: fc178523096b3d7107c980d46db85f1beccc4a0356e764d110e5401b119ed87e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ley-de-promocion-de-la-autonomia-personal-y-atencion-a-la-dependencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: ca34cd7e9cc057c0c8ae7c9761e4256ce49723219460a51e4c848e1d5cb175a0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la Ley de Dependencia, ¿qué obligación tienen las administraciones públicas con quienes no pueden valerse por sí mismos?
+          options:
+              - text: Garantizarles el acceso a los servicios públicos y a las prestaciones económicas más adecuadas a sus necesidades
+                correct: true
+                explanation: Es la obligación que la ley atribuye a las administraciones públicas.
+              - text: Entregarles solo una ayuda en dinero, sin ofrecer servicios
+                correct: false
+                explanation: La ley contempla servicios y prestaciones económicas, y da prioridad a los servicios.
+              - text: Atenderles únicamente si son personas mayores
+                correct: false
+                explanation: El derecho alcanza a las personas mayores y también a las personas con discapacidad.
+              - text: Constituir un patrimonio protegido a nombre de cada persona
+                correct: false
+                explanation: El patrimonio protegido pertenece a la Ley 41/2003.
+    - id: cis-05/ley-de-promocion-de-la-autonomia-personal-y-atencion-a-la-dependencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: 81f9b7d25c819e0053732b33eb8898b4e0e4313b6b9ebcc3cf11f6879d6323b7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las prestaciones y servicios de la Ley de Dependencia forman parte de la Red de Servicios Sociales de cada Comunidad Autónoma.
+          correct: true
+          explanation: Se integran en las redes autonómicas de Servicios Sociales, dentro de las competencias que cada comunidad tiene asumidas.
+    - id: cis-05/ley-de-promocion-de-la-autonomia-personal-y-atencion-a-la-dependencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: fc178523096b3d7107c980d46db85f1beccc4a0356e764d110e5401b119ed87e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la atención a la dependencia se da preferencia a los {{1}} frente a las prestaciones de tipo {{2}}.
+          gaps:
+              - servicios
+              - económico
+          distractors:
+              - subsidios
+              - sanitario
+              - fiscal
+          explanation: Las prestaciones pueden ser servicios o prestaciones económicas, y los servicios tienen carácter prioritario.

@@ -1,0 +1,73 @@
+id: cis-05/medidas-de-la-ley-organica-1-2004
+section: cis-05/4.3
+order: 3
+name: Medidas de la Ley Orgánica 1/2004
+definition: "Abarcan cinco terrenos: educación en igualdad, publicidad no discriminatoria, servicios y centros de atención a las víctimas, derechos laborales específicos y medidas judiciales y penales."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 40
+    quote_sha256: a0ec6e8f85a61c43ab3c768f574b9fe65f157b04344d949f506a27cec2728384
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/medidas-de-la-ley-organica-1-2004/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 674abd8758d819e0113dcd739e2e575af9c0b3b4e715260a08f758245236e1ea
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué derechos laborales específicos reconoce la Ley Orgánica 1/2004 a las víctimas de violencia de género?
+          options:
+              - text: Adaptar o reducir su jornada de trabajo
+                correct: true
+                explanation: Es uno de los derechos laborales específicos de las víctimas.
+              - text: Acogerse a la movilidad geográfica
+                correct: true
+                explanation: La movilidad geográfica figura entre sus derechos laborales.
+              - text: Extinguir el contrato y cobrar el subsidio de desempleo
+                correct: true
+                explanation: La ley permite extinguir el contrato cobrando ese subsidio.
+              - text: Obtener de forma directa una plaza en la Administración pública
+                correct: false
+                explanation: La ley no incluye este derecho entre los laborales específicos.
+    - id: cis-05/medidas-de-la-ley-organica-1-2004/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: e4c01774fc358f32edb752e0258f6f88ca30cf477d6366b9fb03481ebfba193e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley Orgánica 1/2004 considera ilícita la publicidad que asocia el cuerpo de la mujer con un producto concreto.
+          correct: true
+          explanation: La ley declara ilícita esa asociación, y las entidades que trabajan por la igualdad pueden solicitar la retirada del anuncio.
+    - id: cis-05/medidas-de-la-ley-organica-1-2004/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 02aa9940256b75387010eb4de3e56b7b9a2f591947034ddb8054dd0d6d98b592
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entre los recursos de atención que prevé la Ley Orgánica 1/2004 hay centros de {{1}}, que asisten a las mujeres y a sus hijos, y centros de {{2}} integral.
+          gaps:
+              - emergencia
+              - recuperación
+          distractors:
+              - mediación
+              - valoración
+              - día
+          explanation: La ley permite crear centros de emergencia para las mujeres y sus hijos y centros de recuperación integral.

@@ -1,0 +1,73 @@
+id: cis-05/casas-de-acogida-y-atencion-a-la-mujer-maltratada
+section: cis-05/2.5
+order: 6
+name: Casas de Acogida y atención a la mujer maltratada
+definition: "Recursos frente a la violencia contra las mujeres: Casas de Acogida para quienes tienen problemas de malos tratos y programas específicos para la recuperación y atención de la mujer maltratada."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 691cf8c46bfba3d21968acb6f8b9f8c49f2a83a8c7056f57ffe47f764ae86212
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/casas-de-acogida-y-atencion-a-la-mujer-maltratada/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 691cf8c46bfba3d21968acb6f8b9f8c49f2a83a8c7056f57ffe47f764ae86212
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué recursos se destinan específicamente a las mujeres que sufren malos tratos?
+          options:
+              - text: Casas de Acogida
+                correct: true
+                explanation: Están destinadas a mujeres con problemas de malos tratos.
+              - text: Programas de recuperación y atención a la mujer maltratada
+                correct: true
+                explanation: Son programas específicos para estas situaciones.
+              - text: Talleres de manualidades
+                correct: false
+                explanation: Pertenecen a los programas de ocio y tiempo libre.
+              - text: Itinerarios ocupacionales personalizados
+                correct: false
+                explanation: Forman parte de los programas de apoyo a la inserción laboral.
+    - id: cis-05/casas-de-acogida-y-atencion-a-la-mujer-maltratada/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 691cf8c46bfba3d21968acb6f8b9f8c49f2a83a8c7056f57ffe47f764ae86212
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las Casas de Acogida son un recurso destinado a mujeres con dificultades para insertarse en el mercado laboral, y no a mujeres que sufren malos tratos.
+          correct: false
+          explanation: "Es falso: las Casas de Acogida son para mujeres con problemas de malos tratos y se complementan con programas específicos para la recuperación y atención de la mujer maltratada. Las dificultades de inserción laboral se abordan con los programas de apoyo a la inserción laboral."
+    - id: cis-05/casas-de-acogida-y-atencion-a-la-mujer-maltratada/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 691cf8c46bfba3d21968acb6f8b9f8c49f2a83a8c7056f57ffe47f764ae86212
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ante los malos tratos, la intervención con mujeres cuenta con casas de {{1}} y con programas específicos que buscan atender a la mujer maltratada y lograr su {{2}}.
+          gaps:
+              - acogida
+              - recuperación
+          distractors:
+              - convivencia
+              - mediación
+              - sensibilización
+          explanation: El material cita las casas de acogida para mujeres que sufren malos tratos y los programas específicos para la recuperación y atención de la mujer maltratada.

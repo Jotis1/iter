@@ -1,0 +1,73 @@
+id: cis-05/ministerios-en-la-intervencion-social
+section: cis-05/5
+order: 2
+name: Ministerios en la intervención social
+definition: "En el nivel estatal intervienen tres ministerios: el de Sanidad, Consumo y Bienestar Social (salud, consumo, inclusión social, familia, menores, dependencia y discapacidad), el de Igualdad (igualdad, violencia contra la mujer y discriminación) y el de Inclusión, Seguridad Social y Migraciones (temas relacionados con los inmigrantes)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 45
+    quote_sha256: 2970b0f323899a00dba179082f1d131e6e83fa07e3055f3fa4cdc469dac2f0b5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ministerios-en-la-intervencion-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 2970b0f323899a00dba179082f1d131e6e83fa07e3055f3fa4cdc469dac2f0b5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada ministerio con una de sus competencias.
+          pairs:
+              - left: Ministerio de Sanidad, Consumo y Bienestar Social
+                right: Planificación y asistencia sanitaria
+              - left: Ministerio de Igualdad
+                right: Prevención y erradicación de la violencia contra la mujer
+              - left: Ministerio de Inclusión, Seguridad Social y Migraciones
+                right: Programas de integración de los inmigrantes
+          explanation: En el nivel estatal, cada ministerio asume la política del Gobierno en unas materias concretas.
+    - id: cis-05/ministerios-en-la-intervencion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: dc726920b5f7900b785175041c4644df2aa63639a06148818822b080fd996e70
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes tareas corresponden al Ministerio de Igualdad?
+          options:
+              - text: Hacer real y efectiva la igualdad entre hombres y mujeres
+                correct: true
+                explanation: "Correcta: es una de las políticas de las que es responsable este ministerio."
+              - text: Prevenir y erradicar las formas de violencia contra la mujer
+                correct: true
+                explanation: "Correcta: forma parte de las responsabilidades del Ministerio de Igualdad."
+              - text: Planificar la asistencia sanitaria
+                correct: false
+                explanation: "Incorrecta: la planificación y asistencia sanitaria corresponden al Ministerio de Sanidad, Consumo y Bienestar Social."
+              - text: Gestionar la normativa y los programas de integración de los inmigrantes
+                correct: false
+                explanation: "Incorrecta: esa tarea corresponde al Ministerio de Inclusión, Seguridad Social y Migraciones."
+    - id: cis-05/ministerios-en-la-intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 0ff74ebccc78fb3574dd9dc78dbfe3628c08bdc4714929af99a9d86c74540b86
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La protección del menor y la atención a las personas dependientes figuran entre las materias del Ministerio de Sanidad, Consumo y Bienestar Social.
+          correct: true
+          explanation: "Es verdadero: además de la salud y el consumo, a este ministerio le corresponden la inclusión social, la familia, la protección del menor y la atención a personas dependientes o con discapacidad."

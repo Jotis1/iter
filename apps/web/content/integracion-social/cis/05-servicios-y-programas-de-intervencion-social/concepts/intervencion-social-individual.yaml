@@ -1,0 +1,73 @@
+id: cis-05/intervencion-social-individual
+section: cis-05/1.4
+order: 1
+name: Intervención social individual
+definition: Intervención que se realiza con una persona, entendida como ser biológico, psicológico y social en interacción con su medio, atendiendo a su contexto social y buscando su integración en él.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 8f5f5833048fc87f1cf9a73b19229327a82c62f115ac95abdb519c59388a8cf9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/intervencion-social-individual/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 8f5f5833048fc87f1cf9a73b19229327a82c62f115ac95abdb519c59388a8cf9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se concibe a la persona en la intervención social individual?
+          options:
+              - text: Como un ser biológico, psicológico y social en interacción permanente con su medio
+                correct: true
+                explanation: "Es la concepción propia de este tipo de intervención: la persona no se separa de su entorno."
+              - text: Como un individuo aislado cuyos problemas se explican solo por factores psicológicos
+                correct: false
+                explanation: Se atiende a la dimensión psicológica, pero también a la biológica y a la social, en relación con el medio.
+              - text: Como un sujeto cuyas relaciones con otros grupos quedan fuera de la intervención
+                correct: false
+                explanation: Al contrario, se entiende al individuo junto con las relaciones que establece con los grupos de su contexto.
+              - text: Como un miembro de un grupo al que solo se atiende de forma colectiva
+                correct: false
+                explanation: La intervención se realiza con un individuo, aunque teniendo en cuenta su contexto social.
+    - id: cis-05/intervencion-social-individual/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 3219a5a5ed93cb996adffe7108393ce48b7d21643886f713c034350a3275251e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Aunque la intervención individual se realice con una sola persona, se tienen en cuenta las relaciones que mantiene con los grupos sociales de su contexto.
+          correct: true
+          explanation: "Es verdadera: la intervención se hace con un individuo, pero se le entiende junto con sus relaciones sociales."
+    - id: cis-05/intervencion-social-individual/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: be5b1ff473bd6dcae2abc68e3d881df7b6fb051cf62b1b2d332954e2614565da
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La finalidad de trabajar de forma individual con una persona es lograr su {{1}} en el entorno social, algo posible cuando consigue y conserva una red de {{2}}.
+          gaps:
+              - integración
+              - apoyo social
+          distractors:
+              - institucionalización
+              - separación
+              - control institucional
+          explanation: El fin es integrar al individuo en su contexto social, y para ello necesita obtener y mantener una red de apoyo social.

@@ -1,0 +1,72 @@
+id: cis-05/proceso-de-la-intervencion-familiar
+section: cis-05/2.2
+order: 1
+name: Proceso de la intervención familiar
+definition: "Recorrido de la intervención con una familia, en cuatro momentos: inicio (de oficio o a demanda), valoración interdisciplinar de la situación, diseño de una propuesta sometida a la conformidad de la unidad de convivencia y atenciones acordadas, que se mantienen mientras algún miembro las requiera."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 487bb0fb1e10755671377995e2da18804c808881db04c0c00f1e7d8344ec5b67
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/proceso-de-la-intervencion-familiar/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 95abf4af2ad923884d83d76ef83e80a80b9f6d8af7377fde95221e46cb618444
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los momentos de la intervención familiar, desde el primero hasta el último.
+          items:
+              - Inicio de la intervención, de oficio o a demanda
+              - Valoración interdisciplinar de la situación
+              - Diseño de una propuesta de intervención
+              - Conformidad de la unidad de convivencia con la propuesta
+              - Mantenimiento de las atenciones acordadas
+          explanation: Tras el inicio se valora la situación, con esa información se diseña la propuesta, que se somete a la conformidad de la unidad de convivencia, y después se mantienen las atenciones acordadas.
+    - id: cis-05/proceso-de-la-intervencion-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 6742defa36b77cc750bfc8b43e4e4fef95ef9d01c5a519cb6ca737b764eaa923
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Durante una intervención familiar, un miembro es derivado a una atención especializada, pero otro sigue necesitando apoyo. ¿Qué ocurre con las atenciones acordadas?
+          options:
+              - text: Se mantienen mientras algún miembro de la unidad de convivencia requiera atención
+                correct: true
+                explanation: La derivación de un miembro no pone fin a las atenciones si todavía hay quien las necesita.
+              - text: Finalizan en el momento en que se produce la derivación
+                correct: false
+                explanation: Las atenciones se mantienen aunque algún miembro sea derivado a una atención especializada.
+              - text: Se trasladan por completo al servicio especializado, junto con toda la familia
+                correct: false
+                explanation: La derivación puede afectar a alguno de los miembros, no obliga a trasladar toda la intervención.
+              - text: Se suspenden hasta que el miembro derivado termine su tratamiento
+                correct: false
+                explanation: "No se prevé ninguna suspensión: las atenciones continúan mientras alguien las requiera."
+    - id: cis-05/proceso-de-la-intervencion-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 487bb0fb1e10755671377995e2da18804c808881db04c0c00f1e7d8344ec5b67
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la intervención familiar, la propuesta diseñada por los profesionales se pone en marcha sin necesidad de que la unidad de convivencia esté de acuerdo.
+          correct: false
+          explanation: "Es falsa: la propuesta de intervención se somete a la unidad de convivencia para su conformidad."

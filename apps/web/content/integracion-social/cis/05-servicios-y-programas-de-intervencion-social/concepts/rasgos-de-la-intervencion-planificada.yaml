@@ -1,0 +1,76 @@
+id: cis-05/rasgos-de-la-intervencion-planificada
+section: cis-05/1
+order: 2
+name: Rasgos de la intervención planificada
+definition: "Son cinco: supone la incorporación e inserción social de la población excluida, busca cambiar una situación persiguiendo objetivos, implica acción, sucede en un tiempo previamente definido y secuenciado, y tiene unas fases que pautan su inicio y su fin."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 38d33f89c1db3be39b9ce21d4b3040e9dde5967ca2cce40a6be1f5872b954f24
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/rasgos-de-la-intervencion-planificada/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 499d4a8b5bd6b65d6cc210a298b33c4df3cd9b5a814ef6873f9d13e00b4c1e39
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto de una intervención planificada con lo que le corresponde.
+          pairs:
+              - left: Población excluida
+                right: Se busca su incorporación e inserción social
+              - left: Situación sobre la que se interviene
+                right: Se pretende cambiarla persiguiendo objetivos
+              - left: Tiempo en el que sucede
+                right: Está definido y secuenciado de antemano
+          explanation: Al estar planificada, la intervención tiene claro a quién quiere insertar, qué quiere cambiar y en qué tiempo lo hará.
+    - id: cis-05/rasgos-de-la-intervencion-planificada/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 38d33f89c1db3be39b9ce21d4b3040e9dde5967ca2cce40a6be1f5872b954f24
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas características corresponden a una intervención social planificada?
+          options:
+              - text: Supone llevar a cabo acciones
+                correct: true
+                explanation: La acción es uno de los rasgos comunes a las intervenciones planificadas.
+              - text: Se desarrolla en un tiempo fijado y secuenciado previamente
+                correct: true
+                explanation: El tiempo se define y se secuencia de antemano.
+              - text: Tiene fases que marcan cuándo empieza y cuándo termina
+                correct: true
+                explanation: El proceso de intervención supone unas fases que pautan el inicio y el fin.
+              - text: Mantiene una duración abierta, sin un final previsto
+                correct: false
+                explanation: Las fases pautan también el fin de la intervención, y el tiempo está definido.
+              - text: Se limita a estudiar la situación, sin actuar sobre ella
+                correct: false
+                explanation: La intervención supone acción y se hace con ánimo de cambiar una situación.
+    - id: cis-05/rasgos-de-la-intervencion-planificada/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 5b0bd0cf293c74bd303ae394a82aaa5c1ce215972a90814fc762754af4e12cf0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una intervención social planificada persigue la inserción de la población excluida, sea cual sea el motivo de su exclusión.
+          correct: true
+          explanation: "Es verdadera: la incorporación e inserción social se plantea independientemente de la causa que provoque la exclusión."

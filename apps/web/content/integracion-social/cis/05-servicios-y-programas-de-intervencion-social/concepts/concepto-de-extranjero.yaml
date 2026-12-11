@@ -1,0 +1,73 @@
+id: cis-05/concepto-de-extranjero
+section: cis-05/4.4
+order: 1
+name: Concepto de extranjero
+definition: Persona que carece de la nacionalidad española, sin perjuicio de lo establecido en leyes especiales y en los Tratados Internacionales en los que España sea parte.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 43
+    quote_sha256: 7cea14363c71d3dc1f326c69effeba6d6f33f96acd237914e44e1bc0330b3b2e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/concepto-de-extranjero/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 7cea14363c71d3dc1f326c69effeba6d6f33f96acd237914e44e1bc0330b3b2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el ordenamiento jurídico español, ¿qué criterio determina que una persona sea considerada extranjera?
+          options:
+              - text: Carecer de la nacionalidad española
+                correct: true
+                explanation: Es el criterio de la definición, sin perjuicio de las leyes especiales y los Tratados Internacionales.
+              - text: Haber entrado en España sin visado
+                correct: false
+                explanation: La definición no depende de la forma de entrada, sino de la nacionalidad.
+              - text: Proceder de un país que no pertenece a la Unión Europea
+                correct: false
+                explanation: La condición de extranjero depende de no tener la nacionalidad española, no de venir de fuera de la Unión Europea.
+              - text: Llevar poco tiempo residiendo en España
+                correct: false
+                explanation: El tiempo de residencia no forma parte de la definición.
+    - id: cis-05/concepto-de-extranjero/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 7cea14363c71d3dc1f326c69effeba6d6f33f96acd237914e44e1bc0330b3b2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona de otro país de la Unión Europea que no tenga la nacionalidad española entra en la definición jurídica de extranjero.
+          correct: true
+          explanation: "Es verdadera: la definición se basa en carecer de la nacionalidad española, sin perjuicio de lo que fijen las leyes especiales y los Tratados Internacionales."
+    - id: cis-05/concepto-de-extranjero/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 7cea14363c71d3dc1f326c69effeba6d6f33f96acd237914e44e1bc0330b3b2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Aunque una persona lleve años viviendo en España, si no tiene la {{1}} española, la ley la considera {{2}}, con las salvedades que fijen las normas especiales y los tratados.
+          gaps:
+              - nacionalidad
+              - extranjera
+          distractors:
+              - residencia
+              - comunitaria
+              - documentación
+          explanation: Lo que define a una persona extranjera es carecer de la nacionalidad española.

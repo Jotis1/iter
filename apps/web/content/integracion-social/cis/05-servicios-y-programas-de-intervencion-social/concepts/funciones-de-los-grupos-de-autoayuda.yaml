@@ -1,0 +1,70 @@
+id: cis-05/funciones-de-los-grupos-de-autoayuda
+section: cis-05/1.4
+order: 5
+name: Funciones de los grupos de autoayuda
+definition: "Son tres: el apoyo emocional, por el que las personas comparten experiencias y se sienten aceptadas, y quien lo da sabe acompañar y entender al otro; el apoyo instrumental o material, en el que se intercambian ayudas para resolver problemas prácticos y cotidianos; y el apoyo informacional, por el que reciben información y guía."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 9ea49e62bfc62707d163b355fa2f0c3508cdd8d71673c1fd638dc55431f9a265
+review:
+    verdict: approved
+    by: person
+activities:
+    - id: cis-05/funciones-de-los-grupos-de-autoayuda/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 8cd109d65b9bc01d8b958cf132d3394cfa7c578a2acd18b616bd431c28d007a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un grupo de autoayuda, una persona recién llegada recibe orientación e información sobre cómo afrontar su situación. ¿Qué función se está cumpliendo?
+          options:
+              - text: Función de apoyo instrumental o material
+                correct: false
+                explanation: Esta función consiste en intercambiar ayudas para resolver problemas prácticos y cotidianos.
+              - text: Función de apoyo informacional
+                correct: true
+                explanation: Esta función consiste en que los miembros reciben información y guía.
+              - text: Función de liderazgo profesional
+                correct: false
+                explanation: No es una de las funciones de estos grupos, y el profesional no debe liderarlos.
+    - id: cis-05/funciones-de-los-grupos-de-autoayuda/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 208e39a0dbd93c74e0136c404feb74b1296f6c905915e6e043c4219ff26cd231
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La función de apoyo emocional de un grupo de autoayuda consiste en intercambiar ayudas materiales para resolver problemas cotidianos.
+          correct: false
+          explanation: "Es falsa: el apoyo emocional consiste en compartir experiencias y sentirse aceptado. El intercambio de ayudas prácticas es propio del apoyo instrumental o material."
+    - id: cis-05/funciones-de-los-grupos-de-autoayuda/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 298198b25922764c42a7634c57ad3b85e4a552b76d238a7ed70f85d197a66a2f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando los miembros de un grupo de autoayuda se echan una mano para solventar dificultades {{1}} del día a día, ejercen la función de apoyo {{2}}.
+          gaps:
+              - prácticas
+              - instrumental
+          distractors:
+              - teóricas
+              - emocional
+              - informacional
+          explanation: La función de apoyo instrumental o material se basa en intercambiar ayudas para resolver problemas prácticos y cotidianos.

@@ -1,0 +1,72 @@
+id: cis-05/prestacion-basica-de-informacion-y-orientacion
+section: cis-05/1.1
+order: 5
+name: Prestación Básica de Información y Orientación
+definition: "Primera de las intervenciones comunitarias: conjunto de medidas que facilitan al ciudadano y a la comunidad el conocimiento y acceso a los recursos sociales. Tiene dos objetivos: garantizar el acceso a los recursos básicos y proveer datos para la planificación, programación y evaluación del Sistema."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 45106f53b60fe15f489910ac11c6c8d894061471f234b241a07cccdce4fd8e77
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/prestacion-basica-de-informacion-y-orientacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: dddb02c9c1e2b490692acb4978257a3939f697ccb0c7115be6f87b5d38138d87
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles son los objetivos básicos de la Prestación Básica de Información y Orientación?
+          options:
+              - text: Garantizar el acceso a los recursos básicos
+                correct: true
+                explanation: Es el primero de sus dos objetivos básicos.
+              - text: Aportar datos para mejorar la planificación, programación y evaluación del Sistema
+                correct: true
+                explanation: Es el segundo de sus dos objetivos básicos.
+              - text: Conceder ayudas económicas a las familias con menores
+                correct: false
+                explanation: Sus objetivos se refieren al acceso a los recursos y a la aportación de datos, no a conceder ayudas.
+              - text: Resolver los conflictos internos de los grupos mediante técnicas grupales
+                correct: false
+                explanation: Eso corresponde a la intervención grupal, no a esta prestación.
+    - id: cis-05/prestacion-basica-de-informacion-y-orientacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 198d5198b7482781886537641f0e2ee7c5b75b931680536e4b429b0b1379cef5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Prestación Básica de Información y Orientación atiende solo a ciudadanos particulares y deja fuera a la comunidad en su conjunto.
+          correct: false
+          explanation: "Es falso: facilita el conocimiento y acceso a los recursos sociales al ciudadano y también a la comunidad en general."
+    - id: cis-05/prestacion-basica-de-informacion-y-orientacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 7e275c967b0112f8be9b0a3702869a04ad60edc92fcf2335ff50aee1b6abb1f6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Esta prestación acerca los recursos sociales mediante una relación de ayuda {{1}}, con la finalidad de asegurar los {{2}} sociales de quien la recibe.
+          gaps:
+              - profesional
+              - derechos
+          distractors:
+              - informal
+              - deberes
+          explanation: El acceso a los recursos se da en una relación de ayuda profesional, al objeto de garantizar los derechos sociales.

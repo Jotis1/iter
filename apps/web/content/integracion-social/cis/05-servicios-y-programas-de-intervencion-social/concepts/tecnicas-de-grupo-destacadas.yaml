@@ -1,0 +1,77 @@
+id: cis-05/tecnicas-de-grupo-destacadas
+section: cis-05/1.2
+order: 2
+name: Técnicas de grupo destacadas
+definition: "Entre las técnicas de grupo se destacan cinco: asamblea (aportaciones colectivas sin que nadie monopolice), debate (dos especialistas dialogan ante un grupo), mesa redonda (varios expertos exponen su punto de vista), sociodrama (se representan situaciones adoptando roles) y sociograma (visualiza las conexiones entre miembros o grupos)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: de71379cd6a8cf2cb2546275ba746da81e3420c475371d2104181fc09e736501
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/tecnicas-de-grupo-destacadas/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 6adaabef57b1995868d9a35d7fb4b71b7e2dbf5a8ff95b7e15a24a40a8b7b230
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada técnica de grupo con su descripción.
+          pairs:
+              - left: Asamblea
+                right: Los participantes aportan para elaborar análisis y propuestas colectivas, sin que nadie monopolice.
+              - left: Debate
+                right: Dos personas especializadas dialogan ante un grupo sobre un tema establecido.
+              - left: Mesa redonda
+                right: Varios expertos dialogan y cada uno expone su punto de vista.
+              - left: Sociodrama
+                right: El grupo escoge roles y representa una situación de la vida cotidiana.
+              - left: Sociograma
+                right: Instrumento que permite visualizar las conexiones entre miembros o grupos.
+          explanation: "Cada técnica se distingue por quién interviene y cómo: todo el grupo, dos especialistas, varios expertos, la representación de roles o el trazado de relaciones."
+    - id: cis-05/tecnicas-de-grupo-destacadas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 7ac9dcb06af91a4dc551c6a5aa83e1329bd9186880fc3c6b3dde2671f06fedc9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Se quiere que los miembros de un grupo experimenten lo que siente otra persona representando una escena cotidiana. ¿Qué técnica es la más adecuada?
+          options:
+              - text: Sociodrama
+                correct: true
+                explanation: "Es correcta: al representar la escena, los participantes se colocan en la situación de otro, experimentan sentimientos y comprenden."
+              - text: Sociograma
+                correct: false
+                explanation: "Es incorrecta: sirve para visualizar las conexiones entre miembros o grupos, no para representar escenas."
+              - text: Mesa redonda
+                correct: false
+                explanation: "Es incorrecta: consiste en que varios expertos expongan su opinión sobre un tema."
+              - text: Asamblea
+                correct: false
+                explanation: "Es incorrecta: busca aportaciones para hacer análisis colectivos y propuestas, sin representación de roles."
+    - id: cis-05/tecnicas-de-grupo-destacadas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: a495625aec194ebf2a8421f6ad78834543bbd44dfa5fdc71012382cff9e50d06
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El sociograma ayuda a detectar a las personas aisladas de un contexto y las alianzas que existen o que conviene promover.
+          correct: true
+          explanation: "Es verdadera: al trazar las conexiones entre miembros o grupos, permite percibir aislamientos y alianzas, y decidir con quién trabajar."

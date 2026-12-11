@@ -1,0 +1,75 @@
+id: cis-05/programa-de-intervencion-con-poblacion-gitana
+section: cis-05/2.3
+order: 4
+name: Programa de intervención con población gitana
+definition: Programa para minorías étnicas, especialmente población gitana, con actuaciones de apoyo social y escolar, mejora de hábitos sanitarios e higiénicos y búsqueda de empleo. Busca paliar las desigualdades añadidas de este colectivo y se organiza mediante planes individuales de intervención.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 70c6ac50b516dbb0366e7c485b41d9180cf006cbdec0bf3ae68ed1a90715a3eb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programa-de-intervencion-con-poblacion-gitana/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 70c6ac50b516dbb0366e7c485b41d9180cf006cbdec0bf3ae68ed1a90715a3eb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes afirmaciones describen correctamente el programa de intervención con minorías étnicas, especialmente con población gitana?
+          options:
+              - text: Incluye actuaciones de apoyo tanto en el plano social como en el escolar.
+                correct: true
+                explanation: El programa se implanta para desarrollar, entre otras, actuaciones de apoyo social y escolar.
+              - text: Trabaja la mejora de los hábitos de salud e higiene, además de la búsqueda de empleo.
+                correct: true
+                explanation: Ambas líneas de actuación forman parte del programa.
+              - text: Se limita a la inserción laboral y deja la escuela y la salud fuera de sus actuaciones.
+                correct: false
+                explanation: "La búsqueda de empleo es solo una de sus actuaciones: también abarca el apoyo escolar y la mejora de hábitos sanitarios e higiénicos."
+              - text: Aplica un mismo plan colectivo a toda la comunidad, sin apoyos personalizados.
+                correct: false
+                explanation: Las actuaciones se organizan mediante planes individuales de intervención, que integran los apoyos personales adecuados.
+              - text: Descarta las medidas de discriminación positiva para tratar a este colectivo igual que al resto.
+                correct: false
+                explanation: El diseño de estas intervenciones contempla actuaciones complementarias o de discriminación positiva para favorecer la normalización.
+    - id: cis-05/programa-de-intervencion-con-poblacion-gitana/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 399f2375dc6d3be860be1a3b71fca2b307464bff78c781b15f42dd0c5fa4c1c6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El programa dirigido a la población gitana aplica un único plan idéntico para toda la comunidad, sin apoyos adaptados a cada persona.
+          correct: false
+          explanation: "Falsa: las actuaciones se organizan en planes individuales de intervención, con los apoyos psicosociales y socioeducativos adecuados."
+    - id: cis-05/programa-de-intervencion-con-poblacion-gitana/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 77001dcbe69bcdf93ca8885018488a6b7aeaf77d0bd3dbdac9df7709a6a5b177
+      review:
+          verdict: approved
+          by: person
+      data:
+          text: Al intervenir con la población gitana, las actuaciones de apoyo social y escolar, de salud y de empleo buscan reducir las {{1}} que este colectivo sufre de forma añadida por factores estructurales y de marginación.
+          gaps:
+              - desigualdades
+          distractors:
+              - diferencias
+              - demandas
+              - tensiones
+          explanation: Según el material, el programa pretende paliar las desigualdades añadidas que sufre la población gitana por condiciones estructurales y de marginación.

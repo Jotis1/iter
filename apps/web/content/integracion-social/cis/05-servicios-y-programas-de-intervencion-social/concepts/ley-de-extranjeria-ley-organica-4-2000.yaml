@@ -1,0 +1,72 @@
+id: cis-05/ley-de-extranjeria-ley-organica-4-2000
+section: cis-05/4.4
+order: 3
+name: Ley de Extranjería (Ley Orgánica 4/2000)
+definition: "Norma española que regula la entrada y estancia de los extranjeros extracomunitarios y sus derechos y libertades. Tiene cinco títulos: el Preliminar (disposiciones generales), derechos y libertades, régimen jurídico, infracciones y procedimiento sancionador, y coordinación de los poderes públicos."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 43
+    quote_sha256: f639233b82a786e2118019e9382ba719e669d65d90dbed1108c699e765cc71b9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ley-de-extranjeria-ley-organica-4-2000/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: f639233b82a786e2118019e9382ba719e669d65d90dbed1108c699e765cc71b9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué materias regula la Ley de Extranjería (Ley Orgánica 4/2000)?
+          options:
+              - text: La entrada y estancia en España de extranjeros de fuera de la Unión Europea
+                correct: true
+                explanation: Es la norma española que regula la entrada y estancia de los extranjeros extracomunitarios.
+              - text: Los derechos y libertades que se reconocen a los extranjeros extracomunitarios
+                correct: true
+                explanation: Además de la entrada y la estancia, la ley regula los derechos y libertades que se les reconocen.
+              - text: La entrada y estancia en España de ciudadanos de otros países de la Unión Europea
+                correct: false
+                explanation: La ley se refiere a la entrada y estancia de los extranjeros extracomunitarios, es decir, de fuera de la Unión Europea.
+              - text: La supresión de los controles de personas en las fronteras entre países de la Unión Europea
+                correct: false
+                explanation: Eso corresponde al Acuerdo de Schengen, no a la Ley de Extranjería.
+    - id: cis-05/ley-de-extranjeria-ley-organica-4-2000/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 5a0b94c1b133c65d30f41329177f030df6ce27a7aaef74d2d3676fdb2707409f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley Orgánica 4/2000 sobre derechos y libertades de los extranjeros se mantiene tal como se aprobó, sin modificaciones posteriores.
+          correct: false
+          explanation: "Es falsa: ha sido modificada por las Leyes Orgánicas 8/2000, 14/2003 y 2/2009, y por el Real Decreto 557/2011."
+    - id: cis-05/ley-de-extranjeria-ley-organica-4-2000/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: f639233b82a786e2118019e9382ba719e669d65d90dbed1108c699e765cc71b9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Ley de Extranjería fija las normas de {{1}} y permanencia en España para las personas extranjeras {{2}}, y les reconoce una serie de derechos y libertades.
+          gaps:
+              - entrada
+              - extracomunitarias
+          distractors:
+              - nacionalidad
+              - comunitarias
+          explanation: La Ley Orgánica 4/2000 regula la entrada y estancia en el territorio español de los extranjeros extracomunitarios, es decir, de fuera de la Unión Europea, así como los derechos y libertades que se les reconocen.

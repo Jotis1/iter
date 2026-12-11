@@ -1,0 +1,75 @@
+id: cis-05/areas-de-necesidades-familiares
+section: cis-05/2.2
+order: 3
+name: Áreas de necesidades familiares
+definition: "Son cuatro las áreas en las que se consideran las necesidades de la familia: salud, económica, educativa y social."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: a13cee99e9be66e5d3fcaa08a9483ee8771e791017060080d1560e5da1cb15ba
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/areas-de-necesidades-familiares/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 08015159ea6c2b8d85fc709b0eae0ddfc68106a0c1f1f6756ea4089fe81cbab3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada área de necesidades con la carencia que le corresponde.
+          pairs:
+              - left: Área de salud
+                right: Poca conciencia sobre la alimentación, la higiene o la prevención de enfermedades
+              - left: Área económica
+                right: Dificultad para gestionar la autonomía económica o acceder a una vivienda digna
+              - left: Área educativa
+                right: Escasa valoración de la formación para el desarrollo personal y profesional
+              - left: Área social
+                right: Problemas para convivir en la familia y relacionarse con la comunidad
+          explanation: Cada área agrupa un tipo de ausencia o insuficiencia de conocimientos, capacidades o predisposición.
+    - id: cis-05/areas-de-necesidades-familiares/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: a13cee99e9be66e5d3fcaa08a9483ee8771e791017060080d1560e5da1cb15ba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una familia no sabe administrar sus ingresos y no logra acceder a una vivienda digna. En la valoración de necesidades familiares, ¿en qué área se sitúa esta carencia?
+          options:
+              - text: Área económica
+                correct: true
+                explanation: Incluye la gestión de la autonomía económica y el acceso a una vivienda digna y a los equipamientos básicos.
+              - text: Área social
+                correct: false
+                explanation: El área social se refiere a la convivencia, la relación con la comunidad y las conductas que generan conflictos.
+              - text: Área educativa
+                correct: false
+                explanation: El área educativa trata de la importancia de la formación en el desarrollo personal y profesional.
+              - text: Área de salud
+                correct: false
+                explanation: El área de salud se refiere a la educación para la salud.
+    - id: cis-05/areas-de-necesidades-familiares/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: aade2a71ef3862047d7dc06144b8f73ed6d94375beddd090b56337490b90ed42
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las conductas que generan conflictos y las dificultades para relacionarse con la comunidad se consideran necesidades del área social.
+          correct: true
+          explanation: "Es verdadera: el área social abarca la convivencia familiar, la relación con la comunidad y las conductas que generan conflictos."

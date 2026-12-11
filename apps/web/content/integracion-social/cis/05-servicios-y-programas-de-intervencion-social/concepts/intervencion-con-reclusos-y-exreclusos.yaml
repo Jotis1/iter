@@ -1,0 +1,73 @@
+id: cis-05/intervencion-con-reclusos-y-exreclusos
+section: cis-05/2.6
+order: 2
+name: Intervención con reclusos y exreclusos
+definition: Intervención que contempla siete tipos de actividades (terapéutico-asistenciales, formativas, educativas, laborales, socioculturales, recreativas y deportivas) para la promoción y el crecimiento personal y la mejora de las capacidades y habilidades sociales y laborales.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: cd2c7aa299fddac9adc315bc42b4945ebe9696fe79ec66e2797a242986e40614
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/intervencion-con-reclusos-y-exreclusos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: b117955eb78b8a50e90c06a7db039fb59f9ed07d6c8cab3f2422ce7818e83dca
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué planteamiento corresponde a la intervención con personas reclusas o exreclusas?
+          options:
+              - text: Combinar actividades de distinto tipo para el crecimiento personal y la mejora de habilidades sociales y laborales
+                correct: true
+                explanation: Se contemplan actividades terapéuticas, formativas, laborales, deportivas y otras con ese fin.
+              - text: Ofrecer únicamente formación para el empleo
+                correct: false
+                explanation: "Lo laboral es solo una parte: también hay actividades terapéuticas, educativas, socioculturales, recreativas y deportivas."
+              - text: Centrarse solo en el tratamiento terapéutico
+                correct: false
+                explanation: Las actividades terapéutico-asistenciales se acompañan de otras muchas.
+              - text: Reservar las actividades recreativas y deportivas para otros colectivos
+                correct: false
+                explanation: Las actividades recreativas y deportivas forman parte de esta intervención.
+    - id: cis-05/intervencion-con-reclusos-y-exreclusos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 9b8495215b77b29e7d066b2ce55cb61847dfc4701d9836313db154655b0439bc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Entre los programas para este colectivo los hay dirigidos al cumplimiento de medidas alternativas a la prisión.
+          correct: true
+          explanation: El material incluye estos programas, junto con otros de atención a reclusos e inserción de exreclusos.
+    - id: cis-05/intervencion-con-reclusos-y-exreclusos/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: cd2c7aa299fddac9adc315bc42b4945ebe9696fe79ec66e2797a242986e40614
+      review:
+          verdict: approved
+          by: person
+      data:
+          text: Con las personas reclusas o exreclusas, las actividades de intervención buscan promoverlas y favorecer su {{1}} personal, además de mejorar sus capacidades y {{2}} sociales y laborales.
+          gaps:
+              - crecimiento
+              - habilidades
+          distractors:
+              - control
+              - rutinas
+              - expectativas
+          explanation: Según el material, las actividades con reclusos y exreclusos se orientan a su promoción y crecimiento personal y a la mejora de sus capacidades y habilidades sociales y laborales.

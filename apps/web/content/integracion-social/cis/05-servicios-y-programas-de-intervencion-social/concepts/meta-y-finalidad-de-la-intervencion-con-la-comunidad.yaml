@@ -1,0 +1,73 @@
+id: cis-05/meta-y-finalidad-de-la-intervencion-con-la-comunidad
+section: cis-05/1.1
+order: 2
+name: Meta y finalidad de la intervención con la comunidad
+definition: Su meta es incrementar el bienestar social y mejorar la calidad de vida de los ciudadanos, promoviendo que la propia comunidad sepa analizar sus problemas y generar recursos para superarlos. Una de sus finalidades más importantes es la prevención, focalizada en grupos de riesgo.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: d9d01895a5eb19def0055b1ee1a1977ac2a8190a3690def802ac4374458d86d9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/meta-y-finalidad-de-la-intervencion-con-la-comunidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 5340e43c30167b879ba55527a2e3419987dda90fe98566419b6e82c7f2ec5bcd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué pretende la intervención con la comunidad?
+          options:
+              - text: Incrementar el bienestar social y mejorar la calidad de vida de los ciudadanos
+                correct: true
+                explanation: Es la meta que se plantea la intervención con la comunidad.
+              - text: Promover que la propia comunidad sea competente para analizar sus problemas y superarlos
+                correct: true
+                explanation: La meta se persigue promoviendo la competencia de la comunidad para analizar sus problemas y generar estrategias o recursos para superarlos.
+              - text: Que los técnicos resuelvan los problemas sin que la comunidad tenga que implicarse
+                correct: false
+                explanation: "Ocurre lo contrario: se busca promover la competencia y la participación de la propia comunidad."
+              - text: Actuar únicamente cuando los problemas ya han aparecido
+                correct: false
+                explanation: Una de las finalidades más importantes de la intervención con la comunidad es precisamente la prevención.
+    - id: cis-05/meta-y-finalidad-de-la-intervencion-con-la-comunidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: b16999ab313f5acae34beaf99a008ff767267eed27727b24e5bfc21e05fad471
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Anticiparse a los problemas, prestando atención a los grupos de riesgo, es una de las finalidades destacadas de la intervención comunitaria.
+          correct: true
+          explanation: "Es verdadero: la prevención focalizada en grupos de riesgo es una de sus finalidades más importantes."
+    - id: cis-05/meta-y-finalidad-de-la-intervencion-con-la-comunidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: d9d01895a5eb19def0055b1ee1a1977ac2a8190a3690def802ac4374458d86d9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando la intervención comunitaria busca la {{1}}, dirige su atención a los grupos de {{2}}.
+          gaps:
+              - prevención
+              - riesgo
+          distractors:
+              - rehabilitación
+              - presión
+              - poder
+          explanation: La prevención, una de las finalidades más importantes, se focaliza en los grupos de riesgo.

@@ -1,0 +1,67 @@
+id: cis-05/esquema-de-diseno-y-planificacion
+section: cis-05/2
+order: 4
+name: Esquema de diseño y planificación
+definition: "Estructura de toda intervención social en tres fases: inicial (selección del caso, necesidades, datos y objetivos), de ejecución (punto de partida, diseño y aplicación del programa) y de valoración (evaluación, conclusiones e informe)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: 633005002e14a771109cf65da934c4c14973d2064204aba5022802955c2240aa
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/esquema-de-diseno-y-planificacion/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 633005002e14a771109cf65da934c4c14973d2064204aba5022802955c2240aa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena estos pasos de las fases de ejecución y de valoración, desde el primero que se realiza hasta el último.
+          items:
+              - Establecer el punto de partida
+              - Diseñar el programa
+              - Aplicar el programa
+              - Evaluar el programa
+              - Elaborar el informe
+          explanation: En la ejecución se parte de un punto inicial, se diseña y se aplica el programa. Después, en la valoración, se evalúa y se elabora el informe.
+    - id: cis-05/esquema-de-diseno-y-planificacion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 633005002e14a771109cf65da934c4c14973d2064204aba5022802955c2240aa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada fase con las tareas que incluye.
+          pairs:
+              - left: Fase inicial
+                right: Selección del caso, determinación de necesidades, datos y objetivos
+              - left: Fase de ejecución
+                right: Punto de partida, diseño y aplicación del programa
+              - left: Fase de valoración
+                right: Evaluación, conclusiones finales e informe
+          explanation: El esquema avanza desde el análisis del caso, pasa por la puesta en marcha del programa y termina con su evaluación.
+    - id: cis-05/esquema-de-diseno-y-planificacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: d4a24aca1eaf502054b17e88e920690e38e4d412a0bee6eb3787252495649ec3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una intervención social, la determinación de necesidades y la fijación de objetivos se dejan para la fase de valoración, una vez aplicado el programa.
+          correct: false
+          explanation: "Es falso: determinar las necesidades y fijar los objetivos son tareas de la fase inicial."

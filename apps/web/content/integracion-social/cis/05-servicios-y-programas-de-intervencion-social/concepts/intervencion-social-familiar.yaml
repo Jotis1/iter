@@ -1,0 +1,73 @@
+id: cis-05/intervencion-social-familiar
+section: cis-05/1.3
+order: 1
+name: Intervención social familiar
+definition: Intervención que busca mejorar alguna de las condiciones de los miembros de una familia, movilizando elementos personales, relacionales y externos. Puede realizarse con uno o varios miembros, sin perder la visión de todo el grupo, cuando hay disfunciones en la dinámica familiar u obstáculos por falta de recursos en el medio.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 59c5d783bbfe5c75bb716708f93174f64bc9675f67f09559d133b2612a05c144
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/intervencion-social-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 22f05146db1079eb73689c3404c624fa82f692a0859aea8b3ad7b7044fa74e72
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué situaciones debe realizarse una intervención social familiar?
+          options:
+              - text: Cuando se producen disfunciones en la dinámica familiar
+                correct: true
+                explanation: Es una de las dos situaciones en las que se indica que debe intervenirse.
+              - text: Cuando la familia encuentra obstáculos por falta de recursos en el medio
+                correct: true
+                explanation: "Es la otra situación señalada: las dificultades pueden venir de la falta de recursos del entorno."
+              - text: Solo cuando todos los miembros presentan el mismo problema
+                correct: false
+                explanation: La problemática puede afectar a todos o solo a algunos de sus miembros.
+              - text: Solo cuando las dificultades se originan dentro de la propia familia
+                correct: false
+                explanation: También se interviene ante obstáculos que vienen de la falta de recursos en el medio.
+    - id: cis-05/intervencion-social-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 5cee5514986702cc7337c64eff41be2b6e1ff5b314209af6eebbefc02a63d986
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la intervención familiar se puede actuar con un solo miembro de la familia, siempre que se mantenga la visión de todo el grupo.
+          correct: true
+          explanation: La intervención se realiza con uno o varios miembros, pero sin perder la referencia de la unidad convivencial.
+    - id: cis-05/intervencion-social-familiar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 7c7ad2740a576aa819f2cc7396360e634744211e91c41b1366933a14f8d4edc8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para mejorar la situación de una familia hay que poner en marcha elementos personales y {{1}}, como las actitudes, y también elementos {{2}}, como los servicios.
+          gaps:
+              - relacionales
+              - externos
+          distractors:
+              - hereditarios
+              - judiciales
+              - abstractos
+          explanation: "La mejora implica movilizar elementos personales y relacionales, así como elementos externos: recursos materiales, técnicos y servicios."

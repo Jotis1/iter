@@ -1,0 +1,73 @@
+id: cis-05/intervencion-con-personas-sin-techo
+section: cis-05/2.6
+order: 1
+name: Intervención con personas "sin techo"
+definition: "Programas para personas sin hogar con cuatro grandes propósitos: favorecer la relación interpersonal y analizar su situación desde la acogida y la escucha; facilitar herramientas para buscar soluciones y adquirir o recuperar hábitos sociales y laborales; cubrir las necesidades básicas durante la estancia en el centro; y sensibilizar a la sociedad."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: e5b332d915a6b38fe8987e181294489b9b9a126c29c264a5975b83c089c32129
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/intervencion-con-personas-sin-techo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 0567a09a43b1ecb3527e0993128c601def651c7397c69ae6bb55d58085cd99ae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos son propósitos de los programas de intervención para personas "sin techo"?
+          options:
+              - text: Ayudar a adquirir o recuperar hábitos sociales y laborales
+                correct: true
+                explanation: "Es uno de los fines: iniciar la adquisición o recuperación de estos hábitos."
+              - text: Cubrir las necesidades básicas durante la estancia en el centro
+                correct: true
+                explanation: Los programas atienden las necesidades básicas mientras la persona está en el centro.
+              - text: Sensibilizar a la sociedad
+                correct: true
+                explanation: La intervención no se dirige solo a la persona, también busca sensibilizar a la sociedad.
+              - text: Resolver el problema por la persona, sin que ella busque soluciones
+                correct: false
+                explanation: Lo que se pretende es facilitar herramientas para que se emprenda la búsqueda de soluciones.
+    - id: cis-05/intervencion-con-personas-sin-techo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 66d1bb5302de7ac3dce41309935d02ee695b328e394fad9b8936a8a244ab56be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los servicios para personas sin hogar se limitan a dar comida y cama, y dejan fuera todo lo relacionado con el empleo.
+          correct: false
+          explanation: Además de las necesidades básicas y el alojamiento, ofrecen otros servicios, como trabajo social y apoyo a la búsqueda de empleo.
+    - id: cis-05/intervencion-con-personas-sin-techo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 0567a09a43b1ecb3527e0993128c601def651c7397c69ae6bb55d58085cd99ae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: 'Un programa para personas "sin techo" no se limita a darles comida y alojamiento: busca que inicien la adquisición o recuperación de {{1}} sociales y laborales, y también se propone sensibilizar a la {{2}}.'
+          gaps:
+              - hábitos
+              - sociedad
+          distractors:
+              - subsidios
+              - derechos
+              - familia
+          explanation: Además de cubrir las necesidades básicas mientras la persona está en el centro, estos programas buscan que adquiera o recupere hábitos sociales y laborales. Su acción no se dirige solo al usuario, porque también pretenden sensibilizar a la sociedad.

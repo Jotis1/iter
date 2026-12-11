@@ -1,0 +1,73 @@
+id: cis-05/intervencion-grupal
+section: cis-05/1.2
+order: 1
+name: Intervención grupal
+definition: Intervención con un conjunto de personas que comparten rasgos, intereses, motivaciones o cultura. Busca conocer su realidad mediante técnicas de investigación social y, como fin último, dinamizar su funcionamiento y resolver los conflictos intragrupales con técnicas de grupo.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: 60537deb30103d5f9e685ecdd34a6fd63ad8b341117fd1eef9590da0d7d0dfaa
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/intervencion-grupal/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 551067b6f62d166631342d671955f6e027f9bb1b00772981a2e98fee79348170
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes afirmaciones describen la intervención grupal?
+          options:
+              - text: Se realiza con personas que comparten rasgos, intereses o motivaciones.
+                correct: true
+                explanation: "Es correcta: el grupo se define por lo que sus miembros tienen en común."
+              - text: Utiliza técnicas de investigación social para conocer las necesidades del grupo.
+                correct: true
+                explanation: "Es correcta: conocer rasgos, problemas, necesidades e intereses es su tarea principal, y se hace con estas técnicas."
+              - text: Se centra en una sola persona y en las relaciones con su contexto.
+                correct: false
+                explanation: "Es incorrecta: eso corresponde a la intervención individual, no a la grupal."
+              - text: Evita abordar los conflictos que surgen entre los miembros del grupo.
+                correct: false
+                explanation: "Es incorrecta: resolver los conflictos intragrupales forma parte de su fin último."
+    - id: cis-05/intervencion-grupal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 797441297da6b39683d5b1266bb1ee998b29be686a5109c528b8e0613036f26f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la intervención grupal, el diagnóstico de la realidad del grupo es la meta final, sin que se pretenda actuar después sobre su funcionamiento.
+          correct: false
+          explanation: "Es falsa: el estudio y el diagnóstico tienen como fin último dinamizar el funcionamiento del grupo y resolver sus conflictos internos."
+    - id: cis-05/intervencion-grupal/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 797441297da6b39683d5b1266bb1ee998b29be686a5109c528b8e0613036f26f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La intervención grupal estudia la realidad del grupo con el propósito final de {{1}} su funcionamiento y resolver los conflictos {{2}}.
+          gaps:
+              - dinamizar
+              - intragrupales
+          distractors:
+              - supervisar
+              - intrafamiliares
+              - institucionales
+          explanation: El fin último es dinamizar el funcionamiento del grupo y resolver los conflictos intragrupales, es decir, los que se dan dentro del propio grupo.

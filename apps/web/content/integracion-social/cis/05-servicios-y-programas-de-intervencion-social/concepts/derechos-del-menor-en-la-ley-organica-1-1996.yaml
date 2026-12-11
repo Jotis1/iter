@@ -1,0 +1,76 @@
+id: cis-05/derechos-del-menor-en-la-ley-organica-1-1996
+section: cis-05/4.2
+order: 3
+name: Derechos del menor en la Ley Orgánica 1/1996
+definition: "El Título I recoge una serie amplia de derechos, entre ellos seis en los artículos 4 a 9: honor, intimidad y propia imagen; información; libertad ideológica; participación, asociación y reunión; libertad de expresión; y derecho a ser oído."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 37
+    quote_sha256: deca6b29143f883f33a4ebfd0ef5a290d5af22e474bf10a1d87191ab046e04fb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/derechos-del-menor-en-la-ley-organica-1-1996/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: deca6b29143f883f33a4ebfd0ef5a290d5af22e474bf10a1d87191ab046e04fb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la Ley Orgánica 1/1996, de Protección Jurídica del Menor, ¿qué afirmaciones sobre los derechos de los menores son correctas?
+          options:
+              - text: Tienen derecho a ser oídos
+                correct: true
+                explanation: El Título I lo recoge en el artículo 9.
+              - text: Tienen derecho de participación, asociación y reunión
+                correct: true
+                explanation: El Título I lo recoge en el artículo 7.
+              - text: Tienen derecho a la libertad de expresión
+                correct: true
+                explanation: El Título I lo recoge en el artículo 8.
+              - text: Son titulares de derechos, pero solo pueden empezar a ejercerlos al alcanzar la mayoría de edad
+                correct: false
+                explanation: La ley reconoce a los menores una capacidad progresiva para ejercer sus derechos, sin esperar a la mayoría de edad.
+              - text: Se les considera sujetos pasivos, cuya protección consiste en que los adultos decidan por ellos
+                correct: false
+                explanation: La Exposición de Motivos señala que el menor ya no se considera un sujeto pasivo.
+    - id: cis-05/derechos-del-menor-en-la-ley-organica-1-1996/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: deca6b29143f883f33a4ebfd0ef5a290d5af22e474bf10a1d87191ab046e04fb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada artículo de la Ley Orgánica 1/1996 con el derecho que trata.
+          pairs:
+              - left: Artículo 7
+                right: Participación, asociación y reunión
+              - left: Artículo 8
+                right: Libertad de expresión
+              - left: Artículo 9
+                right: Ser oído
+          explanation: Los tres artículos forman parte del Título I y reconocen derechos ligados a que el menor participe y se exprese.
+    - id: cis-05/derechos-del-menor-en-la-ley-organica-1-1996/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: a75b38c999fcafbde0d792207c92980e7a4305026f7ab515e641d8bb6d01544e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley Orgánica 1/1996 reconoce al menor el derecho a la información, pero le niega el derecho de asociación y reunión.
+          correct: false
+          explanation: El artículo 7 recoge expresamente el derecho de participación, asociación y reunión.
