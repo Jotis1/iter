@@ -53,23 +53,21 @@ activities:
           explanation: Además de informar y orientar, incluye programar y organizar acciones formativas e intermediar, entre otras acciones.
     - id: is-01/competencia-general-de-los-profesionales-de-la-insercion/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 59
           quote_sha256: 3c2eed90bcce5e094d0721060e7dd8093475c9dfbebf1426f1a6efd387470f30
       review:
-          verdict: rejected
-          reasons:
-              - "La cita no contiene lo que hace correctas las respuestas: solo enumera las acciones de la competencia general."
-              - La cita no dice que la prospección estudie las empresas y los yacimientos de empleo, ni que la intermediación conecte ofertas y demandantes. Eso está en otras páginas (66 y 68).
+          verdict: approved
+          by: person
       data:
-          text: Como parte de su competencia general, quien trabaja en inserción sociolaboral realiza acciones de {{1}} cuando estudia las necesidades de las empresas del entorno y explora nuevos yacimientos de empleo, y de {{2}} cuando pone en contacto las ofertas de trabajo con las personas que buscan empleo.
+          text: Una técnica de inserción sociolaboral pasa la semana informando y asesorando a personas usuarias, organizando acciones formativas, intermediando y haciendo {{1}} de empresas. Todo ello forma parte de su competencia general, que busca mejorar las posibilidades de acceso al mercado {{2}} de esas personas.
           gaps:
               - prospección
-              - intermediación
+              - laboral
           distractors:
-              - orientación
-              - formación
-              - evaluación
-          explanation: La prospección se dirige a conocer las empresas y los yacimientos de empleo del territorio, y la intermediación media entre las ofertas y los demandantes. La orientación, la formación y la evaluación también son tareas de estos profesionales, pero no consisten en lo que describe el texto.
+              - inspección
+              - contratación
+              - educativo
+          explanation: La competencia general de estos profesionales incluye informar, asesorar, orientar, organizar acciones formativas, desarrollar competencias, evaluar, intermediar y realizar acciones de prospección, con el objetivo de mejorar el acceso de las personas usuarias al mercado laboral.

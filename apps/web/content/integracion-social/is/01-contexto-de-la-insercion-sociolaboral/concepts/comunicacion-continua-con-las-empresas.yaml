@@ -53,16 +53,14 @@ activities:
           explanation: "Es falso: no se debe dejar de lado el reconocimiento social a las empresas que trabajan en la inserción de personas en situación de vulnerabilidad o exclusión."
     - id: is-01/comunicacion-continua-con-las-empresas/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 29
-          quote_sha256: 3163864448ae46d4a9b359374060b989df2d2d0c19209916ffdc1a699e752e25
+          quote_sha256: 75e8fd5856611854ee79d91cab3c49874fda0726ce07241f768bc32f090aee9e
       review:
-          verdict: rejected
-          reasons:
-              - "La cita está cortada a media idea: termina en «a las empresas» y omite «que trabajan en el proceso de inserción de personas en situación de vulnerabilidad y/o de exclusión»."
-              - "La cita no respalda la condición que afirma el texto: que el reconocimiento social es para las empresas que ayudan a insertar a personas vulnerables o excluidas. Tal como está cortada, parece referirse a todas las empresas."
+          verdict: approved
+          by: person
       data:
           text: La comunicación del técnico con las empresas ha de ser {{1}}, y las que ayudan a insertar a personas en situación de vulnerabilidad o exclusión merecen un {{2}} social.
           gaps:

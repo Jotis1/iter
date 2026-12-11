@@ -53,23 +53,20 @@ activities:
           explanation: "Es falso: indican que estas acciones pueden mejorar los resultados, generar crecimiento y aumentar los beneficios."
     - id: is-01/efectos-de-la-responsabilidad-social-en-la-empresa/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 27
           quote_sha256: a87abb1db476523f0ed4d2accecb3c242d8e823adacb4412eed7e48635f6d22b
       review:
-          verdict: rejected
-          reasons:
-              - "El distractor «negativo» no es plausible: el texto habla de logros favorables para la empresa y se descarta sin dominar el concepto."
-              - El distractor «secundario» es casi sinónimo de «indirecto» en el segundo hueco y vuelve ambigua la respuesta.
-              - El material presenta la mayor atención de consumidores e inversores como la vía para conseguir efectos indirectos, no como el efecto en sí.
+          verdict: approved
+          by: person
       data:
-          text: Para una empresa responsable, lograr un entorno de trabajo más productivo es un efecto {{1}}, mientras que atraer más la atención de consumidores e inversores es un efecto {{2}}.
+          text: Un entorno de trabajo mejor y más productivo es un efecto {{1}} de la responsabilidad social, mientras que los efectos {{2}} se consiguen a través de la mayor atención de consumidores e inversores.
           gaps:
               - directo
-              - indirecto
+              - indirectos
           distractors:
-              - negativo
-              - secundario
-          explanation: Según el material, un mejor entorno de trabajo, más productivo, es un efecto directo, y los efectos indirectos pueden conseguirse al aumentar la atención de consumidores e inversores.
+              - legal
+              - fiscales
+          explanation: Según el material, los efectos directos pueden ser un mejor entorno de trabajo, más productivo y con más implicación de los trabajadores. Los indirectos llegan a través del aumento de la atención que prestan a la empresa consumidores e inversores.

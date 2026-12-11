@@ -2,18 +2,15 @@ id: is-01/formacion-y-apoyos-en-escuelas-taller-casas-de-oficios-y-talleres-de-e
 section: is-01/6.2.2.2
 order: 5
 name: Formación y apoyos en Escuelas Taller, Casas de Oficios y Talleres de Empleo
-definition: "Durante los proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo, los participantes reciben cuatro cosas: formación profesional con prácticas, formación general de nivel obligatorio si hace falta, información sobre empleo y autoempleo, y formación en materias como prevención de riesgos. Al finalizar, reciben tres: certificado, asesoramiento y apoyo, y preparación para el título de la ESO si se necesita."
-status: draft
+definition: Durante el proyecto, los participantes reciben formación profesional con prácticas, formación general para alcanzar la educación obligatoria si hace falta, información sobre búsqueda de empleo y autoempleo, y formación en materias como la prevención de riesgos laborales. Al finalizar, reciben un certificado de formación, asesoramiento y apoyo durante seis meses y, si lo necesitan, preparación para obtener el título de la ESO.
+status: reviewed
 source:
     file: IS_IS01_Contenidos_VI.pdf
     page: 51
-    quote_sha256: 3005127392a74e966e12b7c765e70f75d42791b96dfec2233ecdf5755c696f3c
+    quote_sha256: ae165cc95b6b957b126208e7cc52d529236d9767ab9ec3410e74faac48419728
 review:
-    verdict: rejected
-    reasons:
-        - La cita solo respalda el certificado de formación, uno de los siete elementos de la definición.
-        - La cita no respalda nada de lo que se recibe durante el proyecto, ni el asesoramiento ni la preparación para el título de la ESO.
-        - "La definición no es breve: junta dos listas distintas (lo que se recibe durante el proyecto y lo que se recibe al finalizar) en un solo concepto."
+    verdict: approved
+    by: person
 activities:
     - id: is-01/formacion-y-apoyos-en-escuelas-taller-casas-de-oficios-y-talleres-de-empleo/matching-1
       type: matching

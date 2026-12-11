@@ -14,16 +14,14 @@ review:
 activities:
     - id: is-01/los-tres-ejes-de-easi/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 33
-          quote_sha256: 3db675d0da125feb90107cf510025c3fcb02bc5f85eafaa5cfd2541cc594052a
+          quote_sha256: 546798026cdc77ee5e05fea7a6d4f5759444375415c9bcc2276e48a612789243
       review:
-          verdict: rejected
-          reasons:
-              - "La cita no respalda la tercera pareja: no incluye nada sobre el eje de Microfinanciación y emprendimiento social."
-              - "La cita se corta a media idea en el eje EURES: omite «y aumentar las oportunidades de empleo, mediante el desarrollo de un mercado de trabajo abierto»."
+          verdict: approved
+          by: person
       data:
           instruction: Relaciona cada eje de EaSI con su finalidad.
           pairs:

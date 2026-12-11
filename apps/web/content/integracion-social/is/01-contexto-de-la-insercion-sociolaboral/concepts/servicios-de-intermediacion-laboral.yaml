@@ -53,22 +53,21 @@ activities:
                 explanation: Aportar locales es propio de los Centros de iniciativa empresarial.
     - id: is-01/servicios-de-intermediacion-laboral/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 58
-          quote_sha256: 33ae404211d7d5b87d68c441c3970e91a689e78359416b97703e43e4a9a0698c
+          quote_sha256: de04c8bbf19ce5958d848dd61e1b029ae968c9f80a0aafff21418a1cccf9eee7
       review:
-          verdict: rejected
-          reasons:
-              - El texto copia casi literalmente las dos frases del material de la página 58. Solo quita unas pocas palabras y añade una introducción.
+          verdict: approved
+          by: person
       data:
-          text: En los servicios municipales de intermediación laboral, los profesionales {{1}} al ciudadano en su inserción y formación, y realizan cursos sobre técnicas de {{2}} de empleo.
+          text: En el servicio de intermediación laboral de un ayuntamiento se llevan a cabo los itinerarios individualizados de {{1}}, y hay un espacio con bolsa de trabajo y consulta de ofertas para la {{2}} de empleo.
           gaps:
-              - orientan
+              - inserción
               - búsqueda
           distractors:
-              - contratan
-              - subvencionan
+              - jubilación
+              - subvención
               - creación
-          explanation: Estos servicios son espacios donde los profesionales orientan al ciudadano en su proceso de inserción y formación, y realizan cursos sobre técnicas de búsqueda de empleo. La contratación de personas desocupadas corresponde, en cambio, a los Planes de Empleo.
+          explanation: "Estos servicios orientan al ciudadano en su proceso de inserción y formación: allí se llevan a cabo los itinerarios individualizados de inserción y suele haber un espacio para la búsqueda de empleo."

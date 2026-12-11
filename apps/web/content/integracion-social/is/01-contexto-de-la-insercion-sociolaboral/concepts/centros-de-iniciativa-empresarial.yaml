@@ -53,16 +53,14 @@ activities:
           explanation: "Es falso: para recibir el asesoramiento, las empresas tienen que ser reconocidas como viables."
     - id: is-01/centros-de-iniciativa-empresarial/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 57
           quote_sha256: 3181c6a859e1745aba49dcbc76c59f8835059001f191cc07c0e46316e99121f8
       review:
-          verdict: rejected
-          reasons:
-              - La explicación atribuye el límite de dos años a "los proyectos de las Unidades de Promoción y Desarrollo".
-              - Según el material, son proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo. Las Unidades solo colaboran en ellos.
+          verdict: approved
+          by: person
       data:
           text: Un negocio que está naciendo recibe asesoramiento de un centro de iniciativa empresarial si se le reconoce como {{1}}, y ese centro puede acogerlo desde los 6 meses hasta los {{2}}.
           gaps:
@@ -72,4 +70,4 @@ activities:
               - innovador
               - solidario
               - 2 años
-          explanation: Según el material, para recibir el asesoramiento la empresa tiene que ser reconocida como viable, sin que se exija que sea innovadora o solidaria. La acogida va desde los 6 meses hasta los 3 años, mientras que el límite de dos años corresponde a la duración de los proyectos de las Unidades de Promoción y Desarrollo.
+          explanation: Según el material, para recibir el asesoramiento la empresa tiene que ser reconocida como viable, sin que se exija que sea innovadora o solidaria. El centro la acoge desde los 6 meses hasta los 3 años, mientras que el límite de dos años corresponde a la duración de los proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo.

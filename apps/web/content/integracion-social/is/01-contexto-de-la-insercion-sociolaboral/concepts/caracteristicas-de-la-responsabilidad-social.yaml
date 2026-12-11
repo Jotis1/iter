@@ -2,19 +2,15 @@ id: is-01/caracteristicas-de-la-responsabilidad-social
 section: is-01/4
 order: 2
 name: Características de la responsabilidad social
-definition: Entre otras características, la responsabilidad social empresarial es una iniciativa generalmente de carácter voluntario, con actuaciones que van más allá del mero cumplimiento de la legislación establecida.
-status: draft
+definition: "Son tres: es una iniciativa generalmente voluntaria, con actuaciones que van más allá de cumplir la ley; debe considerarse una inversión y no un gasto, y asumirse a nivel internacional y europeo, en toda la cadena de producción de la empresa; y sus prácticas comerciales respetuosas con las personas y el medio ambiente pueden aumentar la competitividad de las empresas."
+status: reviewed
 source:
     file: IS_IS01_Contenidos_VI.pdf
     page: 27
     quote_sha256: 64c4f3f7aa07e5e3bb550118d71d9262ca11c88e742d6454e18bff0e3e667bcf
 review:
-    verdict: rejected
-    reasons:
-        - "El concepto es una lista y la definición solo nombra una característica: el carácter voluntario, más allá de la ley."
-        - Omite que es una inversión y no un gasto.
-        - Omite que debe asumirse a nivel internacional y europeo, en toda la cadena de producción.
-        - Omite que las prácticas respetuosas pueden aumentar la competitividad.
+    verdict: approved
+    by: person
 activities:
     - id: is-01/caracteristicas-de-la-responsabilidad-social/test-1
       type: test

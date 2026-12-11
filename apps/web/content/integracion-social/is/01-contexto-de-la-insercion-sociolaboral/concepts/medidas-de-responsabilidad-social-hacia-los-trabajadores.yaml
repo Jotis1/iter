@@ -2,19 +2,15 @@ id: is-01/medidas-de-responsabilidad-social-hacia-los-trabajadores
 section: is-01/4
 order: 4
 name: Medidas de responsabilidad social hacia los trabajadores
-definition: Son medidas que las empresas pueden aplicar dentro de su responsabilidad social ante el reto de conseguir e integrar personal cualificado. Algunas de ellas son potenciar el aprendizaje permanente, lograr un mayor equilibrio entre trabajo, familia y ocio, y mejorar la comunicación entre empresa y trabajadores.
-status: draft
+definition: "Medidas que las empresas pueden aplicar dentro de su responsabilidad social ante el reto de conseguir e integrar personal cualificado. Son seis: potenciar el aprendizaje permanente; un mayor equilibrio entre trabajo, familia y ocio; mejorar la comunicación entre empresa y trabajadores; la igualdad de retribución y de perspectivas profesionales entre hombres y mujeres; la participación en los beneficios o en el accionariado; y la seguridad en el lugar de trabajo."
+status: reviewed
 source:
     file: IS_IS01_Contenidos_VI.pdf
     page: 27
     quote_sha256: 1888060ff6eaaaf880987aa1dd15468d3fea2f0f00f654783c91a9f6ba404db4
 review:
-    verdict: rejected
-    reasons:
-        - El concepto es una lista y la definición solo nombra tres medidas.
-        - Falta la igualdad de retribución y de perspectivas profesionales entre hombres y mujeres.
-        - Falta la participación en los beneficios o en el accionariado.
-        - Falta la seguridad en el lugar de trabajo.
+    verdict: approved
+    by: person
 activities:
     - id: is-01/medidas-de-responsabilidad-social-hacia-los-trabajadores/test-1
       type: test

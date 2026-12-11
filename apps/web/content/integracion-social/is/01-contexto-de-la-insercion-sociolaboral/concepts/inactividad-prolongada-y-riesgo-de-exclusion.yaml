@@ -14,22 +14,20 @@ review:
 activities:
     - id: is-01/inactividad-prolongada-y-riesgo-de-exclusion/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 8
           quote_sha256: fcb7cb0f2ce3b6bb3688d9cba8dfde0a0300bbca9c3ba78b5530ff7f2bc257ef
       review:
-          verdict: rejected
-          reasons:
-              - "La primera opción copia casi literalmente una afirmación de la autoevaluación de las páginas 8 y 9: «Mediante las políticas de inserción sociolaboral se intenta contrarrestar la posible desconexión con el mundo laboral»."
-              - Reformula esa opción, por ejemplo planteándola como un caso aplicado, sin repetir la frase de la autoevaluación.
+          verdict: approved
+          by: person
       data:
           question: Una persona lleva un largo periodo sin trabajar. ¿Qué afirmaciones sobre su situación y sobre las políticas de inserción sociolaboral son correctas?
           options:
-              - text: Las políticas de inserción intentan contrarrestar su posible desconexión con el mundo laboral
+              - text: Seguir en actividades de inserción le ayuda a no quedar desconectada del mundo laboral
                 correct: true
-                explanation: Es uno de los efectos de la inactividad prolongada que estas políticas buscan contrarrestar.
+                explanation: Las políticas de inserción intentan contrarrestar la desconexión con el mundo laboral que produce un largo periodo inactivo.
               - text: Las políticas de inserción intentan contrarrestar la reducción de sus relaciones sociales
                 correct: true
                 explanation: Un largo periodo inactivo reduce las relaciones sociales, y estas políticas tratan de contrarrestarlo.

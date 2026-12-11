@@ -14,31 +14,32 @@ review:
 activities:
     - id: is-01/funciones-en-relacion-a-la-empresa/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 59
-          quote_sha256: a2be8d7b3aeb1bf711e9fc1a96baf975fdcb22ab288171e4d4a05a88f4e452c0
+          quote_sha256: a73157abdc67d2d44a49650f9d73eda74fc78ffaa17527cff7497c88515ed2c4
       review:
-          verdict: rejected
-          reasons:
-              - "Las opciones incorrectas son poco plausibles: sus justificaciones, como actuar solo antes de la contratación o excluir a la empresa, se descartan sin conocer el material."
-              - "La opción correcta se delata: repite «a través del servicio de inserción sociolaboral» del enunciado y es la única sin una justificación añadida."
+          verdict: approved
+          by: person
       data:
-          question: Una persona usuaria ya se ha incorporado a una empresa a través del servicio de inserción sociolaboral. Según las funciones del técnico en relación a la empresa, ¿cómo se debe abordar la supervisión de esa persona?
+          question: ¿Cuáles de estas tareas son funciones del técnico de inserción sociolaboral en relación a la empresa?
           options:
-              - text: El técnico la supervisa en la empresa a través del servicio de inserción sociolaboral.
+              - text: Analizar los puestos que ofrece la empresa y sus necesidades de contratación
                 correct: true
-                explanation: La supervisión de la persona integrada en la empresa, a través del servicio, es una de las funciones del técnico en relación a la empresa.
-              - text: El técnico la delega en los Servicios Sociales, porque el servicio de inserción solo actúa antes de la contratación.
+                explanation: Es una de sus funciones en relación a la empresa.
+              - text: Supervisar a la persona ya integrada en la empresa
+                correct: true
+                explanation: La supervisión, a través del servicio de inserción sociolaboral, es una función en relación a la empresa.
+              - text: Ofertar convenios de prácticas para alumnado de formación ocupacional
+                correct: true
+                explanation: También es una de sus funciones en relación a la empresa, junto con las visitas con grupos.
+              - text: Coordinarse con Servicios Sociales y ONG para derivar o recibir personas usuarias
                 correct: false
-                explanation: El servicio de inserción también actúa después de la contratación mediante la supervisión. La coordinación con Servicios Sociales sirve para derivar o recibir personas usuarias.
-              - text: El técnico la deja a cargo de la empresa, porque sus funciones se dirigen solo a las personas desempleadas.
+                explanation: Es una función en relación al entorno, no a la empresa.
+              - text: Asesorar a la persona sobre ayudas económicas o subsidios
                 correct: false
-                explanation: El técnico tiene funciones en relación a las personas usuarias, a la empresa y al entorno, y entre las de la empresa está supervisar a la persona integrada.
-              - text: El técnico la realiza sin contar con la empresa, para que esta no intervenga en el proceso de adaptación.
-                correct: false
-                explanation: El seguimiento se ofrece como un servicio a la empresa, para que el proceso tenga éxito para ambas partes, por lo que requiere comunicación con ella.
+                explanation: Es una función en relación a las personas usuarias.
     - id: is-01/funciones-en-relacion-a-la-empresa/matching-1
       type: matching
       status: reviewed

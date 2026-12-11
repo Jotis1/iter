@@ -14,16 +14,14 @@ review:
 activities:
     - id: is-01/necesidades-sobre-las-que-se-interviene/test-1
       type: test
-      status: draft
-      source:
+      status: reviewed
+      source: &a1
           file: IS_IS01_Contenidos_VI.pdf
           page: 5
-          quote_sha256: 9029a3cb6953be162ad8f6635519e9287256bd2c712065f288de63706653a4e2
+          quote_sha256: df1c25e610a1d12cb40080d3a792b41355dde6e03b8e68a591e5292cd5b1cbdb
       review:
-          verdict: rejected
-          reasons:
-              - "La cita no respalda la segunda opción correcta: no menciona las dificultades en habilidades sociales."
-              - La cita se corta a media enumeración, en "alimentación y vivienda", y deja fuera el resto de las necesidades.
+          verdict: approved
+          by: person
       data:
           question: ¿Qué afirmaciones describen correctamente las necesidades de la persona sobre las que interviene la inserción sociolaboral?
           options:
@@ -55,25 +53,18 @@ activities:
           explanation: "Es falsa: la dificultad para cubrir necesidades básicas como alimentación y vivienda es una de las necesidades en las que se interviene."
     - id: is-01/necesidades-sobre-las-que-se-interviene/gaps-1
       type: gaps
-      status: draft
-      source:
-          file: IS_IS01_Contenidos_VI.pdf
-          page: 5
-          quote_sha256: 1716b68214f719df0890f662dddf9a062fdbe9fc966ef36fa3edc504185e4861
+      status: reviewed
+      source: *a1
       review:
-          verdict: rejected
-          reasons:
-              - 'Los distractores no compiten en los huecos 2 y 3: "sanitario", "promoción" y "movilidad" no encajan con "haber estudiado poco" ni con "tampoco ha trabajado antes".'
-              - El propio texto explica la respuesta de esos huecos, así que se resuelven sin dominar el concepto.
-              - 'El género reduce el hueco 2 a solo dos opciones: "formativo" y "sanitario".'
+          verdict: approved
+          by: person
       data:
-          text: Quien no logra cubrir necesidades básicas como la alimentación y la {{1}} puede, además, haber estudiado poco, es decir, tener un bajo nivel {{2}}. Si tampoco ha trabajado antes, presenta {{3}} laboral.
+          text: Además de la dificultad para cubrir la alimentación y la {{1}}, la persona puede presentar escasa cualificación profesional, inexperiencia laboral o dificultades en habilidades {{2}}.
           gaps:
               - vivienda
-              - formativo
-              - inexperiencia
+              - sociales
           distractors:
-              - movilidad
-              - sanitario
-              - promoción
-          explanation: Entre las necesidades que puede presentar la persona están la dificultad para cubrir la alimentación y la vivienda, el bajo nivel formativo y la inexperiencia laboral.
+              - jubilación
+              - motoras
+              - deportivas
+          explanation: Entre las necesidades sobre las que interviene la inserción sociolaboral están la dificultad para cubrir necesidades básicas como la alimentación y la vivienda, la escasa cualificación profesional, la inexperiencia laboral y las dificultades en habilidades sociales.

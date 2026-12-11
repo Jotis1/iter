@@ -14,26 +14,24 @@ review:
 activities:
     - id: is-01/desigualdades-entre-sectores-economicos/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 20
           quote_sha256: c99df15c96fea10225b062d4955822b415959ea50974021aafb01bc79683d4d0
       review:
-          verdict: rejected
-          reasons:
-              - "«Industria» también encaja con «Fuerte competencia entre las empresas»: el material la menciona junto a la escasa inversión en el sector secundario."
-              - "«Incorporación de nuevos países a los mercados» también encaja con «Aumento de la deslocalización»: el material vincula ese aumento a la misma incorporación y competencia."
+          verdict: approved
+          by: person
       data:
-          instruction: Relaciona cada elemento de la economía actual con la situación o el efecto que le corresponde.
+          instruction: Relaciona cada sector de actividad económica con la situación que describe el material.
           pairs:
-              - left: Industria
-                right: Aumento de la deslocalización
+              - left: Sector primario
+                right: Disminución de la actividad y reducción de la mano de obra
+              - left: Sector secundario
+                right: Escasa inversión
               - left: Sector servicios
-                right: Mayor desarrollo, en ámbitos como finanzas, sanidad o comercio
-              - left: Incorporación de nuevos países a los mercados
-                right: Fuerte competencia entre las empresas
-          explanation: "Los sectores evolucionan de forma desigual: en la industria aumenta la deslocalización, mientras que los servicios se desarrollan más. Además, la llegada de nuevos países a los mercados explica en gran parte la fuerte competencia entre empresas."
+                right: Mayor desarrollo
+          explanation: "Los sectores evolucionan de forma desigual: el agrario pierde actividad y mano de obra, la industria recibe escasa inversión y los servicios, como las finanzas, la sanidad o el comercio, se desarrollan más."
     - id: is-01/desigualdades-entre-sectores-economicos/true-false-1
       type: true-false
       status: reviewed

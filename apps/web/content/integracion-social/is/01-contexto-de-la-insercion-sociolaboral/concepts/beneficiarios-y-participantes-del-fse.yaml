@@ -53,16 +53,14 @@ activities:
           explanation: Los participantes son las personas que toman parte en los proyectos y se benefician de ellos, por ejemplo con formación u orientación.
     - id: is-01/beneficiarios-y-participantes-del-fse/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: IS_IS01_Contenidos_VI.pdf
           page: 32
-          quote_sha256: 7e4b057c789ed59350bdfcfaa21a162a01f8134783c7edda031893fd0e1089e6
+          quote_sha256: 50b96e057de45f9ad1252ee183f1749b2bffc313dd82f46daa79bb3cd640139c
       review:
-          verdict: rejected
-          reasons:
-              - La cita solo respalda las dos parejas sobre los participantes.
-              - La pareja de los beneficiarios (Administraciones Públicas, ONG y agentes sociales) no está contenida en la cita, así que la cita no cubre toda la respuesta correcta.
+          verdict: approved
+          by: person
       data:
           instruction: Relaciona cada aspecto de los proyectos del FSE+ con la descripción que le corresponde.
           pairs:
