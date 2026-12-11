@@ -14,17 +14,14 @@ review:
 activities:
     - id: is-02/perfiles-de-mujeres-con-mayores-dificultades-de-acceso-al-empleo/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: IS_IS02_Contenidos_VI.pdf
           page: 13
-          quote_sha256: 19716225455db18c14f13c4816e0110c962f14d631c146f1176a3a5a88c65a86
+          quote_sha256: 6c95bf905eeeaa026ac01c694415a55ffd53c4c6520edaa4f108047234e4db8d
       review:
-          verdict: rejected
-          reasons:
-              - "La cita no respalda la primera pareja: no menciona la reinserción laboral, las responsabilidades familiares ni el deseo de volver."
-              - "La cita empieza a media frase y omite el sujeto: no dice que quienes aceptan condiciones precarias son las mujeres con poca formación, así que tampoco respalda bien la segunda pareja."
-              - Las parejas son correctas según las páginas 13 y 14; el fallo está en la cita.
+          verdict: approved
+          by: person
       data:
           instruction: Relaciona cada perfil de mujer con la situación que lo caracteriza.
           pairs:

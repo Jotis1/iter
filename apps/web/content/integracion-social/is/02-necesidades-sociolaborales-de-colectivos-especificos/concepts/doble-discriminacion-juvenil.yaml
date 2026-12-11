@@ -3,16 +3,14 @@ section: is-02/2.1
 order: 5
 name: Doble discriminación juvenil
 definition: Discriminación que suma dos desventajas, la de ser joven y la de pertenecer además a un colectivo específico, como ocurre con los jóvenes de etnia gitana, los inmigrantes o los que precisan atención educativa especial. Hace necesaria una intervención directa con programas de orientación y formación adaptados.
-status: draft
+status: reviewed
 source:
     file: IS_IS02_Contenidos_VI.pdf
-    page: 9
-    quote_sha256: fee7a255f076094fd7014385958613b4e30b6fc4c8b8face917a2d4392aed9ea
+    page: 10
+    quote_sha256: 37bc260bab95f65e32cd8e3a6241f7ab665e61ce996ff456f390df3a4f77d750
 review:
-    verdict: rejected
-    reasons:
-        - "La cita no respalda lo esencial: solo nombra los colectivos y no menciona la doble discriminación ni la intervención con programas de orientación y formación adaptados."
-        - "Ese respaldo está en la frase siguiente, que continúa en la página 10: «jóvenes sufren una doble discriminación que hace necesario la intervención directa a través de programas de orientación y formación adaptados a sus necesidades»."
+    verdict: approved
+    by: person
 activities:
     - id: is-02/doble-discriminacion-juvenil/test-1
       type: test

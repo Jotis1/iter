@@ -14,27 +14,24 @@ review:
 activities:
     - id: is-02/necesidades-especificas-derivadas-de-la-discapacidad/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: IS_IS02_Contenidos_VI.pdf
           page: 26
-          quote_sha256: 1220de6b36b6a2172e2756a499c3fd69f58effa2579050689a808cf05d20a72e
+          quote_sha256: 01364ef4961ff9b97386056ea76dbb0e51ed661091d574df9a023820e11e3987
       review:
-          verdict: rejected
-          reasons:
-              - '"Discapacidad física o sensorial" encaja también con las otras dos opciones de la derecha: según el material, esa discapacidad exige igualmente revisar las barreras arquitectónicas y adaptar el lugar de trabajo.'
-              - La izquierda mezcla la condición (el tipo de discapacidad) con elementos del entorno, así que las parejas no son excluyentes. Solo los pronombres "las" y "lo" permiten distinguirlas.
-              - '"Puesto de trabajo" y "lugar de trabajo" se solapan como adaptaciones y hacen ambiguo el emparejamiento.'
+          verdict: approved
+          by: person
       data:
-          instruction: Relaciona cada elemento de la inserción laboral con lo que le corresponde cuando la discapacidad es física o sensorial.
+          instruction: Relaciona cada situación con la respuesta que propone el material para la inserción laboral de la persona con discapacidad.
           pairs:
               - left: Discapacidad física o sensorial
-                right: Hace necesario adaptar el puesto de trabajo
-              - left: Barreras arquitectónicas
-                right: Hay que asegurarse de que la empresa no las tenga
-              - left: Lugar de trabajo
-                right: Hay que revisar si la empresa precisa acondicionarlo
-          explanation: "La discapacidad física o sensorial genera una necesidad específica de adaptación: del puesto de trabajo y, si hace falta, del lugar de trabajo, cuidando que la empresa no tenga barreras arquitectónicas."
+                right: Adaptar el puesto de trabajo y comprobar que no haya barreras arquitectónicas
+              - left: Discapacidad psíquica en un trabajo ordinario
+                right: Implantar un programa de trabajo con apoyo
+              - left: Necesidad de rehabilitación o de seguimiento médico
+                right: Tenerla en cuenta durante todo el proceso de inserción
+          explanation: "Las necesidades específicas dependen de la discapacidad: la física o sensorial pide adaptar el puesto y el lugar de trabajo, la psíquica en un trabajo ordinario puede requerir trabajo con apoyo, con un preparador laboral, y la rehabilitación o el seguimiento médico se tienen en cuenta en todo el proceso."
     - id: is-02/necesidades-especificas-derivadas-de-la-discapacidad/test-1
       type: test
       status: reviewed

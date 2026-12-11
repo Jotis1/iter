@@ -2,45 +2,41 @@ id: is-02/exencion-de-la-cuota-y-medidas-alternativas
 section: is-02/2.9
 order: 4
 name: Exención de la cuota y medidas alternativas
-definition: Cuando se produce alguna de las situaciones que permiten a la empresa quedar exenta de la cuota de contratación de personas con discapacidad, la empresa debe realizar a cambio una medida alternativa.
-status: draft
+definition: "Una empresa obligada a la cuota de contratación de personas con discapacidad puede quedar exenta en dos situaciones: si faltan demandantes de empleo, lo que certifica la oficina pública de empleo, o si entrega un informe que justifique las razones técnicas, económicas o administrativas que establece la ley. En cualquiera de las dos, debe realizar a cambio una medida alternativa."
+status: reviewed
 source:
     file: IS_IS02_Contenidos_VI.pdf
-    page: 29
-    quote_sha256: 7518baefdca2924acc4b1c05d89494c34bc69eeb720e54584cb0ad77cbc9390a
+    page: 28
+    quote_sha256: ba54dad212634f1030de6c5634a092b216abc5d58cbff587b6fb2d670d75d429
 review:
-    verdict: rejected
-    reasons:
-        - "La definición no nombra las situaciones que dan la exención: falta de demandantes de empleo e informe de la empresa con razones técnicas, económicas o administrativas."
-        - 'No se entiende sin leer el resto: remite a "alguna de las situaciones" sin decir cuáles, así que no define la exención.'
+    verdict: approved
+    by: person
 activities:
     - id: is-02/exencion-de-la-cuota-y-medidas-alternativas/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: IS_IS02_Contenidos_VI.pdf
           page: 28
           quote_sha256: fbbc51dcba6ea2f25eff3924f5e67cb49d2da46f849e5d734a439b379f231f40
       review:
-          verdict: rejected
-          reasons:
-              - 'La opción "Que la dirección decida no contratar y lo comunique sin justificarlo" no es plausible: se descarta por sentido común.'
-              - La coletilla "sin presentar ningún informe" delata que la cuarta opción es falsa y le quita plausibilidad.
+          verdict: approved
+          by: person
       data:
-          question: ¿Cuál de estas situaciones permite que una empresa obligada a cumplir la cuota de contratación de personas con discapacidad pueda quedar exenta de ella?
+          question: ¿Cuáles de estas situaciones permiten que una empresa obligada a la cuota de contratación de personas con discapacidad quede exenta de ella?
           options:
               - text: Que no haya demandantes de empleo para cubrir la oferta que ha presentado
                 correct: true
-                explanation: La falta de demandantes es una causa de exención, y la oficina pública de empleo debe certificar que la oferta se publicó y no hubo demanda.
-              - text: Que la dirección decida no contratar y lo comunique sin justificarlo
-                correct: false
-                explanation: La exención exige una causa acreditada, no basta con la decisión de la empresa.
+                explanation: La falta de demandantes es una causa de exención, y la oficina pública de empleo certifica que la oferta se publicó y no hubo demanda.
+              - text: Que entregue un informe que justifique razones técnicas, económicas o administrativas
+                correct: true
+                explanation: Es la otra causa de exención que recoge el material.
               - text: Que contrate en su lugar a personas de otros colectivos en riesgo de exclusión
                 correct: false
                 explanation: Contratar a personas de otros colectivos no figura entre las causas de exención.
-              - text: Que sus puestos de trabajo todavía no estén adaptados, sin presentar ningún informe
+              - text: Que realice una medida alternativa, aunque no se dé ninguna otra circunstancia
                 correct: false
-                explanation: Si la empresa alega razones técnicas, debe justificarlas con un informe, según lo que establece la ley.
+                explanation: "La medida alternativa no es una causa de exención: es lo que la empresa debe hacer una vez exenta."
     - id: is-02/exencion-de-la-cuota-y-medidas-alternativas/true-false-1
       type: true-false
       status: reviewed
