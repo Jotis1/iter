@@ -1,0 +1,77 @@
+id: cis-05/requisitos-de-las-estrategias-comunitarias
+section: cis-05/1.1
+order: 3
+name: Requisitos de las estrategias comunitarias
+definition: "Son cinco: fortalecer y desarrollar los grupos de la comunidad, facilitar momentos de encuentro y colaboración entre organizaciones, facilitarles información y formación, fomentar líderes comunitarios y construir un grupo comunitario representativo de todas las organizaciones."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: a1d287373bdaf6e87b2df4a2f4b8a5139bcf5bafb28c454fc1096054fab1a6db
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/requisitos-de-las-estrategias-comunitarias/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 86302b363f53ea6977eb6e5d5266aed42b96d67ef30f1a0c2d4c1231d849afd2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada requisito de las estrategias comunitarias con la idea que le corresponde.
+          pairs:
+              - left: Fortalecer los grupos de la comunidad
+                right: La acción comunitaria necesita la aportación de todos sus recursos
+              - left: Facilitar encuentros entre organizaciones
+                right: Se respeta la autonomía de cada una y se favorece el pluralismo
+              - left: Facilitar información y formación
+                right: Los grupos conocen los problemas comunitarios y los posibles programas
+              - left: Fomentar líderes comunitarios
+                right: Son clave para la dinámica positiva y la participación activa
+              - left: Construir un grupo representativo
+                right: Impulsa las intervenciones coordinadas con técnicos y administración local
+          explanation: Son los cinco requisitos de las estrategias comunitarias, y cada uno contribuye a que la comunidad se organice y participe.
+    - id: cis-05/requisitos-de-las-estrategias-comunitarias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: ed3e19f06def07063b75589bf8a442412805489536ea0fb42fcefb8fc6d05e73
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una intervención comunitaria, ¿cómo debe plantearse la colaboración entre las distintas organizaciones?
+          options:
+              - text: Respetando la autonomía de cada organización
+                correct: true
+                explanation: Los encuentros y la colaboración se facilitan respetando la autonomía de cada cual.
+              - text: Limitándose a momentos particulares, como los programas comunes
+                correct: true
+                explanation: La colaboración tiene que limitarse a momentos particulares, programas comunes y similares.
+              - text: Uniendo todas las organizaciones en una sola de forma permanente
+                correct: false
+                explanation: Cada organización conserva su autonomía y la colaboración es solo para momentos particulares.
+              - text: Evitando el intercambio entre ellas para que no se influyan
+                correct: false
+                explanation: Se debe facilitar el intercambio y el pluralismo entre las organizaciones.
+    - id: cis-05/requisitos-de-las-estrategias-comunitarias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 6fe953d6fc25266b306898b3d749b46fd981da38e0cdd9aebd1a2b7d527e0190
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para una acción comunitaria basta con las asociaciones de vecinos, ya que las asociaciones deportivas o culturales no tienen nada que aportar.
+          correct: false
+          explanation: "Es falso: la acción comunitaria necesita la aportación de todos los recursos que la comunidad ha constituido, aunque cada uno aporte en distinta medida."

@@ -1,0 +1,70 @@
+id: cis-05/principales-leyes-en-el-ambito-de-la-mujer
+section: cis-05/4.3
+order: 1
+name: Principales leyes en el ámbito de la mujer
+definition: "Son tres referencias normativas: la Ley Orgánica 1/2004, de protección integral contra la violencia de género; la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres; y la Ley Orgánica 2/2010, de salud sexual y reproductiva y de interrupción voluntaria del embarazo."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 40
+    quote_sha256: 12deac7490aecedcb5b60cac6662fc29768acaf3661de8e0c2febe7f6d4f7ce1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/principales-leyes-en-el-ambito-de-la-mujer/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: d2ef3a343c074ef8990b9fe5af2e69483ae75066869f409cd4c2030f06188931
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué norma del ámbito de la mujer regula la salud sexual y reproductiva y la interrupción voluntaria del embarazo?
+          options:
+              - text: Ley Orgánica 2/2010, de 3 de marzo
+                correct: true
+                explanation: Es la ley dedicada a la salud sexual y reproductiva y a la interrupción voluntaria del embarazo.
+              - text: Ley Orgánica 1/2004, de 28 de diciembre
+                correct: false
+                explanation: Esta ley trata sobre la protección integral contra la violencia de género.
+              - text: Ley Orgánica 3/2007, de 22 de marzo
+                correct: false
+                explanation: Esta ley trata sobre la igualdad efectiva de mujeres y hombres.
+    - id: cis-05/principales-leyes-en-el-ambito-de-la-mujer/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: a8868458b4d10202826fef5a1b9ba9e28d00fd866845026df6ed7a59cce52a40
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley Orgánica 1/2004 es la norma dedicada específicamente a la igualdad efectiva de mujeres y hombres.
+          correct: false
+          explanation: La ley para la igualdad efectiva es la Ley Orgánica 3/2007. La 1/2004 se centra en la protección integral contra la violencia de género.
+    - id: cis-05/principales-leyes-en-el-ambito-de-la-mujer/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 12deac7490aecedcb5b60cac6662fc29768acaf3661de8e0c2febe7f6d4f7ce1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La norma orgánica aprobada en 2004 en el ámbito de la mujer recoge medidas de {{1}} frente a la {{2}}.
+          gaps:
+              - protección integral
+              - violencia de género
+          distractors:
+              - promoción social
+              - discriminación laboral
+              - inserción educativa
+          explanation: La Ley Orgánica 1/2004 es la de Medidas de Protección Integral contra la Violencia de Género.

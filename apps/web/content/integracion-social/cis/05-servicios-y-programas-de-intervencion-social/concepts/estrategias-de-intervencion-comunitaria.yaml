@@ -1,0 +1,73 @@
+id: cis-05/estrategias-de-intervencion-comunitaria
+section: cis-05/1.1
+order: 1
+name: Estrategias de intervención comunitaria
+definition: Manera en que el Técnico en Integración Social actúa con la comunidad para conseguir sus objetivos. Es la metodología que se utiliza para analizar las necesidades de la comunidad y para intervenir.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: bf2981462a23673c04a2b23f725be6addcd17d5445022b7ca65aefbefe1cf4fa
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/estrategias-de-intervencion-comunitaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: bf2981462a23673c04a2b23f725be6addcd17d5445022b7ca65aefbefe1cf4fa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué son las estrategias de intervención comunitaria?
+          options:
+              - text: La manera en que el Técnico en Integración Social actúa con la comunidad para conseguir sus objetivos
+                correct: true
+                explanation: "Así se definen: son la forma de actuar del técnico con la comunidad para alcanzar sus objetivos."
+              - text: Las técnicas que se usan para resolver los conflictos internos de un grupo pequeño
+                correct: false
+                explanation: Resolver conflictos intragrupales es propio de la intervención grupal, no define la intervención comunitaria.
+              - text: Las acciones centradas en una persona y en las relaciones con su contexto
+                correct: false
+                explanation: Esto describe la intervención individual, mientras que aquí se actúa con la comunidad.
+              - text: Las normas jurídicas que ordenan los servicios sociales de un municipio
+                correct: false
+                explanation: No son normas legales, sino una forma de actuar y una metodología de trabajo.
+    - id: cis-05/estrategias-de-intervencion-comunitaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 5e34e5bedf8e7d6c7ccfa06ed595f0a95cdc18f5e47506260bdbf3d6c913c827
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las estrategias de intervención comunitaria sirven para actuar en la comunidad, pero quedan fuera de ellas el estudio y el análisis de sus necesidades.
+          correct: false
+          explanation: "Es falso: son la metodología que se utiliza tanto para analizar las necesidades de la comunidad como para intervenir."
+    - id: cis-05/estrategias-de-intervencion-comunitaria/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 56e086b4e6f69a9c02df428efee453710c226e41f2c9ffa9fdea5d7a7432b99d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El {{1}} aplica las estrategias comunitarias para estudiar las {{2}} de la población con la que trabaja y actuar sobre ellas.
+          gaps:
+              - Técnico en Integración Social
+              - necesidades
+          distractors:
+              - Educador Social
+              - preferencias
+              - aficiones
+          explanation: Las estrategias comunitarias son la forma de actuar del Técnico en Integración Social y sirven para analizar las necesidades de la comunidad e intervenir.

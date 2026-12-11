@@ -1,0 +1,76 @@
+id: cis-05/ley-organica-8-2021-de-proteccion-frente-a-la-violencia
+section: cis-05/4.2
+order: 6
+name: Ley Orgánica 8/2021 de protección frente a la violencia
+definition: Ley de protección integral a la infancia y la adolescencia frente a la violencia. Hace hincapié en la prevención, la socialización y la educación, y establece medidas de detección precoz, asistencia y reintegración de los derechos vulnerados de la víctima.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: 1e7a814e9418ebf99a1460f7c8423a5bc2379afb47fb1c244373be1def703ff3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ley-organica-8-2021-de-proteccion-frente-a-la-violencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 96b5e44aebcce74d8855fd00046ae96b129ede16270d7c0186547ff4b4ce650e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones describen correctamente el enfoque de la Ley Orgánica 8/2021, de protección integral a la infancia y la adolescencia frente a la violencia?
+          options:
+              - text: Da un peso destacado a la socialización y la educación como parte de la lucha contra la violencia.
+                correct: true
+                explanation: "Es correcta: la ley hace hincapié en la prevención, la socialización y la educación."
+              - text: Prevé actuaciones para identificar las situaciones de violencia en una fase temprana.
+                correct: true
+                explanation: "Es correcta: la ley establece medidas de detección precoz."
+              - text: Contempla que la víctima recupere los derechos que se le han vulnerado.
+                correct: true
+                explanation: "Es correcta: junto a la detección precoz y la asistencia, la ley establece la reintegración de los derechos vulnerados."
+              - text: Concentra sus medidas en atender el daño ya causado y deja la prevención a otras normas.
+                correct: false
+                explanation: "Es incorrecta: la ley tiene un enfoque integral y hace hincapié precisamente en la prevención."
+              - text: Su objeto principal es regular la responsabilidad penal de los menores que cometen actos violentos.
+                correct: false
+                explanation: "Es incorrecta: la responsabilidad penal de los menores se regula en la Ley Orgánica 5/2000. La Ley Orgánica 8/2021 se centra en proteger a la infancia y la adolescencia frente a la violencia."
+    - id: cis-05/ley-organica-8-2021-de-proteccion-frente-a-la-violencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 1e7a814e9418ebf99a1460f7c8423a5bc2379afb47fb1c244373be1def703ff3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley Orgánica 8/2021 se centra solo en actuar cuando la violencia ya se ha producido, sin ocuparse de prevenirla.
+          correct: false
+          explanation: La ley tiene un enfoque integral y hace hincapié en la prevención, la socialización y la educación.
+    - id: cis-05/ley-organica-8-2021-de-proteccion-frente-a-la-violencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 1e7a814e9418ebf99a1460f7c8423a5bc2379afb47fb1c244373be1def703ff3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para combatir la violencia contra menores, la Ley Orgánica 8/2021 adopta un enfoque {{1}} y concede especial importancia a la {{2}}, además de a la socialización y la educación.
+          gaps:
+              - integral
+              - prevención
+          distractors:
+              - sectorial
+              - sanción
+              - asistencial
+          explanation: La ley aborda el problema desde un punto de vista integral y subraya la prevención junto con la socialización y la educación.

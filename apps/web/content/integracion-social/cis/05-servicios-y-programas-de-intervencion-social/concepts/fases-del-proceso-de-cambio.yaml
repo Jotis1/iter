@@ -1,0 +1,68 @@
+id: cis-05/fases-del-proceso-de-cambio
+section: cis-05/2
+order: 5
+name: Fases del proceso de cambio
+definition: "Cuatro fases por las que pasa una intervención que pretende el cambio: Desconocimiento (aún no hay conciencia del problema), Conocimiento (se toma conciencia), Aceptación (se admite y se consideran sus aspectos) y Compromiso (se actúa de forma activa y participativa para solucionarlo)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: 677fc3ba647475d561b966bf6ab518181737128da0b6d68df7ae80600e77970f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/fases-del-proceso-de-cambio/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 677fc3ba647475d561b966bf6ab518181737128da0b6d68df7ae80600e77970f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena las fases por las que pasa una persona o un grupo en un proceso de cambio, de la primera a la última.
+          items:
+              - Desconocimiento
+              - Conocimiento
+              - Aceptación
+              - Compromiso
+          explanation: Primero no se es consciente del problema, después se toma conciencia, luego se admite y, por último, se adquiere el compromiso de solucionarlo.
+    - id: cis-05/fases-del-proceso-de-cambio/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 21dd641708dd5c615b000d0c331c3596b3495a17679cd64cc04237cab77da0de
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un grupo ya admite que tiene un problema y está considerando todos sus aspectos, pero todavía no se ha comprometido a solucionarlo. ¿En qué fase del proceso de cambio se encuentra?
+          options:
+              - text: Desconocimiento
+                correct: false
+                explanation: En esta fase todavía no se es consciente de la problemática.
+              - text: Aceptación
+                correct: true
+                explanation: "Correcto: en esta fase se admite la problemática y se consideran todos sus aspectos."
+              - text: Compromiso
+                correct: false
+                explanation: El compromiso llega cuando se decide solucionar la situación de forma activa y participativa.
+    - id: cis-05/fases-del-proceso-de-cambio/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 838b0076aa236568e854c6f47a144a2f76f67dc88b7bace016e872505f865854
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la fase de compromiso, la persona o el grupo se implica de forma activa y participativa en solucionar su situación.
+          correct: true
+          explanation: "Es verdadero: es la última fase, en la que existe un compromiso para solucionar la situación de forma activa y participativa."

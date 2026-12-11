@@ -1,0 +1,76 @@
+id: cis-05/grupo-de-ayuda-mutua
+section: cis-05/1.4
+order: 4
+name: Grupo de Ayuda Mutua
+definition: "Grupo de iguales que comparten un problema y se reúnen periódicamente para hablarlo, buscar soluciones y apoyarse. Proporciona cinco tipos de ayuda: apoyo emocional, información y asesoramiento, participación en actividades sociales, organización de actividades reivindicativas y servicios para atender necesidades."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 8ba32a18000f9e6c172629493c3b10675638443e75eac3244aa58ef0d3bbcee4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/grupo-de-ayuda-mutua/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: eb0a1e0cdeba5a3733e0b7b9d92baf42d7370795b46a0767739116f339ad5e3b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Además del apoyo emocional y la información, ¿qué otras ayudas proporciona un grupo de Ayuda Mutua a sus miembros?
+          options:
+              - text: Participación en actividades sociales
+                correct: true
+                explanation: Es uno de los cinco tipos de ayuda que proporciona el grupo.
+              - text: Tratamiento farmacológico del problema compartido
+                correct: false
+                explanation: No figura entre las ayudas de estos grupos, formados por iguales.
+              - text: Organización de actividades reivindicativas
+                correct: true
+                explanation: Sirven para alertar a la conciencia ciudadana o científica, o reclamar mejoras en la asistencia pública.
+              - text: Servicios para atender necesidades
+                correct: true
+                explanation: Es otro de los cinco tipos de ayuda.
+              - text: Diagnóstico clínico individual de cada miembro
+                correct: false
+                explanation: El diagnóstico no se incluye entre las ayudas que ofrecen estos grupos.
+    - id: cis-05/grupo-de-ayuda-mutua/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: e9fa47e6c30b98b8faf03439400c6a4d2e1380ceab049de43c09685b7b41fc7f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Ayuda Mutua se organiza en grupos de {{1}} afectados por un mismo problema, cuyos encuentros tienen una frecuencia {{2}}.
+          gaps:
+              - iguales
+              - periódica
+          distractors:
+              - especialistas
+              - puntual
+              - excepcional
+          explanation: Se trata de grupos de iguales que comparten un problema y se reúnen de forma periódica.
+    - id: cis-05/grupo-de-ayuda-mutua/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 209a8808d8c50ef6efe7c74c948dd677a5661f2867b6091a5bf2bd571ee5c57d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En un grupo de Ayuda Mutua, el contacto con personas que viven o han vivido la misma situación ayuda a superar la confusión y el aislamiento.
+          correct: true
+          explanation: "Es verdadera: así funciona el apoyo emocional, gracias a personas con la misma experiencia que además tienen respuestas positivas al problema."

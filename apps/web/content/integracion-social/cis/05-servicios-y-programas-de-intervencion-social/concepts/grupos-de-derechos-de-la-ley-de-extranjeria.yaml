@@ -1,0 +1,75 @@
+id: cis-05/grupos-de-derechos-de-la-ley-de-extranjeria
+section: cis-05/4.4
+order: 4
+name: Grupos de derechos de la Ley de Extranjería
+definition: "Los derechos reconocidos por el régimen general de la ley se organizan en cuatro grupos: de la esfera personal, políticos, del ámbito económico y social, y del ámbito laboral."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 43
+    quote_sha256: e84e097789563db1ed54c89e5654005c93eabb77b1f98541dc43199e306b384e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/grupos-de-derechos-de-la-ley-de-extranjeria/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 6e4173f870b928e2f2877c724f869ba218f52481eefa9696cd9017091bc32dfa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada grupo de derechos de la Ley de Extranjería con un derecho que pertenece a él.
+          pairs:
+              - left: Esfera personal
+                right: Reagrupación familiar
+              - left: Derechos políticos
+                right: Participación en los asuntos públicos
+              - left: Ámbito económico y social
+                right: Ayudas en materia de vivienda
+              - left: Ámbito laboral
+                right: Sindicación y huelga
+          explanation: "El régimen general de la Ley de Extranjería agrupa los derechos reconocidos en cuatro grupos: la reagrupación familiar es de la esfera personal, la participación en los asuntos públicos es un derecho político, las ayudas de vivienda son del ámbito económico y social, y la sindicación y la huelga son del ámbito laboral."
+    - id: cis-05/grupos-de-derechos-de-la-ley-de-extranjeria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: e69989d0bf29dcda3056c513df440b70f6523772c018f9d6906586fb8be65f87
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la clasificación de la Ley de Extranjería, ¿a qué grupo pertenecen las libertades de reunión, manifestación y asociación?
+          options:
+              - text: Derechos del ámbito económico y social
+                correct: true
+                explanation: Este grupo incluye esas libertades, junto con las ayudas de vivienda y la transferencia de fondos.
+              - text: Derechos políticos
+                correct: false
+                explanation: Los derechos políticos se refieren fundamentalmente a la participación en los asuntos públicos.
+              - text: Derechos de la esfera personal
+                correct: false
+                explanation: Aquí se sitúan la documentación, la libre circulación, la educación y la reagrupación familiar.
+              - text: Derechos del ámbito laboral
+                correct: false
+                explanation: Este grupo recoge el trabajo, la protección social y derechos colectivos como la sindicación y la huelga.
+    - id: cis-05/grupos-de-derechos-de-la-ley-de-extranjeria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 641b3848865cb3fba5d9462e6378b9d123cf60775bd3e4a51cb390a9b056e134
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley de Extranjería reconoce a las personas extranjeras derechos colectivos laborales, como sindicarse y hacer huelga.
+          correct: true
+          explanation: "Es verdadera: los derechos de sindicación y huelga forman parte del grupo de derechos del ámbito laboral."

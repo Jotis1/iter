@@ -1,0 +1,69 @@
+id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano
+section: cis-05/2.3
+order: 5
+name: Pasos para diseñar la intervención con el pueblo gitano
+definition: "Son cinco: aproximación a sus necesidades, carencias, potencialidades e identidad cultural; transversalidad e integralidad de las actuaciones; actuaciones complementarias o de discriminación positiva; intervenciones participadas; y sensibilización de la opinión pública."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: b21171708accdff3cc1014c5b9756bd0112243053f6d6d2cfabd25bca0532f4f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/ordering-1
+      type: ordering
+      status: draft
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: b21171708accdff3cc1014c5b9756bd0112243053f6d6d2cfabd25bca0532f4f
+      review:
+          verdict: rejected
+          reasons:
+              - El material enumera los pasos en una lista sin numerar y no establece una secuencia clara entre ellos.
+              - "No hay un único orden correcto: la participación, la sensibilización o la transversalidad no dependen unas de otras."
+      data:
+          instruction: Ordena los pasos para diseñar una intervención con el pueblo gitano, del primero al último.
+          items:
+              - Aproximación a necesidades, carencias, potencialidades e identidad cultural
+              - Transversalidad e integralidad de las actuaciones
+              - Actuaciones complementarias o de discriminación positiva
+              - Intervenciones participadas
+              - Sensibilización de la opinión pública
+          explanation: Se parte de conocer la realidad del colectivo, se plantean actuaciones integrales y de discriminación positiva, se impulsa la participación y se sensibiliza a la opinión pública.
+    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: fd23f12611b928b5b8e0a2e1ba31be07d13a6c63655406c53ee850a9128d7081
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada paso del diseño de la intervención con el pueblo gitano con lo que se busca en él.
+          pairs:
+              - left: Transversalidad e integralidad de actuaciones
+                right: Coordinar y aprovechar al máximo los recursos que ya existen
+              - left: Actuaciones complementarias o de discriminación positiva
+                right: Favorecer la normalización
+              - left: Intervenciones participadas
+                right: Impulsar el asociacionismo y la implicación política y social
+          explanation: "Cada paso tiene un propósito propio: la transversalidad coordina y rentabiliza los recursos existentes, la discriminación positiva favorece la normalización y las intervenciones participadas fomentan el asociacionismo y la participación política y social."
+    - id: cis-05/pasos-para-disenar-la-intervencion-con-el-pueblo-gitano/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 5ce56733bf706c351e768c369e5906ea97256591e668a8fb2acbebeb22f571ec
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al diseñar una intervención con el pueblo gitano se descartan las medidas de discriminación positiva porque impiden la normalización.
+          correct: false
+          explanation: "Falsa: se prevén actuaciones complementarias o de discriminación positiva justamente para favorecer la normalización."

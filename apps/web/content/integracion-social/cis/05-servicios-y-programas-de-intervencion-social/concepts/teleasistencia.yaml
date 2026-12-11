@@ -1,0 +1,73 @@
+id: cis-05/teleasistencia
+section: cis-05/2.1
+order: 3
+name: Teleasistencia
+definition: Servicio que permite a las personas mayores comunicarse por teléfono con un centro que atiende cualquier necesidad, de modo que pueden quedarse en su casa y sentirse atendidas de forma permanente.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 42d29534c6e7aed6e67287c9c5bf9f16f9f957631263b12ac1fd29ef5f5b4a0d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/teleasistencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 42d29534c6e7aed6e67287c9c5bf9f16f9f957631263b12ac1fd29ef5f5b4a0d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué consiste el servicio de teleasistencia para personas mayores?
+          options:
+              - text: En visitas de un educador para enseñar a organizar el hogar
+                correct: false
+                explanation: La teleasistencia no se basa en visitas educativas, sino en la comunicación telefónica con un centro.
+              - text: En el alojamiento en pequeñas unidades supervisadas por un servicio especializado
+                correct: false
+                explanation: Esa descripción corresponde a las viviendas y pisos tutelados.
+              - text: En la comunicación por teléfono con un centro que atiende sus necesidades
+                correct: true
+                explanation: La persona mayor contacta telefónicamente con un centro que la atiende en cualquier necesidad.
+              - text: En la asistencia a un centro durante el día para mantener la autonomía
+                correct: false
+                explanation: Eso se relaciona con los centros de día.
+    - id: cis-05/teleasistencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 6c2ab8c9b2425967046b174b969364ee333c58ca3a1825811fcd111d1b436bc0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La teleasistencia atiende únicamente urgencias médicas graves y deja fuera otras necesidades, como las gestiones.
+          correct: false
+          explanation: "El centro atiende cualquier necesidad: accidentes domésticos, medicaciones, gestiones y otras."
+    - id: cis-05/teleasistencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 9d20401c998777346aa9fc7ceefa402f0e0d497a5aa4ec8e32f523f924fc2079
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La teleasistencia conecta por {{1}} a la persona mayor con un centro que responde a lo que necesite, así que puede seguir en su casa y sentirse atendida de forma {{2}}.
+          gaps:
+              - teléfono
+              - permanente
+          distractors:
+              - correo
+              - televisión
+              - ocasional
+          explanation: En la teleasistencia, la comunicación con el centro es por teléfono, y esto permite que la persona se quede en su casa y cubra su necesidad de sentirse atendida permanentemente.

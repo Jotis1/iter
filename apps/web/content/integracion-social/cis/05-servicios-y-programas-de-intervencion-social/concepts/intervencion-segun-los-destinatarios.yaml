@@ -1,0 +1,70 @@
+id: cis-05/intervencion-segun-los-destinatarios
+section: cis-05/2
+order: 1
+name: Intervención según los destinatarios
+definition: "Clasificación de los servicios y programas en tres tipos según a quién se dirigen: individual (una persona y sus relaciones con los grupos), grupal (un grupo con intereses, motivaciones y problemáticas comunes) y comunitaria (planificación, autoayuda y participación conjunta de la comunidad y sus agentes)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 5d719ea8d95a1d58d5b6db2ae65337cade2eefca80b4d9c65cc1504a833aba66
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/intervencion-segun-los-destinatarios/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 1e0e8102e0195bd67cd35537647d3d5b51cd971fd0ae0a05e8e281a832c79c53
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de intervención con lo que la caracteriza.
+          pairs:
+              - left: Intervención individual
+                right: Se orienta hacia una persona y las relaciones que tiene con los grupos
+              - left: Intervención grupal
+                right: Se refiere a varias personas que comparten intereses, motivaciones y problemáticas
+              - left: Intervención comunitaria
+                right: Destaca la participación conjunta de habitantes, líderes, técnicos e instituciones
+          explanation: "Los tres tipos se distinguen por los destinatarios: una persona, un grupo con rasgos y problemas comunes o toda una comunidad."
+    - id: cis-05/intervencion-segun-los-destinatarios/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: bd9197944221a2c22d64f948700985b0ed909596f3c1255dd27523ff3b823d05
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un barrio se estudian los problemas de todas sus áreas y se elabora un plan en el que participan vecinos, líderes, técnicos e instituciones. Según los destinatarios, ¿de qué tipo de intervención se trata?
+          options:
+              - text: Comunitaria
+                correct: true
+                explanation: "Correcto: la intervención comunitaria destaca la participación conjunta de habitantes, líderes, técnicos, gobiernos e instituciones."
+              - text: Grupal
+                correct: false
+                explanation: La grupal se refiere a un grupo que comparte intereses, motivaciones y problemáticas, no al conjunto de una comunidad con sus instituciones.
+              - text: Individual
+                correct: false
+                explanation: La individual se orienta hacia una sola persona y sus relaciones con los grupos.
+    - id: cis-05/intervencion-segun-los-destinatarios/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 1339811e1e8d3f8cfd5fd70b27535330ec8bb043f0c8bc120f5501f4feed3903
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención individual se centra únicamente en la persona y deja fuera las relaciones que mantiene con los grupos.
+          correct: false
+          explanation: "Es falso: la intervención individual se orienta hacia el individuo y también hacia sus relaciones con los grupos."

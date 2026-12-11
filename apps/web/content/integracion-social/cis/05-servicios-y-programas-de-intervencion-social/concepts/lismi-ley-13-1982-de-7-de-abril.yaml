@@ -1,0 +1,72 @@
+id: cis-05/lismi-ley-13-1982-de-7-de-abril
+section: cis-05/4.1
+order: 2
+name: LISMI (Ley 13/1982, de 7 de abril)
+definition: "Ley de Integración Social de los minusválidos, norma estatal sobre personas con discapacidad. Concreta sus exigencias en siete derechos que los poderes públicos deben satisfacer: prevención; cuidados médicos y psicológicos; rehabilitación; educación y orientación; garantía de derechos económicos, jurídicos y sociales; garantía de la seguridad social; e integración laboral."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: 16e7e30c54d4701f5f9d261dcfd8a683db1526480315d219a105bcc90f259fa3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/lismi-ley-13-1982-de-7-de-abril/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 16e7e30c54d4701f5f9d261dcfd8a683db1526480315d219a105bcc90f259fa3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son derechos que la LISMI obliga a los poderes públicos a satisfacer?
+          options:
+              - text: La rehabilitación
+                correct: true
+                explanation: Es uno de los derechos en que se concretan las exigencias de la LISMI.
+              - text: La educación y la orientación
+                correct: true
+                explanation: Figuran entre los derechos que los poderes públicos deben satisfacer.
+              - text: La integración laboral
+                correct: true
+                explanation: También forma parte de la lista de derechos de la LISMI.
+              - text: La constitución de un patrimonio protegido
+                correct: false
+                explanation: El patrimonio protegido lo regula la Ley 41/2003, no la LISMI.
+    - id: cis-05/lismi-ley-13-1982-de-7-de-abril/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 80300673f5a4566baa4a5a90af29efbc439b856dddf26ae828666e620ba6adf2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La protección que prevé la LISMI se dirige únicamente a las personas con discapacidad física.
+          correct: false
+          explanation: La LISMI menciona a personas con disminuciones físicas, psíquicas o sensoriales.
+    - id: cis-05/lismi-ley-13-1982-de-7-de-abril/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 9f5b23d1dcb577418ea641acf3c7cabd267a9efc45c012186c228754f4fa04e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La LISMI busca para las personas con discapacidad una total {{1}} social y, cuando la disminución es profunda, ordena asegurarles asistencia y {{2}}.
+          gaps:
+              - integración
+              - tutela
+          distractors:
+              - emancipación
+              - jubilación
+          explanation: La ley garantiza la completa realización personal y la total integración social, y a las personas con disminuciones profundas, su asistencia y tutela.

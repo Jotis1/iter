@@ -1,0 +1,73 @@
+id: cis-05/patrimonio-protegido-ley-41-2003
+section: cis-05/4.1
+order: 5
+name: Patrimonio protegido (Ley 41/2003)
+definition: Conjunto de bienes vinculados a atender las necesidades vitales de la persona con discapacidad en cuyo interés se constituye. Pueden acogerse quienes tengan discapacidad intelectual igual o superior al 33%, o física o sensorial igual o superior al 65%.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 35
+    quote_sha256: 2b65ee6319bdb0502c4c8354250a67e9ae0c418aea72fff2a7f1a0abd893fcff
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/patrimonio-protegido-ley-41-2003/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: 71d4dd998f951806fe5dcb40143e3bab75c61bc80e1e5462da2b1af5de74af9a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas personas podrían acogerse a la Ley 41/2003 de protección patrimonial?
+          options:
+              - text: Una persona con discapacidad intelectual del 40%
+                correct: true
+                explanation: Supera el mínimo del 33% exigido para la discapacidad intelectual.
+              - text: Una persona con discapacidad física del 70%
+                correct: true
+                explanation: Supera el mínimo del 65% exigido para la discapacidad física.
+              - text: Una persona con discapacidad sensorial del 45%
+                correct: false
+                explanation: Para la discapacidad sensorial se exige un grado igual o superior al 65%.
+              - text: Una persona con discapacidad física del 50%
+                correct: false
+                explanation: No llega al 65% que se pide para la discapacidad física.
+    - id: cis-05/patrimonio-protegido-ley-41-2003/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: 4342b4063677b647151f75fefafbed72fff929deb6ca8ca04e7d3c24ff76cb1d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La ley que regula el patrimonio protegido de las personas con discapacidad contempla ventajas fiscales ligadas a su constitución.
+          correct: true
+          explanation: La Ley 41/2003 señala beneficiarios, derechos, condiciones particulares y las ventajas fiscales que supone constituir ese patrimonio.
+    - id: cis-05/patrimonio-protegido-ley-41-2003/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: 2b65ee6319bdb0502c4c8354250a67e9ae0c418aea72fff2a7f1a0abd893fcff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En un patrimonio {{1}}, ciertos bienes se destinan a cubrir las necesidades {{2}} de la persona con discapacidad a cuyo favor se crea.
+          gaps:
+              - protegido
+              - vitales
+          distractors:
+              - compartido
+              - fiscales
+              - educativas
+          explanation: El patrimonio protegido vincula determinados bienes a las necesidades vitales de la persona beneficiaria.

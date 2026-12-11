@@ -1,0 +1,77 @@
+id: cis-05/principios-de-la-intervencion-con-inmigrantes
+section: cis-05/2.3
+order: 3
+name: Principios de la intervención con inmigrantes
+definition: "Son cinco: respetar la diversidad cultural; mantener una actitud abierta sin que influya la situación legal; hacer del inmigrante el actor de su propio cambio y desarrollo; coordinar las entidades que trabajan con inmigrantes; y dar a conocer los beneficios que aportan al país receptor, no solo sus problemas o demandas."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 43a800b559041d6c5258c2ef673a22ce00d386e9d0fa55b3909dd2293c4c458e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/principios-de-la-intervencion-con-inmigrantes/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 9cd71b736cd3b38b0e4079243bd571ff4d4d54b9980e73ec3ff5a255c75edeca
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una entidad empieza a trabajar con personas inmigrantes. ¿Qué actuaciones respetan los principios básicos de esta intervención?
+          options:
+              - text: Atender con una actitud abierta, sin que influya la situación legal de la persona
+                correct: true
+                explanation: Uno de los principios es mantener una actitud abierta, al margen de la situación legal de la persona en el país de acogida.
+              - text: Facilitar que cada persona protagonice su propio proceso de cambio
+                correct: true
+                explanation: Otro principio es que el inmigrante sea el actor de su propio cambio y desarrollo personal y social.
+              - text: Pedir que abandonen sus costumbres como condición para recibir apoyo
+                correct: false
+                explanation: Contradice el principio de respetar la diversidad cultural.
+              - text: Actuar al margen de la Administración y de las ONG para evitar interferencias
+                correct: false
+                explanation: "El material pide coordinación entre las entidades que trabajan con inmigrantes: Administración, asociaciones y ONG."
+              - text: Dar a conocer únicamente los problemas y demandas del colectivo
+                correct: false
+                explanation: También hay que dar a conocer los beneficios que los inmigrantes aportan al país receptor, como los económicos y culturales.
+    - id: cis-05/principios-de-la-intervencion-con-inmigrantes/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ab4870478b7c6cc0f36f0a368d28cdf13e61e67dfb434cacbee5cb19843d4500
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona inmigrante en situación irregular debe encontrar en el profesional la misma actitud abierta que otra con su situación legal en regla.
+          correct: true
+          explanation: "Verdadera: la actitud abierta no debe verse influida por la situación legal de la persona en el país de acogida."
+    - id: cis-05/principios-de-la-intervencion-con-inmigrantes/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: d07497d8517f84578742399d0b898bee691e44f86636132104b77abd5f4e6e13
+      review:
+          verdict: rejected
+          reasons:
+              - El material no define la interculturalidad como relación e intercambio entre culturas; el texto del hueco aporta esa definición desde fuera.
+              - La explicación distingue la multiculturalidad como mera coexistencia, algo que el material no dice.
+              - La cita solo pide fomentar la interculturalidad y no respalda la distinción que evalúa la actividad.
+      data:
+          text: "Un plan de intervención con inmigrantes no se conforma con que varias culturas coexistan unas junto a otras: impulsa actuaciones para que se relacionen e intercambien, es decir, fomenta la {{1}}."
+          gaps:
+              - interculturalidad
+          distractors:
+              - multiculturalidad
+              - asimilación
+          explanation: Todo plan con este colectivo debe potenciar medidas que fomenten la interculturalidad, que supone relación e intercambio entre culturas. La multiculturalidad alude solo a su coexistencia, y la asimilación, a que una cultura sea absorbida por otra, lo que va contra el respeto a la diversidad cultural.

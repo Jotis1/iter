@@ -1,0 +1,73 @@
+id: cis-05/voluntariado
+section: cis-05/3
+order: 1
+name: Voluntariado
+definition: Conjunto de actividades de interés general, realizadas por personas físicas de manera consciente y organizada, orientadas sobre todo a ayudar a los desfavorecidos, de forma altruista, libre y solidaria, sin pago ni obligación jurídica, a través de organizaciones y con programas o proyectos concretos.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 0ce3ef7573fdd08a8b6a2a6f53fcf0f1d7cd7bd44e12029536034e9ed113c973
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/voluntariado/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: f6a025b02aaac2dc44c7a39bd274532a12a160458123569a46110005e399e67a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas situaciones es un ejemplo de voluntariado?
+          options:
+              - text: Una persona que, por decisión propia y sin cobrar, acompaña a personas desfavorecidas dentro de un programa de una asociación.
+                correct: true
+                explanation: Es una acción libre, sin contraprestación económica, orientada a ayudar y desarrollada en una organización con un programa.
+              - text: Una persona contratada por una organización no gubernamental que recibe un sueldo por atender a familias.
+                correct: false
+                explanation: El voluntariado se realiza sin contraprestación económica.
+              - text: Una persona que realiza tareas para la comunidad porque tiene el deber jurídico de hacerlo.
+                correct: false
+                explanation: El voluntariado es libre y no responde a ninguna obligación personal ni a un deber jurídico.
+              - text: Una persona que ayuda de vez en cuando a un vecino por su cuenta, al margen de cualquier organización o proyecto.
+                correct: false
+                explanation: El voluntariado se desarrolla de forma organizada, a través de organizaciones y con programas o proyectos concretos.
+    - id: cis-05/voluntariado/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: cd6d33db17f2dbaf81c087071b978f30908c9bc31537dcaf5a55b8dfb9fe19c6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El voluntariado puede ejercerse de forma espontánea, sin necesidad de ninguna organización, programa o proyecto.
+          correct: false
+          explanation: "Es falso: el voluntariado se desarrolla a través de organizaciones privadas o públicas y con arreglo a programas o proyectos concretos."
+    - id: cis-05/voluntariado/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 50d84162aaed914a24ae86d343a3337d0420e82d173ef536497e2dcc0addb586
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el voluntariado, las actividades de interés general las llevan a cabo personas {{1}}, que actúan de forma organizada para ayudar principalmente al {{2}}.
+          gaps:
+              - físicas
+              - desfavorecido
+          distractors:
+              - jurídicas
+              - donante
+              - asociado
+          explanation: El voluntariado lo desarrollan personas físicas y se orienta principalmente a la ayuda al desfavorecido.

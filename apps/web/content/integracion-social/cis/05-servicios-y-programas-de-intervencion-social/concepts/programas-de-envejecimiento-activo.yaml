@@ -1,0 +1,75 @@
+id: cis-05/programas-de-envejecimiento-activo
+section: cis-05/2.1
+order: 1
+name: Programas de envejecimiento activo
+definition: "Programas de la Fundación Municipal de Servicios Sociales que responden a las necesidades formativas de las personas mayores mediante cursos y talleres en cuatro bloques: estimulación psicofísica, salud y calidad de vida, expresión artística y conocimiento."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 24829a9221fcd96c2dbb9c942d5308a5b6cde033cbd858b22dee00262ccae38a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programas-de-envejecimiento-activo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 24829a9221fcd96c2dbb9c942d5308a5b6cde033cbd858b22dee00262ccae38a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A qué necesidades de las personas mayores buscan dar respuesta los programas de envejecimiento activo?
+          options:
+              - text: A las de alojamiento estable cuando existen dificultades sociofamiliares
+                correct: false
+                explanation: Esa necesidad corresponde a los alojamientos alternativos, como las viviendas y pisos tutelados.
+              - text: A las formativas, mediante cursos y talleres
+                correct: true
+                explanation: Estos programas se destinan a responder a las necesidades formativas de las personas mayores.
+              - text: A las de atención telefónica permanente ante accidentes en casa
+                correct: false
+                explanation: De esto se ocupan los programas de teleasistencia.
+              - text: A las de tratamiento en balnearios por prescripción facultativa
+                correct: false
+                explanation: Es la finalidad del Programa de Termalismo Social.
+    - id: cis-05/programas-de-envejecimiento-activo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: b8279df992642288487ae9882cefeca7ede300d1f5f20b90a05bffa4419b5c49
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada bloque de cursos y talleres con un ejemplo de lo que incluye.
+          pairs:
+              - left: Estimulación psicofísica
+                right: Yoga y Taichí
+              - left: Salud y calidad de vida
+                right: Sueño y alimentación
+              - left: Expresión artística
+                right: Cestería y costura
+              - left: Conocimiento
+                right: Informática y universidad
+          explanation: Los cursos y talleres se organizan en bloques temáticos, cada uno con sus propias actividades.
+    - id: cis-05/programas-de-envejecimiento-activo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 3ce4967b247c8c6bc34b4495d1bf3cb04f0faa31aebe1308944f4393cc5e0da0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de envejecimiento activo se limitan a talleres de ejercicio físico para personas mayores.
+          correct: false
+          explanation: "Sus cursos y talleres tratan temas variados: además de la estimulación psicofísica, incluyen salud y calidad de vida, expresión artística y conocimiento."

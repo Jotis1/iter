@@ -1,0 +1,72 @@
+id: cis-05/modelos-organizativos-del-voluntariado
+section: cis-05/3
+order: 3
+name: Modelos organizativos del voluntariado
+definition: "Son principalmente dos: las organizaciones populares, democráticas, que representan los intereses de sus miembros y no dependen de financiación ni iniciativas externas, y las organizaciones no gubernamentales, que trabajan en organizaciones intermedias de servicios y ofrecen asesoramiento técnico, apoyo financiero u otras acciones."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 4e72b16aebdfb689626c002a65735dd778d7b825bfc84e1b7da33a5a9aa64352
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/modelos-organizativos-del-voluntariado/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 938999942bb9bea69523b34a4f44e7dd1d2d3570ce065ff66130def70d862889
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a las organizaciones no gubernamentales como modelo organizativo del voluntariado?
+          options:
+              - text: Trabajan como parte de organizaciones intermedias de servicios.
+                correct: true
+                explanation: Es el modo en que se describe su funcionamiento.
+              - text: Pueden ofrecer asesoramiento técnico y apoyo financiero.
+                correct: true
+                explanation: Son dos de las acciones que ofrecen.
+              - text: Se limitan a representar los intereses de sus propios miembros.
+                correct: false
+                explanation: Representar los intereses de sus propios miembros es propio de las organizaciones populares.
+              - text: Se definen por no depender de ninguna financiación ni iniciativa externa.
+                correct: false
+                explanation: Ese rasgo corresponde a las organizaciones populares.
+    - id: cis-05/modelos-organizativos-del-voluntariado/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 299a41208c27949519936c225ecdf8281dd8d8e4e74327e172bd04e125c321ce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las organizaciones populares son estructuras creadas para representar intereses ajenos y que dependen de financiación externa.
+          correct: false
+          explanation: "Es falso: representan los intereses de sus propios miembros y no dependen de financiación ni de iniciativas externas."
+    - id: cis-05/modelos-organizativos-del-voluntariado/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 299a41208c27949519936c225ecdf8281dd8d8e4e74327e172bd04e125c321ce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando un grupo se organiza de forma {{1}} para defender lo que interesa a sus propios integrantes, sin apoyarse en dinero de fuera, forma una organización {{2}}.
+          gaps:
+              - democrática
+              - popular
+          distractors:
+              - jerárquica
+              - intermedia
+          explanation: Las organizaciones populares son estructuras democráticas que representan los intereses de sus miembros sin depender de financiación externa.

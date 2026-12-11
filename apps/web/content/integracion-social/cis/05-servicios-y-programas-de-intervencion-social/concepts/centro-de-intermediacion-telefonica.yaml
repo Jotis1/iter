@@ -1,0 +1,72 @@
+id: cis-05/centro-de-intermediacion-telefonica
+section: cis-05/6.1
+order: 4
+name: Centro de intermediación telefónica
+definition: Servicio que facilita la comunicación entre las personas sordas o con discapacidad auditiva y/o de fonación, usuarias de medios como teléfonos de texto, móviles, fax, correo electrónico o videoconferencia, y las personas oyentes y servicios que usan teléfonos convencionales.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: aabc5e36f09e19acf30d755746e7f8a61a3431274cb166b1bba4bb993d3a463a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/centro-de-intermediacion-telefonica/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 92a48d1534362f3d2f3a883a78b9c7f984d867b5eb3177cd6d8dad95795336e5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es la función del Centro de intermediación telefónica?
+          options:
+              - text: Facilitar la comunicación entre personas sordas o con discapacidad auditiva y/o de fonación y personas oyentes
+                correct: true
+                explanation: Esa es la finalidad del servicio de intermediación.
+              - text: Recibir denuncias por discriminación contra personas con discapacidad auditiva
+                correct: false
+                explanation: Las denuncias por discriminación las recibe la OADIS.
+              - text: Ofrecer atención recuperadora a personas con discapacidad sensorial
+                correct: false
+                explanation: La atención recuperadora corresponde a los Centros de Recuperación.
+              - text: Publicar la normativa estatal y autonómica sobre discapacidad
+                correct: false
+                explanation: Ese contenido lo ofrece el SID.
+    - id: cis-05/centro-de-intermediacion-telefonica/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 92a48d1534362f3d2f3a883a78b9c7f984d867b5eb3177cd6d8dad95795336e5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Gracias al Centro de intermediación, una persona sorda que usa un teléfono de texto puede comunicarse con un servicio que utiliza un teléfono convencional.
+          correct: true
+          explanation: El servicio conecta a usuarios de teléfonos de texto y otros medios con personas oyentes y servicios que usan teléfonos convencionales.
+    - id: cis-05/centro-de-intermediacion-telefonica/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 92a48d1534362f3d2f3a883a78b9c7f984d867b5eb3177cd6d8dad95795336e5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Mediante la intermediación telefónica, quien tiene una discapacidad auditiva puede contactar con personas {{1}} y con servicios que emplean teléfonos {{2}}.
+          gaps:
+              - oyentes
+              - convencionales
+          distractors:
+              - sordas
+              - adaptados
+          explanation: El centro facilita la comunicación con personas oyentes y con servicios que utilizan teléfonos convencionales.

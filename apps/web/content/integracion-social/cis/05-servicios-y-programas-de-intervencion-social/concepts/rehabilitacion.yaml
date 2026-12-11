@@ -1,0 +1,72 @@
+id: cis-05/rehabilitacion
+section: cis-05/2.4
+order: 3
+name: Rehabilitación
+definition: "Proceso dirigido a que las personas con discapacidad adquieran su máximo desarrollo personal y su integración social. Puede comprender cuatro tipos de actuaciones: rehabilitación médico-funcional, tratamiento y orientación psicológica, recuperación profesional y educación general y especial."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 0ea5f6aa0ca338ca7a06140ae1e460d77864a23318492c3e489e8992a84ea1ac
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/rehabilitacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 0ea5f6aa0ca338ca7a06140ae1e460d77864a23318492c3e489e8992a84ea1ac
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas actuaciones pueden formar parte de un proceso de rehabilitación de personas con discapacidad?
+          options:
+              - text: Rehabilitación médico-funcional
+                correct: true
+                explanation: Es una de las actuaciones que puede comprender la rehabilitación.
+              - text: Tratamiento y orientación psicológica
+                correct: true
+                explanation: Se incluye para desarrollar plenamente la personalidad.
+              - text: Recuperación profesional
+                correct: true
+                explanation: Forma parte de los procesos de rehabilitación.
+              - text: Reconocimiento y calificación del grado de discapacidad
+                correct: false
+                explanation: Es un procedimiento de los Centros de Valoración y Orientación, no una actuación incluida en la rehabilitación.
+    - id: cis-05/rehabilitacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 0ea5f6aa0ca338ca7a06140ae1e460d77864a23318492c3e489e8992a84ea1ac
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La rehabilitación de las personas con discapacidad se limita a la atención médica y funcional.
+          correct: false
+          explanation: "Es falso: además de la médico-funcional, puede incluir tratamiento y orientación psicológica, recuperación profesional y educación general y especial."
+    - id: cis-05/rehabilitacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 0ea5f6aa0ca338ca7a06140ae1e460d77864a23318492c3e489e8992a84ea1ac
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al rehabilitar, la orientación {{1}} ayuda a desarrollar plenamente la personalidad, mientras que la recuperación {{2}} es otra de las actuaciones posibles.
+          gaps:
+              - psicológica
+              - profesional
+          distractors:
+              - jurídica
+              - económica
+          explanation: La rehabilitación puede comprender tratamiento y orientación psicológica, así como recuperación profesional.

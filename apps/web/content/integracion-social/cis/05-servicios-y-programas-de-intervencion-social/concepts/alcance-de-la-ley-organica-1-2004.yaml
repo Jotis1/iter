@@ -1,0 +1,76 @@
+id: cis-05/alcance-de-la-ley-organica-1-2004
+section: cis-05/4.3
+order: 2
+name: Alcance de la Ley Orgánica 1/2004
+definition: Actúa contra la violencia que, como manifestación de la discriminación, la desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre ellas por parte de quienes son o han sido sus cónyuges, o están o han estado ligados a ellas por una relación de afectividad similar, aun sin convivencia. Establece una jurisdicción especial y busca coordinar a los agentes implicados, que deben recibir formación específica.
+status: draft
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 40
+    quote_sha256: ffc9a7a7b63c4f578dce925dbe30d3279bd309b9b718552a6194c364d5b4c145
+review:
+    verdict: rejected
+    reasons:
+        - "La cita se corta a media idea, en «cónyuges», y deja fuera el resto del alcance: relaciones similares de afectividad, aun sin convivencia."
+        - La cita no respalda la jurisdicción especial, la coordinación de agentes ni la formación específica.
+        - "La definición no es breve: mezcla el alcance de la ley con medidas de jurisdicción, coordinación y formación."
+activities:
+    - id: cis-05/alcance-de-la-ley-organica-1-2004/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: aca22cd7452ad0e46d1a7ca66afa5e3f668154dd98d89076aeb27966f10a8139
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según el artículo 1 de la Ley Orgánica 1/2004, ¿la violencia ejercida sobre una mujer por cuáles de estas personas entra en el objeto de la ley?
+          options:
+              - text: Su marido
+                correct: true
+                explanation: La ley incluye a quienes sean sus cónyuges.
+              - text: Su exmarido
+                correct: true
+                explanation: La ley incluye a quienes hayan sido sus cónyuges.
+              - text: Una expareja con la que nunca llegó a convivir
+                correct: true
+                explanation: Se incluyen las relaciones similares de afectividad, presentes o pasadas, aun sin convivencia.
+              - text: Un vecino con el que no ha tenido ninguna relación afectiva
+                correct: false
+                explanation: El artículo se refiere a cónyuges y a personas ligadas por relaciones similares de afectividad.
+    - id: cis-05/alcance-de-la-ley-organica-1-2004/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: aca22cd7452ad0e46d1a7ca66afa5e3f668154dd98d89076aeb27966f10a8139
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para que la Ley Orgánica 1/2004 se aplique a una relación de pareja, es imprescindible que el agresor y la víctima convivan.
+          correct: false
+          explanation: La ley incluye las relaciones de afectividad similares a la conyugal, aun sin convivencia, tanto presentes como pasadas.
+    - id: cis-05/alcance-de-la-ley-organica-1-2004/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 8fddc0cf3021bd8d8d6fcd4cb275a1e143a6f59a47c6f82de6092aa257a62348
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Frente a la violencia de género, la Ley Orgánica 1/2004 crea una {{1}} especial y persigue una estrecha {{2}} entre los profesionales que intervienen en el proceso.
+          gaps:
+              - jurisdicción
+              - coordinación
+          distractors:
+              - subvención
+              - competencia
+              - separación
+          explanation: La ley establece una jurisdicción especial y pretende coordinar a todos los agentes implicados.

@@ -1,0 +1,73 @@
+id: cis-05/politica-de-inmigracion-en-la-union-europea
+section: cis-05/4.4
+order: 2
+name: Política de inmigración en la Unión Europea
+definition: "Normativa común en el territorio de la Unión que se regula mediante dos acuerdos: Schengen (1985), que suprime los controles de personas en las fronteras entre los países miembros y prevé medidas de seguridad fronteriza, y Tampere (1999), que regula la relación con los países de fuera de la Unión."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 43
+    quote_sha256: d22ab24f55d4b357c7a29497a991fd4f2923cb5bcc97aa25b68647541373b0f2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/politica-de-inmigracion-en-la-union-europea/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 6fdf98a61ea2ae917e3f69187fbde1100c103e428169dda0d0f762e17507cb73
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué explica que los países de la Unión Europea tengan una normativa común en materia de inmigración?
+          options:
+              - text: Que los controles fronterizos entre los países de la Unión casi han desaparecido
+                correct: true
+                explanation: Al casi no haber controles internos, acceder a un país como España supone acceder al resto de la Unión, y por eso la normativa es común.
+              - text: Que cada país ha reforzado los controles en sus fronteras con los demás miembros
+                correct: false
+                explanation: "Ocurre lo contrario: los controles entre los propios países de la Unión casi han desaparecido y el Acuerdo de Schengen los suprime para las personas."
+              - text: Que se han suprimido los controles con los países que no pertenecen a la Unión
+                correct: false
+                explanation: La desaparición de controles se da entre los propios países de la Unión. La relación con los países de fuera se regula con el Acuerdo de Tampere.
+              - text: Que el Acuerdo de Tampere sustituyó las leyes de extranjería nacionales por una sola ley europea
+                correct: false
+                explanation: El Acuerdo de Tampere regula la relación con los países que no pertenecen a la Unión, y España mantiene su propia ley de extranjería, la Ley Orgánica 4/2000.
+    - id: cis-05/politica-de-inmigracion-en-la-union-europea/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: cbbe3c8926266cb8f4be8dbbfa8822fe236541cde81d278cd16922adf04340dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Acuerdo de Schengen suprimió los controles entre países miembros sin prever ninguna medida para la seguridad de las fronteras.
+          correct: false
+          explanation: "Es falsa: además de suprimir los controles de personas entre los países de la Unión, contempla controles y medidas para mejorar la seguridad en las fronteras."
+    - id: cis-05/politica-de-inmigracion-en-la-union-europea/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: b5e83b35b8bce511fea5db382842ce11705bf1a69a8d8f135b955f3bbb18ddca
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El Acuerdo de {{1}}, fechado en 1999, se ocupa del vínculo de la Unión Europea con aquellos Estados que {{2}} a ella.
+          gaps:
+              - Tampere
+              - no pertenecen
+          distractors:
+              - Schengen
+              - ya pertenecen
+              - Maastricht
+          explanation: El Acuerdo de Tampere (1999) regula la relación con los países que no pertenecen a la Unión.

@@ -1,0 +1,73 @@
+id: cis-05/objetivos-del-trabajo-con-el-grupo-familiar
+section: cis-05/2.2
+order: 5
+name: Objetivos del trabajo con el grupo familiar
+definition: "Entre ellos destacan cuatro: desarrollar habilidades de cuidado y educación de los hijos, integrar a la familia en redes de apoyo social, mejorar las relaciones personales del grupo familiar y conectarla con otros recursos sociales."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 489af5e5cceb6a80cbb4d1a15401646b11afc95d2965a101916cd75a8a00cf33
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/objetivos-del-trabajo-con-el-grupo-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 489af5e5cceb6a80cbb4d1a15401646b11afc95d2965a101916cd75a8a00cf33
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la intervención social con familias y menores, ¿cuáles de estas metas corresponden al trabajo con el grupo familiar?
+          options:
+              - text: Desarrollar habilidades para el cuidado y la educación de los hijos
+                correct: true
+                explanation: El material lo señala como objetivo del trabajo con el grupo familiar.
+              - text: Hacer el seguimiento de las medidas adoptadas con menores infractores
+                correct: false
+                explanation: Es una función del sector, pero el material la presenta como otro ámbito, referido a menores con conductas infractoras.
+              - text: Integrar a la familia en redes de apoyo social
+                correct: true
+                explanation: Es otro de los objetivos del trabajo con el grupo familiar.
+              - text: Cambiar las actitudes sociales de prejuicio hacia determinados colectivos
+                correct: false
+                explanation: El material sitúa esta meta en los programas para inmigración y minorías étnicas, dirigidos a la sociedad y no al grupo familiar.
+    - id: cis-05/objetivos-del-trabajo-con-el-grupo-familiar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 36d70687c5d6d5c87fd6206756cf1e81453a25864e2241a27dfda577a4e215ce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al intervenir con una familia se pretende que forme parte de redes de {{1}} social y que mejoren las {{2}} personales entre quienes la integran.
+          gaps:
+              - apoyo
+              - relaciones
+          distractors:
+              - control
+              - condiciones
+              - sanciones
+          explanation: Dos objetivos del trabajo familiar son la integración en redes de apoyo social y la mejora de las relaciones personales del grupo.
+    - id: cis-05/objetivos-del-trabajo-con-el-grupo-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 36d70687c5d6d5c87fd6206756cf1e81453a25864e2241a27dfda577a4e215ce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El trabajo con el grupo familiar pretende que la familia resuelva sus dificultades de forma aislada, sin vincularse a redes de apoyo ni a otros recursos.
+          correct: false
+          explanation: "Es falsa: se busca integrar a la familia en redes de apoyo social y conectarla con otros recursos sociales."

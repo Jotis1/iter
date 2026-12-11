@@ -1,0 +1,74 @@
+id: cis-05/servicio-de-informacion-sobre-discapacidad-sid
+section: cis-05/6.1
+order: 1
+name: Servicio de Información sobre Discapacidad (SID)
+definition: Web pública, creada en 1999 por el Ministerio de Sanidad, Servicios Sociales e Igualdad y la Universidad de Salamanca, que ofrece un sistema estatal de información sobre discapacidad de acceso público, libre y gratuito.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: d57bfde1fcef2747ed96219f561ebf4a39f03103d8153b85e659434923ead717
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/servicio-de-informacion-sobre-discapacidad-sid/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 425feb0994eb04cb03ede250b961552cd7cd9eaaf78b2eed7fef6303fce59a55
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué puede encontrar una persona usuaria en el Servicio de Información sobre Discapacidad (SID)?
+          options:
+              - text: Normativa estatal y autonómica sobre discapacidad
+                correct: true
+                explanation: La normativa, tanto estatal como autonómica, forma parte de sus contenidos.
+              - text: Información sobre prestaciones, ayudas, centros y servicios
+                correct: true
+                explanation: Estos recursos figuran entre los contenidos que ofrece el SID.
+              - text: Un servicio que transmite sus llamadas a personas oyentes
+                correct: false
+                explanation: Esa es la función del Centro de intermediación telefónica, no la del SID.
+              - text: Una plaza de recuperación sociolaboral en sus propias instalaciones
+                correct: false
+                explanation: El SID es un sistema de información en Internet. La recuperación sociolaboral corresponde a los Centros de Recuperación.
+    - id: cis-05/servicio-de-informacion-sobre-discapacidad-sid/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 76de32a5878d8450f6d93514d64dbc674fd7d52ad2afa07054308b8433d032e8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Servicio de Información sobre Discapacidad es una iniciativa exclusiva de la Universidad de Salamanca, sin participación de ningún ministerio.
+          correct: false
+          explanation: Se puso en funcionamiento conjuntamente por el Ministerio de Sanidad, Servicios Sociales e Igualdad y la Universidad de Salamanca.
+    - id: cis-05/servicio-de-informacion-sobre-discapacidad-sid/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: d57bfde1fcef2747ed96219f561ebf4a39f03103d8153b85e659434923ead717
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El SID reúne información sobre discapacidad en un sistema de ámbito {{1}}, que se consulta a través de {{2}} y cuyo acceso es público, libre y {{3}}.
+          gaps:
+              - estatal
+              - Internet
+              - gratuito
+          distractors:
+              - autonómico
+              - teléfono
+              - restringido
+          explanation: Es un sistema de información de carácter estatal, disponible en Internet, con acceso público, libre y gratuito.

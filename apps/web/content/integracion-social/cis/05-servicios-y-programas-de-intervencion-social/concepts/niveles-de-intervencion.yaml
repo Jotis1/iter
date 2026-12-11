@@ -1,0 +1,75 @@
+id: cis-05/niveles-de-intervencion
+section: cis-05/2
+order: 2
+name: Niveles de intervención
+definition: "Clasificación en cuatro niveles: promoción social (impulsar a quienes carecen de medios y oportunidades), sensibilización (que la población tome conciencia de problemas sociales), prevención (atajar problemas antes de que aparezcan) y atención (intervenir sobre problemas y necesidades detectados)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 5d719ea8d95a1d58d5b6db2ae65337cade2eefca80b4d9c65cc1504a833aba66
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/niveles-de-intervencion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: b6c2bb59fab25f5b8823985bf60dce58d587fabfbf46dbe9e3ab185607c6008e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada nivel de intervención con su propósito.
+          pairs:
+              - left: Promoción social
+                right: Impulsar a quienes carecen de medios y oportunidades ante una situación de vulnerabilidad
+              - left: Sensibilización
+                right: Lograr que la población tome conciencia de problemas que afectan a otras personas
+              - left: Prevención
+                right: Atajar los problemas antes de que lleguen a aparecer
+              - left: Atención
+                right: Intervenir sobre problemas y necesidades ya detectados en un grupo de población
+          explanation: "Cada nivel tiene un propósito propio: impulsar, concienciar, anticiparse o responder a lo ya detectado."
+    - id: cis-05/niveles-de-intervencion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 0c055241a6412c74d5b426139f274d401a3394b2a1d36cbdf1f2025556c50b60
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un programa actúa en una población donde cierto problema social todavía no ha surgido, con el fin de evitar que llegue a aparecer. ¿A qué nivel de intervención corresponde?
+          options:
+              - text: Prevención
+                correct: true
+                explanation: "Correcto: la prevención trata de atajar los problemas sociales antes de que aparezcan."
+              - text: Atención
+                correct: false
+                explanation: La atención interviene sobre problemas y necesidades que ya se han detectado.
+              - text: Sensibilización
+                correct: false
+                explanation: La sensibilización busca que la población tome conciencia de problemas sociales y cambie su percepción.
+              - text: Promoción social
+                correct: false
+                explanation: La promoción social impulsa a quienes ya carecen de medios para manejar una situación de privación o vulnerabilidad.
+    - id: cis-05/niveles-de-intervencion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 41dd6ed68a08fd183e2f8811c8d7124af9d538022e1ff84e673890348a99a7de
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La sensibilización pretende cambiar la forma en que se percibe una realidad social, para que se reconsidere la importancia que se le da.
+          correct: true
+          explanation: "Es verdadero: la sensibilización supone un cambio de percepción de la realidad social e intenta influir en la valoración que se hace de algo."

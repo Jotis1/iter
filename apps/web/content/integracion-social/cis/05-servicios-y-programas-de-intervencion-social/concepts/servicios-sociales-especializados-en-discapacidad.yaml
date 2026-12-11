@@ -1,0 +1,72 @@
+id: cis-05/servicios-sociales-especializados-en-discapacidad
+section: cis-05/2.4
+order: 6
+name: Servicios sociales especializados en discapacidad
+definition: "Recursos específicos para esta población. Son cinco: Centros de Valoración y Orientación, Centros Residenciales, Centros de Día, Programa de Respiro Familiar y Entidades Tutelares."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 65b910432136e766c94526f6ff93a33b8791a99b9c71e8869571b19177b76ce5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/servicios-sociales-especializados-en-discapacidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 79688e98d1b72a30535257849b93d7e3895aa384c2c81731a0ee59747254e229
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona no puede integrarse en un empleo normalizado y su familia no puede atenderla durante el día. ¿Qué recurso está destinado a este caso?
+          options:
+              - text: Centro de Día
+                correct: true
+                explanation: Está destinado a quienes no pueden integrarse en un medio laboral normalizado o necesitan atención continuada durante el día.
+              - text: Centro de Valoración y Orientación
+                correct: false
+                explanation: Regula el reconocimiento y la calificación del grado de discapacidad.
+              - text: Centro Residencial
+                correct: false
+                explanation: Se destina a quienes no pueden ser asistidos en su medio familiar y precisan alojamiento temporal o permanente, no atención diurna.
+              - text: Entidad Tutelar
+                correct: false
+                explanation: Es otro de los servicios especializados, pero la atención durante el día se asigna a los Centros de Día.
+    - id: cis-05/servicios-sociales-especializados-en-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 12df6f2b362d0d453e326caad66cc1bd9eb624d76a8931b27d5be0a0bb9f549b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los Centros Residenciales para personas con discapacidad solo admiten estancias permanentes.
+          correct: false
+          explanation: "Es falso: están destinados a quienes los precisan de forma temporal o permanente."
+    - id: cis-05/servicios-sociales-especializados-en-discapacidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 17dbec8221676646ec481a1ace9ecc962adf0b772e9810cfee1e848b7a92df17
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El reconocimiento oficial de una discapacidad se regula en los Centros de {{1}}, que también califican su {{2}}.
+          gaps:
+              - Valoración y Orientación
+              - grado
+          distractors:
+              - Día
+              - origen
+          explanation: Los Centros de Valoración y Orientación regulan el reconocimiento, la declaración y la calificación del grado de discapacidad.

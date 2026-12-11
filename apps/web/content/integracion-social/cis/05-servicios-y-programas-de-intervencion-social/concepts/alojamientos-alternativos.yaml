@@ -1,0 +1,71 @@
+id: cis-05/alojamientos-alternativos
+section: cis-05/2.1
+order: 5
+name: Alojamientos alternativos
+definition: "Actuaciones de los Servicios Sociales para que la persona en situación de necesidad tenga un alojamiento y un marco estable de convivencia. Comprenden tres tipos: residencias, apartamentos residenciales y viviendas y pisos tutelados."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 61e9f13ecb854df9026f417e2699aafecdc0c95404d66e9d988764260b9f6127
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/alojamientos-alternativos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 4fd112c5a08e22623a52edc65b2b259dc10d4eabaac6850f2a7504d56dd20ab9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A quiénes se dirigen las residencias de mayores para personas asistidas?
+          options:
+              - text: A quienes, por sus características psicofísicas, pueden realizar las actividades básicas de la vida diaria
+                correct: false
+                explanation: Esa descripción corresponde a las residencias para personas válidas.
+              - text: A quienes necesitan ayuda de terceros para las actividades de la vida diaria
+                correct: true
+                explanation: Las personas asistidas son las que precisan la ayuda de otros para las actividades de su vida diaria.
+              - text: A personas mayores que se valen por sí mismas y buscan una vivienda independiente
+                correct: false
+                explanation: Para ellas están los apartamentos residenciales, formados por viviendas independientes.
+    - id: cis-05/alojamientos-alternativos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 26f6e203a3f03357d1dcbc06eeb0d51631cd1409fd61d17c50cdf16064965fe4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los apartamentos residenciales son viviendas independientes destinadas a personas mayores que pueden valerse por sí mismas.
+          correct: true
+          explanation: Son establecimientos formados por viviendas independientes para mayores que se valen por sí mismos.
+    - id: cis-05/alojamientos-alternativos/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 4e5ec3d90ad729a571a3b9240be92284a3f30eaa95bde9cb6f267011653a3bf8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una persona mayor con dificultades {{1}} puede alojarse en un piso tutelado, que es una unidad de tamaño {{2}} a cargo de un servicio {{3}}.
+          gaps:
+              - sociofamiliares
+              - pequeño
+              - especializado
+          distractors:
+              - económicas
+              - grande
+              - voluntario
+          explanation: Las viviendas y pisos tutelados son pequeñas unidades, tuteladas por un servicio especializado, para mayores con dificultades sociofamiliares.

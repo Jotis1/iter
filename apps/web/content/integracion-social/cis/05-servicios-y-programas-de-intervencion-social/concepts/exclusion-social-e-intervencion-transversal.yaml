@@ -1,0 +1,73 @@
+id: cis-05/exclusion-social-e-intervencion-transversal
+section: cis-05/2.3
+order: 2
+name: Exclusión social e intervención transversal
+definition: La exclusión social es un fenómeno estructural, dinámico y multidimensional. Por ello la intervención social actúa como eje transversal, con actuaciones coordinadas desde ámbitos como el educativo, el sanitario, la vivienda y el trabajo.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: db73b8dc4bf406c3b950b14ee4a20b71a511dbe1da0a411ef1d12f5240ae1798
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/exclusion-social-e-intervencion-transversal/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: db73b8dc4bf406c3b950b14ee4a20b71a511dbe1da0a411ef1d12f5240ae1798
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la intervención con inmigrantes y minorías étnicas, ¿cómo se entienden la exclusión social y el papel de la intervención social?
+          options:
+              - text: La exclusión social es un fenómeno estructural, dinámico y multidimensional
+                correct: true
+                explanation: "Así la reconocen estos programas: tiene raíces en la estructura social, cambia con el tiempo y abarca varias dimensiones."
+              - text: La intervención social es un eje de actuación transversal para la integración de estos colectivos
+                correct: true
+                explanation: Se considera transversal porque atraviesa distintos ámbitos con el fin de integrar a estos colectivos en la sociedad.
+              - text: La exclusión social es un problema puntual y estable que depende solo de cada persona
+                correct: false
+                explanation: El material la presenta como estructural y dinámica, no como algo puntual, fijo o meramente individual.
+              - text: La intervención social es una actuación aislada, que se desarrolla al margen de otros ámbitos
+                correct: false
+                explanation: El material la considera un eje transversal, por lo que no actúa separada de los demás ámbitos.
+    - id: cis-05/exclusion-social-e-intervencion-transversal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 03cba0eb81acc6f9c2d963e891dc1f8455606302f79928f2d0be6ec1c59d51e2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para integrar a inmigrantes y minorías étnicas basta con actuar desde el ámbito laboral, ya que el empleo resuelve por sí solo la exclusión.
+          correct: false
+          explanation: "Falsa: deben confluir actuaciones del sistema educativo, sanitario, de la vivienda, del trabajo y otros."
+    - id: cis-05/exclusion-social-e-intervencion-transversal/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: db73b8dc4bf406c3b950b14ee4a20b71a511dbe1da0a411ef1d12f5240ae1798
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al intervenir con inmigrantes y minorías étnicas, la exclusión social se entiende como un fenómeno {{1}}, dinámico y multidimensional. Por eso la intervención social es un eje {{2}}, que requiere actuaciones conjuntas en educación, sanidad, vivienda y trabajo.
+          gaps:
+              - estructural
+              - transversal
+          distractors:
+              - coyuntural
+              - individual
+              - sectorial
+          explanation: "La exclusión social es un fenómeno estructural, no algo coyuntural ni reducido a la persona. Por ello la intervención es transversal y no se limita a un solo sector: deben confluir los sistemas educativo, sanitario, de vivienda, de trabajo, etc."

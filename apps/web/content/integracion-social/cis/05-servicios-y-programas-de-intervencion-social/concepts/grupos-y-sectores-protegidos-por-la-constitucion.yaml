@@ -1,0 +1,78 @@
+id: cis-05/grupos-y-sectores-protegidos-por-la-constitucion
+section: cis-05/4
+order: 4
+name: Grupos y sectores protegidos por la Constitución
+definition: "La Constitución da relevancia específica a ocho materias: reinserción de presos y ex reclusos (art. 25.2), educación (art. 27), infancia (art. 39), emigrantes y retornados (art. 42), salud pública (art. 43), participación de la juventud (art. 48), personas con discapacidad (art. 49) y tercera edad (art. 50)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 33
+    quote_sha256: a21f9300ce3a6d24f996296065dd4b1871ad186affccc55035dc29dabc82d62c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/grupos-y-sectores-protegidos-por-la-constitucion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: d9e5375f48d448e9dd18325db7dc78a31e15dfc325f1b6f3fef746b5360809ad
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada artículo de la Constitución con la materia de la que se ocupa.
+          pairs:
+              - left: Artículo 25.2
+                right: Reeducación y reinserción social de presos y ex reclusos
+              - left: Artículo 27
+                right: Derecho a la educación
+              - left: Artículo 39
+                right: Protección a la infancia
+              - left: Artículo 42
+                right: Protección de los emigrantes y retornados
+          explanation: La Constitución dedica artículos concretos a los grupos y materias a los que concede una relevancia específica.
+    - id: cis-05/grupos-y-sectores-protegidos-por-la-constitucion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 567f937806f2168f2b0817d807259226989ea4e7b7d6578d4145e08c3d022a59
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes materias tienen un artículo específico entre los que la Constitución dedica a grupos o sectores relacionados con la intervención social?
+          options:
+              - text: La protección de los emigrantes y retornados
+                correct: true
+                explanation: La recoge el artículo 42.
+              - text: La salud pública
+                correct: true
+                explanation: La recoge el artículo 43, mediante medidas preventivas y las prestaciones y servicios necesarios.
+              - text: La participación de la juventud
+                correct: true
+                explanation: Su promoción aparece en el artículo 48.
+              - text: El voluntariado
+                correct: false
+                explanation: No figura entre los artículos sobre grupos o sectores que se señalan.
+              - text: La atención a las drogodependencias
+                correct: false
+                explanation: No figura entre los artículos sobre grupos o sectores que se señalan.
+    - id: cis-05/grupos-y-sectores-protegidos-por-la-constitucion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 0b2b34eac56eb4cff7ba92e6958cf92210eacc1c9e949913ecdc61d049c2328f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Constitución española recoge de forma específica la reinserción social de las personas que están o han estado en prisión.
+          correct: true
+          explanation: "Es verdadera: el artículo 25.2 se refiere a la reeducación y reinserción social de presos y ex reclusos."

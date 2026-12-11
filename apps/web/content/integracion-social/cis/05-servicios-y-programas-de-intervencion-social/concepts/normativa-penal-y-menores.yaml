@@ -1,0 +1,72 @@
+id: cis-05/normativa-penal-y-menores
+section: cis-05/4.2
+order: 4
+name: Normativa penal y menores
+definition: El derecho penal define como delitos determinadas conductas y les asigna penas o medidas de seguridad, y se regula en el Código Penal (Ley Orgánica 10/1995). Para los menores que trasgreden las normas penales existe la Ley Orgánica 5/2000, reguladora de su responsabilidad penal.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 37
+    quote_sha256: e90d272881981ee2a5d7baad41e40fd1085e7109eadb34f2472d03a0b270fb48
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/normativa-penal-y-menores/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: e90d272881981ee2a5d7baad41e40fd1085e7109eadb34f2472d03a0b270fb48
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza al derecho penal?
+          options:
+              - text: Define como delitos determinadas conductas
+                correct: true
+                explanation: El derecho penal ordena las normas que establecen qué conductas son delitos.
+              - text: Asigna a ciertas conductas penas o medidas de seguridad
+                correct: true
+                explanation: Son las consecuencias jurídicas previstas para las conductas definidas como delitos.
+              - text: Regula el matrimonio, la filiación y la tutela
+                correct: false
+                explanation: Esas materias se encuentran en el Código Civil.
+              - text: Se limita a regular acuerdos y contratos entre particulares
+                correct: false
+                explanation: Las relaciones entre particulares son objeto del Derecho Civil.
+    - id: cis-05/normativa-penal-y-menores/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 97aa1e5cefe2a21944dfd19063e3eb2d2f0f1472827509b7b1a81c4da59cfc20
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley Orgánica 5/2000 se creó para dar una respuesta jurídica a los menores que incumplen las normas penales.
+          correct: true
+          explanation: Es la ley reguladora de la responsabilidad penal de los menores y se dirige a quienes trasgreden esas normas.
+    - id: cis-05/normativa-penal-y-menores/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: e90d272881981ee2a5d7baad41e40fd1085e7109eadb34f2472d03a0b270fb48
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el derecho penal español, la consecuencia jurídica que se asigna a una conducta definida como delito puede ser una pena o una {{1}}.
+          gaps:
+              - medida de seguridad
+          distractors:
+              - medida de protección
+              - medida cautelar
+              - medida de acción positiva
+          explanation: El derecho penal ordena las normas que definen ciertas conductas como delitos y les asignan consecuencias jurídicas llamadas penas o medidas de seguridad.

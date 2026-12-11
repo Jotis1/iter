@@ -1,0 +1,74 @@
+id: cis-05/ley-general-de-discapacidad-lgd
+section: cis-05/4.1
+order: 1
+name: Ley General de Discapacidad (LGD)
+definition: Ley General de los Derechos de las Personas con Discapacidad y su Inclusión social, aprobada para actualizar la legislación anterior (LISMI) y sus términos. Entre otras medidas, exige a las empresas de 50 o más trabajadores reservar un 2% de la plantilla a personas con una discapacidad igual o superior al 33%.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: 06e4178b3b6c2db95194db602d9fa7451f4a5429be7a4c11ebd204c49af65920
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ley-general-de-discapacidad-lgd/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: bb1dfa90e8b75b7d7285614f207d71fa6f7cf0a04449cd9e8904ca8ee8455d1b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál fue el motivo principal para aprobar la Ley General de Discapacidad (LGD)?
+          options:
+              - text: Poner al día el contenido y el vocabulario de la principal norma anterior sobre los derechos de estas personas
+                correct: true
+                explanation: La LGD se aprobó para actualizar la legislación y los términos de la que era la ley más importante sobre los derechos de las personas con discapacidad.
+              - text: Reconocer por primera vez en una ley estatal los derechos de las personas con discapacidad
+                correct: false
+                explanation: "Ya existía una ley estatal sobre la materia: la LISMI, de 1982."
+              - text: Garantizar el acceso a servicios y prestaciones a quienes no pueden valerse por sí mismos
+                correct: false
+                explanation: Eso corresponde a la Ley de Promoción de la Autonomía Personal y Atención a las personas en situación de Dependencia.
+              - text: Permitir que ciertos bienes queden vinculados a cubrir las necesidades vitales de estas personas
+                correct: false
+                explanation: Esa es la finalidad del patrimonio protegido, que regula la Ley 41/2003.
+    - id: cis-05/ley-general-de-discapacidad-lgd/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: afa8bbb1104d4e1809d6f138304e15691aca79e62e6966579d8680fac89cb0f3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La cuota de reserva de empleo de la Ley General de Discapacidad obliga solo a las empresas públicas, de modo que las privadas quedan exentas.
+          correct: false
+          explanation: La obligación afecta tanto a empresas públicas como privadas cuya plantilla sea de 50 o más trabajadores.
+    - id: cis-05/ley-general-de-discapacidad-lgd/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 06e4178b3b6c2db95194db602d9fa7451f4a5429be7a4c11ebd204c49af65920
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Según la LGD, una empresa con {{1}} o más personas en plantilla debe reservar un {{2}} de sus puestos a quienes tengan una discapacidad de al menos el {{3}}.
+          gaps:
+              - "50"
+              - 2%
+              - 33%
+          distractors:
+              - "100"
+              - 5%
+              - 65%
+          explanation: La cuota se aplica a partir de 50 trabajadores, equivale al 2% de la plantilla y se dirige a personas con una discapacidad igual o superior al 33%.

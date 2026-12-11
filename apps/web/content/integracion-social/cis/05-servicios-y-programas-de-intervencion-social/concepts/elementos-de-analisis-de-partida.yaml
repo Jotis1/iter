@@ -1,0 +1,72 @@
+id: cis-05/elementos-de-analisis-de-partida
+section: cis-05/1
+order: 4
+name: Elementos de análisis de partida
+definition: "Toda intervención social parte del análisis de cinco elementos: delimitación del problema, determinación del método de trabajo, identificación del número de personas e instituciones implicadas, identificación de las variables condicionantes, y realización de la interpretación y el diagnóstico preliminar."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 71caa9c4898cae57cfaba219ee0b0cd6bc9e7d05fdf1bd222d83f8da619e2fef
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/elementos-de-analisis-de-partida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 71caa9c4898cae57cfaba219ee0b0cd6bc9e7d05fdf1bd222d83f8da619e2fef
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos elementos forman parte del análisis del que debe partir cualquier intervención social?
+          options:
+              - text: La delimitación del problema
+                correct: true
+                explanation: Es uno de los elementos del análisis de partida.
+              - text: La determinación del método de trabajo
+                correct: true
+                explanation: El método de trabajo se decide como parte del análisis de partida.
+              - text: La valoración de los resultados ya obtenidos
+                correct: false
+                explanation: "No figura entre los elementos de partida: todavía no hay resultados que valorar."
+              - text: La redacción del informe final
+                correct: false
+                explanation: No es un elemento del que parta la intervención.
+    - id: cis-05/elementos-de-analisis-de-partida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: edeb1a5a26751f33ad98967f747229f97107ff8bb588b37143fcaaba4e41213c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el análisis inicial de una intervención social hay que identificar las variables que la condicionan.
+          correct: true
+          explanation: "Es verdadera: la identificación de las variables condicionantes es uno de los elementos del análisis de partida."
+    - id: cis-05/elementos-de-analisis-de-partida/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: edeb1a5a26751f33ad98967f747229f97107ff8bb588b37143fcaaba4e41213c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Antes de actuar conviene saber cuántas personas y cuántas {{1}} están implicadas, además de interpretar la situación y elaborar un diagnóstico {{2}}.
+          gaps:
+              - instituciones
+              - preliminar
+          distractors:
+              - subvenciones
+              - definitivo
+          explanation: El análisis de partida incluye identificar las personas e instituciones implicadas y realizar la interpretación y el diagnóstico preliminar.

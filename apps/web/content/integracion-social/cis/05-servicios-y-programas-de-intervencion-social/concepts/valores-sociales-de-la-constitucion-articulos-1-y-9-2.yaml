@@ -1,0 +1,73 @@
+id: cis-05/valores-sociales-de-la-constitucion-articulos-1-y-9-2
+section: cis-05/4
+order: 2
+name: Valores sociales de la Constitución (artículos 1 y 9.2)
+definition: "El artículo 1 define a España como un Estado social y democrático de Derecho con cuatro valores superiores: libertad, justicia, igualdad y pluralismo político. El artículo 9.2 encarga a los poderes públicos hacer reales y efectivas la libertad y la igualdad, remover los obstáculos que lo impidan y facilitar la participación ciudadana."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: 10eb1d36653ca48e3be2f3fe6c8e05cbe2e9391a2ccfce9beeefc11310c1af92
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/valores-sociales-de-la-constitucion-articulos-1-y-9-2/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: f8c4c7b3896dabfdf62e0ecec4e2227e54bbb797d774dc71352ea48fdf4f389c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué tareas asigna el artículo 9.2 de la Constitución española a los poderes públicos?
+          options:
+              - text: Remover los obstáculos que impidan o dificulten la plenitud de la libertad y la igualdad
+                correct: true
+                explanation: El artículo 9.2 encarga a los poderes públicos remover esos obstáculos.
+              - text: Facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social
+                correct: true
+                explanation: Es otra de las tareas que el artículo 9.2 asigna a los poderes públicos.
+              - text: Propugnar la libertad, la justicia, la igualdad y el pluralismo político como valores superiores del ordenamiento jurídico
+                correct: false
+                explanation: Esta proclamación de los valores superiores corresponde al artículo 1, no al artículo 9.2.
+              - text: Impedir que prevalezca discriminación alguna por razón de nacimiento, raza, sexo, religión u opinión
+                correct: false
+                explanation: La prohibición de discriminación por estas razones figura en el artículo 14, que afirma la igualdad ante la ley.
+    - id: cis-05/valores-sociales-de-la-constitucion-articulos-1-y-9-2/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 10eb1d36653ca48e3be2f3fe6c8e05cbe2e9391a2ccfce9beeefc11310c1af92
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Constitución define a España como un Estado {{1}} y democrático de Derecho, y sitúa entre sus valores superiores la libertad, la justicia, la igualdad y el {{2}}.
+          gaps:
+              - social
+              - pluralismo político
+          distractors:
+              - federal
+              - liberal
+              - desarrollo económico
+          explanation: El artículo 1 proclama un Estado social y democrático de Derecho y nombra el pluralismo político como uno de sus valores superiores.
+    - id: cis-05/valores-sociales-de-la-constitucion-articulos-1-y-9-2/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 9b516ad83ed373a30bbea960bb25d70ffe43faeb71f53de03174bb47e4f9f273
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según la Constitución, los poderes públicos cumplen con proclamar la libertad y la igualdad, sin necesidad de actuar contra lo que las dificulta.
+          correct: false
+          explanation: "Es falsa: el artículo 9.2 les exige promover que sean reales y efectivas y remover los obstáculos que impidan o dificulten su plenitud."

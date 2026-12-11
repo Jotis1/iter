@@ -1,0 +1,70 @@
+id: cis-05/tecnicas-de-intervencion-familiar
+section: cis-05/1.3
+order: 5
+name: Técnicas de intervención familiar
+definition: "Entre las técnicas de intervención familiar se destacan tres: las intervenciones cognitivas, que cambian cómo ve la familia el problema; las conductuales, que modifican las conductas que lo mantienen; y la Escuela de Padres, reuniones para dialogar sobre el desarrollo y la formación del niño."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: 44d431cd307e64b235ad2ef2bf11f0fd2619b121f0f21891f81a73dfe8152bc7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/tecnicas-de-intervencion-familiar/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 1be7dbd857aa5583167d71d01210c05138339d081fa4f562b1467b2d6bc47601
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada técnica de intervención familiar con lo que hace.
+          pairs:
+              - left: Intervenciones cognitivas
+                right: Cambiar la forma en que la familia ve la situación problemática
+              - left: Intervenciones conductuales
+                right: Modificar los comportamientos que hacen que el problema se mantenga
+              - left: Escuela de Padres
+                right: Reunir a los padres para dialogar sobre el desarrollo y la formación del niño
+          explanation: "Cada técnica actúa sobre un aspecto distinto: la visión del problema, las conductas que lo sostienen y la labor educativa de los padres."
+    - id: cis-05/tecnicas-de-intervencion-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 44d431cd307e64b235ad2ef2bf11f0fd2619b121f0f21891f81a73dfe8152bc7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un profesional quiere que una familia redefina el modo en que entiende su problema, para que ella misma encuentre los recursos para solucionarlo. ¿Qué técnica está usando?
+          options:
+              - text: Una intervención cognitiva
+                correct: true
+                explanation: Las intervenciones cognitivas cambian cómo la familia ve la situación para que encuentre sus propios recursos.
+              - text: Una intervención conductual
+                correct: false
+                explanation: La conductual se centra en modificar las conductas que mantienen el problema.
+              - text: Una Escuela de Padres
+                correct: false
+                explanation: La Escuela de Padres consiste en reuniones sobre el desarrollo y la formación de los hijos.
+    - id: cis-05/tecnicas-de-intervencion-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: 7f2e4eca6ed9a2b53389ed0f3a93ac4f9fd2057bc62c73ad3264b2b422512d34
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Escuela de Padres pone recursos técnicos y profesionales al servicio de los padres para apoyar su práctica educativa.
+          correct: true
+          explanation: Estas escuelas ofrecen esos recursos y permiten coordinar y globalizar la acción educativa.

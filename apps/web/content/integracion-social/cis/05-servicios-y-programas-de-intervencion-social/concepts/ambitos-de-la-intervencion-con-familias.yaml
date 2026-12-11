@@ -1,0 +1,73 @@
+id: cis-05/ambitos-de-la-intervencion-con-familias
+section: cis-05/1.3
+order: 4
+name: Ámbitos de la intervención con familias
+definition: "Son las siete áreas que se distinguen al intervenir con familias: familiar-convivencial; organización de la unidad de convivencia; trabajo-ocupación; educación; salud; vivienda; y participación y aceptación social."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 9
+    quote_sha256: ec827e3d7fd5a7405e01f1f446db4430bd42038e16ffc8901f8184487f25dac9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ambitos-de-la-intervencion-con-familias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: ec827e3d7fd5a7405e01f1f446db4430bd42038e16ffc8901f8184487f25dac9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes son áreas que se distinguen en la intervención con familias?
+          options:
+              - text: Organización de la unidad de convivencia
+                correct: true
+                explanation: Es una de las siete áreas de intervención.
+              - text: Participación y aceptación social
+                correct: true
+                explanation: También forma parte de las siete áreas.
+              - text: Ocio y tiempo libre
+                correct: false
+                explanation: No figura entre las áreas de intervención con familias.
+              - text: Justicia y responsabilidad penal
+                correct: false
+                explanation: No se incluye como área de intervención con familias.
+    - id: cis-05/ambitos-de-la-intervencion-con-familias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: ec827e3d7fd5a7405e01f1f446db4430bd42038e16ffc8901f8184487f25dac9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención con familias se limita al área familiar-convivencial, por lo que el empleo, la salud o la vivienda quedan fuera de ella.
+          correct: false
+          explanation: Además del área familiar-convivencial, se distinguen las de trabajo-ocupación, salud y vivienda, entre otras.
+    - id: cis-05/ambitos-de-la-intervencion-con-familias/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 9
+          quote_sha256: ec827e3d7fd5a7405e01f1f446db4430bd42038e16ffc8901f8184487f25dac9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una familia puede necesitar apoyo en el área de {{1}}, si hay problemas de empleo, o en el área de {{2}}, si las dificultades tienen que ver con el alojamiento.
+          gaps:
+              - trabajo-ocupación
+              - vivienda
+          distractors:
+              - ocio-tiempo libre
+              - justicia
+              - movilidad
+          explanation: Trabajo-ocupación y vivienda son dos de las áreas que se distinguen en la intervención con familias.

@@ -1,0 +1,73 @@
+id: cis-05/centros-de-referencia-estatal-cre
+section: cis-05/6.1
+order: 5
+name: Centros de Referencia Estatal (CRE)
+definition: "Centros de ámbito estatal para la atención de calidad a personas dependientes y sus familias. El material cita cinco: Autonomía Personal y Ayudas Técnicas (CEAPAT), Daño Cerebral (CEADAC), Grave Discapacidad (San Andrés del Rabanedo, León), Alzheimer y otras Demencias (Salamanca) y Enfermedades Raras (Creer, Burgos)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: 1907738ce73664f3b6b56d07804fd641e4335c74fb94386a7f7bd4b6e1242c6d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/centros-de-referencia-estatal-cre/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: c00f876eb869b9c8aa91a26c11b3bef5e10e007bd045012e36dcb5c522020ce6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a los Centros de Referencia Estatal (CRE) en cuanto a su ámbito y ubicación?
+          options:
+              - text: Su ámbito de aplicación es todo el Estado
+                correct: true
+                explanation: Son centros estatales, con aplicación en todo el territorio.
+              - text: Su ubicación se considera un elemento de cohesión entre las Comunidades Autónomas
+                correct: true
+                explanation: El lugar donde están no obstaculiza el acceso y se considera clave para la cohesión.
+              - text: Solo pueden acceder quienes residen en la comunidad donde está el centro
+                correct: false
+                explanation: Su ubicación no es un obstáculo para el acceso, ya que su ámbito es estatal.
+              - text: Cada centro limita su actuación al municipio en el que se encuentra
+                correct: false
+                explanation: Su ámbito de aplicación no es municipal, sino estatal.
+    - id: cis-05/centros-de-referencia-estatal-cre/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 1af0f9b6f13399383684371b569189977cafc8bdf4af4e619af85de89e74c04c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los Centros de Referencia Estatal atienden solo discapacidades físicas, por lo que ninguno se dedica a las demencias.
+          correct: false
+          explanation: Existe un Centro de Referencia Estatal en Salamanca dedicado a la enfermedad de Alzheimer y otras demencias.
+    - id: cis-05/centros-de-referencia-estatal-cre/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 1907738ce73664f3b6b56d07804fd641e4335c74fb94386a7f7bd4b6e1242c6d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los CRE buscan dar la {{1}} que necesitan los Servicios Sociales al atender a las personas {{2}} y a sus familias.
+          gaps:
+              - calidad
+              - dependientes
+          distractors:
+              - gratuidad
+              - inmigrantes
+              - privacidad
+          explanation: Responden a la necesaria calidad de los Servicios Sociales para atender a las personas dependientes y sus familias.

@@ -1,0 +1,73 @@
+id: cis-05/tecnicas-grupales-segun-el-objetivo
+section: cis-05/1.2
+order: 3
+name: Técnicas grupales según el objetivo
+definition: "Según el objetivo que se pretende, se distinguen cuatro tipos de técnicas grupales: de presentación, de conocimiento y confianza, para desarrollar la creatividad y de resolución de conflictos. La lista queda abierta a otros tipos."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: 6af8341afa461708bd6082b38b3030b27e2e9997c65195e51845e746b9861184
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/tecnicas-grupales-segun-el-objetivo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 0faac58dc0c597459b917cdc7d5688a45357fb97b2b6a5825188d6754a59199f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de técnica grupal con lo que busca conseguir.
+          pairs:
+              - left: De presentación
+                right: Que los miembros del grupo se conozcan.
+              - left: De conocimiento y confianza
+                right: Favorecer la apertura y la espontaneidad en el grupo.
+              - left: Para desarrollar la creatividad
+                right: Fomentar la imaginación y la improvisación.
+          explanation: Cada tipo de técnica se nombra y se elige según el objetivo que se quiere lograr con el grupo.
+    - id: cis-05/tecnicas-grupales-segun-el-objetivo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 0faac58dc0c597459b917cdc7d5688a45357fb97b2b6a5825188d6754a59199f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las técnicas grupales de presentación tienen como objetivo principal fomentar la imaginación y la improvisación de los participantes.
+          correct: false
+          explanation: "Es falsa: las de presentación buscan que los miembros se conozcan. La imaginación y la improvisación corresponden a las técnicas para desarrollar la creatividad."
+    - id: cis-05/tecnicas-grupales-segun-el-objetivo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 6cceb3c4b8284845ce2e10eb05f4cdcf10594b8b69a41b21d5edb2f85fc31909
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al clasificar las técnicas grupales según el objetivo que se pretende, ¿cuáles de estos tipos forman parte de la clasificación?
+          options:
+              - text: De resolución de conflictos
+                correct: true
+                explanation: "Es correcta: es uno de los tipos que se distinguen según el objetivo."
+              - text: De conocimiento y confianza
+                correct: true
+                explanation: "Es correcta: buscan la apertura, la espontaneidad, la confianza y el conocimiento del grupo."
+              - text: De investigación social
+                correct: false
+                explanation: "Es incorrecta: las técnicas de investigación social forman un bloque aparte, no un tipo de esta clasificación por objetivos."
+              - text: De derivación a otros servicios
+                correct: false
+                explanation: "Es incorrecta: este tipo no figura entre las técnicas grupales según el objetivo."

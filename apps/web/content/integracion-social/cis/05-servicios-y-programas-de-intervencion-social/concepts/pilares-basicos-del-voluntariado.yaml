@@ -1,0 +1,77 @@
+id: cis-05/pilares-basicos-del-voluntariado
+section: cis-05/3
+order: 2
+name: Pilares básicos del voluntariado
+definition: "Son cinco: solidaridad (compromiso incluso con el desconocido), libertad (sin obligación legal), unidad (actuar con otros por un mismo objetivo), altruismo (sin compensación económica) y compromiso (implicación con la labor, los criterios de la organización y los valores del voluntariado)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: d6fca66af407b3bc4bbb9566fea1673f46196580f1acd996a7d3a35645e0c03b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/pilares-basicos-del-voluntariado/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: bfa05dfb9e174e1534824ce6afad5558cc2a6f4ac9056aeb96b56855695bc958
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada pilar del voluntariado con la idea que lo caracteriza.
+          pairs:
+              - left: Solidaridad
+                right: Ayudar también a personas desconocidas, no solo a las cercanas
+              - left: Libertad
+                right: Participar por elección propia, sin obligación legal
+              - left: Unidad
+                right: Actuar con otras personas en torno a un mismo objetivo
+              - left: Altruismo
+                right: No recibir compensación económica
+              - left: Compromiso
+                right: Seguir los criterios de la organización a la que se pertenece
+          explanation: "Cada pilar describe un rasgo propio de la acción voluntaria: a quién alcanza, cómo se elige, con quién se realiza, qué no se cobra y cómo se asume la labor."
+    - id: cis-05/pilares-basicos-del-voluntariado/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 25d9c2a2dd32d25ef707aee46611d3d458a1e92cafded922aa672c8116ffb6df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una voluntaria asume la tarea que le corresponde, actúa según las pautas de su entidad y procura ser coherente con los valores del voluntariado. ¿Qué pilar refleja sobre todo esta conducta?
+          options:
+              - text: Compromiso
+                correct: true
+                explanation: El compromiso abarca la labor a desarrollar, la forma de actuar según los criterios de la organización y la coherencia con los valores del voluntariado.
+              - text: Libertad
+                correct: false
+                explanation: La libertad se refiere a que no existe obligación jurídica o legal de ser voluntario.
+              - text: Altruismo
+                correct: false
+                explanation: El altruismo se refiere a la ausencia de compensación económica.
+              - text: Solidaridad
+                correct: false
+                explanation: La solidaridad alude a la implicación incluso hacia personas desconocidas.
+    - id: cis-05/pilares-basicos-del-voluntariado/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 6af9629dc09991561ed424770fee9b1d1e37a4fa76e9f063cfe4b8231f64ab74
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según el pilar de la unidad, la acción voluntaria gana sentido social y eficacia cuando se realiza participando con otras personas en vez de en solitario.
+          correct: true
+          explanation: "Es verdadero: un trabajo individual reduce el sentido social de la acción voluntaria y su eficacia."

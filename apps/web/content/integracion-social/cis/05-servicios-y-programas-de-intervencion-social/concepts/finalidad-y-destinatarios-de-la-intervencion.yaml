@@ -1,0 +1,75 @@
+id: cis-05/finalidad-y-destinatarios-de-la-intervencion
+section: cis-05/2.3
+order: 1
+name: Finalidad y destinatarios de la intervención
+definition: Los programas para inmigración y minorías étnicas pretenden la acogida, integración y promoción de inmigrantes y personas marginadas. Se dirigen a inmigrantes y personas marginadas, con o sin papeles, en riesgo de exclusión social, y a minorías étnicas.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: b29adff8fefbf270f9c082682f0ae508c57913c98571ca0177490be33cca4a95
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/finalidad-y-destinatarios-de-la-intervencion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: f97fd672c180232c7d796e10463e51bcbec623fdffbe2292677a2566373a1d9f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente los programas de intervención social para inmigración y minorías étnicas?
+          options:
+              - text: Entre sus fines están acoger, integrar y promover a las personas a las que atienden
+                correct: true
+                explanation: "El material atribuye a estos servicios y programas tres fines: acogida, integración y promoción."
+              - text: Trabajan con personas inmigrantes y también con personas marginadas
+                correct: true
+                explanation: La acogida, la integración y la promoción se dirigen a ambos grupos.
+              - text: Se reservan a extranjeros con permiso de residencia en vigor
+                correct: false
+                explanation: "No se exige tener la situación legal regularizada: se atiende a personas con o sin papeles."
+              - text: Se limitan a cubrir necesidades materiales, sin trabajar habilidades personales
+                correct: false
+                explanation: La intervención se dirige a que las personas adquieran habilidades personales que garanticen su integración en el entorno.
+              - text: Actúan solo sobre las personas atendidas y dejan fuera las actitudes del resto de la sociedad
+                correct: false
+                explanation: También deben existir programas que favorezcan cambios de actitud en la sociedad frente a la estigmatización y el prejuicio.
+    - id: cis-05/finalidad-y-destinatarios-de-la-intervencion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: b29adff8fefbf270f9c082682f0ae508c57913c98571ca0177490be33cca4a95
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención social en el ámbito de la inmigración y las minorías étnicas tiene entre sus destinatarios a personas en riesgo de exclusión social, aunque no tengan papeles.
+          correct: true
+          explanation: "Verdadera: los destinatarios son las personas inmigrantes y marginadas en riesgo de exclusión social, con o sin papeles, y también las minorías étnicas. La situación legal no las deja fuera de la intervención."
+    - id: cis-05/finalidad-y-destinatarios-de-la-intervencion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: bbf1515075c25f837c2bd93e2e7176f513d6aeb367f5b712f988edefb27db8f5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al trabajar con personas inmigrantes, marginadas o de minorías étnicas, se busca su {{1}} en el entorno donde viven, y para ello se les ayuda a adquirir habilidades {{2}}.
+          gaps:
+              - integración
+              - personales
+          distractors:
+              - asimilación
+              - técnicas
+          explanation: La intervención se orienta a que adquieran habilidades personales que garanticen su integración en el entorno. No se trata de asimilación, porque el material pide respetar la diversidad cultural, y las habilidades que señala para este fin son las personales, no las técnicas.

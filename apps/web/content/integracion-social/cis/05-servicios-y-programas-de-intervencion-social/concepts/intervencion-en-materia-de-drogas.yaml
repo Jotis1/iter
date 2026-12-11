@@ -1,0 +1,75 @@
+id: cis-05/intervencion-en-materia-de-drogas
+section: cis-05/2.6
+order: 3
+name: Intervención en materia de drogas
+definition: "Combina prevención dirigida a toda la población con actividades terapéuticas y de reinserción para quienes consumen o están en recuperación. Incluye cinco programas: prevención y educación para la salud, intercambio de jeringuillas, tratamiento con metadona, deshabituación y reincorporación social."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 8299eed60376ebcc3b2ad14d6f331a0e9189adcb9bc4a75ce44307d1fa9b883f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/intervencion-en-materia-de-drogas/matching-1
+      type: matching
+      status: draft
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 95513d98bf7fa6c068db106d55d04b4f6a8beb25a8153e834bd87e81fe307bdb
+      review:
+          verdict: rejected
+          reasons:
+              - «Los riesgos y daños asociados al consumo» también encaja con «Prevención, para que no llegue a producirse», porque el material propone prevenirlos.
+              - Las dos primeras respuestas se solapan en «Prevención».
+      data:
+          instruction: Relaciona cada aspecto con lo que se propone la intervención en materia de drogas respecto a él.
+          pairs:
+              - left: El inicio en el consumo de drogas
+                right: Prevención, para que no llegue a producirse
+              - left: Los riesgos y daños asociados al consumo
+                right: Prevención y, además, reducción
+              - left: La dinámica personal y social
+                right: Reordenación
+          explanation: "Los objetivos específicos en materia de drogas abarcan distintos momentos: evitar que el consumo se inicie, prevenir y reducir sus riesgos y daños, y reordenar la dinámica personal y social de la persona."
+    - id: cis-05/intervencion-en-materia-de-drogas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: fd8e7d20072d0f33385f77b339d8c70508e6059a95530557cb950083ce857298
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos son objetivos específicos de la intervención en materia de drogas?
+          options:
+              - text: Prevenir que se inicie el consumo
+                correct: true
+                explanation: Prevenir el inicio en el consumo y las conductas de riesgo es uno de los objetivos.
+              - text: Reducir los riesgos y daños asociados al consumo
+                correct: true
+                explanation: La intervención busca prevenir y reducir esos riesgos y daños.
+              - text: Lograr la abstinencia como requisito previo a cualquier atención
+                correct: false
+                explanation: "No se exige: hay actividades para consumidores activos y se busca reducir los daños, por ejemplo con el intercambio de jeringuillas."
+              - text: Concentrar la prevención únicamente en quienes ya consumen
+                correct: false
+                explanation: Las acciones preventivas se dirigen a la totalidad de la población.
+    - id: cis-05/intervencion-en-materia-de-drogas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 8299eed60376ebcc3b2ad14d6f331a0e9189adcb9bc4a75ce44307d1fa9b883f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En materia de drogas, las acciones preventivas se destinan exclusivamente a las personas que ya son consumidoras activas.
+          correct: false
+          explanation: Las acciones preventivas se dirigen a la totalidad de la población. Para consumidores activos o en recuperación hay además actividades terapéuticas y de reinserción.

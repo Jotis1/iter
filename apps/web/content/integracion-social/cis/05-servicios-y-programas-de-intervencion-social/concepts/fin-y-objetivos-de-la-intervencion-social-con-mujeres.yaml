@@ -1,0 +1,76 @@
+id: cis-05/fin-y-objetivos-de-la-intervencion-social-con-mujeres
+section: cis-05/2.5
+order: 1
+name: Fin y objetivos de la intervención social con mujeres
+definition: "El fin último es favorecer la igualdad de oportunidades. Las Administraciones Públicas persiguen cuatro objetivos: prevenir a través de la sensibilización, realizar acciones de intervención social, activar recursos convivenciales y propiciar y apoyar acciones específicas dirigidas a mujeres."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 07ed8a65b7fd99387b84cbcd8636adfe1635e7318c984575fd0870fbe255ec27
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/fin-y-objetivos-de-la-intervencion-social-con-mujeres/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 72816f7b187bf0c4189be5ad1adcc902f5c1a7da9b6d80a4aa890c2f67e622cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son objetivos de las medidas y programas de atención a la mujer que emprenden las Administraciones Públicas?
+          options:
+              - text: Prevenir mediante la sensibilización
+                correct: true
+                explanation: La prevención a través de la sensibilización es uno de los objetivos señalados.
+              - text: Centrar la atención en las víctimas de malos tratos como único grupo destinatario
+                correct: false
+                explanation: Los malos tratos son una de las problemáticas atendidas, pero también hay programas de inserción laboral, ocio o salud, entre otros.
+              - text: Activar recursos convivenciales
+                correct: true
+                explanation: La activación de recursos convivenciales figura entre los objetivos.
+              - text: Asegurar a las mujeres un apoyo económico permanente de carácter asistencial
+                correct: false
+                explanation: "No figura entre los objetivos: el fin último es favorecer la igualdad de oportunidades, con prevención, intervención y acciones específicas."
+              - text: Propiciar y apoyar acciones específicas dirigidas a mujeres
+                correct: true
+                explanation: Propiciar y apoyar la puesta en marcha de estas acciones es otro de los objetivos.
+    - id: cis-05/fin-y-objetivos-de-la-intervencion-social-con-mujeres/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 72816f7b187bf0c4189be5ad1adcc902f5c1a7da9b6d80a4aa890c2f67e622cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de atención a la mujer actúan solo cuando el problema ya ha aparecido, por lo que la prevención queda fuera de sus objetivos.
+          correct: false
+          explanation: "Es falso: entre sus objetivos está prevenir a través de la sensibilización, además de realizar acciones de intervención social."
+    - id: cis-05/fin-y-objetivos-de-la-intervencion-social-con-mujeres/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 07ed8a65b7fd99387b84cbcd8636adfe1635e7318c984575fd0870fbe255ec27
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La meta final de la intervención social con mujeres es promover la {{1}} de {{2}}.
+          gaps:
+              - igualdad
+              - oportunidades
+          distractors:
+              - dependencia
+              - prestaciones
+              - protección
+          explanation: El fin último de estos servicios y programas es favorecer la igualdad de oportunidades.

@@ -1,0 +1,77 @@
+id: cis-05/valoracion-social-de-la-discapacidad
+section: cis-05/2.4
+order: 1
+name: Valoración social de la discapacidad
+definition: "Análisis que completa la valoración de la patología individual estudiando las repercusiones sociales de la discapacidad: las condiciones del entorno, los recursos personales y familiares y el impacto en las posibilidades educativas, laborales o de relación."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 487cf9806ac62741a4fdba04fe0ab21e71d70bd1f60dfb60ba96cf4f91ef0063
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/valoracion-social-de-la-discapacidad/test-1
+      type: test
+      status: draft
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 99c24fa6be2e23904a77846266581b831506095fff51a05bce9ad015f28c5c48
+      review:
+          verdict: rejected
+          reasons:
+              - "La opción incorrecta sobre los recursos individuales no es plausible: su justificación, que los familiares no forman parte de la situación del sujeto, se descarta sin conocer el material."
+              - Esa opción es además la negación directa de la opción correcta sobre los recursos de la persona y su familia, y delata la respuesta.
+      data:
+          question: Un equipo quiere conocer las repercusiones sociales de la discapacidad de una persona. ¿Qué planteamientos son adecuados para esa valoración?
+          options:
+              - text: Analizar las condiciones sociales del entorno en el que se encuentra la persona
+                correct: true
+                explanation: El material indica que es necesario valorar las condiciones sociales del entorno del sujeto.
+              - text: Considerar los recursos con los que cuentan tanto la persona como su familia
+                correct: true
+                explanation: La valoración incluye los recursos personales y también los familiares.
+              - text: Estudiar cómo afecta la discapacidad a sus opciones de formarse, trabajar y relacionarse
+                correct: true
+                explanation: Se debe valorar el impacto sobre las posibilidades educativas, laborales o de relación.
+              - text: Deducir las repercusiones sociales a partir del tipo de patología y de su gravedad clínica
+                correct: false
+                explanation: "Conocer la discapacidad va más allá de la patología individual: las repercusiones sociales requieren su propia valoración rigurosa."
+              - text: Centrar el análisis en los recursos individuales, porque los familiares no forman parte de la situación del sujeto
+                correct: false
+                explanation: El material pide valorar los recursos personales y también los familiares.
+    - id: cis-05/valoracion-social-de-la-discapacidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 487cf9806ac62741a4fdba04fe0ab21e71d70bd1f60dfb60ba96cf4f91ef0063
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para conocer la situación de una persona con discapacidad es suficiente con valorar su patología individual.
+          correct: false
+          explanation: "Es falso: la valoración de la patología debe complementarse con una valoración rigurosa de las repercusiones sociales."
+    - id: cis-05/valoracion-social-de-la-discapacidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 99c24fa6be2e23904a77846266581b831506095fff51a05bce9ad015f28c5c48
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Junto a la patología, se analizan las condiciones sociales del {{1}} de la persona y los recursos propios y {{2}} con los que cuenta.
+          gaps:
+              - entorno
+              - familiares
+          distractors:
+              - tratamiento
+              - sanitarios
+          explanation: La valoración social incluye las condiciones del entorno del sujeto y sus recursos personales y familiares.

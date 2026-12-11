@@ -1,0 +1,75 @@
+id: cis-05/ambitos-de-fomento-de-la-participacion-y-el-voluntariado
+section: cis-05/3
+order: 5
+name: Ámbitos de fomento de la participación y el voluntariado
+definition: "Son cuatro los ámbitos sociales clave para fomentar la participación ciudadana y la acción voluntaria: las organizaciones no gubernamentales y populares, los medios de comunicación, las empresas y la Universidad."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 0ae69e48b3339cc5acb696f2ecf2f14b233f9a9d70ae9116107ac5c00447b3ae
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ambitos-de-fomento-de-la-participacion-y-el-voluntariado/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 8886ff97d8e38dfd06daf94dbf96663edf0449e9df18941011b5e35274ad5475
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada ámbito social con el papel que tiene en la participación ciudadana y el voluntariado.
+          pairs:
+              - left: Organizaciones no gubernamentales y populares
+                right: Motor de la organización y la acción voluntaria
+              - left: Medios de comunicación
+                right: Responsables de la calidad de la información
+              - left: Empresas
+                right: Deben revertir parte de sus beneficios en acciones sociales
+              - left: Universidad
+                right: Crea y difunde conocimiento y forma integralmente a los jóvenes
+          explanation: "Cada ámbito contribuye de una manera distinta: impulsando la acción, informando, aportando recursos o generando conocimiento y formación."
+    - id: cis-05/ambitos-de-fomento-de-la-participacion-y-el-voluntariado/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 73d980343e0131684e20c2883c27fd06c4b96829d3237fb853d807f3a2c16af9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué papel corresponde a las empresas en el fomento de la participación ciudadana y la acción voluntaria?
+          options:
+              - text: Revertir parte de sus beneficios en acciones sociales, como agentes sociales que son.
+                correct: true
+                explanation: Se les atribuye esa obligación como agentes sociales.
+              - text: Responder de la calidad del tratamiento informativo sobre el voluntariado.
+                correct: false
+                explanation: Esa responsabilidad corresponde a los medios de comunicación.
+              - text: Actuar como motor de la organización y la acción voluntaria.
+                correct: false
+                explanation: Ese papel se atribuye a las organizaciones no gubernamentales y populares.
+              - text: Asumir la formación integral de los jóvenes que la sociedad les confía.
+                correct: false
+                explanation: Es una responsabilidad de la Universidad.
+    - id: cis-05/ambitos-de-fomento-de-la-participacion-y-el-voluntariado/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: adf3fc013beb496157b76f9f48b3e8eff2450e5efd80622deb29feb660e378df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los medios de comunicación quedan fuera de los ámbitos importantes para fomentar la participación ciudadana y el voluntariado.
+          correct: false
+          explanation: "Es falso: son uno de los cuatro ámbitos, como responsables de la calidad de la información y del tratamiento informativo sobre estos temas."

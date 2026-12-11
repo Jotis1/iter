@@ -1,0 +1,73 @@
+id: cis-05/programa-de-deshabituacion
+section: cis-05/2.6
+order: 4
+name: Programa de deshabituación
+definition: "Programa de tratamiento de las adicciones que consta de dos procesos: la desintoxicación, que elimina la dependencia física, y la deshabituación, que elimina la dependencia psicológica."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: b542a8f9db0891a0188c5e4a3f09f57f393f66ea97be6cc24215faa871807132
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programa-de-deshabituacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: b542a8f9db0891a0188c5e4a3f09f57f393f66ea97be6cc24215faa871807132
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se actúa en el proceso de desintoxicación?
+          options:
+              - text: Con tratamiento farmacológico del síndrome de abstinencia
+                correct: true
+                explanation: Así se elimina la dependencia física hacia las sustancias que crearon la adicción.
+              - text: Programando además otras acciones de apoyo
+                correct: true
+                explanation: El tratamiento farmacológico se acompaña de otras acciones de apoyo.
+              - text: Intercambiando jeringuillas usadas
+                correct: false
+                explanation: Eso corresponde al programa de intercambio de jeringuillas, que busca evitar contagios.
+              - text: Eliminando solo la dependencia psicológica
+                correct: false
+                explanation: La desintoxicación actúa sobre la dependencia física. La psicológica se trabaja en la deshabituación.
+    - id: cis-05/programa-de-deshabituacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: bb6083e0b4df5bf0062d5f6d73d9dd37675b091c1fcd13ded57c21a02e9b0abd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La deshabituación busca eliminar la dependencia psicológica mediante estrategias y pautas de conducta que faciliten la integración social.
+          correct: true
+          explanation: La persona adquiere elementos, estrategias y pautas de conducta que permiten su normalización e integración social.
+    - id: cis-05/programa-de-deshabituacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 28
+          quote_sha256: bb6083e0b4df5bf0062d5f6d73d9dd37675b091c1fcd13ded57c21a02e9b0abd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En un programa contra las drogodependencias, el proceso de deshabituación busca superar la dependencia {{1}}, y para ello la persona incorpora estrategias y pautas de {{2}} que faciliten su integración en la sociedad.
+          gaps:
+              - psicológica
+              - conducta
+          distractors:
+              - física
+              - económica
+              - medicación
+          explanation: La deshabituación elimina la dependencia psicológica mediante elementos, estrategias y pautas de conducta que permiten la normalización e integración social. La dependencia física, en cambio, se trata en la desintoxicación.

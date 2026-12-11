@@ -1,0 +1,72 @@
+id: cis-05/centros-de-recuperacion-de-personas-con-discapacidad-fisica
+section: cis-05/6.1
+order: 2
+name: Centros de Recuperación de Personas con Discapacidad Física
+definition: Establecimientos con instalaciones y profesionales que facilitan la integración sociolaboral de personas con discapacidad física y/o sensorial que no pueden recibir atención recuperadora en centros ordinarios.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: 89807c417cb8b32bf5651984f2e68bc53dd255af7adf96a06b8cbb737cf00d22
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/centros-de-recuperacion-de-personas-con-discapacidad-fisica/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 89807c417cb8b32bf5651984f2e68bc53dd255af7adf96a06b8cbb737cf00d22
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A quién se dirigen los Centros de Recuperación de Personas con Discapacidad Física?
+          options:
+              - text: A personas cuya discapacidad física y/o sensorial les impide recuperarse en centros ordinarios
+                correct: true
+                explanation: Ese es el perfil al que atienden estos centros.
+              - text: Solo a personas cuya discapacidad se debe a un accidente
+                correct: false
+                explanation: El origen puede ser un accidente, una enfermedad o causas congénitas o adquiridas.
+              - text: A cualquier persona con discapacidad que ya recibe recuperación en un centro ordinario
+                correct: false
+                explanation: Se dirigen precisamente a quienes no pueden recibir esa atención en centros ordinarios.
+              - text: A personas oyentes que necesitan comunicarse con personas sordas
+                correct: false
+                explanation: La comunicación entre personas sordas y oyentes la facilita el Centro de intermediación telefónica.
+    - id: cis-05/centros-de-recuperacion-de-personas-con-discapacidad-fisica/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 89807c417cb8b32bf5651984f2e68bc53dd255af7adf96a06b8cbb737cf00d22
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los Centros de Recuperación pueden atender tanto a personas con una discapacidad de origen congénito como a personas cuya discapacidad se debe a una enfermedad.
+          correct: true
+          explanation: El material menciona como posibles orígenes el accidente, la enfermedad y las causas congénitas o adquiridas.
+    - id: cis-05/centros-de-recuperacion-de-personas-con-discapacidad-fisica/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: d9dd4215491dfc9c73e90ed3a969cb54f82efede6f1b55821df9dbd0c3722ff4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un Centro de Recuperación reúne instalaciones y {{1}} con el fin de favorecer la integración {{2}} de las personas que atiende.
+          gaps:
+              - profesionales
+              - socio-laboral
+          distractors:
+              - voluntarios
+              - escolar
+          explanation: Estos centros disponen de instalaciones y profesionales para facilitar la integración socio-laboral.

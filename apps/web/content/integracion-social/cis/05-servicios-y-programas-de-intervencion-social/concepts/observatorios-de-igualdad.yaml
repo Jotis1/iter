@@ -1,0 +1,73 @@
+id: cis-05/observatorios-de-igualdad
+section: cis-05/6.2
+order: 3
+name: Observatorios de Igualdad
+definition: Órganos especializados en género e igualdad de oportunidades cuyo objetivo fundamental es asesorar, analizar, evaluar y difundir la información sobre las políticas transversales de igualdad de género.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 5d1c8f0b9dca1696d478756ce9b03d4b22a2f8a0aa77f1fcbdebcb7479014fa9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/observatorios-de-igualdad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 5d1c8f0b9dca1696d478756ce9b03d4b22a2f8a0aa77f1fcbdebcb7479014fa9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué es un observatorio de Igualdad?
+          options:
+              - text: Un órgano especializado que asesora, analiza, evalúa y difunde información sobre políticas de igualdad de género
+                correct: true
+                explanation: Recoge su especialización y su objetivo fundamental.
+              - text: Un servicio telefónico que atiende emergencias de las víctimas de violencia de género
+                correct: false
+                explanation: Eso corresponde a servicios telefónicos como ATENPRO, no a un observatorio.
+              - text: Un tribunal especializado que resuelve denuncias por discriminación
+                correct: false
+                explanation: Los observatorios asesoran y evalúan información, no juzgan denuncias.
+              - text: Un centro de acogida para mujeres que han sufrido maltrato
+                correct: false
+                explanation: Su labor se centra en la información sobre las políticas, no en el alojamiento.
+    - id: cis-05/observatorios-de-igualdad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 2d1f2771f50c30e1a2ac21f10dfc0b9faabb1634384d0768b9269a65239353e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Además de asesorar, analizar y evaluar, un observatorio de Igualdad se ocupa de {{1}} la información sobre las políticas {{2}} de igualdad de género que se desarrollan en ministerios y otras entidades.
+          gaps:
+              - difundir
+              - transversales
+          distractors:
+              - certificar
+              - archivar
+              - sectoriales
+          explanation: El objetivo fundamental de estos observatorios es asesorar, analizar, evaluar y difundir la información sobre las políticas transversales de igualdad de género. El material no les atribuye certificarla ni archivarla, y las políticas que menciona son transversales, no sectoriales.
+    - id: cis-05/observatorios-de-igualdad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: cd0c490ff04236217cfda8c6ef8b8631be6c5085b0f921ad8036be810c84e7e7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Todos los observatorios de igualdad dependen de un único ministerio.
+          correct: false
+          explanation: Junto a los observatorios que dependen del ministerio hay otros adscritos a distintos organismos públicos.

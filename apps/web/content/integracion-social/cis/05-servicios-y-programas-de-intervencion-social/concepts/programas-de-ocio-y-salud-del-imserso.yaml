@@ -1,0 +1,76 @@
+id: cis-05/programas-de-ocio-y-salud-del-imserso
+section: cis-05/2.1
+order: 2
+name: Programas de ocio y salud del IMSERSO
+definition: "Dos programas para personas mayores: el de vacaciones, que les permite hacer turismo y mejora la temporalidad laboral en zonas turísticas, y el de Termalismo Social, que ofrece tratamientos de balneario a precios reducidos por prescripción facultativa."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 6ba2cd4b3843845eb9803ed154b1123f84531a7a60a24ec014358d254e8fd6a8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programas-de-ocio-y-salud-del-imserso/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 086eba5bbe52e86380e6288ac9cdcf8837a15afa462169513f938958ce3908a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se pretende conseguir con el programa de vacaciones para personas mayores del IMSERSO?
+          options:
+              - text: Facilitar que las personas mayores puedan hacer turismo
+                correct: true
+                explanation: "Es uno de los dos efectos del programa: permite que las personas mayores hagan turismo."
+              - text: Mejorar la temporalidad laboral en las zonas turísticas españolas
+                correct: true
+                explanation: "El programa no solo beneficia a quienes viajan: también favorece la mejora de las situaciones de temporalidad en el empleo de esas zonas."
+              - text: Ofrecer tratamientos de balneario a precios reducidos a quienes los tengan prescritos
+                correct: false
+                explanation: Ese es el objetivo del Programa de Termalismo Social, otro programa distinto del de vacaciones.
+              - text: Dar un periodo de descanso a los familiares que cuidan de la persona mayor
+                correct: false
+                explanation: "El material no atribuye este fin al programa de vacaciones: los efectos que señala son el turismo de las personas mayores y la mejora de la temporalidad laboral."
+              - text: Responder a las necesidades formativas de las personas mayores con cursos durante la estancia
+                correct: false
+                explanation: Responder a las necesidades formativas mediante cursos y talleres es propio de los programas de envejecimiento activo.
+    - id: cis-05/programas-de-ocio-y-salud-del-imserso/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 6ba2cd4b3843845eb9803ed154b1123f84531a7a60a24ec014358d254e8fd6a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Programa de Termalismo Social está abierto a cualquier persona mayor que quiera hacer turismo en un balneario, sin necesidad de indicación médica.
+          correct: false
+          explanation: Se orienta a personas que necesitan tratamientos de balneario por prescripción facultativa.
+    - id: cis-05/programas-de-ocio-y-salud-del-imserso/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: fa4efcee22533931dfc78639990573b74ed6f1a866481394b62c5dc702a5a14e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entre las propuestas del IMSERSO, el programa de {{1}} Social se orienta a quienes necesitan sus tratamientos por prescripción médica, mientras que el de vacaciones, además de facilitar el turismo a los mayores, contribuye a mejorar la situación de {{2}} laboral en zonas turísticas.
+          gaps:
+              - Termalismo
+              - temporalidad
+          distractors:
+              - Turismo
+              - Hidroterapia
+              - siniestralidad
+          explanation: El programa de Termalismo Social se dirige a personas que, por prescripción facultativa, necesitan tratamientos de balneario. El programa de vacaciones permite a los mayores hacer turismo y favorece la mejora de las situaciones de temporalidad laboral en zonas turísticas españolas.

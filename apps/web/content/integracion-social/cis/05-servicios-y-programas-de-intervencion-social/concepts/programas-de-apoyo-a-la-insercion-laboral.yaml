@@ -1,0 +1,73 @@
+id: cis-05/programas-de-apoyo-a-la-insercion-laboral
+section: cis-05/2.5
+order: 3
+name: Programas de apoyo a la inserción laboral
+definition: "Programas para mujeres con dificultades especiales de acceso al mercado laboral. Ofrecen tres tipos de ayuda: formación, orientación profesional y apoyo mediante técnicas de búsqueda de empleo e itinerarios ocupacionales personalizados."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 30e4a5cbf122744778f65e382d850f52858ea0f7f410a984c39d348b69cae981
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programas-de-apoyo-a-la-insercion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 30e4a5cbf122744778f65e382d850f52858ea0f7f410a984c39d348b69cae981
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una mujer tiene dificultades especiales para encontrar trabajo. ¿Qué puede ofrecerle un programa de apoyo a la inserción laboral?
+          options:
+              - text: Formación y orientación profesional
+                correct: true
+                explanation: Ambas forman parte de la oferta de estos programas.
+              - text: Un itinerario ocupacional personalizado
+                correct: true
+                explanation: Los itinerarios ocupacionales personalizados son uno de sus apoyos.
+              - text: La garantía de un puesto en la Administración
+                correct: false
+                explanation: Estos programas apoyan la inserción, pero no garantizan un puesto de trabajo.
+              - text: Apoyo mediante técnicas de búsqueda de empleo
+                correct: true
+                explanation: El apoyo con estas técnicas está incluido en los programas.
+    - id: cis-05/programas-de-apoyo-a-la-insercion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 30e4a5cbf122744778f65e382d850f52858ea0f7f410a984c39d348b69cae981
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de apoyo a la inserción laboral de mujeres consisten únicamente en dar ayudas económicas, sin incluir formación ni orientación.
+          correct: false
+          explanation: "Es falso: ofrecen formación, orientación profesional, técnicas de búsqueda de empleo e itinerarios personalizados."
+    - id: cis-05/programas-de-apoyo-a-la-insercion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 30e4a5cbf122744778f65e382d850f52858ea0f7f410a984c39d348b69cae981
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando una mujer encuentra especiales obstáculos para acceder al {{1}} de trabajo, estos programas le pueden brindar formación y {{2}} profesional.
+          gaps:
+              - mercado
+              - orientación
+          distractors:
+              - convenio
+              - mediación
+              - sindicato
+          explanation: Se dirigen a mujeres con dificultades para insertarse en el mercado laboral y les ofrecen formación y orientación profesional.

@@ -1,0 +1,73 @@
+id: cis-05/igualdad-en-el-empleo-segun-la-ley-organica-3-2007
+section: cis-05/4.3
+order: 5
+name: Igualdad en el empleo según la Ley Orgánica 3/2007
+definition: "La ley actúa en el empleo con cuatro líneas: reconocer la conciliación de la vida personal, familiar y laboral y fomentar la corresponsabilidad; promover medidas en las empresas privadas; situar esas medidas en la negociación colectiva; y fijar medidas específicas en la Administración General del Estado, extendiendo la igualdad a las Fuerzas y Cuerpos de Seguridad y a las Fuerzas Armadas."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 40
+    quote_sha256: 86123903f0d90115cbc16e91b6ba98548ea9cd848d37811588739c4b7de4d6a6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/igualdad-en-el-empleo-segun-la-ley-organica-3-2007/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 37a3a4cce12087f641d81df617e9acdbbe9ca7dca5160f21e1d1fcf061d48a21
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la Ley Orgánica 3/2007, ¿cómo se debe decidir el contenido de las medidas de igualdad en las empresas?
+          options:
+              - text: Lo acuerdan las partes, libre y responsablemente, en la negociación colectiva
+                correct: true
+                explanation: La ley sitúa estas medidas en el marco de la negociación colectiva.
+              - text: Lo fija por completo la Administración, sin intervención de las partes
+                correct: false
+                explanation: La ley deja que sean las partes las que acuerden el contenido.
+              - text: Lo decide solo la dirección de cada empresa, sin negociar
+                correct: false
+                explanation: Las medidas se enmarcan en la negociación colectiva.
+              - text: Lo determina un juzgado especializado para cada plantilla
+                correct: false
+                explanation: La ley no atribuye esta función a los juzgados, sino a la negociación entre las partes.
+    - id: cis-05/igualdad-en-el-empleo-segun-la-ley-organica-3-2007/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 51bfdecf083320eee097b265cf2d9367a7d78b314e5b822cbb82df720b412aa8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley Orgánica 3/2007 contiene medidas propias sobre la selección de personal y la provisión de puestos en la Administración General del Estado.
+          correct: true
+          explanation: Dentro del empleo, la ley recoge medidas específicas para esos procesos en la Administración General del Estado.
+    - id: cis-05/igualdad-en-el-empleo-segun-la-ley-organica-3-2007/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 40
+          quote_sha256: 67f6d287d413e8d4ca589ed93e43403910bff074cd1da843d34999857139cb8d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En las relaciones laborales, la Ley Orgánica 3/2007 reconoce el derecho a la {{1}} entre la vida personal, familiar y laboral, e impulsa la {{2}} de mujeres y hombres ante las tareas familiares.
+          gaps:
+              - conciliación
+              - corresponsabilidad
+          distractors:
+              - separación
+              - especialización
+              - jerarquía
+          explanation: La ley reconoce el derecho a la conciliación y fomenta una mayor corresponsabilidad en las obligaciones familiares.

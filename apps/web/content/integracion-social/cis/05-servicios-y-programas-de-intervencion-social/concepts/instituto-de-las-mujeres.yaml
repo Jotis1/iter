@@ -1,0 +1,73 @@
+id: cis-05/instituto-de-las-mujeres
+section: cis-05/6.2
+order: 1
+name: Instituto de las Mujeres
+definition: Organismo autónomo adscrito al Ministerio de Igualdad cuya función es promover y fomentar las condiciones que posibiliten la igualdad social de ambos sexos y la participación de las mujeres en la vida política, cultural, económica y social.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: ae76e2e272da94c295dce2396e58de0af116aceb6301fff4052d3228c0b2285f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/instituto-de-las-mujeres/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: f2bdcd8bbde213610407c60156eae432446424fb5037e0e44ace018d54adc074
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes tareas forman parte de la función del Instituto de las Mujeres?
+          options:
+              - text: Fomentar las condiciones que hagan posible la igualdad social de ambos sexos
+                correct: true
+                explanation: "Es parte central de su función: promover y fomentar las condiciones que posibiliten esa igualdad."
+              - text: Promover la participación de las mujeres en la vida política, cultural, económica y social
+                correct: true
+                explanation: Su función incluye favorecer la participación de las mujeres en esos cuatro ámbitos.
+              - text: Dictar sentencias en los casos de violencia de género
+                correct: false
+                explanation: Es un organismo de promoción y fomento de la igualdad, no un órgano que juzgue.
+              - text: Promover la igualdad de las mujeres únicamente en el ámbito laboral
+                correct: false
+                explanation: "Su función no se limita al empleo: abarca la vida política, cultural, económica y social."
+    - id: cis-05/instituto-de-las-mujeres/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: ae76e2e272da94c295dce2396e58de0af116aceb6301fff4052d3228c0b2285f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El Instituto de las Mujeres es un organismo {{1}} que está adscrito al Ministerio de {{2}}.
+          gaps:
+              - autónomo
+              - Igualdad
+          distractors:
+              - privado
+              - Defensa
+              - Justicia
+          explanation: El material lo presenta como un organismo autónomo adscrito al Ministerio de Igualdad.
+    - id: cis-05/instituto-de-las-mujeres/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: f2bdcd8bbde213610407c60156eae432446424fb5037e0e44ace018d54adc074
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La función del Instituto de las Mujeres se centra exclusivamente en la participación de las mujeres en la vida política.
+          correct: false
+          explanation: Además de la vida política, abarca la participación cultural, económica y social, y el fomento de la igualdad social de ambos sexos.

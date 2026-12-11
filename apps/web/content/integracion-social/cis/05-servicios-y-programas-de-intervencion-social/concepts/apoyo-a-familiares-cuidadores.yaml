@@ -1,0 +1,73 @@
+id: cis-05/apoyo-a-familiares-cuidadores
+section: cis-05/2.1
+order: 4
+name: Apoyo a familiares cuidadores
+definition: "Programas para familiares de personas mayores o enfermas de Alzheimer que ofrecen formación en dos aspectos: los cuidados propios del enfermo y la forma de cuidarse a sí mismos."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: b74a1260d8103eaa92d4baf9e8dd4a700a05127dfaf362f0b82caa05bf066efb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/apoyo-a-familiares-cuidadores/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 201ba39beb467301e8568b644bbff0291debf1df0408cd1d0981eee2bceed5e8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la formación a un familiar que cuida a una persona con Alzheimer, ¿qué contenidos se dirigen al cuidado del propio cuidador?
+          options:
+              - text: Las señales de alerta
+                correct: true
+                explanation: Forman parte de lo que el cuidador aprende para cuidarse a sí mismo.
+              - text: La higiene y la nutrición del enfermo
+                correct: false
+                explanation: Son cuidados propios del enfermo.
+              - text: Las sobrecargas
+                correct: true
+                explanation: Se incluyen en la formación sobre cómo cuidarse a sí mismos.
+              - text: La incontinencia y el estreñimiento del enfermo
+                correct: false
+                explanation: Pertenecen al bloque de cuidados propios del enfermo.
+    - id: cis-05/apoyo-a-familiares-cuidadores/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: b74a1260d8103eaa92d4baf9e8dd4a700a05127dfaf362f0b82caa05bf066efb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de apoyo a familiares incluyen formación para que quienes cuidan aprendan también a cuidarse a sí mismos.
+          correct: true
+          explanation: La formación abarca los cuidados del enfermo y también el cuidado de la propia persona cuidadora.
+    - id: cis-05/apoyo-a-familiares-cuidadores/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 8eb76ad41a5f758b29f0480ff3fde6cc20c56191d44c825748f727b2add52cbe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los programas de apoyo a familiares de ancianos o enfermos de Alzheimer proponen que reciban {{1}} sobre las atenciones que requiere el enfermo y también sobre el {{2}} de la propia persona cuidadora.
+          gaps:
+              - formación
+              - autocuidado
+          distractors:
+              - supervisión
+              - alojamiento
+              - empleo
+          explanation: Según el material, quienes cuidan no siempre están preparados, así que necesitan formación sobre los cuidados del enfermo y sobre cómo cuidarse a sí mismos, lo que incluye el autocuidado.

@@ -1,0 +1,73 @@
+id: cis-05/ley-organica-1-1996-de-proteccion-juridica-del-menor
+section: cis-05/4.2
+order: 2
+name: Ley Orgánica 1/1996 de Protección Jurídica del Menor
+definition: Texto fundamental de protección a los menores de edad que busca consagrar su interés superior. No los considera sujetos pasivos, sino titulares de sus derechos con una capacidad progresiva para ejercerlos.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 37
+    quote_sha256: 8f6f47694b93408af0bb5f29dfda174b6ec4ac146011eab0b147fd3cf8993b0e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ley-organica-1-1996-de-proteccion-juridica-del-menor/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 6869e4f879f0340ca6daef8b85a8a86ba6e59b5e69e69ad42b0334e29aa854f0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Con su filosofía de actuación, ¿qué pretende la Ley Orgánica 1/1996 en relación con la situación personal y el futuro de los menores?
+          options:
+              - text: Que construyan progresivamente una percepción de control sobre ellos
+                correct: true
+                explanation: "Es la finalidad de su filosofía: que el menor vaya sintiendo control sobre su situación personal y su proyección de futuro."
+              - text: Que las personas adultas decidan por ellos hasta la mayoría de edad, sin contar con su participación
+                correct: false
+                explanation: La ley rechaza ver al menor como un sujeto pasivo.
+              - text: Que asuman desde el primer momento las mismas decisiones que una persona adulta
+                correct: false
+                explanation: La ley habla de una capacidad progresiva, no de una capacidad completa desde el principio.
+              - text: Que su situación se resuelva únicamente mediante penas y medidas de seguridad
+                correct: false
+                explanation: Las penas y medidas de seguridad son propias del derecho penal, no de la filosofía de esta ley.
+    - id: cis-05/ley-organica-1-1996-de-proteccion-juridica-del-menor/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 8f6f47694b93408af0bb5f29dfda174b6ec4ac146011eab0b147fd3cf8993b0e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El objetivo último de la corriente que recoge la Ley Orgánica 1/1996 es consagrar el interés superior del menor.
+          correct: true
+          explanation: La ley parte de un mayor reconocimiento del papel de los menores en la sociedad, con el fin último de consagrar su interés superior.
+    - id: cis-05/ley-organica-1-1996-de-proteccion-juridica-del-menor/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: b857551ebbd6096dfd98676ff838048e594a69e6d2f2808698e0f122c32d0da5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Ley Orgánica 1/1996 apuesta por reconocer al menor la {{1}} de sus derechos, junto con una capacidad {{2}} para hacer uso de ellos.
+          gaps:
+              - titularidad
+              - progresiva
+          distractors:
+              - tutela
+              - delegada
+              - nula
+          explanation: El menor se entiende como titular de sus derechos y con una capacidad que va aumentando para ejercerlos.

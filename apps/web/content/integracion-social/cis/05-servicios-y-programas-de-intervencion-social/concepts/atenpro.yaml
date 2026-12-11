@@ -1,0 +1,69 @@
+id: cis-05/atenpro
+section: cis-05/6.2
+order: 5
+name: ATENPRO
+definition: Servicio Telefónico de Atención y Protección para víctimas de la violencia de género que, mediante telefonía móvil y telelocalización, les ofrece atención inmediata en cualquier momento y lugar.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 54
+    quote_sha256: a0ff7f7bf4cb1a94a51713a82ff2277beef0a3ff1da00b086dd57a1edd8e6eff
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/atenpro/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: b4b0063583e57ff5b2074407548492b269b1c7b24c93d33972c15e1d22c30dc2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto del servicio ATENPRO con lo que le corresponde.
+          pairs:
+              - left: Tecnología en la que se basa
+                right: Comunicación telefónica móvil y telelocalización
+              - left: Quién puede entrar en contacto con el Centro
+                right: Mujeres víctimas de violencia de género
+              - left: Cuándo se puede establecer el contacto
+                right: En cualquier momento
+              - left: Quién atiende el Centro
+                right: Personal específicamente preparado
+          explanation: ATENPRO utiliza telefonía móvil y telelocalización para que las víctimas de violencia de género puedan contactar en cualquier momento con un Centro atendido por personal preparado.
+    - id: cis-05/atenpro/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: a0ff7f7bf4cb1a94a51713a82ff2277beef0a3ff1da00b086dd57a1edd8e6eff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El servicio ATENPRO solo puede atender a la víctima mientras se encuentra en su domicilio.
+          correct: false
+          explanation: Ofrece atención sea cual sea el lugar en que se encuentre la víctima, gracias a la telefonía móvil y la telelocalización.
+    - id: cis-05/atenpro/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 43e2021ebd2e6ce27f18f4a86c6d50e381ef0089ab03b256798616ec0003ee41
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para proteger a las víctimas de violencia de género, ATENPRO combina la telefonía {{1}} con la {{2}}.
+          gaps:
+              - móvil
+              - telelocalización
+          distractors:
+              - fija
+              - videovigilancia
+          explanation: El servicio se basa en tecnologías de comunicación telefónica móvil y de telelocalización.

@@ -1,0 +1,74 @@
+id: cis-05/liondau
+section: cis-05/4.1
+order: 3
+name: LIONDAU
+definition: "Ley de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad. Fija un marco y unos principios básicos y requiere tres tipos de medidas: contra la discriminación, de acción positiva y sobre accesibilidad."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: 7ba00d75cf7fee63cf277b26814c516faf2fd7a73a460cc7a1cefc827251cef7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/liondau/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: ebaec616b1d7c8ebe93d1440ad62a8c86d799055fb52184938451dad1eb90d42
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En cuáles de estos ámbitos se aplica la Ley de igualdad de oportunidades, no discriminación y accesibilidad universal (LIONDAU)?
+          options:
+              - text: Transportes
+                correct: true
+                explanation: Los transportes son uno de los ámbitos de aplicación de la ley.
+              - text: Telecomunicaciones y sociedad de la información
+                correct: true
+                explanation: Es uno de los ámbitos que la ley señala expresamente.
+              - text: Relaciones con las Administraciones públicas
+                correct: true
+                explanation: También figura entre sus ámbitos de aplicación.
+              - text: Gestión del patrimonio protegido
+                correct: false
+                explanation: Esa materia corresponde a la Ley 41/2003, de protección patrimonial.
+    - id: cis-05/liondau/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: da0a6124723c7f6c17ccd57c84ebfbcb8e1ff5d2fbca505394797bfa9261c9b4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La LIONDAU exige que todos los entornos, productos y servicios sean accesibles de manera inmediata, sin periodo de adaptación.
+          correct: false
+          explanation: La accesibilidad se alcanza de forma gradual y progresiva, con plazos y calendarios para las adaptaciones necesarias.
+    - id: cis-05/liondau/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 7ba00d75cf7fee63cf277b26814c516faf2fd7a73a460cc7a1cefc827251cef7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para que la igualdad de oportunidades sea real, la LIONDAU pide actuar contra la {{1}}, aplicar medidas de acción {{2}} y adoptar medidas sobre {{3}}.
+          gaps:
+              - discriminación
+              - positiva
+              - accesibilidad
+          distractors:
+              - dependencia
+              - sancionadora
+              - fiscalidad
+          explanation: Para garantizar el derecho a la igualdad de oportunidades, la ley requiere medidas contra la discriminación, medidas de acción positiva y medidas sobre accesibilidad.

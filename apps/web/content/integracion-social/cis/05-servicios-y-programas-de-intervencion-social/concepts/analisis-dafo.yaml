@@ -1,0 +1,75 @@
+id: cis-05/analisis-dafo
+section: cis-05/1.2
+order: 5
+name: Análisis DAFO
+definition: "Análisis de una situación social representado en una matriz con cuatro elementos: Debilidades (negativos internos), Amenazas (negativos externos), Fortalezas (positivos internos) y Oportunidades (positivos externos)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 7
+    quote_sha256: a3e3958e4db7ff936ce11089380cb8afbb2add8793c1e49835856cfb22391c94
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/analisis-dafo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 6f6cbea9fd703385b202d5bc042bc9edced2501d249e1ebcf93b2c93aa8e5d96
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento del DAFO con el tipo de factor que recoge.
+          pairs:
+              - left: Debilidades
+                right: Elementos negativos internos
+              - left: Amenazas
+                right: Elementos negativos externos
+              - left: Fortalezas
+                right: Elementos positivos internos
+              - left: Oportunidades
+                right: Elementos positivos externos
+          explanation: "La matriz combina dos criterios: si el elemento es positivo o negativo y si es interno o externo."
+    - id: cis-05/analisis-dafo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: 6f6cbea9fd703385b202d5bc042bc9edced2501d249e1ebcf93b2c93aa8e5d96
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El análisis DAFO recoge solo los aspectos negativos de una situación social, dejando fuera los positivos.
+          correct: false
+          explanation: "Es falsa: además de debilidades y amenazas, incluye fortalezas y oportunidades, que son elementos positivos."
+    - id: cis-05/analisis-dafo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 7
+          quote_sha256: b5eb97a72ea65c29f96d818992f6df9810059ba6077205a2e73ce76664f5de9f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al hacer un DAFO, una asociación identifica un factor externo que le resulta favorable. ¿En qué elemento de la matriz debe anotarlo?
+          options:
+              - text: Oportunidades
+                correct: true
+                explanation: "Es correcta: las oportunidades son los elementos positivos externos."
+              - text: Fortalezas
+                correct: false
+                explanation: "Es incorrecta: las fortalezas son positivas, pero internas."
+              - text: Amenazas
+                correct: false
+                explanation: "Es incorrecta: las amenazas son externas, pero negativas."
+              - text: Debilidades
+                correct: false
+                explanation: "Es incorrecta: las debilidades son elementos negativos internos."

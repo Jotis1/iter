@@ -1,0 +1,79 @@
+id: cis-05/ley-26-2015-de-proteccion-a-la-infancia-y-a-la-adolescencia
+section: cis-05/4.2
+order: 5
+name: Ley 26/2015 de protección a la infancia y a la adolescencia
+definition: "Modifica el sistema de protección: refuerza la posición del menor frente a delitos contra la libertad e indemnidad sexual, trata de seres humanos y explotación, y reforma las instituciones de protección con tres prioridades: medidas estables sobre temporales, familiares sobre residenciales y consensuadas sobre impuestas."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: 6da1b2c449047615a78f1a8a803941a692a83aaa99f004c5e65ea9e78713b02d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/ley-26-2015-de-proteccion-a-la-infancia-y-a-la-adolescencia/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: dc35f1b8ee106204713b9824141601c290e577326cb864e1a195d0a339c42699
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de medida que la Ley 26/2015 prioriza con el tipo de medida frente al que tiene preferencia.
+          pairs:
+              - left: Medidas estables
+                right: Medidas temporales
+              - left: Medidas familiares
+                right: Medidas residenciales
+              - left: Medidas consensuadas
+                right: Medidas impuestas
+          explanation: La reforma de las instituciones de protección a la infancia prefiere la estabilidad, el entorno familiar y el acuerdo.
+    - id: cis-05/ley-26-2015-de-proteccion-a-la-infancia-y-a-la-adolescencia/test-1
+      type: test
+      status: draft
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 6da1b2c449047615a78f1a8a803941a692a83aaa99f004c5e65ea9e78713b02d
+      review:
+          verdict: rejected
+          reasons:
+              - "Las opciones incorrectas no son claramente falsas según el material: solo no se mencionan, y nada en él las contradice."
+              - '"Abandono y absentismo escolar" es discutible: el material dice que la ley también reforma las instituciones de protección a la infancia, que podrían abarcar esas situaciones.'
+              - Las explicaciones de las opciones incorrectas se limitan a decir que el material no las incluye, lo que no demuestra que sean falsas.
+      data:
+          question: ¿Frente a cuáles de las siguientes situaciones refuerza la Ley 26/2015 la posición del menor?
+          options:
+              - text: Delitos contra la libertad e indemnidad sexual
+                correct: true
+                explanation: Es una de las situaciones frente a las que la ley refuerza la posición del menor.
+              - text: Trata de seres humanos
+                correct: true
+                explanation: La ley la incluye de forma expresa entre sus novedades.
+              - text: Explotación de los menores
+                correct: true
+                explanation: También figura entre las situaciones que recoge la novedad de la ley.
+              - text: Impago de las pensiones de alimentos
+                correct: false
+                explanation: El material no incluye esta situación entre las novedades de la Ley 26/2015.
+              - text: Abandono y absentismo escolar
+                correct: false
+                explanation: El material no lo menciona entre las novedades de la ley, que se refieren a delitos sexuales, trata y explotación.
+    - id: cis-05/ley-26-2015-de-proteccion-a-la-infancia-y-a-la-adolescencia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: f0c23d578c03e57a6f936d84125c8852400d5476174b14b1010d82a4cc280b4c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley 26/2015, entre sus cambios, reforma las instituciones de protección a la infancia.
+          correct: true
+          explanation: Además de reforzar la posición del menor frente a ciertos delitos, la ley reforma esas instituciones y fija qué medidas son prioritarias.

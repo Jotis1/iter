@@ -1,0 +1,73 @@
+id: cis-05/programa-de-educacion-familiar
+section: cis-05/6.3
+order: 1
+name: Programa de educación familiar
+definition: Programa que busca ayudar a la familia a superar una situación de dificultad social, ya sea orientando a alguno de sus miembros a programas de formación laboral o mediante visitas del educador familiar al domicilio.
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 55
+    quote_sha256: 86e929a09152c6be7953ea3483e5a6943c52ed7c38dad79e793ffaf9420c8f2e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/programa-de-educacion-familiar/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 86e929a09152c6be7953ea3483e5a6943c52ed7c38dad79e793ffaf9420c8f2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué actuaciones puede incluir el programa de educación familiar para ayudar a una familia en dificultad social?
+          options:
+              - text: Orientar a alguno de sus miembros hacia programas de formación laboral
+                correct: true
+                explanation: Es una de las dos vías que contempla el programa para superar la dificultad social.
+              - text: Enviar al educador familiar al domicilio para enseñar organización del hogar
+                correct: true
+                explanation: Las visitas a domicilio del educador familiar son la otra vía del programa.
+              - text: Ofrecer un espacio neutral para que un progenitor separado vea a su hijo
+                correct: false
+                explanation: Esa es la función de los puntos de encuentro, dentro del programa de orientación y/o mediación familiar.
+              - text: Ayudar a una pareja que se separa a pactar los temas económicos
+                correct: false
+                explanation: Eso corresponde al servicio de mediación familiar.
+    - id: cis-05/programa-de-educacion-familiar/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 193db05b5053d3cfc427e1045d53cdda5b83e073d72c17f6633e6fb1c2c71188
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el programa de educación familiar, el educador atiende a las familias solo en un centro externo, sin acudir a su domicilio.
+          correct: false
+          explanation: "Es falso: el programa contempla visitas del educador familiar al domicilio para enseñar a la familia cuestiones como la organización del hogar o la alimentación adecuada."
+    - id: cis-05/programa-de-educacion-familiar/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 88ee68f49a9beb58af610931ce6d6a2410499207e85601342be70759ed3d61bd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La gestión del programa de educación familiar corresponde a las {{1}}, y una familia que lo necesite tiene que pedirlo en los servicios sociales de su {{2}}.
+          gaps:
+              - Comunidades Autónomas
+              - ayuntamiento
+          distractors:
+              - Diputaciones Provinciales
+              - juzgado
+              - ministerio
+          explanation: El programa lo gestionan las Comunidades Autónomas, pero se solicita en los servicios sociales del ayuntamiento.

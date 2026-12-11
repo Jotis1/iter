@@ -1,0 +1,70 @@
+id: cis-05/medidas-con-menores-infractores
+section: cis-05/2.2
+order: 6
+name: Medidas con menores infractores
+definition: "El seguimiento de las medidas adoptadas con menores que presentan conductas infractoras abarca tres regímenes: medio abierto (libertad vigilada y trabajos de compensación a la comunidad), semiabierto (centros de día) y cerrado (ingreso en centros específicos)."
+status: reviewed
+source:
+    file: CIS_05_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 751448ac83a31cafb5ef15b5ea19a70d7cd86328370d1db9a44c3de4c7c60dd7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-05/medidas-con-menores-infractores/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 751448ac83a31cafb5ef15b5ea19a70d7cd86328370d1db9a44c3de4c7c60dd7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada régimen de cumplimiento con la forma en que se concreta.
+          pairs:
+              - left: Medio abierto
+                right: Libertad vigilada y trabajos de compensación a la comunidad
+              - left: Semiabierto
+                right: Centros de día
+              - left: Cerrado
+                right: Ingreso en centros específicos
+          explanation: Los tres regímenes se distinguen por el recurso con el que se cumple la medida.
+    - id: cis-05/medidas-con-menores-infractores/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 751448ac83a31cafb5ef15b5ea19a70d7cd86328370d1db9a44c3de4c7c60dd7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un menor con conductas infractoras cumple una medida de trabajos de compensación a la comunidad. ¿En qué régimen se encuadra?
+          options:
+              - text: Medio abierto
+                correct: true
+                explanation: El medio abierto comprende la libertad vigilada y los trabajos de compensación a la comunidad.
+              - text: Semiabierto
+                correct: false
+                explanation: El régimen semiabierto se concreta en los centros de día.
+              - text: Cerrado
+                correct: false
+                explanation: El régimen cerrado implica el ingreso en centros específicos.
+    - id: cis-05/medidas-con-menores-infractores/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_05_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 751448ac83a31cafb5ef15b5ea19a70d7cd86328370d1db9a44c3de4c7c60dd7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El seguimiento de las medidas con menores infractores incluye tanto las que se cumplen en libertad vigilada como las que exigen ingresar en un centro.
+          correct: true
+          explanation: "Es verdadera: el seguimiento abarca los regímenes abierto, semiabierto y cerrado."
