@@ -1,0 +1,74 @@
+id: cis-02/persona-inmigrante-y-persona-extranjera
+section: cis-02/1.1
+order: 3
+name: Persona inmigrante y persona extranjera
+definition: Inmigrante es un concepto demográfico, ligado al cambio de residencia; extranjera es un término jurídico, referido a quien carece de nacionalidad española.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 8e3e43a1a8ed85d969e3a7ba431e1e97768422cfe435649ca12727bb0f25eef6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/persona-inmigrante-y-persona-extranjera/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 7971628e9a4a82ec0abbc69346e09ddd668d8ee2b75217e66bf7ce639f3d3a26
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona con nacionalidad española cambia de residencia y se inscribe como nueva en el padrón de un municipio. ¿Cómo se la puede clasificar?
+          options:
+              - text: Como inmigrante en esa población
+                correct: true
+                explanation: Son inmigrantes en una población todos los nuevos inscritos en el padrón.
+              - text: Como persona extranjera
+                correct: false
+                explanation: Las personas extranjeras son las que carecen de nacionalidad española.
+              - text: Como inmigrante y, por ello, también como extranjera
+                correct: false
+                explanation: Ser inmigrante es una condición demográfica que no implica una condición jurídica.
+              - text: Como ninguna de las dos, porque inmigrar exige carecer de nacionalidad española
+                correct: false
+                explanation: La noción de migrar alude a un cambio de residencia, no a la nacionalidad.
+    - id: cis-02/persona-inmigrante-y-persona-extranjera/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 7971628e9a4a82ec0abbc69346e09ddd668d8ee2b75217e66bf7ce639f3d3a26
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Saber que alguien es inmigrante en una población no informa, por sí solo, sobre su situación jurídica o económica.
+          correct: true
+          explanation: Inmigrante es un concepto demográfico que no se refiere a consideraciones políticas, económicas ni jurídicas.
+    - id: cis-02/persona-inmigrante-y-persona-extranjera/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 150500131a037a51ca6922630e43c9707c8f9d87da7ecddfa9daa35f5132d6cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al hablar de inmigrantes se usa un concepto {{1}}; en cambio, al hablar de personas extranjeras se usa un término {{2}}, que señala la falta de {{3}} española.
+          gaps:
+              - demográfico
+              - jurídico
+              - nacionalidad
+          distractors:
+              - económico
+              - político
+              - lengua
+          explanation: Inmigrante describe un cambio de residencia en la población, mientras que extranjera describe una condición legal basada en no tener la nacionalidad española.

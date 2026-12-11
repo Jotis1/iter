@@ -1,0 +1,75 @@
+id: cis-02/las-cuatro-esferas-del-proceso-de-exclusion
+section: cis-02/2.3
+order: 5
+name: Las cuatro esferas del proceso de exclusión
+definition: "Ámbitos que interaccionan en el proceso: personal, familiar-relacional, socio-económico y político-administrativo y de protección social. Las ventajas de uno pueden compensar desventajas de otro."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 2d21d89cdf059e3138522af6d70cc9ff46b317b691a0421958800b512b35b720
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/las-cuatro-esferas-del-proceso-de-exclusion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 9652f829849cbbee3668b052f7fafb9c28070130ae938f2c960fb22d9f07e3f0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada esfera del proceso de exclusión social con los elementos que le corresponden.
+          pairs:
+              - left: Personal
+                right: Nivel formativo, estado de salud, adicciones y capacidades individuales
+              - left: Familiar-relacional
+                right: Redes sociales y relaciones primarias o más estrechas
+              - left: Socio-económica
+                right: Distribución de la riqueza, crisis económicas y entornos degradados
+              - left: Político-administrativa y de protección social
+                right: Sistemas normativo, legal y administrativo
+          explanation: "Cada esfera reúne un tipo de condiciones: la personal, las propias del individuo; la familiar-relacional, sus vínculos; la socio-económica, la estructura económica de la sociedad; y la político-administrativa, los sistemas que garantizan la participación igualitaria y compensan desventajas."
+    - id: cis-02/las-cuatro-esferas-del-proceso-de-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 4238cb449e2c247437a4fc557381b1c32786a9d75b7c571d59e899f659d368d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué función cumple la esfera político-administrativa y de protección social en el proceso de exclusión?
+          options:
+              - text: Garantizar la participación igualitaria y el acceso a la justicia
+                correct: true
+                explanation: Los sistemas normativo, legal y administrativo tienen un papel fundamental para garantizarlos a todos los individuos.
+              - text: Compensar las desventajas que se producen en las otras esferas
+                correct: true
+                explanation: Estos sistemas son indispensables para compensar las desventajas de los niveles anteriores.
+              - text: Aportar la solidaridad propia de las relaciones más estrechas
+                correct: false
+                explanation: La relación solidaria de los vínculos estrechos corresponde a la esfera familiar-relacional.
+              - text: Determinar las habilidades y capacidades individuales de cada persona
+                correct: false
+                explanation: Las habilidades y capacidades individuales forman parte de la esfera personal.
+    - id: cis-02/las-cuatro-esferas-del-proceso-de-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 374ef6dc2657ca5329a2cfa0ca264277c4656a928ad5c8dba1d50ad6428771f8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La pérdida de las relaciones sociales apenas afecta a la participación de una persona, porque la esfera relacional actúa al margen de la vulnerabilidad.
+          correct: false
+          explanation: Perder o no tener relaciones sociales disminuye las opciones de participación y deja a la persona indefensa ante condiciones de vulnerabilidad.

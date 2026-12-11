@@ -1,0 +1,72 @@
+id: cis-02/salud-y-vulnerabilidad-en-los-grupos-de-riesgo
+section: cis-02/2.5
+order: 4
+name: Salud y vulnerabilidad en los grupos de riesgo
+definition: Relación por la que las condiciones de precariedad, desempleo o inseguridad laboral que viven algunos grupos de riesgo perjudican su salud.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 7def778b0c40ae7724cc924b03da60e69cd114f57bddcbfe9d0e886566fa036a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/salud-y-vulnerabilidad-en-los-grupos-de-riesgo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 6b35de48422645beecd609433f5dd88c50a7a804c8cf69554d8387dfa411611a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Entre las personas que tienen empleo, ¿qué relación existe entre la categoría de su puesto de trabajo y su salud?
+          options:
+              - text: La categoría se asocia con la mortalidad y la morbilidad, incluso al ajustar factores como el nivel educativo o la propiedad de la vivienda
+                correct: true
+                explanation: "Es correcta: la asociación existe y se mantiene aunque se tengan en cuenta esos otros factores."
+              - text: La categoría parece asociarse con la mortalidad y la morbilidad, pero la relación desaparece al ajustar el nivel educativo o la propiedad de la vivienda
+                correct: false
+                explanation: "Es incorrecta: la asociación no se debe solo a esos factores, ya que se mantiene después de ajustarlos."
+              - text: La categoría se asocia con la frecuencia de las enfermedades, pero no con la mortalidad
+                correct: false
+                explanation: "Es incorrecta: la asociación se da con las dos, la mortalidad y la morbilidad."
+              - text: La categoría no influye, porque las diferencias de salud solo aparecen entre quienes tienen empleo y quienes están en paro
+                correct: false
+                explanation: "Es incorrecta: también entre las personas con un puesto de trabajo hay diferencias asociadas a la categoría de ese puesto."
+    - id: cis-02/salud-y-vulnerabilidad-en-los-grupos-de-riesgo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 2c5c9f5a1fa5e98e0a677f6cd4416dae540831c12142e9c5e85185286e07c784
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La migración suele ir unida a situaciones de precariedad que repercuten en la salud de las personas que emigran.
+          correct: true
+          explanation: El proceso migratorio está ligado, en general, a condiciones precarias que afectan al estado de salud.
+    - id: cis-02/salud-y-vulnerabilidad-en-los-grupos-de-riesgo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 6b35de48422645beecd609433f5dd88c50a7a804c8cf69554d8387dfa411611a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entre quienes tienen empleo, la {{1}} del puesto se relaciona con la mortalidad y la morbilidad, incluso al ajustar factores como el nivel {{2}}.
+          gaps:
+              - categoría
+              - educativo
+          distractors:
+              - antigüedad
+              - generacional
+          explanation: La asociación entre la categoría del trabajo, la mortalidad y la morbilidad se mantiene al ajustar factores como el nivel educativo.

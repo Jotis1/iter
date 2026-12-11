@@ -1,0 +1,73 @@
+id: cis-02/explicaciones-estructurales
+section: cis-02/2.2
+order: 5
+name: Explicaciones estructurales
+definition: Tipo de explicación que atribuye la exclusión a las estructuras, el poder, los recursos y las oportunidades de cada grupo, y a los procesos sociales que crean privaciones o bloquean la salida de la exclusión.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 45602d12d7db5883a2775fd48dfee472ccd969cc1b46dd91986007feb670f7f8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/explicaciones-estructurales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 45602d12d7db5883a2775fd48dfee472ccd969cc1b46dd91986007feb670f7f8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En cuáles de estos elementos sitúan las explicaciones estructurales el origen de la exclusión?
+          options:
+              - text: En los recursos y oportunidades de que dispone cada grupo social.
+                correct: true
+                explanation: "Correcta: los recursos y las oportunidades disponibles para los grupos son parte central de este enfoque."
+              - text: En el poder y en las estructuras de la sociedad.
+                correct: true
+                explanation: "Correcta: estas explicaciones atribuyen la exclusión a las estructuras o al poder."
+              - text: En las características genéticas de las personas.
+                correct: false
+                explanation: "Incorrecta: es una referencia propia de las explicaciones patológicas."
+              - text: En que las personas excluidas tienen valores diferentes.
+                correct: false
+                explanation: "Incorrecta: ese argumento corresponde a las explicaciones subculturales."
+    - id: cis-02/explicaciones-estructurales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 059f1f57f50584fb250e8eb20b4b5d06a57d9ccce189a2efeb93f46181b8c173
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según las explicaciones estructurales, quien no sale de la exclusión es porque no quiere, ya que los procesos sociales ofrecen las mismas oportunidades a todos los grupos.
+          correct: false
+          explanation: "Es falsa: este enfoque sostiene que los procesos sociales pueden crear privaciones o bloquear las oportunidades de algunos grupos o individuos."
+    - id: cis-02/explicaciones-estructurales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 1ed6e78d8586979adbf4cec0b6bb9707fa3f134a0feda346fb4a0677cf5729dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La pobreza de tipo estructural puede afectar a las víctimas de una sociedad {{1}}, y también puede originarse en la desigualdad o en el ejercicio del {{2}}.
+          gaps:
+              - competitiva
+              - poder
+          distractors:
+              - solidaria
+              - derecho
+              - tradicional
+          explanation: La pobreza estructural puede resultar de una sociedad competitiva, de la desigualdad, de la desventaja estructurada o del ejercicio del poder.

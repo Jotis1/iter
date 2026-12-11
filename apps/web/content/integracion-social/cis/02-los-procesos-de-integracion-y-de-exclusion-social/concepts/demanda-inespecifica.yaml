@@ -1,0 +1,73 @@
+id: cis-02/demanda-inespecifica
+section: cis-02/3.3
+order: 4
+name: Demanda inespecífica
+definition: Se da cuando la persona parece no saber qué quiere o no saber explicarlo, e incluso puede plantear cuestiones contradictorias.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 3bb50f63588a7255f6ba02033d0a49c9df71a0fe48e5b1c3887704ec31031a51
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/demanda-inespecifica/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 5870c3b2b9962a031dba2838e515e4e08944f055c6157d35b18a9c42cbc5d2d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona llega al servicio, se contradice y no logra explicar qué quiere. ¿Qué actuaciones son adecuadas?
+          options:
+              - text: Ayudarle a clarificar sus ideas
+                correct: true
+                explanation: Es una de las ayudas que necesita en estos casos.
+              - text: Ofrecerle una atención cercana y empática que le tranquilice
+                correct: true
+                explanation: Así se calma su estado de ánimo y se facilita su comunicación.
+              - text: Restar importancia a la consulta hasta que traiga una petición concreta
+                correct: false
+                explanation: Esta situación no se debe menospreciar.
+              - text: Concluir que no existe ningún problema, porque no sabe exponerlo
+                correct: false
+                explanation: Tras esa primera impresión puede haber una situación vivida con mucha ansiedad.
+    - id: cis-02/demanda-inespecifica/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 0cc6ec743bb873d99af27385caddb30cbc46d124e784aefac512cfe6d37f2e79
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Detrás de una persona que parece no saber lo que quiere puede haber una gran ansiedad que le dificulta explicar su situación.
+          correct: true
+          explanation: "Es verdadero: la ansiedad puede dificultar que se centre el problema y que la persona explique con coherencia lo que le ocurre."
+    - id: cis-02/demanda-inespecifica/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 5870c3b2b9962a031dba2838e515e4e08944f055c6157d35b18a9c42cbc5d2d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si alguien no consigue expresar lo que necesita, conviene atenderle de forma cercana y {{1}}, para {{2}} su ánimo y que pueda comunicarse mejor.
+          gaps:
+              - empática
+              - tranquilizar
+          distractors:
+              - distante
+              - apremiar
+              - neutra
+          explanation: En la demanda inespecífica se requiere una atención cercana y empática capaz de tranquilizar y facilitar la comunicación.

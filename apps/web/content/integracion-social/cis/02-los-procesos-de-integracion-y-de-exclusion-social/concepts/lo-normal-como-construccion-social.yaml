@@ -1,0 +1,72 @@
+id: cis-02/lo-normal-como-construccion-social
+section: cis-02/5.1
+order: 2
+name: Lo normal como construcción social
+definition: "Idea de normalidad a la que remite la integración: se construye socialmente y se refiere a lo que socialmente debe ser, no necesariamente a lo que ocurre con más frecuencia."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: a8edfccfd4bd6ea77108a72c4bd2936f436fa74298a83dfd331fd5d944a96411
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/lo-normal-como-construccion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: a8edfccfd4bd6ea77108a72c4bd2936f436fa74298a83dfd331fd5d944a96411
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el contexto de la reinserción, ¿cómo debe entenderse lo "normal"?
+          options:
+              - text: Como aquello que ocurre con más frecuencia
+                correct: false
+                explanation: Lo normal no puede entenderse como lo frecuente, ya que en muchos casos no coinciden.
+              - text: Como algo construido socialmente, cercano a lo que "debe ser"
+                correct: true
+                explanation: Lo normal se acerca a lo que socialmente debe ser y es una construcción social.
+              - text: Como un rasgo biológico fijo e igual en cualquier sociedad
+                correct: false
+                explanation: Se trata de algo que se construye socialmente, no de un rasgo fijo.
+              - text: Como la opinión particular de cada persona sobre su propia vida
+                correct: false
+                explanation: La normalidad se define socialmente, no de forma individual.
+    - id: cis-02/lo-normal-como-construccion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 1fcaac8f49a68a07df4a498f78307d08d20302b574d5e477a96217591b429088
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una conducta puede ser muy frecuente y, aun así, no coincidir con lo que socialmente se considera normal.
+          correct: true
+          explanation: "Es verdadera: lo normal no se entiende como lo frecuente, y en muchos casos ambos no coinciden."
+    - id: cis-02/lo-normal-como-construccion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: a8edfccfd4bd6ea77108a72c4bd2936f436fa74298a83dfd331fd5d944a96411
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La normalidad a la que se pretende integrar a la persona no describe lo que realmente {{1}}, sino que señala lo que socialmente {{2}}.
+          gaps:
+              - ocurre
+              - debe ser
+          distractors:
+              - se hereda
+              - se prohíbe
+          explanation: Lo normal se acerca a lo que socialmente debe ser y no a lo que realmente ocurre.

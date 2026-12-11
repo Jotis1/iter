@@ -1,0 +1,76 @@
+id: cis-02/formacion-personal-en-la-reinsercion
+section: cis-02/5.2
+order: 2
+name: Formación personal en la reinserción
+definition: "Eje de trabajo de los programas de reinserción: educa en valores, busca un cambio de actitud ante la autoridad, desarrolla hábitos adecuados y fomenta la responsabilidad mediante la participación activa."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: 5b9219593041d1e1866c0d047af8bd8d3083ef50591d4965d0d8c23634fd415c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/formacion-personal-en-la-reinsercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 86e0c858490202f2bbacc5d99331fe700e059e5513748acd2ed5acddd1bf9d61
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un programa de reinserción social, ¿cuáles de estas líneas de trabajo forman parte de las bases de la formación personal?
+          options:
+              - text: Educar en valores como el respeto, la honradez o la cooperación
+                correct: true
+                explanation: La educación en valores es una de las bases de la formación personal, porque facilita el desarrollo de la persona.
+              - text: Promover un cambio en la actitud de la persona ante la autoridad
+                correct: true
+                explanation: El material incluye este cambio de actitud entre las bases de la formación personal.
+              - text: Trabajar la adquisición de hábitos adecuados
+                correct: true
+                explanation: Desarrollar hábitos adecuados es otra de las bases de la formación personal.
+              - text: Dotar a la comunidad de más servicios públicos y facilidades de ocio
+                correct: false
+                explanation: La carencia de estos recursos aparece como un factor de riesgo propio de la comunidad, no como una base de la formación personal.
+              - text: Hacer que el equipo profesional asuma las responsabilidades de la persona para protegerla de recaídas
+                correct: false
+                explanation: La responsabilidad la adquiere la propia persona mediante su participación activa en el proceso educativo.
+    - id: cis-02/formacion-personal-en-la-reinsercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: aa21d25ce59d2e0b599267f8aadc79f5ffde9206fe97385d36453faf76172022
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El éxito de un programa de reinserción depende sobre todo de factores ajenos al trabajo personal de quien participa en él.
+          correct: false
+          explanation: El éxito depende principalmente del trabajo personal, que permite reinsertarse con menor riesgo de recaer en la exclusión o la marginación.
+    - id: cis-02/formacion-personal-en-la-reinsercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 5b9219593041d1e1866c0d047af8bd8d3083ef50591d4965d0d8c23634fd415c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los programas de reinserción tienen como eje de trabajo la {{1}} personal, que incluye una educación en {{2}} para favorecer el desarrollo de cada persona.
+          gaps:
+              - formación
+              - valores
+          distractors:
+              - vigilancia
+              - sanciones
+              - asistencia
+          explanation: La formación personal es el eje de los programas de reinserción, y la educación en valores facilita el desarrollo personal.

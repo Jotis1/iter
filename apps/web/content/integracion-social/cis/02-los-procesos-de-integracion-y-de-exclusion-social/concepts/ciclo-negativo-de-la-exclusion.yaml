@@ -1,0 +1,73 @@
+id: cis-02/ciclo-negativo-de-la-exclusion
+section: cis-02/1.2
+order: 5
+name: Ciclo negativo de la exclusión
+definition: Inercia en la que con frecuencia cae la persona excluida, que dificulta mucho superar la marginación sin la ayuda de medidas y apoyos externos.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: b5a895376f24a5fa2e9d20680b57a8b628591ee346a2553fc7a3440d171550a0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/ciclo-negativo-de-la-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: b5a895376f24a5fa2e9d20680b57a8b628591ee346a2553fc7a3440d171550a0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona en situación de exclusión lleva tiempo atrapada en una inercia negativa. ¿Qué suele necesitar para superarla?
+          options:
+              - text: Medidas y apoyos externos que la ayuden a romper esa dinámica.
+                correct: true
+                explanation: La exclusión suele caer en un ciclo negativo que, sin la ayuda de medidas y apoyos externos, resulta difícil de superar.
+              - text: Tomar conciencia de su situación y rebelarse, ya que con eso basta para salir de ella.
+                correct: false
+                explanation: El material relaciona la toma de conciencia y la rebeldía con la persona inadaptada, y señala que el ciclo de la exclusión es difícil de superar sin ayuda externa.
+              - text: Adoptar por iniciativa propia las normas del grupo de referencia, sin recibir otras ayudas.
+                correct: false
+                explanation: El grupo de referencia establece lo que se considera normal, pero superar el ciclo de exclusión suele requerir medidas y apoyos externos.
+              - text: Disponer de tiempo suficiente para que ella misma encuentre la forma de reintegrarse.
+                correct: false
+                explanation: El material describe un ciclo o inercia negativa que es difícil de superar sin ayuda de fuera, por lo que el paso del tiempo no es la solución.
+    - id: cis-02/ciclo-negativo-de-la-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: b5a895376f24a5fa2e9d20680b57a8b628591ee346a2553fc7a3440d171550a0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La exclusión suele arrastrar a la persona a una dinámica negativa que hace muy difícil salir de la marginación por sus propios medios.
+          correct: true
+          explanation: Con frecuencia se cae en un ciclo o inercia negativa que sin medidas y apoyos externos es difícil de superar.
+    - id: cis-02/ciclo-negativo-de-la-exclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: b5a895376f24a5fa2e9d20680b57a8b628591ee346a2553fc7a3440d171550a0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien sufre exclusión entra a menudo en un {{1}} negativo del que cuesta salir si no cuenta con medidas y {{2}} externos.
+          gaps:
+              - ciclo
+              - apoyos
+          distractors:
+              - grupo
+              - controles
+              - juicios
+          explanation: El material habla de un ciclo o inercia negativa que requiere medidas y apoyos externos.

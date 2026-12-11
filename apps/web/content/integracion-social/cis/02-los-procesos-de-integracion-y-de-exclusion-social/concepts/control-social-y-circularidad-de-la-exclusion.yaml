@@ -1,0 +1,73 @@
+id: cis-02/control-social-y-circularidad-de-la-exclusion
+section: cis-02/2.3
+order: 1
+name: Control social y circularidad de la exclusión
+definition: Sistema de mecanismos e instituciones que presiona hacia la conformidad. Al ofrecer solo alternativas empobrecidas a la persona desadaptada, la exclusión se convierte en un proceso circular difícil de abandonar.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: deccf2a90c74c90c89034ea38ce0f1a11502a602053c31976d67bc44c748f276
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/control-social-y-circularidad-de-la-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 00e22910885f9babd50d4595833b906c56cde0e3f7926328171b26c13cd75f65
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué pretende el control social que establece el sistema social?
+          options:
+              - text: Presionar a las personas para que su comportamiento sea conforme
+                correct: true
+                explanation: Es la finalidad de los mecanismos e instituciones que forman el control social.
+              - text: Evitar los defectos de la conducta desadaptada
+                correct: true
+                explanation: El material señala que el sistema pretende evitar esos defectos.
+              - text: Favorecer que cada persona fije sus propias normas de conducta
+                correct: false
+                explanation: El control social busca la conformidad, no que cada persona defina sus normas.
+              - text: Ofrecer a la persona desadaptada una amplia variedad de salidas
+                correct: false
+                explanation: A la persona desadaptada solo se le ofrecen alternativas empobrecidas.
+    - id: cis-02/control-social-y-circularidad-de-la-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 0a9dc6b2ea56e8ac848b4b76c2fb1794e915fea901df4b777873ab6420d16642
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las alternativas que se ofrecen a la persona desadaptada suelen bastar para que salga con facilidad de la exclusión social.
+          correct: false
+          explanation: Son alternativas empobrecidas, que hacen de la exclusión un proceso circular del que no es fácil salir.
+    - id: cis-02/control-social-y-circularidad-de-la-exclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: eec5f64eaa682535b6d8028b7c7731c7e97132e30fbca1b7ccabeb86e107343f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien está desadaptado dispone de salidas muy pobres, como el conformismo o la {{1}}, y esa falta de alternativas hace que la exclusión social funcione como un proceso {{2}}.
+          gaps:
+              - retirada
+              - circular
+          distractors:
+              - rebelión
+              - lineal
+              - transitorio
+          explanation: Según el material, al individuo desadaptado solo se le ofrece conformismo, retirada y, en última instancia, conducta antisocial. No se menciona la rebelión como salida. Estas alternativas empobrecidas hacen de la exclusión un proceso circular del que no es fácil salir, por lo que no se describe como lineal ni transitorio.

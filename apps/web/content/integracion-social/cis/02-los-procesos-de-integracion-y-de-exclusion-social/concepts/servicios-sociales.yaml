@@ -1,0 +1,73 @@
+id: cis-02/servicios-sociales
+section: cis-02/4
+order: 2
+name: Servicios Sociales
+definition: Respuesta que la sociedad organiza para cubrir los problemas sociales que afectan a la autonomía personal y a la interacción con la sociedad. En muchos casos son la forma operativa de la Acción Social.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 64cb9d897a235d6cf752f089f6aa448460e5d003a295afad5797b125c702a364
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/servicios-sociales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: d8bbcc6a25b498cb2bc24d4f2a426b28421f6e27cd802f3bec1f8b103d22c072
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la sociedad actual, ¿qué personas con problemas de integración reciben servicios sociales?
+          options:
+              - text: Las personas marginadas
+                correct: true
+                explanation: Forman parte de quienes padecen problemas de integración y reciben estos servicios.
+              - text: Las personas excluidas
+                correct: true
+                explanation: El material las incluye entre las destinatarias de los servicios sociales.
+              - text: Las personas en situación de riesgo
+                correct: true
+                explanation: "No hace falta estar ya excluido: quienes están en riesgo también se incluyen."
+              - text: Únicamente las personas con una incapacidad física
+                correct: false
+                explanation: La incapacidad es un ejemplo de situación que genera necesidades, pero los servicios sociales no se limitan a ella.
+    - id: cis-02/servicios-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: e55141eddbbbebb4bfaf3770fa95dd0bb2609286e250728cd8074a8bcc19c688
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En los servicios sociales, las necesidades de las personas y los recursos sociales forman un binomio en el que ambos se complementan.
+          correct: true
+          explanation: "Es verdadero: el material señala que necesidades y recursos sociales se complementan en diversos servicios sociales."
+    - id: cis-02/servicios-sociales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 64cb9d897a235d6cf752f089f6aa448460e5d003a295afad5797b125c702a364
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Con los Servicios Sociales se busca atender problemas sociales que comprometen la {{1}} de las personas y su {{2}} con la sociedad.
+          gaps:
+              - autonomía
+              - interacción
+          distractors:
+              - identidad
+              - renta
+              - nacionalidad
+          explanation: Los Servicios Sociales cubren los problemas que afectan a la autonomía personal y a la interacción con la sociedad.

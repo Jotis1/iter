@@ -1,0 +1,70 @@
+id: cis-02/dos-vertientes-del-concepto-de-necesidad
+section: cis-02/3.1
+order: 1
+name: Dos vertientes del concepto de necesidad
+definition: La necesidad puede entenderse como carencia de algo imprescindible (necesidades básicas o primarias) o como impulso irresistible de lograr algo deseado (necesidades superiores o secundarias).
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: 19c09d849fd2b8dd4187f4cbde0158edf7863bc821f93c7f5a2c7f04a78c605e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/dos-vertientes-del-concepto-de-necesidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 0b62434d86dfcf4af114cde60f1de67e66101dd40a60a63c2d1996567f782ebc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Cuando la necesidad se entiende como un impulso irresistible de conseguir algo que se desea, ¿de qué necesidades se habla?
+          options:
+              - text: De las necesidades superiores o secundarias
+                correct: true
+                explanation: El impulso por lograr algo deseado corresponde a las necesidades superiores o secundarias.
+              - text: De las necesidades básicas o primarias
+                correct: false
+                explanation: Estas se relacionan con la carencia o privación de algo imprescindible.
+              - text: De las necesidades normativas
+                correct: false
+                explanation: La necesidad normativa se identifica según una norma o estándar, no por el impulso de lograr algo deseado.
+    - id: cis-02/dos-vertientes-del-concepto-de-necesidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 66fac903d23b79cf3e3d35275d7a6f2c34aa2c535fa75d7b4bd498510fae5636
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las necesidades básicas o primarias se entienden como el impulso de alcanzar algo que se desea, aunque no resulte imprescindible.
+          correct: false
+          explanation: Las necesidades básicas o primarias se entienden como carencia o privación de algo imprescindible. El impulso hacia lo deseado define las necesidades superiores o secundarias.
+    - id: cis-02/dos-vertientes-del-concepto-de-necesidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 19c09d849fd2b8dd4187f4cbde0158edf7863bc821f93c7f5a2c7f04a78c605e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Si se mira como privación de algo {{1}}, la necesidad es primaria; si se mira como impulso por lograr algo que se {{2}}, es secundaria.
+          gaps:
+              - imprescindible
+              - desea
+          distractors:
+              - accesorio
+              - impone
+              - compara
+          explanation: La vertiente de la carencia se refiere a lo imprescindible, y la del impulso, a lo que se desea.

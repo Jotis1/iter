@@ -1,0 +1,73 @@
+id: cis-02/explicaciones-patologicas
+section: cis-02/2.2
+order: 2
+name: Explicaciones patológicas
+definition: Tipo de explicación que atribuye la exclusión a las características propias de las personas, con referencias a los individuos, a los rasgos genéticos y a las familias.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 6fa3ae86dd4f6733181bae4a53ff9a8dba532ea046da9def35ead29d68a1f45b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/explicaciones-patologicas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 6fa3ae86dd4f6733181bae4a53ff9a8dba532ea046da9def35ead29d68a1f45b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos argumentos corresponden a una explicación patológica de la exclusión social?
+          options:
+              - text: Una persona queda excluida a causa de su herencia genética.
+                correct: true
+                explanation: "Correcta: las explicaciones patológicas incluyen referencias a las características genéticas."
+              - text: La exclusión de alguien se debe a las características de su familia.
+                correct: true
+                explanation: "Correcta: la familia es una de las referencias propias de este tipo de explicación."
+              - text: La exclusión se produce porque el Estado no ha logrado evitarla.
+                correct: false
+                explanation: "Incorrecta: es una explicación basada en los organismos administrativos."
+              - text: Los procesos sociales bloquean las oportunidades de algunos grupos.
+                correct: false
+                explanation: "Incorrecta: es una explicación estructural, que no sitúa la causa en la persona."
+    - id: cis-02/explicaciones-patologicas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 40469379249f5d9f45d3f6465230ebf02def33cfa70e9b4444217cc1fe298a70
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una explicación patológica, la causa de la exclusión se busca en las propias personas y no en cómo la sociedad reparte las oportunidades.
+          correct: true
+          explanation: "Es verdadera: este tipo de explicación atribuye la exclusión a las características propias de las personas."
+    - id: cis-02/explicaciones-patologicas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 6dfa2d5d0e88e1a4607e447dd5ea0230073b37304587b5b8cd5e78816d3e2c3e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien explica la exclusión desde un enfoque patológico puede apelar a rasgos {{1}} de la persona o a las características de las {{2}}.
+          gaps:
+              - genéticos
+              - familias
+          distractors:
+              - administrativos
+              - instituciones
+              - económicos
+          explanation: Las explicaciones patológicas se refieren a los individuos, a las características genéticas y a las familias.

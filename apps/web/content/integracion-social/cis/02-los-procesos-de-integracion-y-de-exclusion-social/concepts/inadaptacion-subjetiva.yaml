@@ -1,0 +1,68 @@
+id: cis-02/inadaptacion-subjetiva
+section: cis-02/1.4
+order: 4
+name: Inadaptación subjetiva
+definition: "Segunda fase del proceso: aparece cuando las instituciones correctoras y protectoras intervienen sin responder bien a las necesidades del sujeto, lo que profundiza el conflicto y altera su comportamiento y su personalidad."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: a83b62f3dd91878397e8a05d8b312b7cdb6d0a21675ca3a23be6a6f6efbd4c55
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/inadaptacion-subjetiva/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 3846427003ac2c51354ec4f88186b014f00d8e3a8324e5a36ed220bbde25eff6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los momentos del proceso de inadaptación social, del primero al último.
+          items:
+              - El sujeto desarrolla conductas inadaptadas para conseguir bienes como el dinero
+              - Intervienen las instituciones correctoras y protectoras
+              - Al no atenderse bien sus necesidades, el conflicto se profundiza y se altera su personalidad
+              - Al volver a un medio normal, mantiene normas de comportamiento alteradas
+          explanation: Primero se da la inadaptación objetiva. Después, en la subjetiva, la respuesta inadecuada de las instituciones agrava el conflicto, y sus efectos persisten al regresar a un medio normal.
+    - id: cis-02/inadaptacion-subjetiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 3846427003ac2c51354ec4f88186b014f00d8e3a8324e5a36ed220bbde25eff6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué se profundiza el conflicto en la inadaptación subjetiva?
+          options:
+              - text: Porque el sujeto se refugia en la retirada y no llega a tener contacto con ninguna institución
+                correct: false
+                explanation: Esta fase se manifiesta precisamente cuando las instituciones intervienen.
+              - text: Porque el sujeto empieza a buscar dinero por medios conflictivos
+                correct: false
+                explanation: Eso describe el comienzo de la inadaptación objetiva.
+              - text: Porque las instituciones que intervienen no responden adecuadamente a las necesidades del sujeto
+                correct: true
+                explanation: Esa respuesta inadecuada agrava el conflicto y produce alteraciones en el comportamiento y la personalidad.
+    - id: cis-02/inadaptacion-subjetiva/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 8ce5ef2c864eb393e40bfe1930c2d41422c0dd2c9123efd2ebb4f7ec8bb80e97
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Tras la inadaptación subjetiva, la persona puede seguir actuando con normas de comportamiento alteradas aunque regrese a un medio considerado normal.
+          correct: true
+          explanation: "Es verdadero: al volver a un medio normal sigue adoptando normas alteradas, lo que afecta a los medios que utiliza y a las metas culturales."

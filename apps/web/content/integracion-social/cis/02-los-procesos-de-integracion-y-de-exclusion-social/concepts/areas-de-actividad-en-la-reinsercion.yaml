@@ -1,0 +1,76 @@
+id: cis-02/areas-de-actividad-en-la-reinsercion
+section: cis-02/5.1
+order: 5
+name: Áreas de actividad en la reinserción
+definition: Distintos ámbitos o áreas en los que se dividen las actividades de reinserción social.
+status: draft
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: b95a9b4160f977bf7bab6962a3a3045ea52ce6730de2df09bd3fb92c5cc0685c
+review:
+    verdict: rejected
+    reasons:
+        - "La definición es circular: dice que las áreas son los ámbitos en que se dividen las actividades."
+        - No nombra ninguna área (personal, recreativa, educativa, socio-recreativa, familiar), así que no aporta contenido.
+        - La cita solo anuncia que hay diversas áreas, sin decir cuáles.
+activities:
+    - id: cis-02/areas-de-actividad-en-la-reinsercion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: d7afcee622e44cb382cc28b240b2241ec85c56ed1e2f2e548b8f3e835f8a6f22
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada área de la reinserción con las actividades que le corresponden.
+          pairs:
+              - left: Área Personal
+                right: Orientación vocacional y sesiones terapéuticas
+              - left: Área Recreativa
+                right: Actividades deportivas y juegos de mesa
+              - left: Área Educativa
+                right: Charlas informativas y círculos de confianza
+          explanation: "Cada área agrupa actividades según su finalidad: atención individual, ocio o formación."
+    - id: cis-02/areas-de-actividad-en-la-reinsercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 091a2c64fdcfd4028e2f62c9687671dca235df12d37ae3cb4ff758f36e5ed03a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un programa de reinserción ofrece clases de cerámica, panadería y carpintería metálica. ¿En qué área se incluyen?
+          options:
+              - text: Área Personal
+                correct: false
+                explanation: El área personal recoge entrevistas, orientación, evaluación y sesiones terapéuticas.
+              - text: Área Socio-recreativa
+                correct: true
+                explanation: Esta área agrupa las clases de oficios como las mencionadas.
+              - text: Área Educativa
+                correct: false
+                explanation: El área educativa se centra en charlas, encuentros y módulos sobre temas como autoestima o drogas.
+              - text: Área Familiar
+                correct: false
+                explanation: El área familiar incluye la Escuela de Padres, la orientación familiar o la terapia de pareja.
+    - id: cis-02/areas-de-actividad-en-la-reinsercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 83f1d6b620570c14342bb5cd483cbb83569f11c4fa4a11da37e9338d626e93dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las actividades de reinserción se centran solo en el individuo y dejan fuera cualquier intervención con su familia.
+          correct: false
+          explanation: "Es falsa: existe un área familiar con Escuela de Padres, orientación familiar, intervención familiar individual y terapia de pareja."

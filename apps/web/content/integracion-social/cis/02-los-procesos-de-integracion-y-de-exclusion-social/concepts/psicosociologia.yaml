@@ -1,0 +1,73 @@
+id: cis-02/psicosociologia
+section: cis-02/1
+order: 1
+name: Psicosociología
+definition: Disciplina que estudia, analiza e interviene en los procesos de interacción y comunicación humana con una mirada inter e intra subjetiva. Se sitúa en el encuentro entre la psicología y la sociología, con aportes de otras disciplinas.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 2cc5ef8c797890958c148831f8dd5fb7b9053e296e6ebd91ffb3edd6ad44f451
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/psicosociologia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 2cc5ef8c797890958c148831f8dd5fb7b9053e296e6ebd91ffb3edd6ad44f451
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos rasgos caracterizan a la psicosociología?
+          options:
+              - text: Se limita a describir los fenómenos sociales, sin intervenir en ellos.
+                correct: false
+                explanation: Además de estudiar y analizar, la psicosociología interviene.
+              - text: Interviene en los procesos de interacción y comunicación humana.
+                correct: true
+                explanation: Estudiar, analizar e intervenir en esos procesos es lo que la define.
+              - text: Aborda la realidad con una mirada inter e intra subjetiva.
+                correct: true
+                explanation: Es la mirada desde la que estudia la interacción y la comunicación humana.
+              - text: Se ocupa solo de la persona aislada, al margen de su relación con otras.
+                correct: false
+                explanation: Su objeto son precisamente los procesos de interacción y comunicación humana.
+    - id: cis-02/psicosociologia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 6d452e32eac1f6a8458e0f51cc986bd95a68b934abfb817dc66d12c4edce12cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La psicosociología se construye únicamente con conocimientos de la psicología y la sociología, sin aportes de otras disciplinas.
+          correct: false
+          explanation: Es el punto de encuentro entre ambas, pero suma aportes de otras disciplinas, como la filosofía, la comunicación, el derecho o la medicina.
+    - id: cis-02/psicosociologia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 6d452e32eac1f6a8458e0f51cc986bd95a68b934abfb817dc66d12c4edce12cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La disciplina llamada psicosociología nace donde la sociología se cruza con la {{1}} y, junto con otros aportes, llega a ser una ciencia particular y {{2}}.
+          gaps:
+              - psicología
+              - autónoma
+          distractors:
+              - economía
+              - auxiliar
+              - pedagogía
+          explanation: La psicosociología es el punto de encuentro entre la psicología y la sociología, y se constituye como una ciencia particular y autónoma.

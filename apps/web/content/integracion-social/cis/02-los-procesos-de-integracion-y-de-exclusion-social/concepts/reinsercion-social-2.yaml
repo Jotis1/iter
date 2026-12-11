@@ -1,0 +1,73 @@
+id: cis-02/reinsercion-social-2
+section: cis-02/5.1
+order: 1
+name: Reinserción social
+definition: Proceso para volver a integrar en la sociedad a quien estaba condenado penalmente o marginado, incorporándolo a las redes sociales existentes, más allá del solo acceso al empleo.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: b2893415e33ef8f5292a66b9fc8b873d824897adc571a30398744885c6c70c89
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/reinsercion-social-2/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 8aa99af89e20799239ba4a9cb74f0aed071d28c1fcc147b9b4d22efc8572d5b6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A quién se dirige la acción de reinsertar, entendida como volver a integrar en la sociedad?
+          options:
+              - text: A quien estaba condenado penalmente
+                correct: true
+                explanation: Es uno de los dos casos que recoge la definición de reinsertar.
+              - text: A quien estaba marginado
+                correct: true
+                explanation: La definición incluye también a las personas marginadas, no solo a las condenadas.
+              - text: Solo a quien ha perdido su empleo recientemente
+                correct: false
+                explanation: La definición habla de personas condenadas penalmente o marginadas, no de la mera pérdida de empleo.
+              - text: A cualquier persona que cambia de municipio de residencia
+                correct: false
+                explanation: Cambiar de residencia no implica haber estado condenado ni marginado.
+    - id: cis-02/reinsercion-social-2/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9b1f3385532113c2318e0e7e784c7ce853640e5ccbd43ab3ec12081f70fcf88d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las políticas de reinserción social se ocupan exclusivamente de que la persona excluida consiga un puesto en el mercado laboral.
+          correct: false
+          explanation: "Es falsa: además del empleo, incluyen salud, educación, servicios de trabajo social, vivienda y desarrollo de la comunidad, entre otros aspectos."
+    - id: cis-02/reinsercion-social-2/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 0d6df6ae53fb6e98830f0cecdd8524f12320b1ff84804bfe125f3b1aa2b875ae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una política de reinserción social busca que la persona excluida se incorpore a las {{1}} que ya existen en la sociedad, un objetivo que {{2}} conseguirle un empleo.
+          gaps:
+              - redes sociales
+              - va más allá de
+          distractors:
+              - bolsas de empleo
+              - subculturas
+              - se reduce a
+          explanation: "Las políticas de reinserción intentan incorporar a las personas excluidas a las redes sociales existentes. No se limitan al mercado laboral: también incluyen aspectos como la salud, la educación o la vivienda."

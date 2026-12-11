@@ -1,0 +1,74 @@
+id: cis-02/autonomia-personal-como-meta
+section: cis-02/5.1
+order: 4
+name: Autonomía personal como meta
+definition: "Fin que persiguen los programas de reinserción: que la persona responda a su entorno, decida, no dependa de sustancias ni de otros y equilibre lo personal, familiar y social."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 993b6ff17c12788a4cb51f8d0ba5c4812fb255548b54dcd5ed5bb1d29ab367f5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/autonomia-personal-como-meta/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 6fd2f68b99cd9a9a8c40b56ba146a7af68420180aee661eac5c3eb9dbc4c79eb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué conducta refleja la maduración que buscan potenciar los programas de reinserción?
+          options:
+              - text: Elegir y tomar decisiones equilibrando deseos, sentimientos y pensamiento
+                correct: true
+                explanation: Así se entiende la maduración que se quiere potenciar.
+              - text: Actuar siempre según lo que más apetece en cada momento
+                correct: false
+                explanation: Se busca optar por lo que conviene, que a menudo no es lo que más apetece.
+              - text: Dejar que otras personas decidan para evitar errores
+                correct: false
+                explanation: Una de las metas es no ser dependiente de los demás.
+              - text: Suprimir los sentimientos para decidir solo con la razón
+                correct: false
+                explanation: Se trata de lograr un equilibrio entre deseos, sentimientos y pensamiento, no de suprimir ninguno.
+    - id: cis-02/autonomia-personal-como-meta/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 586016a3165e6acb81fd065c00f027f205956bef1a44b1061eeb66cc5a053488
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La reinserción busca que la persona sea capaz de optar por lo que le conviene, aunque no sea lo que más le apetece.
+          correct: true
+          explanation: "Es verdadera: se quiere potenciar la capacidad de pensar y elegir lo conveniente, que muchas veces no coincide con lo más apetecible."
+    - id: cis-02/autonomia-personal-como-meta/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: e13dc92af491ac2bf8177e88194f9dae631193a634634b9c44716ecefba82b12
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una persona con autonomía mantiene la capacidad de {{1}} para lograr lo que se ha propuesto y no confunde los {{2}} que emplea con los {{3}} que persigue.
+          gaps:
+              - esfuerzo
+              - medios
+              - fines
+          distractors:
+              - obediencia
+              - recursos económicos
+              - trámites
+          explanation: Se pide capacidad de esfuerzo para conseguir lo programado, sin confundir los medios con los fines.

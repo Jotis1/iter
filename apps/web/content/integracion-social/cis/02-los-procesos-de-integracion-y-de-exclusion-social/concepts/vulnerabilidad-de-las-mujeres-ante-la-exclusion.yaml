@@ -1,0 +1,76 @@
+id: cis-02/vulnerabilidad-de-las-mujeres-ante-la-exclusion
+section: cis-02/2.6
+order: 2
+name: Vulnerabilidad de las mujeres ante la exclusión
+definition: Mayor exposición a la exclusión cuando se dan condiciones como la dependencia económica, la escasa formación, las cargas familiares no compartidas o la falta de vivienda estable.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 9ad2ed60a7a8b5cad1803f40bd5f322caf4e08abdadc0c564211fe01ad006cfd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/vulnerabilidad-de-las-mujeres-ante-la-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: c78fa64b8c9972c688729087f8a3a9fe8b1e8b0bf4192afa92ab2a2a58012497
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al considerar el género como factor de exclusión social, ¿cuáles de estas opciones señalan correctamente a quienes corren un mayor riesgo? Puede haber varias respuestas correctas.
+          options:
+              - text: Las mujeres solas
+                correct: true
+                explanation: El material las incluye entre las mujeres que sufren mayor riesgo de exclusión o marginación social.
+              - text: Todas las mujeres en la misma medida, sea cual sea su situación
+                correct: false
+                explanation: "El riesgo no es igual para todas: aumenta en determinadas situaciones y grupos, como la soledad, la edad avanzada o el paso por prisión."
+              - text: Las mujeres mayores
+                correct: true
+                explanation: Forman parte de los grupos de mujeres con mayor riesgo de exclusión o marginación social.
+              - text: Las mujeres mantenidas por su pareja, porque ese apoyo económico las protege de la exclusión
+                correct: false
+                explanation: "Ocurre lo contrario: depender de la manutención de la familia o de la pareja hace a las mujeres más vulnerables a la exclusión."
+              - text: Las presas y exreclusas
+                correct: true
+                explanation: El material las señala también entre las mujeres con mayor riesgo.
+    - id: cis-02/vulnerabilidad-de-las-mujeres-ante-la-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: ec6d7fa9c0eee52f52ff73940ba5d1237dc9f0dbd89bb7918084b86171ac4150
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Vivir en la calle o estar recluida son circunstancias que dificultan la integración social y laboral de una mujer.
+          correct: true
+          explanation: "Es verdadero: las mujeres recluidas y las transeúntes que viven en la calle se hallan en una situación que limita su integración social y laboral."
+    - id: cis-02/vulnerabilidad-de-las-mujeres-ante-la-exclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 9ad2ed60a7a8b5cad1803f40bd5f322caf4e08abdadc0c564211fe01ad006cfd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una mujer está más expuesta a la exclusión si vive de la {{1}} que le proporciona su pareja o su familia y no cuenta con un {{2}} propio.
+          gaps:
+              - manutención
+              - proyecto de vida
+          distractors:
+              - herencia
+              - seguro médico
+              - círculo de amistades
+          explanation: Depender de la manutención de la familia o la pareja y carecer de un proyecto de vida propio aumenta la vulnerabilidad.

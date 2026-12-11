@@ -1,0 +1,73 @@
+id: cis-02/perspectivas-individual-y-social
+section: cis-02/2.2
+order: 1
+name: Perspectivas individual y social
+definition: "Dos formas de considerar la exclusión social: la individual atiende a las condiciones de vida de personas o grupos en desventaja, y la social, a la discriminación que surge de la estructura social y cultural."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 87b00730009e6d6d77883c39a23657408cfca1bf16e58528da7948a436919e47
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/perspectivas-individual-y-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 9f5e9ed61c96b589429228f09b3f76277a8d09e6f76f0a0def164995f6026cb5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Sobre las perspectivas individual y social de la exclusión, ¿cuáles de estas afirmaciones son correctas?
+          options:
+              - text: La individual atiende a las condiciones de vida de personas o grupos que se consideran en desventaja.
+                correct: true
+                explanation: "Correcta: la perspectiva individual se relaciona con esas condiciones de vida y con la situación de desventaja."
+              - text: La social sitúa la exclusión en la discriminación que surge de la estructura social y cultural.
+                correct: true
+                explanation: "Correcta: desde esta perspectiva hay exclusión cuando se produce discriminación desde esa estructura."
+              - text: La individual define la exclusión como el fracaso de las acciones del Estado para evitarla.
+                correct: false
+                explanation: "Incorrecta: esa idea corresponde a las explicaciones sobre los organismos administrativos, no a la perspectiva individual."
+              - text: La social explica la exclusión por los rasgos genéticos de quienes la sufren.
+                correct: false
+                explanation: "Incorrecta: las referencias genéticas son propias de las explicaciones patológicas, mientras que la perspectiva social mira a la estructura."
+    - id: cis-02/perspectivas-individual-y-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 87b00730009e6d6d77883c39a23657408cfca1bf16e58528da7948a436919e47
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La perspectiva individual de la exclusión social pone el foco en la discriminación que la estructura social y cultural ejerce sobre los ciudadanos.
+          correct: false
+          explanation: "Es falsa: ese enfoque es el de la perspectiva social. La individual se relaciona con las condiciones de vida de personas o grupos en desventaja."
+    - id: cis-02/perspectivas-individual-y-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 87b00730009e6d6d77883c39a23657408cfca1bf16e58528da7948a436919e47
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para la perspectiva social, la exclusión aparece cuando hay alguna forma de {{1}} que procede de la estructura social y {{2}} en la que vive la ciudadanía.
+          gaps:
+              - discriminación
+              - cultural
+          distractors:
+              - adaptación
+              - genética
+              - biológica
+          explanation: La perspectiva social vincula la exclusión con la discriminación ejercida desde la estructura social y cultural.

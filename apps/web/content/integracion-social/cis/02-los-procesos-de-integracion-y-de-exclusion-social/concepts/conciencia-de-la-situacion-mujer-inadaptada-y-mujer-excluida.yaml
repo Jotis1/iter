@@ -1,0 +1,73 @@
+id: cis-02/conciencia-de-la-situacion-mujer-inadaptada-y-mujer-excluida
+section: cis-02/2.6
+order: 3
+name: "Conciencia de la situación: mujer inadaptada y mujer excluida"
+definition: La mujer inadaptada conoce su situación, mientras que una mujer marginada o excluida puede no tener conciencia clara de ella y adoptar una actitud pasiva.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 8d451647dadeba3c8c4b4b6d1192c8532184d48cc0376bbf7fe8851526171bae
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/conciencia-de-la-situacion-mujer-inadaptada-y-mujer-excluida/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 8d451647dadeba3c8c4b4b6d1192c8532184d48cc0376bbf7fe8851526171bae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una mujer vive apartada de la participación social, no tiene conciencia clara de ello y no intenta cambiar nada. ¿Cómo se describe mejor su caso?
+          options:
+              - text: Como una mujer marginada o excluida que mantiene una actitud pasiva
+                correct: true
+                explanation: Se puede estar marginada o excluida sin conciencia clara de ello y no intentar modificar la situación.
+              - text: Como una mujer inadaptada que conoce bien su situación
+                correct: false
+                explanation: La mujer inadaptada es conocedora de su situación, y en este caso no lo es.
+              - text: Como una mujer que no está excluida porque no percibe el problema
+                correct: false
+                explanation: La falta de conciencia no impide que exista la marginación o la exclusión.
+              - text: Como una mujer integrada porque no manifiesta ningún conflicto
+                correct: false
+                explanation: "La actitud pasiva no equivale a integración: sigue estando apartada."
+    - id: cis-02/conciencia-de-la-situacion-mujer-inadaptada-y-mujer-excluida/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 8d451647dadeba3c8c4b4b6d1192c8532184d48cc0376bbf7fe8851526171bae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para que una mujer esté marginada o excluida es imprescindible que sea plenamente consciente de su situación.
+          correct: false
+          explanation: "Es falso: una mujer puede estar marginada o excluida sin tener una conciencia clara de ello."
+    - id: cis-02/conciencia-de-la-situacion-mujer-inadaptada-y-mujer-excluida/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 8d451647dadeba3c8c4b4b6d1192c8532184d48cc0376bbf7fe8851526171bae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando una mujer conoce la situación en la que se encuentra se habla de mujer {{1}}. Si está excluida sin darse cuenta claramente, puede mostrar una actitud {{2}}.
+          gaps:
+              - inadaptada
+              - pasiva
+          distractors:
+              - integrada
+              - reivindicativa
+              - autónoma
+          explanation: La mujer inadaptada es conocedora de su situación, mientras que la falta de conciencia en la exclusión puede llevar a la pasividad.

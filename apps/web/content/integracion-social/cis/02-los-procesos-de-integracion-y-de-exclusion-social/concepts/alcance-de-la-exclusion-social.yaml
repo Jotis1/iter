@@ -1,0 +1,74 @@
+id: cis-02/alcance-de-la-exclusion-social
+section: cis-02/2.4
+order: 1
+name: Alcance de la exclusión social
+definition: "La exclusión social afecta a personas y áreas geográficas, y no se limita a los ingresos: también se vincula a la salud, la educación, el acceso a servicios, la vivienda y la deuda."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 79e1d4ccdcd53a77176ee0114ab9c0bb37efda1eed4f8da7f93dfe8884001eae
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/alcance-de-la-exclusion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 0a43fe363a3a151efa792361d5c2a23e54e9c794c1f7b93a88ddcfb1063b348c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para saber si existe exclusión social basta con analizar el nivel de ingresos, porque las demás cuestiones quedan fuera de este fenómeno.
+          correct: false
+          explanation: "Es falso: la exclusión social no se ve solo en términos de ingresos, también está vinculada a la salud, la educación, el acceso a servicios, la vivienda y la deuda."
+    - id: cis-02/alcance-de-la-exclusion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 79e1d4ccdcd53a77176ee0114ab9c0bb37efda1eed4f8da7f93dfe8884001eae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente el alcance de la exclusión social?
+          options:
+              - text: Puede afectar a áreas geográficas, además de a las personas.
+                correct: true
+                explanation: "Correcta: la exclusión social afecta a individuos, personas y áreas geográficas."
+              - text: Puede estar vinculada al acceso a servicios y a las deudas.
+                correct: true
+                explanation: "Correcta: ambas cuestiones se citan junto a la salud, la educación y la vivienda."
+              - text: Es un problema que se reduce exclusivamente a la falta de ingresos.
+                correct: false
+                explanation: "Incorrecta: no se ve solo en términos de niveles de ingreso."
+              - text: Afecta solo a individuos aislados y nunca a un territorio.
+                correct: false
+                explanation: "Incorrecta: las áreas geográficas también pueden verse afectadas."
+    - id: cis-02/alcance-de-la-exclusion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 79e1d4ccdcd53a77176ee0114ab9c0bb37efda1eed4f8da7f93dfe8884001eae
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La exclusión social va más allá de los {{1}}: se relaciona también con aspectos como la salud o la {{2}}, y puede afectar a personas y a áreas {{3}}."
+          gaps:
+              - ingresos
+              - deuda
+              - geográficas
+          distractors:
+              - herencia
+              - climáticas
+              - impuestos
+          explanation: La exclusión social no se limita a los niveles de ingreso, incluye cuestiones como la deuda y afecta también a áreas geográficas.

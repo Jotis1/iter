@@ -1,0 +1,73 @@
+id: cis-02/marginacion
+section: cis-02/1.2
+order: 1
+name: Marginación
+definition: Situación del individuo que queda excluido de un grupo por diversas causas, al situarse al margen de lo que ese grupo considera normal.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: e2b929365c6772cf71559d2608a4750a6505c556e8bd645df750eb3ba2fc1c00
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/marginacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: e2b929365c6772cf71559d2608a4750a6505c556e8bd645df750eb3ba2fc1c00
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes afirmaciones describen correctamente la marginación?
+          options:
+              - text: Una persona queda situada al margen de lo que un grupo considera normal, por algún motivo.
+                correct: true
+                explanation: Es marginal respecto a un grupo quien, por algún motivo, se encuentra al margen de la normalidad de ese grupo.
+              - text: Se produce siempre por una única causa, que es la falta de recursos económicos.
+                correct: false
+                explanation: Las posibilidades por las que se puede llegar a la marginación son muy variadas, como la edad, el sexo o la raza.
+              - text: Puede afectar a la persona en un área más o menos concreta.
+                correct: true
+                explanation: Se puede ser marginal respecto a un grupo en un área más o menos concreta, no necesariamente en todas.
+              - text: Solo existe cuando la persona decide por sí misma apartarse del grupo.
+                correct: false
+                explanation: "La marginación no se limita a una decisión propia: el individuo puede ser excluido por no tener las características del grupo de referencia."
+    - id: cis-02/marginacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: e2b929365c6772cf71559d2608a4750a6505c556e8bd645df750eb3ba2fc1c00
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona está marginada de forma absoluta, con independencia de cualquier grupo y de lo que ese grupo considere normal.
+          correct: false
+          explanation: "La marginación es relativa: se es marginal con respecto a un grupo, por situarse al margen de su normalidad."
+    - id: cis-02/marginacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: e2b929365c6772cf71559d2608a4750a6505c556e8bd645df750eb3ba2fc1c00
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Se considera {{1}} respecto a un grupo a quien, por algún motivo, queda apartado de lo que ese grupo entiende por {{2}}.
+          gaps:
+              - marginal
+              - normalidad
+          distractors:
+              - mayoritario
+              - predominante
+              - solidaridad
+          explanation: Es marginal quien se encuentra situado al margen de la normalidad del grupo.

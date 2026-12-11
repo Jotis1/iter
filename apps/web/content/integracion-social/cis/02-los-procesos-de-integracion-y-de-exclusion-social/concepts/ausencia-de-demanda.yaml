@@ -1,0 +1,73 @@
+id: cis-02/ausencia-de-demanda
+section: cis-02/3.3
+order: 5
+name: Ausencia de demanda
+definition: Situación en la que la persona o familia no pide ayuda aunque puede tener un problema, por lo que la intervención puede solicitarla un tercero.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 89cb24e352b6fedbc1aa87bc4fe29c15f88cce0107740696a18cbd4298ddb559
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/ausencia-de-demanda/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: cc4169f1b27cc8a528431b9b42f255a84257bae56f35dfd1227dda9cdc640dcd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona que podría necesitar apoyo no ha presentado ninguna petición a los servicios sociales. ¿Qué afirmaciones sobre esta ausencia de demanda son correctas?
+          options:
+              - text: Puede deberse a que desconoce los servicios o recursos a los que podría acceder
+                correct: true
+                explanation: El desconocimiento es una de las razones por las que una persona no accede a servicios o recursos.
+              - text: Puede deberse a que tuvo malas experiencias anteriores
+                correct: true
+                explanation: Las malas experiencias vividas con anterioridad pueden hacer que la persona no acceda a servicios o recursos.
+              - text: La intervención debe esperar a que la propia persona la solicite, para respetar su protagonismo
+                correct: false
+                explanation: La intervención puede ser solicitada por una tercera persona, como familiares, profesores, vecinos o amigos.
+              - text: Indica que, por ahora, la persona resuelve su situación por sí misma y no tiene un problema que atender
+                correct: false
+                explanation: La falta de demanda no se debe confundir con la ausencia de problema.
+    - id: cis-02/ausencia-de-demanda/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 89cb24e352b6fedbc1aa87bc4fe29c15f88cce0107740696a18cbd4298ddb559
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Si una familia no pide ayuda, el profesional puede concluir que no tiene problemas que requieran intervención.
+          correct: false
+          explanation: "Es falso: la ausencia de demanda no se debe confundir con la ausencia de problema."
+    - id: cis-02/ausencia-de-demanda/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 69919c17c18825513743d1ea59b2903651417d35493133b458b44948507d1c84
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En la ausencia de demanda, quien tiene el problema no pide ayuda, pero la intervención puede solicitarla {{1}}. Esta situación es frecuente en las familias {{2}}.
+          gaps:
+              - una tercera persona
+              - multiproblemáticas
+          distractors:
+              - el equipo profesional
+              - monoparentales
+              - numerosas
+          explanation: Según el material, la intervención puede pedirla una tercera persona, como un familiar, un profesor o un vecino, y no el equipo profesional, que es quien interviene. Esto se da a menudo en familias multiproblemáticas, que tienen una dificultad añadida para pedir ayuda.

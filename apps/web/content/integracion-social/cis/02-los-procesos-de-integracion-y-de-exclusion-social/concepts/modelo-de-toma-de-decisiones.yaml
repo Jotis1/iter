@@ -1,0 +1,73 @@
+id: cis-02/modelo-de-toma-de-decisiones
+section: cis-02/3.2
+order: 3
+name: Modelo de toma de decisiones
+definition: Adaptación del Análisis Multiatributivo de Utilidad (AMU) que hace explícitos los valores y el papel que juegan en el análisis de necesidades. Su principal inconveniente es la complejidad.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 9ade6d100feb34029aded34e48a173d60fe9e7b5006491f497eccd856adb9137
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/modelo-de-toma-de-decisiones/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 9ade6d100feb34029aded34e48a173d60fe9e7b5006491f497eccd856adb9137
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué diferencia al modelo de toma de decisiones de los otros modelos de análisis de necesidades?
+          options:
+              - text: Hace explícitos los valores y el papel que estos juegan en el análisis
+                correct: true
+                explanation: Es el rasgo que lo distingue de los demás modelos.
+              - text: Parte de la idea de intercambio entre una organización y quienes poseen recursos
+                correct: false
+                explanation: El intercambio es el concepto central del modelo de marketing.
+              - text: Se organiza en torno a la distancia entre lo que es y lo que debería ser
+                correct: false
+                explanation: Esa comparación define al modelo de discrepancia.
+              - text: Reduce las necesidades a los deseos que expresa la población objetivo
+                correct: false
+                explanation: Concebir las necesidades como deseos es propio del modelo de marketing.
+    - id: cis-02/modelo-de-toma-de-decisiones/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: fd974ead375fc2192fdff734da5e28cad5562ea20bdab26fc0626829b9786107
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La gran ventaja del modelo de toma de decisiones es la sencillez con la que se puede aplicar.
+          correct: false
+          explanation: "Es falso: precisamente su principal inconveniente es la complejidad."
+    - id: cis-02/modelo-de-toma-de-decisiones/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: fcc3c8a3c5764cfc98dde55a2c8743696383b9a7a27be8004cf0cfa961bda940
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el modelo de toma de decisiones, lo habitual es que la evaluación incorpore los valores de los {{1}} de la investigación, aunque también pueden tenerse en cuenta los de los {{2}} o los de otros grupos afectados.
+          gaps:
+              - usuarios
+              - investigadores
+          distractors:
+              - financiadores
+              - proveedores
+              - responsables políticos
+          explanation: Normalmente se introducen los valores de los usuarios de la investigación, pero también pueden recogerse los de los investigadores o los de otros grupos afectados.

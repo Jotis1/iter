@@ -1,0 +1,73 @@
+id: cis-02/programa-de-reinsercion-social
+section: cis-02/5.1
+order: 3
+name: Programa de reinserción social
+definition: Espacio abierto, generalmente ambulatorio, donde la persona, tras un trabajo de maduración, sigue creciendo con menor protección y mayor libertad hasta lograr autonomía e integración social.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: bed7ab2d646064669911a84dab9c9af45d36c74f08e5098a1a6a5d779a4fdcb7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/programa-de-reinsercion-social/ordering-1
+      type: ordering
+      status: draft
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 0241ab97164aac09fa9a9aef58833373322bda1d18eb0212050eff1a97a6b510
+      review:
+          verdict: rejected
+          reasons:
+              - "La cita empieza a media idea: omite «tras un trabajo de»."
+              - Sin «tras», la cita no respalda que el trabajo de maduración sea el primer paso del orden.
+              - Se puede citar desde «tras un trabajo de» hasta «contacto con el entorno» sin pasar de 40 palabras, o ajustar el tramo para incluir el marcador de orden.
+      data:
+          instruction: Ordena el recorrido de una persona en un programa de reinserción, desde el comienzo hasta la meta.
+          items:
+              - Realizar un trabajo de maduración y crecimiento personal
+              - Seguir creciendo y madurando con menor protección, mayor libertad y contacto con el entorno
+              - Alcanzar una total autonomía personal e integración social
+          explanation: Primero se hace un trabajo de maduración y crecimiento personal. Después, el programa facilita un marco con menor protección, mayor libertad y contacto con el entorno, cuya meta es la total autonomía personal e integración social.
+    - id: cis-02/programa-de-reinsercion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 1afdb2849bd3ee04973ea1c585d25ab9fe0ffe694f128a40341d7a9f86a268a5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas actuaciones forman parte de un programa de reinserción social?
+          options:
+              - text: Favorecer la construcción de redes de soporte social
+                correct: true
+                explanation: Es una de las estrategias de trabajo de estos programas.
+              - text: Promover la generación de ingresos
+                correct: true
+                explanation: También figura entre las estrategias de trabajo de estos programas.
+              - text: Centrar la intervención solo en la capacitación laboral, dejando fuera a la familia
+                correct: false
+                explanation: "La capacitación laboral es uno de los aspectos que se atienden, pero no el único: también se acompaña y asesora a las familias."
+              - text: Tomar las decisiones importantes en nombre de la persona para evitar que se equivoque
+                correct: false
+                explanation: El programa busca la autonomía personal y potencia la capacidad de la persona para elegir y tomar decisiones.
+    - id: cis-02/programa-de-reinsercion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 24a9423ec0f3a08c2d5543bd37effefba594b3e0863190c99542af3ef079fdca
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un programa de reinserción social suele consistir en un internamiento cerrado en el que la persona permanece muy protegida y sin contacto exterior.
+          correct: false
+          explanation: "Es falsa: es un espacio abierto, normalmente ambulatorio, con menor protección, mayor libertad y contacto con el entorno."

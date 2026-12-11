@@ -1,0 +1,76 @@
+id: cis-02/factores-de-riesgo-para-la-reinsercion
+section: cis-02/5.2
+order: 1
+name: Factores de riesgo para la reinserción
+definition: Circunstancias sociales, comunitarias, familiares e individuales que concurren en el problema de la reinserción social y pueden dificultarla.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: e1dff349dd20fb1b43ea7976bc2e58dcdbb0ddb2bda25315fd2051e329389ae3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/factores-de-riesgo-para-la-reinsercion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: e194921aefa9d73a3d15c6e7c6bb1f1feb898342d80db01e0598e0acac48ae51
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de factor de riesgo con un ejemplo que le corresponda.
+          pairs:
+              - left: Factor de riesgo social
+                right: Racismo
+              - left: Factor de riesgo propio de la comunidad
+                right: Carencia de servicios públicos
+              - left: Factor de riesgo familiar
+                right: Pobreza
+          explanation: "Las dificultades para la reinserción tienen distintos orígenes: el racismo es un factor social, la falta de servicios públicos es propia de la comunidad y la pobreza se sitúa entre los factores familiares."
+    - id: cis-02/factores-de-riesgo-para-la-reinsercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: 440d78e6fcc7e5c4a93506631262c415084f651167ad803ca8567213ac53021d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes dificultades para la reinserción social son factores de riesgo individuales?
+          options:
+              - text: La falta de habilidades propias de la resiliencia
+                correct: true
+                explanation: Es uno de los factores individuales, porque se refiere a capacidades de la propia persona.
+              - text: La carencia de opciones debido a un bajo nivel educativo
+                correct: true
+                explanation: Se incluye entre los factores individuales.
+              - text: Los prejuicios
+                correct: false
+                explanation: Los prejuicios son un factor de riesgo social.
+              - text: La carencia de facilidades de ocio y tiempo libre
+                correct: false
+                explanation: Es un factor de riesgo propio de la comunidad.
+              - text: La pobreza
+                correct: false
+                explanation: La pobreza se clasifica entre los factores familiares.
+    - id: cis-02/factores-de-riesgo-para-la-reinsercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: e1dff349dd20fb1b43ea7976bc2e58dcdbb0ddb2bda25315fd2051e329389ae3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las dificultades para la reinserción social se deben únicamente a carencias de la propia persona.
+          correct: false
+          explanation: "Concurren varios factores: además de los individuales, hay factores sociales, comunitarios y familiares."

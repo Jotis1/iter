@@ -1,0 +1,70 @@
+id: cis-02/pobreza-absoluta-y-pobreza-relativa
+section: cis-02/2.1
+order: 3
+name: Pobreza absoluta y pobreza relativa
+definition: La pobreza absoluta es no alcanzar unos mínimos para garantizar la supervivencia. La pobreza relativa es estar por debajo del nivel de vida considerado estándar en la población de referencia.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: 0f005c5f27f782b95b423e4b96f85a1ebd0e7cd74d61ab51ebda0ef8ce3f383e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/pobreza-absoluta-y-pobreza-relativa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: a4167788330c7f3cf75a31f53d4d6592c1daa3e0eda5ca2cdeb0f4bafa3855c0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una familia tiene garantizada su supervivencia, pero por falta de recursos materiales no puede seguir los hábitos y patrones de vida normales en su sociedad. ¿Cómo se clasifica su situación?
+          options:
+              - text: Como pobreza absoluta
+                correct: false
+                explanation: La pobreza absoluta implica no alcanzar los mínimos para garantizar la supervivencia, y en este caso están cubiertos.
+              - text: Como pobreza relativa
+                correct: true
+                explanation: "Correcto: no participa de los hábitos y patrones de vida considerados normales en la sociedad en la que habita."
+              - text: No es pobreza, porque la supervivencia está asegurada
+                correct: false
+                explanation: Asegurar la supervivencia no descarta la pobreza relativa, que se mide en comparación con el nivel de vida estándar.
+    - id: cis-02/pobreza-absoluta-y-pobreza-relativa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 0f005c5f27f782b95b423e4b96f85a1ebd0e7cd74d61ab51ebda0ef8ce3f383e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La pobreza absoluta se determina comparando los ingresos de una persona con la media de su país.
+          correct: false
+          explanation: "Es falso: esa comparación define la pobreza relativa. La absoluta consiste en no tener un mínimo objetivamente determinado para garantizar la supervivencia."
+    - id: cis-02/pobreza-absoluta-y-pobreza-relativa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 9b3ac177b441959fde3064802ec19b0997206dd8776decb3f3c77f6e95cafcdd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para la Unión Europea, una persona está bajo el umbral de la pobreza {{1}} si no llega al {{2}} de la media de ingresos por unidad de consumo.
+          gaps:
+              - relativa
+              - 60%
+          distractors:
+              - absoluta
+              - 40%
+              - 50%
+          explanation: La Unión Europea fija el umbral de la pobreza relativa en el 60% de la media de los ingresos por unidad de consumo.

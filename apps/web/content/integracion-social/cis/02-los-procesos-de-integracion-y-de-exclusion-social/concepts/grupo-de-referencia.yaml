@@ -1,0 +1,79 @@
+id: cis-02/grupo-de-referencia
+section: cis-02/1.2
+order: 2
+name: Grupo de referencia
+definition: Grupo que representa a la mayoría y establece las normas o conductas consideradas normales, con las que se compara a los demás grupos e individuos.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: ebd051c38d7f1ac6c72180b08184d31ceaa47236db3a750816a1fee022ff31f1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/grupo-de-referencia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: ccfa962c3d91cf1be86779bcc0527cbf8051f5edb3643f3518941ed31800dab8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un barrio, la mayoría comparte unos rasgos y costumbres que se toman como lo normal. Una persona se diferencia del resto en uno de esos rasgos. Según la idea de grupo de referencia, ¿qué le puede ocurrir?
+          options:
+              - text: Que sea excluida del grupo por no representar sus características.
+                correct: true
+                explanation: Quien no representa las características del grupo, o se diferencia en alguna variable, es excluido del mismo.
+              - text: Que se convierta automáticamente en la nueva referencia para los demás.
+                correct: false
+                explanation: La referencia es el grupo al que representa la mayoría, no quien se diferencia de él.
+              - text: Que no le afecte, porque las normas del grupo mayoritario solo se aplican a sus propios miembros.
+                correct: false
+                explanation: Todos los demás grupos e individuos son comparados con el grupo normativo.
+              - text: Que el grupo cambie sus normas para considerar normal esa diferencia.
+                correct: false
+                explanation: El material señala que quien se diferencia es excluido, no que el grupo adapte sus normas.
+    - id: cis-02/grupo-de-referencia/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 6db55464b462b8e7061a4a2ca732e8bd232b0b1f25f840622f028ceee90e1c74
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento con lo que le corresponde en torno al grupo de referencia.
+          pairs:
+              - left: La mayoría
+                right: Representa al grupo que sirve de referencia
+              - left: Normas o conductas consideradas normales
+                right: Las establece el grupo de referencia
+              - left: Demás grupos sociales e individuos
+                right: Se comparan con el grupo normativo
+          explanation: "El grupo que representa la mayoría es el de referencia: establece las normas o conductas que se consideran normales, y los demás grupos sociales e individuos se comparan con él."
+    - id: cis-02/grupo-de-referencia/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: ce7f572324c3eace309b3f3a5b9f75e24f55c31002aecf6ffca49051075f15fa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las leyes nacen del grupo {{1}} y pasan a formar parte de la estructura de {{2}} que este sostiene.
+          gaps:
+              - predominante
+              - poder
+          distractors:
+              - marginado
+              - apoyo
+              - inadaptado
+          explanation: Las leyes y normas proceden del grupo predominante y se convierten en elementos de esa estructura de poder.

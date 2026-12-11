@@ -1,0 +1,77 @@
+id: cis-02/acompanamiento-y-trabajo-en-red
+section: cis-02/5
+order: 4
+name: Acompañamiento y trabajo en red
+definition: Forma de intervenir en la que los profesionales hacen seguimiento de la persona sin suplirla, trabajan en equipo y se coordinan en red porque son solo una parte del proceso.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 4d5e2fdb978316f768704d166887c0f183eead96daeedb5f1147d17f2d21a0dc
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/acompanamiento-y-trabajo-en-red/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 7e3528f34bc342bb513dd1b0771cf4bd74efd72bdff465ab1f12939ee15ec518
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué actuaciones profesionales son coherentes con los principios de un proceso de reinserción?
+          options:
+              - text: Hacer un seguimiento personal a lo largo de todo el itinerario
+                correct: true
+                explanation: El seguimiento y el acompañamiento personal son principios del proceso.
+              - text: Resolver los trámites y decisiones en lugar de la persona para acelerar el proceso
+                correct: false
+                explanation: El principio es no suplir, sino acompañar.
+              - text: Considerar las circunstancias de la persona antes y después de la intervención
+                correct: true
+                explanation: Hay que tener en cuenta el antes y el después, con sus circunstancias.
+              - text: Actuar por cuenta propia, sin coordinarse, al ser la parte principal de la intervención
+                correct: false
+                explanation: El profesional es una parte, no la primera ni la más importante, por lo que debe trabajar en equipo y en red.
+              - text: Fijar el mismo plazo de finalización para todas las personas
+                correct: false
+                explanation: La temporalidad depende del ritmo y la situación de cada persona.
+    - id: cis-02/acompanamiento-y-trabajo-en-red/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: dbe153d336577c1e37b768a4e81b10d405c4f2669b701421bab8331675bd06a1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El trabajo en red es importante porque cada profesional o equipo es solo una parte de la intervención y no la más importante.
+          correct: true
+          explanation: El material señala que somos una parte, ni la primera ni la más importante de la intervención, y de ahí la importancia de trabajar en red.
+    - id: cis-02/acompanamiento-y-trabajo-en-red/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 41f63bf1c90f716c948624059f1540531c66b3d0a95f3a41b9a0e5cb666a01ba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien interviene no debe {{1}} a la persona, sino {{2}} en su recorrido, coordinándose con otros mediante el trabajo en {{3}}.
+          gaps:
+              - suplir
+              - acompañarla
+              - red
+          distractors:
+              - vigilarla
+              - solitario
+              - sancionar
+          explanation: Los principios piden no suplir, sino acompañar, y trabajar en red porque cada intervención es solo una parte del proceso.

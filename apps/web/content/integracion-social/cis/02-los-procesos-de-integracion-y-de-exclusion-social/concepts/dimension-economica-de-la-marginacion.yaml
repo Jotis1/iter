@@ -1,0 +1,73 @@
+id: cis-02/dimension-economica-de-la-marginacion
+section: cis-02/1.3
+order: 2
+name: Dimensión económica de la marginación
+definition: Dimensión descrita por García Roca que se caracteriza por el desempleo, la desigualdad social y las contradicciones de la protección social.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: b9e19e1cd12ae1030f309d28998b25d1d59fc018ef0bfa63608563fd5ff3f95f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/dimension-economica-de-la-marginacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: b9e19e1cd12ae1030f309d28998b25d1d59fc018ef0bfa63608563fd5ff3f95f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según García Roca, ¿qué rasgos pertenecen a la dimensión económica de la marginación?
+          options:
+              - text: El desempleo
+                correct: true
+                explanation: Es una de las características principales de la dimensión económica.
+              - text: Las contradicciones de la protección social
+                correct: true
+                explanation: Forman parte de la dimensión económica, junto con el desempleo y la desigualdad.
+              - text: La fragilidad de los servicios de proximidad
+                correct: false
+                explanation: Es un rasgo de la dimensión social o vulnerabilidad vital.
+              - text: La falta de confianza y autoestima
+                correct: false
+                explanation: Es un rasgo de la dimensión personal o precariedad cultural.
+    - id: cis-02/dimension-economica-de-la-marginacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: d949df33584a8e2aea13a2196c315d992e0a4e5744361cd7d1041cc4bcf5965c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La desigualdad económica muestra que la sociedad actual no hace llegar a todas las personas los bienes que existen.
+          correct: true
+          explanation: "La organización social no universaliza los bienes existentes: su distribución de la renta produce empobrecimiento."
+    - id: cis-02/dimension-economica-de-la-marginacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a2fa4c0c531715cd98a7d7e726bfbd127e85a9821138866bcd6964292fe90fd0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La protección social se pensó al principio para personas {{1}} para trabajar, pero hoy ha surgido una realidad distinta: la figura del pobre {{2}}."
+          gaps:
+              - incapaces
+              - válido
+          distractors:
+              - disponibles
+              - inválido
+              - pasivo
+          explanation: La protección social se diseñó para quienes no podían trabajar ni ser autosuficientes, mientras que el pobre válido demanda participar en una sociedad activa.

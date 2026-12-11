@@ -1,0 +1,80 @@
+id: cis-02/asesoramiento-y-apoyo-para-la-inclusion
+section: cis-02/6
+order: 3
+name: Asesoramiento y apoyo para la inclusión
+definition: Objetivo del integrador social dirigido a asesorar técnicamente y apoyar a personas con dificultad de integración social, favoreciendo servicios "puente" que las capaciten para acceder a los recursos.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 589fa5cbb81e33ee49f65372c93274a5849a4684ebd936656298d3119ecd7b3b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/asesoramiento-y-apoyo-para-la-inclusion/matching-1
+      type: matching
+      status: draft
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 7f1b494fb4cf4efba18aa6bd0cb1fdc3bfae1d7c382b553e9136805f780dfd37
+      review:
+          verdict: rejected
+          reasons:
+              - '"Servicios puente" también encaja con "Se dirigen a personas con dificultad de integración social": según el material, esos servicios son para esas mismas personas.'
+              - '"Asesoramiento técnico y apoyo" también puede encajar con "Capacitan a las personas para acceder a los recursos", porque los servicios puente que capacitan forman parte de ese mismo objetivo.'
+              - El concepto declarado incluye "Formación", pero ninguna pareja la evalúa, y su nombre no coincide con el del concepto-3 ("Asesoramiento y apoyo para la inclusión"), que no incluye la cooperación.
+      data:
+          instruction: Relaciona cada elemento del apoyo y la cooperación para la inclusión con lo que le corresponde en la labor del integrador social.
+          pairs:
+              - left: Asesoramiento técnico y apoyo
+                right: Se dirigen a personas con dificultad de integración social
+              - left: Servicios "puente"
+                right: Capacitan a las personas para acceder a los recursos
+              - left: Cooperación con otros servicios públicos y privados
+                right: Busca actuaciones complementarias
+          explanation: El integrador social apoya a las personas con dificultad de integración, favorece que puedan llegar a los recursos y coopera con otros servicios para complementar las actuaciones.
+    - id: cis-02/asesoramiento-y-apoyo-para-la-inclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 589fa5cbb81e33ee49f65372c93274a5849a4684ebd936656298d3119ecd7b3b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué función cumplen los servicios "puente" que favorece el integrador social?
+          options:
+              - text: Capacitar a las personas para que puedan acceder a los recursos
+                correct: true
+                explanation: Esa es la finalidad de los servicios puente dentro del asesoramiento y el apoyo.
+              - text: Reemplazar de forma definitiva a los demás servicios públicos y privados
+                correct: false
+                explanation: El integrador busca cooperar con otros servicios mediante actuaciones complementarias, no reemplazarlos.
+              - text: Diagnosticar por sí solos las situaciones de riesgo de los grupos
+                correct: false
+                explanation: "La detección y el diagnóstico son otro objetivo distinto: los servicios puente sirven para facilitar el acceso a los recursos."
+    - id: cis-02/asesoramiento-y-apoyo-para-la-inclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: b42dae52b6c75611a7d04a1cdd2444d73fb96505022f4e735c0f4d54c2982a1e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El integrador social refuerza su labor abriendo vías de {{1}} con otros servicios, tanto públicos como {{2}}, para que las actuaciones sean {{3}}.
+          gaps:
+              - cooperación
+              - privados
+              - complementarias
+          distractors:
+              - competencia
+              - excluyentes
+              - penitenciarios
+          explanation: Se trata de construir cauces de cooperación con servicios públicos y privados que permitan actuaciones complementarias y refuercen la integración.

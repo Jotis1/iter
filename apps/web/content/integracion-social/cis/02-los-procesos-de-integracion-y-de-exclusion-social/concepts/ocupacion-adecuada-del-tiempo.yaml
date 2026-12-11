@@ -1,0 +1,73 @@
+id: cis-02/ocupacion-adecuada-del-tiempo
+section: cis-02/5.2
+order: 3
+name: Ocupación adecuada del tiempo
+definition: Objetivo de la reinserción social que busca que la persona use bien su tiempo, para que los vacíos no vuelvan a llenarse con el riesgo al que estuvo expuesta.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 26
+    quote_sha256: f1fe641ea1bb6916486e1e6dc656204fafcd80b619e3930b76dee55597980836
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/ocupacion-adecuada-del-tiempo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: f1fe641ea1bb6916486e1e6dc656204fafcd80b619e3930b76dee55597980836
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La manera en que una persona en proceso de reinserción emplea su tiempo puede influir en que vuelva a exponerse a un riesgo anterior.
+          correct: true
+          explanation: Por eso se busca que ocupe su tiempo adecuadamente, evitando que un vacío se llene de nuevo con ese riesgo.
+    - id: cis-02/ocupacion-adecuada-del-tiempo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: f1fe641ea1bb6916486e1e6dc656204fafcd80b619e3930b76dee55597980836
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un programa de reinserción social incluye entre sus objetivos que una persona ocupe su tiempo de forma adecuada. ¿Cuál es la finalidad específica de ese objetivo?
+          options:
+              - text: Impedir que los vacíos de su vida cotidiana vuelvan a cubrirse con aquello que la puso en riesgo
+                correct: true
+                explanation: El material vincula este objetivo con evitar que cualquier vacío se llene de nuevo con el riesgo al que la persona fue expuesta.
+              - text: Suplir la falta de facilidades de ocio y tiempo libre que existe en su comunidad
+                correct: false
+                explanation: Esa carencia figura como un factor de riesgo propio de la comunidad, pero este objetivo se refiere a los vacíos de la persona y al riesgo al que estuvo expuesta.
+              - text: Compensar su bajo nivel educativo para ampliar las opciones que tiene a su alcance
+                correct: false
+                explanation: La carencia de opciones por bajos niveles de educación es un factor individual de dificultad, no la finalidad de ocupar el tiempo.
+              - text: Lograr que adquiera responsabilidad al participar activamente en su propio proceso educativo
+                correct: false
+                explanation: Esto forma parte de las bases de la formación personal, que es distinta del objetivo de ocupar el tiempo.
+    - id: cis-02/ocupacion-adecuada-del-tiempo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 26
+          quote_sha256: f1fe641ea1bb6916486e1e6dc656204fafcd80b619e3930b76dee55597980836
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Además de la formación personal, un programa de reinserción se propone que quien participa {{1}}, para impedir que los vacíos se llenen otra vez con {{2}}.
+          gaps:
+              - ocupe bien su tiempo
+              - el riesgo al que estuvo expuesto
+          distractors:
+              - cambie su actitud ante la autoridad
+              - reciba educación en valores
+              - los prejuicios de la comunidad
+          explanation: Otro de los objetivos de la reinserción es que la persona ocupe su tiempo de forma adecuada, para que ningún vacío se llene de nuevo con el riesgo al que estuvo expuesta. La educación en valores y el cambio de actitud ante la autoridad pertenecen a la formación personal, y los prejuicios figuran entre los factores de riesgo social, pero el material no los señala como aquello que este objetivo busca evitar que llene los vacíos.

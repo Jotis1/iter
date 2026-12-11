@@ -1,0 +1,73 @@
+id: cis-02/inadaptacion-objetiva
+section: cis-02/1.4
+order: 3
+name: Inadaptación objetiva
+definition: "Primera fase del proceso: el sujeto desarrolla conductas inadaptadas de tipo utilitario para conseguir bienes como el dinero y, ante un medio carencial, puede optar por el conformismo pasivo, la retirada o la conducta antisocial."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: a5b1bdb922fc8d429257682e2a38a0bbd30aab4c54360514c5fea60cd92e982f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/inadaptacion-objetiva/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: a5b1bdb922fc8d429257682e2a38a0bbd30aab4c54360514c5fea60cd92e982f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué situación es propia de la fase de inadaptación objetiva?
+          options:
+              - text: El sujeto busca conseguir bienes como el dinero por medios conflictivos
+                correct: true
+                explanation: Es un comportamiento inadaptado de tipo utilitario, propio de esta primera fase.
+              - text: El conflicto se agrava porque las instituciones correctoras responden de forma inadecuada
+                correct: false
+                explanation: Eso corresponde a la inadaptación subjetiva.
+              - text: El sujeto rechaza los bienes que la sociedad proclama y no intenta obtenerlos
+                correct: false
+                explanation: En esta fase el sujeto pretende precisamente conseguir esos bienes.
+              - text: El sujeto vuelve a un medio normal con su personalidad ya alterada por las instituciones
+                correct: false
+                explanation: Es una consecuencia de la inadaptación subjetiva.
+    - id: cis-02/inadaptacion-objetiva/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 2974e928f40e685c7ffecd64f152fe04cfdc5ed6f3dbdd9645d11c0cec4b07e7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada tipo de adaptación ante un medio carencial con su descripción.
+          pairs:
+              - left: Conformismo pasivo
+                right: Forma no conflictiva que puede acabar con el sentido crítico
+              - left: Retirada
+                right: Refugio en estilos de vida que evitan el enfrentamiento y la participación
+              - left: Conducta antisocial
+                right: Actitudes de violencia y ruptura con las normas
+          explanation: "Las tres son respuestas posibles ante un medio carencial y se diferencian por cómo se sitúa la persona frente a la sociedad: se amolda, se aparta o se enfrenta."
+    - id: cis-02/inadaptacion-objetiva/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 4e7cd72efb3ade2b31d1801a5cc506ba1345f1bf8cf3c9b76dc8f181b6fd570a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El conformismo pasivo es una forma de adaptación que se expresa mediante el enfrentamiento y la violencia.
+          correct: false
+          explanation: "Es falso: el conformismo pasivo es una forma no conflictiva. El enfrentamiento y la violencia son propios de la conducta antisocial."

@@ -1,0 +1,73 @@
+id: cis-02/reinsercion-social
+section: cis-02/5
+order: 1
+name: Reinserción social
+definition: Incorporación de una persona a un grupo social, de modo que comparta algunos de sus comportamientos y normas y comprenda mínimamente las reglas de su funcionamiento.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: f3f19f3206f44905979d5fc9fbd9d9bbeaeddf72b96cf22d34141acdb4b101f9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/reinsercion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: f3f19f3206f44905979d5fc9fbd9d9bbeaeddf72b96cf22d34141acdb4b101f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas situaciones refleja mejor lo que se entiende por reinsertar a una persona?
+          options:
+              - text: Se incorpora a un grupo social, comparte algunas de sus normas y entiende lo básico de su funcionamiento
+                correct: true
+                explanation: "Reúne los elementos de la reinserción: incorporación a un grupo, comportamientos y normas compartidos y comprensión mínima de sus reglas."
+              - text: Recibe una ayuda material, pero sigue sin relación con ningún grupo
+                correct: false
+                explanation: La reinserción supone incorporar a la persona a un grupo social, no solo atender una carencia material.
+              - text: Participa solo en actividades reservadas a personas con su misma dificultad, aislada del resto
+                correct: false
+                explanation: Ninguna actuación debe ser marginadora ni dirigirse exclusivamente al colectivo afectado.
+              - text: Está inscrita en la sociedad en general, aunque no se siente parte de ningún grupo concreto
+                correct: false
+                explanation: No se trata de incorporar a la sociedad en abstracto, sino de que la persona se sienta miembro de algún grupo.
+    - id: cis-02/reinsercion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: f3f19f3206f44905979d5fc9fbd9d9bbeaeddf72b96cf22d34141acdb4b101f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para considerar reinsertada a una persona basta con que forme parte de un grupo, sin necesidad de que comparta sus normas ni conozca cómo funciona.
+          correct: false
+          explanation: La reinserción implica compartir algunos comportamientos y normas del grupo y comprender mínimamente las reglas sobre las que se asienta.
+    - id: cis-02/reinsercion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: f3f19f3206f44905979d5fc9fbd9d9bbeaeddf72b96cf22d34141acdb4b101f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Reinsertar a alguien suele significar que entre a formar parte de un {{1}} y que haga suyas algunas de sus conductas y {{2}}.
+          gaps:
+              - grupo social
+              - normas
+          distractors:
+              - centro cerrado
+              - sanciones
+              - bienes materiales
+          explanation: La reinserción se refiere a incorporar a la persona a un grupo social, compartiendo algunos de sus comportamientos y normas.

@@ -1,0 +1,73 @@
+id: cis-02/demanda-explicita
+section: cis-02/3.3
+order: 2
+name: Demanda explícita
+definition: Demanda que se corresponde con la necesidad, de modo que la información que da la persona permite entender las causas de su situación y actuar sobre ellas.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 9ab900c550013d8dd9905db07a8ccb1cfb00ef6fb478145a3b7bbcb722331681
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/demanda-explicita/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 9ab900c550013d8dd9905db07a8ccb1cfb00ef6fb478145a3b7bbcb722331681
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas situaciones es un ejemplo de demanda explícita?
+          options:
+              - text: Una persona pide ayuda para encontrar empleo y eso es justamente lo que necesita
+                correct: true
+                explanation: Lo que pide coincide con lo que necesita.
+              - text: Una persona pide una ayuda concreta, pero tras ella hay un conflicto que no sabe identificar
+                correct: false
+                explanation: "Es una demanda implícita: la petición lleva mensajes que la persona no identifica."
+              - text: Una persona acude al servicio y no consigue explicar qué quiere
+                correct: false
+                explanation: Es una demanda inespecífica.
+              - text: Una persona no pide nada y es un vecino quien solicita la intervención
+                correct: false
+                explanation: Es un caso de ausencia de demanda, en el que interviene una tercera persona.
+    - id: cis-02/demanda-explicita/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: aef7c61ce63c91ae721b2d62c101105bc93d7a9445de6191f82bf1939f1a2e76
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En una demanda explícita, lo que cuenta la persona permite entender las causas de su situación y actuar sobre ellas.
+          correct: true
+          explanation: "Es verdadero: como demanda y necesidad coinciden, la información que facilita permite entender y actuar sobre las causas."
+    - id: cis-02/demanda-explicita/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: a2e1efc0a29636f1ff49f63b3f45e9ec2a2fa685ed23c2851c200355b368eb29
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una demanda es explícita si lo que la persona pide coincide con su {{1}}, y así sus explicaciones permiten intervenir sobre las {{2}} de lo que le ocurre.
+          gaps:
+              - necesidad
+              - causas
+          distractors:
+              - preferencia
+              - consecuencias
+              - apariencias
+          explanation: En la demanda explícita hay correspondencia entre demanda y necesidad, y se puede actuar sobre las causas.

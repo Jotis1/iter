@@ -1,0 +1,76 @@
+id: cis-02/ambitos-de-los-factores-de-exclusion
+section: cis-02/2.4
+order: 3
+name: Ámbitos de los factores de exclusión
+definition: "La exclusión es multidimensional y sus problemas se agrupan principalmente en cuatro ámbitos: personal, familiar-relacional, socio-económico y político-administrativo y de protección social."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 262ba6ffa6bd26157b0e58e3eb1bf0cb6c523f9da4059a61398c1e3d9a81189f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/ambitos-de-los-factores-de-exclusion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 01fb62dbf167c38c7739e85ca1263a7f0905ecc8b381d26755225f33e6e757e9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada ámbito de la exclusión con los problemas que le corresponden.
+          pairs:
+              - left: Familiar-relacional
+                right: Abusos y desarraigo
+              - left: Socio-económico
+                right: Situación laboral precaria y ausencia de redes
+              - left: Político-administrativo y de protección social
+                right: Problemas derivados de la situación de extranjería
+          explanation: "Cada ámbito agrupa un tipo de problemas: los de las relaciones cercanas, los económicos y del entorno, y los ligados a la administración y la protección social."
+    - id: cis-02/ambitos-de-los-factores-de-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 6ef4647c2aefc274002bcdfdbf71e3bd9b0a400da0e45e235e24546628aa9ff4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la clasificación de los factores de exclusión por ámbitos, ¿cuáles pertenecen al ámbito personal?
+          options:
+              - text: Fracaso escolar
+                correct: true
+                explanation: "Correcta: figura en el ámbito personal, junto a la baja cualificación."
+              - text: Adicciones
+                correct: true
+                explanation: "Correcta: las adicciones se incluyen en el ámbito personal."
+              - text: Violencia
+                correct: false
+                explanation: "Incorrecta: se incluye en el ámbito familiar-relacional."
+              - text: Situación laboral precaria
+                correct: false
+                explanation: "Incorrecta: pertenece al ámbito socio-económico."
+              - text: Rentas mínimas subsidiadas
+                correct: false
+                explanation: "Incorrecta: pertenece al ámbito político-administrativo y de protección social."
+    - id: cis-02/ambitos-de-los-factores-de-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: f1a91f5a4d99c3faec14dc833578d6702e63ef19d475efc83505e3216fe7fbdf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La falta de vivienda y los problemas derivados de la situación de extranjería se encuadran en el ámbito familiar-relacional de la exclusión.
+          correct: false
+          explanation: "Es falso: ambos pertenecen al ámbito político-administrativo y de protección social. El familiar-relacional incluye la violencia, los abusos o el desarraigo."
