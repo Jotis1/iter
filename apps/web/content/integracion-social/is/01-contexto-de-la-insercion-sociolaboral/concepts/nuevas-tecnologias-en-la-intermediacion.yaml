@@ -1,0 +1,73 @@
+id: is-01/nuevas-tecnologias-en-la-intermediacion
+section: is-01/8.4
+order: 3
+name: Nuevas tecnologías en la intermediación
+definition: Facilitan la intermediación mediante formularios online para las ofertas de las empresas, bases de datos de candidatos y difusión por Internet, lo que reduce el tiempo de gestión. El proceso, aun así, debe revisarlo el técnico/a, cuidando el procesamiento de los datos y actualizando perfiles y ofertas.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 66
+    quote_sha256: 2dd1284eff24856ff42cdfd876ae8a2fbee5f455c36aaa2b14efe5bf9fa4ea47
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/nuevas-tecnologias-en-la-intermediacion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: 0f29df70207cd02d84063a5921fc14d86a4c592f19cfcb148f5da3f3a92edf42
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento de la intermediación apoyada en las nuevas tecnologías con su función.
+          pairs:
+              - left: Formularios online
+                right: Medio por el que las empresas pueden enviar sus ofertas de empleo
+              - left: Base de datos de candidatos
+                right: Permite hacer búsquedas de perfiles concretos
+              - left: Servicio de intermediación
+                right: Se encarga de gestionar las ofertas recibidas
+          explanation: "Las nuevas tecnologías facilitan la intermediación: las empresas pueden enviar sus ofertas con formularios online, el servicio de intermediación las gestiona y una base de datos de candidatos permite buscar perfiles concretos."
+    - id: is-01/nuevas-tecnologias-en-la-intermediacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: 92d06b9e7458691f7b0f3b7e5871523757c38e7786144c8b581468982d1fedfe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando la intermediación se apoya en nuevas tecnologías, el técnico/a ya no necesita revisar el proceso.
+          correct: false
+          explanation: "Es falso: las nuevas tecnologías ayudan, pero el técnico/a debe revisar el proceso en todo momento."
+    - id: is-01/nuevas-tecnologias-en-la-intermediacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: 102549e9e0f56b2f156d6087cc8b8069939bf57e6918e25e5f58e0da24f0d9e3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En una intermediación apoyada en bases de datos, ¿qué riesgo hay si no se recoge adecuadamente el perfil de un usuario/a al procesar sus datos?
+          options:
+              - text: Que se pierda información importante para el proceso de intermediación
+                correct: true
+                explanation: Es el riesgo que señala el material, por eso pide prestar mucha atención al procesamiento de los datos.
+              - text: Que la gestión sea más lenta, aunque sin pérdida de información, porque la base de datos la conserva
+                correct: false
+                explanation: "El riesgo es precisamente perder información: las tecnologías ayudan, pero no garantizan que un perfil mal recogido esté completo."
+              - text: Que se pierdan solo datos secundarios, porque las búsquedas en la base de datos recuperan los relevantes
+                correct: false
+                explanation: El material advierte que lo que se puede perder es información importante, y que el técnico/a debe revisar el proceso en todo momento.
+              - text: Que se retrase la difusión de las ofertas, sin que se vea afectada la información sobre los candidatos
+                correct: false
+                explanation: Un perfil mal recogido afecta a la información sobre el candidato, que es la que permite ajustar su perfil a las ofertas.

@@ -1,0 +1,73 @@
+id: is-01/sistema-de-formacion-profesional-para-el-empleo
+section: is-01/6.2.2.2
+order: 1
+name: Sistema de Formación Profesional para el Empleo
+definition: Sistema que impulsa y realiza formación para el desarrollo personal y profesional de las personas trabajadoras, ocupadas y desempleadas, mejorando su empleabilidad y promoción, de acuerdo con las necesidades del mercado laboral y la competitividad empresarial.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 49
+    quote_sha256: b25b180a587898d54b3fcce50a37d697fce6cb00f7bd1c9e54f13c3f09da80de
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/sistema-de-formacion-profesional-para-el-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: aab5536bf61f24a67e49d13c10fc85e89dc44d5ea198e3d2ea837ecf651bc4cb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A través de qué organismos se desarrollan las iniciativas de la Formación Profesional para el Empleo, en el marco del Sistema Nacional de Empleo?
+          options:
+              - text: El Servicio Público de Empleo Estatal
+                correct: true
+                explanation: Es uno de los organismos a través de los que se desarrollan las iniciativas y programas de formación.
+              - text: Los Servicios Públicos de Empleo de las Comunidades Autónomas
+                correct: true
+                explanation: Participan junto con el Servicio Público de Empleo Estatal en el desarrollo de estas iniciativas.
+              - text: Las empresas de inserción
+                correct: false
+                explanation: Son sociedades que integran laboralmente a personas en exclusión social, no la vía por la que se desarrolla este sistema.
+              - text: Los Centros de iniciativa empresarial
+                correct: false
+                explanation: Ayudan al lanzamiento de pequeñas empresas, no canalizan este sistema de formación.
+    - id: is-01/sistema-de-formacion-profesional-para-el-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: b25b180a587898d54b3fcce50a37d697fce6cb00f7bd1c9e54f13c3f09da80de
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Formación Profesional para el Empleo está reservada a las personas desempleadas, por lo que quienes ya tienen trabajo quedan fuera de ella.
+          correct: false
+          explanation: El sistema se dirige a las personas trabajadoras tanto ocupadas como desempleadas, y busca también su promoción en el trabajo.
+    - id: is-01/sistema-de-formacion-profesional-para-el-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: f9be5dda1df6c85dfa28ab892b98f3e3b28b3a9e5eaa7cf6f6f18b12aa8fc3cf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Esta formación quiere reforzar la {{1}} de quienes trabajan o buscan trabajo, y se orienta además a mejorar la {{2}} de las empresas.
+          gaps:
+              - empleabilidad
+              - competitividad
+          distractors:
+              - antigüedad
+              - fiscalidad
+              - movilidad
+          explanation: El sistema pretende mejorar la empleabilidad de las personas trabajadoras y está orientado a la competitividad empresarial.

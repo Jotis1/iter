@@ -1,0 +1,73 @@
+id: is-01/habilidades-y-capacidades-del-insertor-laboral
+section: is-01/8.1
+order: 2
+name: Habilidades y capacidades del insertor laboral
+definition: "Entre otras, se señalan ocho: habilidad analítica y de planificación; adaptación y flexibilidad; capacidad de relación humana; capacidad de mediación; capacidad de trabajo en equipo; habilidades comunicativas; empatía y habilidad para crear un clima relacional apropiado; y capacidad de negociación y asertividad."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 61
+    quote_sha256: 70ed67e59a336dfa84de071da07d74332c2897773996460cfda71b843dd0d2a0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/habilidades-y-capacidades-del-insertor-laboral/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: d856ab0fb56c05be56579f3a2a40477da320b146c2ec5e3cafb3b3ee2b64f126
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada capacidad del insertor laboral con lo que permite hacer.
+          pairs:
+              - left: Capacidad de relación humana
+                right: Dar confianza y seguridad sin perder la objetividad
+              - left: Capacidad de mediación
+                right: Intervenir entre la persona y el ámbito laboral
+              - left: Capacidad de trabajo en equipo
+                right: Integrarse con profesionales de distintas disciplinas
+          explanation: "Cada capacidad responde a una faceta del trabajo: el vínculo con la persona, su conexión con el empleo y la colaboración en equipos multidisciplinares."
+    - id: is-01/habilidades-y-capacidades-del-insertor-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: ac9b902b29692b2f01edb160131b90ae2f85ff8da64ed645bf057d7df81f3031
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una insertora laboral tiene que programar su intervención y analizar qué factores influyen en una toma de decisiones. ¿Qué habilidad pone en juego principalmente?
+          options:
+              - text: Habilidad analítica y de planificación
+                correct: true
+                explanation: Es la que permite programar, organizar y analizar los factores que intervienen en la toma de decisiones.
+              - text: Capacidad de mediación
+                correct: false
+                explanation: La mediación se sitúa entre el individuo y el ámbito del trabajo.
+              - text: Capacidad de negociación y asertividad
+                correct: false
+                explanation: "Es otra capacidad distinta: programar y analizar factores corresponde a la habilidad analítica y de planificación."
+              - text: Capacidad de trabajo en equipo
+                correct: false
+                explanation: Se refiere a integrarse en equipos multidisciplinares.
+    - id: is-01/habilidades-y-capacidades-del-insertor-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: b117c0e9cda71cee9fff36c407798efb92c01736dcc41dbe6b086be8801a2e93
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La adaptación y flexibilidad que se pide al insertor laboral se limita al trato con los usuarios, sin incluir el mercado de trabajo ni las innovaciones tecnológicas.
+          correct: false
+          explanation: "Es falso: la adaptación y flexibilidad abarca a los usuarios, el mercado de trabajo, las leyes internas de funcionamiento y las innovaciones tecnológicas, entre otros."

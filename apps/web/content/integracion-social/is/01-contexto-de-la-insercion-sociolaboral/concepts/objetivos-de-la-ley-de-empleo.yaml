@@ -1,0 +1,73 @@
+id: is-01/objetivos-de-la-ley-de-empleo
+section: is-01/2.2
+order: 2
+name: Objetivos de la Ley de Empleo
+definition: "Entre los objetivos de la política de empleo que recoge la Ley de Empleo (RDL 3/2015) se destacan tres: adoptar un enfoque preventivo frente al desempleo con un sistema eficaz de protección, asegurar la integración laboral de los colectivos con más dificultades y proporcionar servicios individualizados a la población activa y a las empresas."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 6da0ea0ebd855dad8e2cd47fc81bdbb7c2aec09f49f8d8f34566597df2ceb118
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/objetivos-de-la-ley-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: cbe43c86dc41164d9abc799ce74eb79dc320034716cc0bc01cd8a1168f70225a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos planteamientos responden a los objetivos de la política de empleo según la Ley de Empleo?
+          options:
+              - text: Actuar frente al desempleo con un enfoque preventivo
+                correct: true
+                explanation: La ley propone un enfoque preventivo, junto con un sistema eficaz de protección.
+              - text: Intervenir únicamente cuando el desempleo ya es de larga duración
+                correct: false
+                explanation: La ley adopta un enfoque preventivo, no una actuación limitada al desempleo prolongado.
+              - text: Asegurar la integración laboral de los colectivos con más dificultades de inserción
+                correct: true
+                explanation: Es uno de los objetivos que recoge la ley.
+              - text: Sustituir la protección por desempleo por la orientación laboral
+                correct: false
+                explanation: La ley pide mantener un sistema eficaz de protección ante el desempleo.
+    - id: is-01/objetivos-de-la-ley-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 57b62ff21a85ce14cc7a391652f02083621d140a441c69bdf8c4822466ad777c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Ley de Empleo se propone atender a la población activa con servicios {{1}}, que le ayuden a entrar en el mercado de trabajo, seguir en él y avanzar. Ese apoyo llega también a las empresas, para que ganen en {{2}}.
+          gaps:
+              - individualizados
+              - competitividad
+          distractors:
+              - estandarizados
+              - rentabilidad
+              - temporales
+          explanation: Según la ley, los servicios a la población activa son individualizados y facilitan su incorporación, permanencia y progreso en el mercado laboral. En el caso de las empresas, buscan contribuir a mejorar su competitividad.
+    - id: is-01/objetivos-de-la-ley-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 57b62ff21a85ce14cc7a391652f02083621d140a441c69bdf8c4822466ad777c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley de Empleo contempla prestar servicios no solo a la población activa, sino también a las empresas para contribuir a mejorar su competitividad.
+          correct: true
+          explanation: Los servicios individualizados se dirigen a la población activa y también a las empresas, para contribuir a la mejora de su competitividad.

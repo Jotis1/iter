@@ -1,0 +1,72 @@
+id: is-01/rentas-activas-de-insercion-rai
+section: is-01/6.3
+order: 3
+name: Rentas Activas de Inserción (RAI)
+definition: Según el material, programas de las comunidades autónomas y de Ceuta y Melilla para personas y familias sin recursos económicos suficientes para cubrir sus necesidades básicas, acompañados de un proceso de intervención social.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 54
+    quote_sha256: 4963501a0acfff2e35a4573ada3f2259e0a5c1cfbe0777797efbea8847fb68a9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/rentas-activas-de-insercion-rai/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 4963501a0acfff2e35a4573ada3f2259e0a5c1cfbe0777797efbea8847fb68a9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos caracterizan a las Rentas Activas de Inserción?
+          options:
+              - text: Se dirigen a personas y familias sin recursos suficientes para sus necesidades básicas
+                correct: true
+                explanation: "Correcto: esa carencia de recursos define a sus destinatarios."
+              - text: La ayuda va acompañada de un proceso de intervención social
+                correct: true
+                explanation: "Correcto: no se limitan al aspecto económico."
+              - text: Su finalidad es sustituir las rentas perdidas de quien tiene una cotización mínima previa
+                correct: false
+                explanation: Eso describe la prestación por desempleo de nivel contributivo.
+              - text: Aseguran el cobro de salarios que una empresa insolvente dejó pendientes
+                correct: false
+                explanation: Esa es la función del Fondo de Garantía Salarial.
+    - id: is-01/rentas-activas-de-insercion-rai/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 73a1760e6e062957e7112bfe5de47d5ba337b231ea56945d91d42f9309dfb544
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las rentas de inserción autonómicas tienen los mismos requisitos de acceso, duración y cuantía en todo el territorio español.
+          correct: false
+          explanation: "Es falso: son competencia exclusiva de las comunidades y ciudades autónomas, y cada una establece sus propias condiciones."
+    - id: is-01/rentas-activas-de-insercion-rai/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: ef69eb839db0566cacd62a80b9fb4d4c4dfaca8eea5fcd634572745b89756986
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Estas rentas se integran en el sistema público de {{1}} y su competencia es {{2}} de las comunidades y ciudades autónomas.
+          gaps:
+              - Servicios Sociales
+              - exclusiva
+          distractors:
+              - Servicios de Empleo
+              - compartida
+          explanation: Forman parte del sistema público de Servicios Sociales y son competencia exclusiva autonómica.

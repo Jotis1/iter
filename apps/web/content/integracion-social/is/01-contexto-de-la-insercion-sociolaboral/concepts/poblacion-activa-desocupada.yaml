@@ -1,0 +1,76 @@
+id: is-01/poblacion-activa-desocupada
+section: is-01/3.2
+order: 4
+name: Población activa desocupada
+definition: "Personas de 16 años o más que cumplen estas tres condiciones: no han trabajado en la semana de referencia, están disponibles para trabajar en un plazo de dos semanas y buscan empleo de forma activa."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: ee1998692fdf5e35b3dea3b1be29e6bcdc5b6b4f2857b14f350c5bd53b42fcfa
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/poblacion-activa-desocupada/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: ee1998692fdf5e35b3dea3b1be29e6bcdc5b6b4f2857b14f350c5bd53b42fcfa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué condiciones debe cumplir una persona de 16 o más años para que la EPA la considere población activa desocupada?
+          options:
+              - text: No haber trabajado en la semana de referencia
+                correct: true
+                explanation: Es una de las condiciones que definen a la población desocupada.
+              - text: Estar disponible para trabajar en un plazo de dos semanas
+                correct: true
+                explanation: Además de no haber trabajado, la persona debe poder incorporarse en ese plazo.
+              - text: Estar buscando empleo de forma activa
+                correct: true
+                explanation: La búsqueda activa es una de las condiciones, por ejemplo enviando candidaturas o respondiendo a ofertas.
+              - text: Haber tenido un empleo con anterioridad
+                correct: false
+                explanation: "No es necesario: la población activa también incluye a quienes buscan ocupación por primera vez."
+              - text: Estar cobrando la prestación por desempleo
+                correct: false
+                explanation: La definición de población desocupada no exige cobrar ninguna prestación.
+    - id: is-01/poblacion-activa-desocupada/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: a2f6588aab55da699b562bca55219685c5d00214a201fc2b71775d7578e159b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Enviar candidaturas a empresas o responder a anuncios de ofertas de trabajo son formas de búsqueda activa de empleo.
+          correct: true
+          explanation: Ambas acciones figuran entre los métodos de búsqueda activa, junto con el contacto con las oficinas de empleo.
+    - id: is-01/poblacion-activa-desocupada/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: ee1998692fdf5e35b3dea3b1be29e6bcdc5b6b4f2857b14f350c5bd53b42fcfa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La Encuesta de Población Activa cuenta como desocupada a una persona sin trabajo si está disponible para empezar en un plazo de {{1}} semanas y cumple además otra condición: {{2}}."
+          gaps:
+              - dos
+              - buscar empleo activamente
+          distractors:
+              - cuatro
+              - haber tenido antes un puesto
+              - cobrar un subsidio de paro
+          explanation: Según la EPA, la población desocupada no ha trabajado en la semana de referencia, está disponible para hacerlo en un plazo de dos semanas y busca empleo activamente. No se exige haber trabajado antes, porque incluye a quienes buscan su primera ocupación, y la definición tampoco pide cobrar un subsidio.

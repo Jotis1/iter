@@ -1,0 +1,73 @@
+id: is-01/desigualdades-entre-sectores-economicos
+section: is-01/3.1
+order: 4
+name: Desigualdades entre sectores económicos
+definition: "Evolución desigual de los tres sectores de actividad: el primario reduce actividad y mano de obra, el secundario o industria sufre escasa inversión, fuerte competencia y deslocalización, y el sector servicios tiene un mayor desarrollo."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 1ada7e45ddc16ceb2d1fbe90ac7016d3b06f6abf4473a48e614cd9a654412aad
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/desigualdades-entre-sectores-economicos/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: c99df15c96fea10225b062d4955822b415959ea50974021aafb01bc79683d4d0
+      review:
+          verdict: approved
+          by: person
+      data:
+          instruction: Relaciona cada sector de actividad económica con la situación que describe el material.
+          pairs:
+              - left: Sector primario
+                right: Disminución de la actividad y reducción de la mano de obra
+              - left: Sector secundario
+                right: Escasa inversión
+              - left: Sector servicios
+                right: Mayor desarrollo
+          explanation: "Los sectores evolucionan de forma desigual: el agrario pierde actividad y mano de obra, la industria recibe escasa inversión y los servicios, como las finanzas, la sanidad o el comercio, se desarrollan más."
+    - id: is-01/desigualdades-entre-sectores-economicos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: e8cf0a7c8b4df8ff1e639c77b258b0603117124ae532e2128498634dfa926d46
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La incorporación de nuevos países a los mercados ha reducido la competencia entre las empresas industriales y ha frenado la deslocalización.
+          correct: false
+          explanation: "Es falso: la entrada de nuevos países ha contribuido a una fuerte competencia entre empresas y a un aumento de la deslocalización industrial."
+    - id: is-01/desigualdades-entre-sectores-economicos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: c99df15c96fea10225b062d4955822b415959ea50974021aafb01bc79683d4d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas descripciones refleja la situación actual de la industria y de los servicios en el mercado laboral?
+          options:
+              - text: Aumenta la deslocalización industrial y el sector servicios se desarrolla más
+                correct: true
+                explanation: La incorporación de nuevos países a los mercados ha aumentado la deslocalización industrial, y los servicios son el sector con mayor desarrollo.
+              - text: La competencia entre empresas industriales baja y el sector servicios pierde peso
+                correct: false
+                explanation: "Es al contrario: hay una fuerte competencia entre las empresas y un mayor desarrollo del sector servicios."
+              - text: La industria regresa a sus países de origen y se convierte en el sector que más se desarrolla
+                correct: false
+                explanation: Lo que aumenta es la deslocalización industrial, y el mayor desarrollo corresponde a los servicios.
+              - text: La industria y los servicios crecen de forma equilibrada, con una inversión similar
+                correct: false
+                explanation: "Los sectores presentan muchas desigualdades: en la industria hay escasa inversión, mientras los servicios se desarrollan más."

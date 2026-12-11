@@ -1,0 +1,74 @@
+id: is-01/directrices-integradas
+section: is-01/2.1
+order: 2
+name: Directrices integradas
+definition: Conjunto formado por las directrices para el empleo y las directrices para las políticas económicas de los Estados miembros y de la UE. Desde 2010 sustentan la Estrategia Europa 2020 para un crecimiento inteligente, sostenible e integrador.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 833d0aee5bc1b69034c217bc18f9285c3b4b06eb89cd4aea9d0046a10fbb4f49
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/directrices-integradas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 173822d882b6a91605da2fc0da04271bb31efdf60770b23464ac76699eb6d988
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué elementos componen las directrices integradas de la Unión Europea?
+          options:
+              - text: Las directrices para el empleo
+                correct: true
+                explanation: "Correcto: son una de las dos partes que juntas forman las directrices integradas."
+              - text: Las directrices para las políticas económicas de los Estados miembros y de la UE
+                correct: true
+                explanation: "Correcto: están vinculadas con las de empleo y juntas forman las directrices integradas."
+              - text: Los planes de empleo de cada municipio
+                correct: false
+                explanation: Las directrices integradas unen las de empleo y las de política económica, no planes municipales.
+              - text: Las normas laborales de cada comunidad autónoma
+                correct: false
+                explanation: Se trata de directrices sobre empleo y política económica en el marco europeo, no de normativa autonómica.
+    - id: is-01/directrices-integradas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 173822d882b6a91605da2fc0da04271bb31efdf60770b23464ac76699eb6d988
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la Unión Europea, las orientaciones sobre empleo y las de política económica están ligadas entre sí y forman un mismo conjunto.
+          correct: true
+          explanation: "Es verdadero: las directrices para el empleo están vinculadas con las de política económica de los Estados miembros y de la UE, y juntas forman las llamadas directrices integradas."
+    - id: is-01/directrices-integradas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 833d0aee5bc1b69034c217bc18f9285c3b4b06eb89cd4aea9d0046a10fbb4f49
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A partir de {{1}}, las directrices integradas sirven de base a la Estrategia {{2}}, que busca un crecimiento {{3}}, además de inteligente y sostenible.
+          gaps:
+              - "2010"
+              - Europa 2020
+              - integrador
+          distractors:
+              - "1997"
+              - Europa 2000
+              - acelerado
+          explanation: Desde 2010, las directrices integradas sustentan la Estrategia Europa 2020 para un crecimiento inteligente, sostenible e integrador.

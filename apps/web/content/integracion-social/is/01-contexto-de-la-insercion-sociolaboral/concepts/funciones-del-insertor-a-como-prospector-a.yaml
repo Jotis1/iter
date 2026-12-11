@@ -1,0 +1,74 @@
+id: is-01/funciones-del-insertor-a-como-prospector-a
+section: is-01/8.5
+order: 1
+name: Funciones del insertor/a como prospector/a
+definition: "Como prospector/a, el insertor/a laboral tiene tres funciones: estudiar y analizar las necesidades y demandas de las empresas del entorno, explorar los nuevos yacimientos de empleo del territorio y ofrecer los servicios de intermediación a las empresas."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 68
+    quote_sha256: 7aa7a500cf9f8e3be128e523e6b6af0ff0e9619ea75e0b19f5ddb5a1911943bf
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/funciones-del-insertor-a-como-prospector-a/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: 7aa7a500cf9f8e3be128e523e6b6af0ff0e9619ea75e0b19f5ddb5a1911943bf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas tareas corresponden al insertor/a laboral cuando actúa como prospector/a?
+          options:
+              - text: Explorar los nuevos yacimientos de empleo del territorio
+                correct: true
+                explanation: Es una de las funciones propias de la prospección.
+              - text: Analizar las necesidades y demandas de las empresas del entorno
+                correct: true
+                explanation: El prospector/a estudia lo que necesitan y demandan las empresas cercanas.
+              - text: Elaborar con cada usuario/a su itinerario profesional a partir de un diagnóstico ocupacional
+                correct: false
+                explanation: Esa tarea corresponde al rol de orientador/a.
+              - text: Impartir seminarios grupales sobre técnicas de búsqueda de empleo
+                correct: false
+                explanation: Esa tarea corresponde al rol de formador/a.
+    - id: is-01/funciones-del-insertor-a-como-prospector-a/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: d1cf76e79ef968c3a53e3c7f267b64a7b6ce07a095d096473cd34cc60a71f805
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El prospector/a espera a que las empresas acudan al centro con sus demandas, sin tomar la iniciativa de contactar con ellas.
+          correct: false
+          explanation: "Es falso: el prospector/a toma la iniciativa, ya que contacta con las empresas, las visita y les ofrece los servicios del centro."
+    - id: is-01/funciones-del-insertor-a-como-prospector-a/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: 7aa7a500cf9f8e3be128e523e6b6af0ff0e9619ea75e0b19f5ddb5a1911943bf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando hace prospección, el insertor/a laboral investiga las {{1}} de las empresas cercanas, busca nuevos {{2}} en la zona y presenta a esas empresas el servicio de {{3}}.
+          gaps:
+              - necesidades y demandas
+              - yacimientos de empleo
+              - intermediación
+          distractors:
+              - convalidaciones
+              - itinerarios de inserción
+              - tutoría
+          explanation: La prospección consiste en analizar las necesidades y demandas empresariales, explorar nuevos yacimientos de empleo y ofrecer la intermediación a las empresas.

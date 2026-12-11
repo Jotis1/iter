@@ -1,0 +1,68 @@
+id: is-01/prestacion-por-desempleo-niveles-contributivo-y-asistencial
+section: is-01/6.3
+order: 2
+name: "Prestación por desempleo: niveles contributivo y asistencial"
+definition: "Protección por desempleo con 2 niveles: el contributivo, que sustituye las rentas de trabajo perdidas y exige una cotización mínima previa, y el asistencial o subsidio por desempleo, para quien no accede al contributivo o lo ha agotado y carece de rentas."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 54
+    quote_sha256: 6f8c73b998bf8214bd84f1e757a70afc9343128c7afa370df47396ed8e072c17
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/prestacion-por-desempleo-niveles-contributivo-y-asistencial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 9b247c481d059bb4bbf0efda9bf4827d356fa00f9f87a88eb4967de43d6e6e7b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona desempleada ha agotado la prestación contributiva y está en una situación de necesidad económica y familiar. ¿A qué protección por desempleo puede optar?
+          options:
+              - text: Al subsidio por desempleo, de nivel asistencial
+                correct: true
+                explanation: "Correcto: este nivel atiende a quien ha agotado el contributivo y está en situación de necesidad."
+              - text: A una nueva prestación contributiva concedida solo por su necesidad familiar
+                correct: false
+                explanation: El nivel contributivo depende de una cotización mínima previa, no de la necesidad familiar.
+              - text: A ninguna, porque agotar el nivel contributivo pone fin a toda la protección
+                correct: false
+                explanation: El nivel asistencial contempla precisamente a quienes ya han agotado el contributivo.
+    - id: is-01/prestacion-por-desempleo-niveles-contributivo-y-asistencial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 6f8c73b998bf8214bd84f1e757a70afc9343128c7afa370df47396ed8e072c17
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la prestación por desempleo de nivel contributivo, la duración y la cuantía dependen de haber cumplido una cotización mínima previa.
+          correct: true
+          explanation: "Es verdadero: el reconocimiento, la duración y la cuantía están supeditados a esa cotización previa."
+    - id: is-01/prestacion-por-desempleo-niveles-contributivo-y-asistencial/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: f9e12571eb149b8af7f1c452c224c92f34344d619429e30771e248229fe9848d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para acceder al subsidio por desempleo es imprescindible demostrar la {{1}} de rentas.
+          gaps:
+              - carencia
+          distractors:
+              - existencia
+              - estabilidad
+          explanation: El acceso al nivel asistencial está supeditado a demostrar que se carece de rentas.

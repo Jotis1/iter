@@ -1,0 +1,74 @@
+id: is-01/inactividad-prolongada-y-riesgo-de-exclusion
+section: is-01/1.3
+order: 4
+name: Inactividad prolongada y riesgo de exclusión
+definition: Un largo periodo inactivo desconecta del mundo laboral, reduce las relaciones sociales y deteriora las competencias, y cuanto más dura, más difícil es la reinserción. Mantenerse activo y mejorar la cualificación disminuye el riesgo de exclusión social y facilita acceder a mejores puestos.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: 327d361478cdcd7b37dd6ee8acd0cefbb36546edc5b37610b8e765a8448cdd8e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/inactividad-prolongada-y-riesgo-de-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: fcb7cb0f2ce3b6bb3688d9cba8dfde0a0300bbca9c3ba78b5530ff7f2bc257ef
+      review:
+          verdict: approved
+          by: person
+      data:
+          question: Una persona lleva un largo periodo sin trabajar. ¿Qué afirmaciones sobre su situación y sobre las políticas de inserción sociolaboral son correctas?
+          options:
+              - text: Seguir en actividades de inserción le ayuda a no quedar desconectada del mundo laboral
+                correct: true
+                explanation: Las políticas de inserción intentan contrarrestar la desconexión con el mundo laboral que produce un largo periodo inactivo.
+              - text: Las políticas de inserción intentan contrarrestar la reducción de sus relaciones sociales
+                correct: true
+                explanation: Un largo periodo inactivo reduce las relaciones sociales, y estas políticas tratan de contrarrestarlo.
+              - text: Le conviene recuperar primero el ánimo y después incorporarse a actividades de inserción
+                correct: false
+                explanation: Es necesario no desligarse de estas actividades, porque mantienen a la persona activa y contribuyen a mejorar su estado anímico.
+              - text: Sus competencias profesionales se conservan mientras no cambie de ocupación
+                correct: false
+                explanation: La inactividad prolongada provoca un deterioro en las competencias profesionales, personales y sociales.
+    - id: is-01/inactividad-prolongada-y-riesgo-de-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 327d361478cdcd7b37dd6ee8acd0cefbb36546edc5b37610b8e765a8448cdd8e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Entre dos personas en situación similar, es de esperar que la que acumula más tiempo de inactividad tenga más dificultades para reinsertarse.
+          correct: true
+          explanation: "Es verdadero: cuanto mayor es el tiempo de inactividad, mayores son las dificultades de reinserción."
+    - id: is-01/inactividad-prolongada-y-riesgo-de-exclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 6b52cbfb4e25144481b0a27cc81398a1a3aa03381bf3caae134a1fbd91f5cd6d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien continúa buscando trabajo y amplía sus {{1}} reduce el peligro de {{2}} y tiene más opciones de llegar a {{3}}.
+          gaps:
+              - cualificaciones
+              - exclusión social
+              - mejores puestos
+          distractors:
+              - prestaciones
+              - sobrecarga laboral
+              - subsidios más altos
+          explanation: Mantenerse activo y mejorar las cualificaciones profesionales reduce el riesgo de exclusión social y aumenta las posibilidades de acceder a mejores puestos.

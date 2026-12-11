@@ -1,0 +1,73 @@
+id: is-01/funciones-en-relacion-al-entorno
+section: is-01/8
+order: 5
+name: Funciones en relación al entorno
+definition: "Son dos: participar en la dinamización local relacionada con el mercado de trabajo, y coordinarse con diferentes servicios y agentes locales, como Servicios Sociales, asociaciones, ONG o bolsas de trabajo, para derivar o recibir personas usuarias."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 59
+    quote_sha256: 40506b642ea825f342421e7b1161c97ed0b7168657bfd68257d29408ff4d3a9e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/funciones-en-relacion-al-entorno/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 8d7f9c659575128c12e16f9540554c79d1410af0877b0023e4f41f205011fa01
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas actuaciones del técnico de inserción pertenece a sus funciones en relación con el entorno?
+          options:
+              - text: Participar en la dinamización local relacionada con el mercado de trabajo.
+                correct: true
+                explanation: Es una de las funciones vinculadas al entorno.
+              - text: Analizar los requisitos de los perfiles que pide una empresa.
+                correct: false
+                explanation: Es una función en relación con la empresa.
+              - text: Impartir a las personas usuarias formación en competencias transversales.
+                correct: false
+                explanation: Es una función en relación con las personas usuarias.
+              - text: Supervisar a la persona que ya se ha integrado en un puesto.
+                correct: false
+                explanation: Esta supervisión se sitúa entre las funciones relativas a la empresa.
+    - id: is-01/funciones-en-relacion-al-entorno/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 40506b642ea825f342421e7b1161c97ed0b7168657bfd68257d29408ff4d3a9e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El técnico de inserción puede recibir personas usuarias procedentes de otros agentes locales y también derivarlas a ellos mediante la coordinación.
+          correct: true
+          explanation: La coordinación con servicios y agentes locales sirve tanto para la derivación como para la recepción de personas usuarias.
+    - id: is-01/funciones-en-relacion-al-entorno/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: b7bcdc88df668918aff83a94be30c49cf4ca7ec5f1e6b8003bda1ea6678ec88a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: De cara al entorno, el técnico de inserción interviene en la {{1}} local vinculada al empleo y se coordina con entidades como Servicios Sociales u ONG para la {{2}} o la acogida de personas usuarias.
+          gaps:
+              - dinamización
+              - derivación
+          distractors:
+              - sensibilización
+              - supervisión
+              - contratación
+          explanation: Respecto al entorno, el técnico participa en la dinamización local relacionada con el mercado de trabajo y se coordina con servicios y agentes locales para derivar o recibir personas usuarias. La sensibilización, la supervisión y la contratación aparecen en el material ligadas a la relación con la empresa.

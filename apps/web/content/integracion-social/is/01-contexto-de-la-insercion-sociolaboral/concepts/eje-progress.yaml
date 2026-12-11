@@ -1,0 +1,72 @@
+id: is-01/eje-progress
+section: is-01/5.1
+order: 3
+name: Eje PROGRESS
+definition: "Eje de EaSI que moderniza las políticas sociales y de empleo en tres secciones temáticas: empleo (en particular contra el desempleo juvenil), protección e inclusión social con reducción y prevención de la pobreza, y condiciones de trabajo. Está abierto a entidades públicas y privadas."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: dd8bff011fd7d26771ea1958b0e1e45e5dab8e7353638c229c5a2470098886af
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/eje-progress/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: f53559fb09ae238de1730decbb54f35ca55996e3fbdffd13e317581ecda89c86
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente la labor del eje PROGRESS de EaSI?
+          options:
+              - text: Busca modernizar las políticas de empleo y las políticas sociales
+                correct: true
+                explanation: La modernización de ambos tipos de políticas es el propósito de este eje.
+              - text: Apoya el desarrollo de sistemas de protección social y de políticas de mercado de trabajo
+                correct: true
+                explanation: Este apoyo forma parte de lo que pretende el eje PROGRESS.
+              - text: Funciona como una red europea de contratación y colocación de trabajadores
+                correct: false
+                explanation: Esa es la función del eje EURES, centrado en la movilidad laboral.
+              - text: Cofinancia medidas personalizadas para trabajadores afectados por despidos masivos
+                correct: false
+                explanation: Eso corresponde al Fondo Europeo de Adaptación a la Globalización (FEAG).
+    - id: is-01/eje-progress/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 2abf9a9dd07fd4ca514b4342d1069b45071a04f2aced2d883163ffbef354e44e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el eje PROGRESS pueden participar tanto entidades públicas como privadas.
+          correct: true
+          explanation: "Es verdadero: está abierto a todos los organismos, actores e instituciones públicos o privados."
+    - id: is-01/eje-progress/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: f9cec44e4ff04123a8eb05ae1a9121bb24f09fca5bc3e4a097895c28ee8c2ff8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las tres áreas en las que trabaja PROGRESS son el {{1}}, la protección e inclusión social frente a la pobreza, y las {{2}} laborales.
+          gaps:
+              - empleo
+              - condiciones
+          distractors:
+              - emprendimiento
+              - prestaciones
+          explanation: Las secciones temáticas son empleo, protección e inclusión social y pobreza, y condiciones de trabajo.

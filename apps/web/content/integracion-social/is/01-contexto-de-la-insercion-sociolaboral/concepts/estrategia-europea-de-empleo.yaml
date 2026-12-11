@@ -1,0 +1,73 @@
+id: is-01/estrategia-europea-de-empleo
+section: is-01/2.1
+order: 1
+name: Estrategia Europea de Empleo
+definition: Estrategia de la Unión Europea iniciada en 1997, cuando los Estados miembros decidieron establecer un conjunto de objetivos comunes para la política de empleo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: acaa13b33510bc77516387a0bdd7dd38206fd5136ebf51656c6614688c6bb0d4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/estrategia-europea-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: acaa13b33510bc77516387a0bdd7dd38206fd5136ebf51656c6614688c6bb0d4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué decisión de los Estados miembros de la Unión Europea dio comienzo a la Estrategia Europea de Empleo?
+          options:
+              - text: Establecer un conjunto de objetivos comunes de política de empleo
+                correct: true
+                explanation: "Correcto: la Estrategia empezó cuando los Estados miembros decidieron fijar objetivos compartidos."
+              - text: Dejar que cada país definiera sus metas de empleo sin coordinarse con los demás
+                correct: false
+                explanation: "Es lo contrario: la Estrategia se basa en objetivos comunes."
+              - text: Sustituir las políticas económicas por políticas de empleo
+                correct: false
+                explanation: "No hay sustitución: las directrices de empleo están vinculadas a las de política económica."
+              - text: Limitar la acción europea a pagar prestaciones por desempleo
+                correct: false
+                explanation: La Estrategia consiste en fijar objetivos comunes de política de empleo, no en limitarse al pago de prestaciones.
+    - id: is-01/estrategia-europea-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: acaa13b33510bc77516387a0bdd7dd38206fd5136ebf51656c6614688c6bb0d4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Con la Estrategia Europea de Empleo, cada Estado miembro pasó a fijar sus objetivos de empleo por separado, sin metas compartidas con el resto.
+          correct: false
+          explanation: "Es falso: la Estrategia empezó precisamente cuando los Estados miembros decidieron establecer objetivos comunes de política de empleo."
+    - id: is-01/estrategia-europea-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: acaa13b33510bc77516387a0bdd7dd38206fd5136ebf51656c6614688c6bb0d4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Unión Europea puso en marcha su Estrategia de Empleo en el año {{1}}, a partir del acuerdo de sus países para perseguir objetivos {{2}}.
+          gaps:
+              - "1997"
+              - comunes
+          distractors:
+              - "2010"
+              - "2020"
+              - particulares
+          explanation: La Estrategia Europea de Empleo empezó en 1997, con la decisión de establecer objetivos comunes.

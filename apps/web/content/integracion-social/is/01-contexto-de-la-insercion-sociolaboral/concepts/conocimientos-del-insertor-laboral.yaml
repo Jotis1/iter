@@ -1,0 +1,73 @@
+id: is-01/conocimientos-del-insertor-laboral
+section: is-01/8.1
+order: 1
+name: Conocimientos del insertor laboral
+definition: "Son cuatro los conocimientos que debe adquirir: características y necesidades de los colectivos con los que trabaja; estructura y características del marco formativo de referencia, reglado y ocupacional; estructura y características del mercado de trabajo; y planificación de Itinerarios Individuales de Inserción."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 61
+    quote_sha256: 9da71fe4223f06028f3a29563d097505fe811be4d0d0518adf86ebc9d48f40a8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/conocimientos-del-insertor-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: 9da71fe4223f06028f3a29563d097505fe811be4d0d0518adf86ebc9d48f40a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes elementos forman parte de los conocimientos que debe adquirir un insertor laboral, y no de sus habilidades personales?
+          options:
+              - text: Las características y necesidades de los colectivos con los que trabaja
+                correct: true
+                explanation: Es uno de los cuatro conocimientos que se señalan para el insertor laboral.
+              - text: La planificación de Itinerarios Individuales de Inserción
+                correct: true
+                explanation: Figura entre los conocimientos que se han de adquirir.
+              - text: La asertividad en las situaciones de negociación
+                correct: false
+                explanation: La negociación y la asertividad se presentan como capacidades a desarrollar, no como conocimientos.
+              - text: La empatía para crear un clima relacional apropiado
+                correct: false
+                explanation: La empatía se incluye entre las habilidades, no entre los conocimientos.
+    - id: is-01/conocimientos-del-insertor-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: 94a63918a8793fc3d17db95f812343189d264f77c75ca8ffc54556fa692b6b11
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El insertor laboral necesita conocer el marco de la formación reglada, pero el de la formación ocupacional queda fuera de los conocimientos que debe adquirir.
+          correct: false
+          explanation: "Es falso: debe conocer la estructura y características del marco formativo de referencia, tanto reglado como ocupacional."
+    - id: is-01/conocimientos-del-insertor-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: 9da71fe4223f06028f3a29563d097505fe811be4d0d0518adf86ebc9d48f40a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un insertor laboral necesita saber cómo son y qué necesitan los {{1}} a los que atiende, además de saber planificar {{2}} de inserción.
+          gaps:
+              - colectivos
+              - itinerarios individuales
+          distractors:
+              - organismos
+              - talleres grupales
+              - presupuestos
+          explanation: Entre sus conocimientos están las características y necesidades de los colectivos y la planificación de Itinerarios Individuales de Inserción.

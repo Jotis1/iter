@@ -1,0 +1,73 @@
+id: is-01/comunicacion-continua-con-las-empresas
+section: is-01/4.1
+order: 3
+name: Comunicación continua con las empresas
+definition: Contacto sostenido del insertor o insertora sociolaboral con las empresas, que es muy importante tanto en el proceso de intermediación laboral como en el ámbito formativo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 50f5a0c36a352ae95d411221e943820d097c77d9afd7c9807b8147d46afe9b85
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/comunicacion-continua-con-las-empresas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 50f5a0c36a352ae95d411221e943820d097c77d9afd7c9807b8147d46afe9b85
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la labor de inserción sociolaboral, ¿en qué terrenos tiene gran importancia mantener una comunicación continua con las empresas?
+          options:
+              - text: En el proceso de intermediación laboral
+                correct: true
+                explanation: "La comunicación continua es muy importante para intermediar: permite informar y orientar a las empresas y conocer los perfiles que necesitan."
+              - text: En la tramitación de las prestaciones por desempleo
+                correct: false
+                explanation: La tramitación y gestión de las prestaciones corresponde al Servicio Público de Empleo Estatal y no es un terreno de comunicación con las empresas.
+              - text: En el ámbito formativo
+                correct: true
+                explanation: El contacto continuo permite ajustar la formación a lo que precisan las empresas y favorecer convenios de colaboración.
+              - text: En la acreditación de las situaciones de exclusión social
+                correct: false
+                explanation: La situación de exclusión la acreditan los Servicios Sociales Públicos competentes, no se trabaja a través de la comunicación con las empresas.
+    - id: is-01/comunicacion-continua-con-las-empresas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 6c97f0eacdc4fdeae094827416492e8d6843c0a05e870c77821ee307c44935b9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando una empresa colabora en la inserción de personas vulnerables, el técnico no necesita preocuparse de que esa colaboración tenga reconocimiento social.
+          correct: false
+          explanation: "Es falso: no se debe dejar de lado el reconocimiento social a las empresas que trabajan en la inserción de personas en situación de vulnerabilidad o exclusión."
+    - id: is-01/comunicacion-continua-con-las-empresas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 75e8fd5856611854ee79d91cab3c49874fda0726ce07241f768bc32f090aee9e
+      review:
+          verdict: approved
+          by: person
+      data:
+          text: La comunicación del técnico con las empresas ha de ser {{1}}, y las que ayudan a insertar a personas en situación de vulnerabilidad o exclusión merecen un {{2}} social.
+          gaps:
+              - continua
+              - reconocimiento
+          distractors:
+              - puntual
+              - control
+              - informe
+          explanation: El material destaca que la comunicación continua con las empresas es muy importante y que se debe dar reconocimiento social a las que participan en la inserción, como parte de su labor de responsabilidad social.

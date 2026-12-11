@@ -1,0 +1,73 @@
+id: is-01/beneficiarios-y-participantes-del-fse
+section: is-01/5
+order: 4
+name: Beneficiarios y participantes del FSE+
+definition: Los beneficiarios son quienes llevan a cabo los proyectos, como Administraciones Públicas, ONG y agentes sociales del ámbito del empleo y la inclusión social. Los participantes son las personas que toman parte en ellos y se benefician, por ejemplo con formación u orientación laboral.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: f553246866bc3abbba6c4bb7c6370bb33efcc6d8a26ff53cdf41ed51c98f9a6f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/beneficiarios-y-participantes-del-fse/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: f553246866bc3abbba6c4bb7c6370bb33efcc6d8a26ff53cdf41ed51c98f9a6f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En los proyectos del FSE+, ¿quiénes pueden actuar como beneficiarios?
+          options:
+              - text: Una ONG que trabaja en la inclusión social
+                correct: true
+                explanation: Las ONG con actividad en empleo e inclusión social pueden ser beneficiarias.
+              - text: Una Administración Pública
+                correct: true
+                explanation: Las Administraciones Públicas figuran entre los posibles beneficiarios.
+              - text: Agentes sociales con actividades en el ámbito del empleo
+                correct: true
+                explanation: Los agentes sociales de este ámbito también pueden ser beneficiarios.
+              - text: La persona desempleada que asiste a un curso de un proyecto
+                correct: false
+                explanation: Quien recibe formación dentro de un proyecto es participante, no el beneficiario que lo diseña y ejecuta.
+    - id: is-01/beneficiarios-y-participantes-del-fse/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 7e4b057c789ed59350bdfcfaa21a162a01f8134783c7edda031893fd0e1089e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona que recibe orientación para encontrar trabajo dentro de un proyecto del FSE+ es considerada participante.
+          correct: true
+          explanation: Los participantes son las personas que toman parte en los proyectos y se benefician de ellos, por ejemplo con formación u orientación.
+    - id: is-01/beneficiarios-y-participantes-del-fse/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 50b96e057de45f9ad1252ee183f1749b2bffc313dd82f46daa79bb3cd640139c
+      review:
+          verdict: approved
+          by: person
+      data:
+          instruction: Relaciona cada aspecto de los proyectos del FSE+ con la descripción que le corresponde.
+          pairs:
+              - left: Quiénes son los participantes
+                right: Personas que toman parte en los proyectos y se benefician de ellos
+              - left: Ejemplo de lo que recibe un participante
+                right: Formación en nuevas aptitudes u orientación para conseguir un trabajo
+              - left: Quiénes pueden ser beneficiarios
+                right: Administraciones Públicas, ONG y agentes sociales del empleo y la inclusión
+          explanation: "En el FSE+ no es lo mismo ser beneficiario que participante: los beneficiarios pueden ser organismos y entidades que desarrollan proyectos, mientras que los participantes son las personas que toman parte en ellos y reciben, por ejemplo, formación u orientación."

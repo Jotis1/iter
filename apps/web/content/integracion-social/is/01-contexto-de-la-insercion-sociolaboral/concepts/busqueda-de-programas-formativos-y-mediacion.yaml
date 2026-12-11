@@ -1,0 +1,73 @@
+id: is-01/busqueda-de-programas-formativos-y-mediacion
+section: is-01/8.3
+order: 2
+name: Búsqueda de programas formativos y mediación
+definition: "Línea de la labor formativa que comprende cuatro tareas: buscar programas acordes a las necesidades del usuario/a, informarle de las ofertas, requisitos, plazos y documentación, elaborar los informes solicitados y mediar entre el usuario/a y la entidad o asociación que imparte el curso."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 64
+    quote_sha256: b89fcf5d74f56591742bfd6d9cdf94b7ba16d71464d886fd9375f568ed4b40a2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/busqueda-de-programas-formativos-y-mediacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: b89fcf5d74f56591742bfd6d9cdf94b7ba16d71464d886fd9375f568ed4b40a2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona usuaria quiere acceder a un curso que imparte una asociación. ¿Qué actuaciones corresponden al insertor/a laboral en su papel de formador/a?
+          options:
+              - text: Informarle de los requisitos, los plazos y la documentación, y mediar entre ella y la asociación
+                correct: true
+                explanation: El formador/a informa de las ofertas y sus condiciones, y media entre la persona usuaria y la entidad o asociación que imparte el curso.
+              - text: Derivarla a la asociación para que sea esta, como responsable del curso, quien le informe de los requisitos y plazos
+                correct: false
+                explanation: "Que el curso lo imparta otra entidad no traslada esa tarea: informar de requisitos, plazos y documentación corresponde al formador/a."
+              - text: Elaborar los informes que se soliciten en relación con su acceso al curso
+                correct: true
+                explanation: La elaboración de los informes solicitados forma parte de las tareas del formador/a al gestionar el acceso a la formación.
+              - text: Facilitarle los datos de contacto y dejar que gestione por su cuenta la relación con la asociación, para reforzar su autonomía
+                correct: false
+                explanation: "El material asigna al formador/a un papel activo: hacer de mediador entre la persona usuaria y la entidad que imparte el curso."
+    - id: is-01/busqueda-de-programas-formativos-y-mediacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 093cf246286fee4328991f5d2f90e1f123b0a1f39436ed4fb396498789350d9d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando el insertor/a busca un programa de formación para una persona usuaria, debe procurar que sea acorde a las necesidades de esa persona.
+          correct: true
+          explanation: "Es verdadero: la búsqueda se orienta a programas de formación acordes a las necesidades del usuario/a."
+    - id: is-01/busqueda-de-programas-formativos-y-mediacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: b89fcf5d74f56591742bfd6d9cdf94b7ba16d71464d886fd9375f568ed4b40a2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entre la persona usuaria y la entidad que ofrece un curso, el insertor/a actúa como {{1}}, y además informa a esa persona de los requisitos, los {{2}} y los documentos que debe presentar.
+          gaps:
+              - mediador
+              - plazos
+          distractors:
+              - prospector
+              - salarios
+              - contratos
+          explanation: El técnico hace de mediador entre el usuario y la entidad, e informa de requisitos, plazos y documentación.

@@ -1,0 +1,73 @@
+id: is-01/talleres-de-empleo
+section: is-01/6.2.2.2
+order: 4
+name: Talleres de Empleo
+definition: Programas de 12 meses para personas desempleadas de 25 años o más, contratadas durante todo el proyecto con un salario de 1,5 veces el Salario Mínimo Interprofesional.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: 7b51c60d7ef3e1eb81b6aae56ba22e98b6551a31424870b098718911b96fd012
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/talleres-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 55d1b4cd3eba90988bb79b2b4969be78ab719d7a87c787d750f2e8b75fbb3f8c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué personas desempleadas tienen preferencia para acceder a un Taller de Empleo?
+          options:
+              - text: Las paradas de larga duración
+                correct: true
+                explanation: Están entre las personas con mayores dificultades para encontrar trabajo que tienen preferencia.
+              - text: Las mayores de 45 años
+                correct: true
+                explanation: Son uno de los grupos con preferencia de acceso.
+              - text: Las personas con discapacidad
+                correct: true
+                explanation: Figuran entre los grupos preferentes.
+              - text: Las menores de 25 años
+                correct: false
+                explanation: Los Talleres de Empleo se dirigen a personas de 25 años o más; los jóvenes de menor edad tienen las Escuelas Taller y Casas de Oficios.
+    - id: is-01/talleres-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: a37870c03095c86d8f763777960fd39227c697ed89a34d1b21759552f23e96ab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En un Taller de Empleo, los participantes pasan los primeros meses como alumnos con una beca y solo después son contratados.
+          correct: false
+          explanation: En los Talleres de Empleo los participantes están contratados desde el inicio hasta el fin del proyecto. La etapa previa con beca corresponde a las Escuelas Taller y Casas de Oficios.
+    - id: is-01/talleres-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: a37870c03095c86d8f763777960fd39227c697ed89a34d1b21759552f23e96ab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien participa en un Taller de Empleo cobra un salario equivalente a {{1}} veces el SMI y está contratado durante {{2}} del proyecto.
+          gaps:
+              - 1,5
+              - toda la duración
+          distractors:
+              - 0,75
+              - "2"
+              - la segunda etapa
+          explanation: En los Talleres de Empleo el salario es de 1,5 veces el Salario Mínimo Interprofesional y la contratación abarca desde el inicio hasta el fin del proyecto.

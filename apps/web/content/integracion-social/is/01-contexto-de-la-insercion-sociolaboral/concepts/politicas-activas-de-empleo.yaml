@@ -1,0 +1,73 @@
+id: is-01/politicas-activas-de-empleo
+section: is-01/6.2
+order: 1
+name: Políticas activas de empleo
+definition: Conjunto de programas y medidas de orientación, empleo y formación que buscan mejorar el acceso de las personas desempleadas al mercado de trabajo, por cuenta propia o ajena, mejorar los perfiles para evitar el desempleo y fomentar el espíritu empresarial.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 41
+    quote_sha256: 99ec5d204f04850c9798488498af65f513ddcdc8d9b1c657c9838605778fb1d6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/politicas-activas-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 99ec5d204f04850c9798488498af65f513ddcdc8d9b1c657c9838605778fb1d6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de las siguientes descripciones corresponde a las políticas activas de empleo?
+          options:
+              - text: Programas y medidas de orientación, empleo y formación para mejorar las posibilidades de acceso al empleo
+                correct: true
+                explanation: "Es correcta: reúnen programas y medidas en esos tres ámbitos con el fin de mejorar el acceso al mercado de trabajo."
+              - text: Prestaciones económicas que sustituyen los ingresos de quien ha perdido su trabajo
+                correct: false
+                explanation: El apoyo económico durante la búsqueda de empleo es propio de las políticas pasivas, no de las activas.
+              - text: Medidas dirigidas únicamente a que las personas ocupadas conserven su puesto
+                correct: false
+                explanation: Las políticas activas tienen por objeto, entre otras cosas, mejorar el acceso al empleo de las personas desempleadas.
+              - text: Programas centrados solo en el trabajo asalariado, sin atender a las iniciativas empresariales
+                correct: false
+                explanation: Contemplan el trabajo por cuenta propia o ajena e incluyen iniciativas para fomentar el espíritu empresarial.
+    - id: is-01/politicas-activas-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: f5d77cd8995365d809c60ac967b4a77536ea4d80ef016f7ea86c6ad54b16e68e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las políticas activas de empleo contemplan el acceso al mercado de trabajo tanto por cuenta ajena como por cuenta propia.
+          correct: true
+          explanation: "Es verdadera: buscan mejorar las posibilidades de acceso al empleo de las personas desempleadas, por cuenta propia o ajena."
+    - id: is-01/politicas-activas-de-empleo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 41f3479d78ba0cf960827829d76f13a50eb5d8775839e026e73e2ee92815926b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada línea de actuación de las políticas activas de empleo con lo que persigue.
+          pairs:
+              - left: Actuación con las personas desempleadas
+                right: Mejorar sus posibilidades de acceso al empleo
+              - left: Mejora de los perfiles
+                right: Evitar el desempleo
+              - left: Iniciativas empresariales
+                right: Fomentar el espíritu emprendedor
+          explanation: Las políticas activas combinan el acceso al empleo, la prevención del desempleo mediante la mejora de los perfiles y el fomento del espíritu empresarial.

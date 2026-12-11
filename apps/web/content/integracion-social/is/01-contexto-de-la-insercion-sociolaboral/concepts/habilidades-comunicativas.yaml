@@ -1,0 +1,73 @@
+id: is-01/habilidades-comunicativas
+section: is-01/8.1
+order: 3
+name: Habilidades comunicativas
+definition: "Habilidades del insertor laboral para comunicarse, entre las que se citan cinco: escucha activa, transmisión de información de manera comprensible, obtención de información, retroalimentación y conocimiento de los diferentes lenguajes (verbal, no verbal, etc.)."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 61
+    quote_sha256: 64b21e0dd291b569255d2f1ad4ab429e8dc111f3e297537d7b3b0ff0733aabba
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/habilidades-comunicativas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: 64b21e0dd291b569255d2f1ad4ab429e8dc111f3e297537d7b3b0ff0733aabba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes son habilidades comunicativas del insertor laboral?
+          options:
+              - text: Retroalimentación
+                correct: true
+                explanation: Se cita expresamente entre las habilidades comunicativas.
+              - text: Obtención de información
+                correct: true
+                explanation: Forma parte de las habilidades comunicativas, junto con transmitir información de forma comprensible.
+              - text: Análisis de los factores que intervienen en las decisiones
+                correct: false
+                explanation: Pertenece a la habilidad analítica y de planificación.
+              - text: Integración en equipos multidisciplinares
+                correct: false
+                explanation: Corresponde a la capacidad de trabajo en equipo.
+    - id: is-01/habilidades-comunicativas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: 64b21e0dd291b569255d2f1ad4ab429e8dc111f3e297537d7b3b0ff0733aabba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para comunicarse bien, el insertor laboral debe conocer distintos lenguajes, entre ellos el no verbal.
+          correct: true
+          explanation: "Es verdadero: las habilidades comunicativas incluyen el conocimiento de los diferentes lenguajes, como el verbal y el no verbal."
+    - id: is-01/habilidades-comunicativas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 61
+          quote_sha256: 64b21e0dd291b569255d2f1ad4ab429e8dc111f3e297537d7b3b0ff0733aabba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al atender a una persona usuaria, el insertor laboral practica la {{1}} activa y le explica los datos de forma {{2}}.
+          gaps:
+              - escucha
+              - comprensible
+          distractors:
+              - lectura
+              - especializada
+              - observación
+          explanation: Entre las habilidades comunicativas están la escucha activa y la transmisión de información de manera comprensible.

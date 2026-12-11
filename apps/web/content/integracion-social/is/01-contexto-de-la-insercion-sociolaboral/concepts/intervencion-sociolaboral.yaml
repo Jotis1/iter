@@ -1,0 +1,73 @@
+id: is-01/intervencion-sociolaboral
+section: is-01/1.1
+order: 4
+name: Intervención sociolaboral
+definition: Proceso de actuaciones, realizadas por las Administraciones Públicas o sus entidades colaboradoras, encaminadas a prevenir, detectar, valorar y acreditar situaciones o riesgos de exclusión social, junto con medidas sociales, económicas y laborales que fomentan la inserción sociolaboral.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: f2ddb59a342fbfadb71f6e41a2ae775382ff6996c6cc9d0c20c28dec1c824be6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/intervencion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 428fcdec0e5d1bd76ea398aa42970b1715208280c9158d085d559cf5b70eaf09
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué opciones describen correctamente la intervención sociolaboral?
+          options:
+              - text: Es un proceso que se desarrolla a través de diferentes actuaciones
+                correct: true
+                explanation: La intervención se define como un proceso con distintas actuaciones.
+              - text: Pueden realizarla las Administraciones Públicas directamente
+                correct: true
+                explanation: Las Administraciones Públicas son uno de los agentes que realizan las actuaciones.
+              - text: Pueden participar entidades colaboradoras, como organizaciones sin ánimo de lucro o sindicatos
+                correct: true
+                explanation: Las Administraciones también pueden actuar a través de sus entidades colaboradoras.
+              - text: "Consiste en una sola actuación: colocar a la persona en un puesto de trabajo"
+                correct: false
+                explanation: Es un proceso con diversas actuaciones y medidas de carácter social, económico y laboral.
+    - id: is-01/intervencion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 69c9180d52fd096f19a44fc661a98713a469507df9f6c95975f292934fbbd930
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención sociolaboral incluye actuaciones de prevención, antes de que la exclusión social llegue a producirse.
+          correct: true
+          explanation: "Es verdadera: sus actuaciones buscan prevenir y detectar tanto las situaciones como los riesgos de exclusión social."
+    - id: is-01/intervencion-sociolaboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 69c9180d52fd096f19a44fc661a98713a469507df9f6c95975f292934fbbd930
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Frente a la exclusión social, las actuaciones de la intervención sociolaboral buscan {{1}}, detectar, valorar y {{2}} las situaciones o riesgos, además de aplicar medidas que fomenten la inserción.
+          gaps:
+              - prevenir
+              - acreditar
+          distractors:
+              - paliar
+              - derivar
+              - supervisar
+          explanation: Según el material, estas actuaciones se encaminan a prevenir, detectar, valorar y acreditar las situaciones o riesgos de exclusión social. Paliar, derivar y supervisar pueden sonar propias de una intervención social, pero no figuran entre las finalidades que recoge esta definición.

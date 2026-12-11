@@ -1,0 +1,72 @@
+id: is-01/eje-eures
+section: is-01/5.1
+order: 4
+name: Eje EURES
+definition: Eje de EaSI que fortalece EURES, la red europea de movilidad laboral que ofrece información, orientación y servicios de contratación y colocación a empleadores, solicitantes de empleo y ciudadanos que quieran trabajar en otro país de la UE.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 34
+    quote_sha256: 52992c0fc1204899301e7dc41971b8583563c4e3fa8ea2e61c4dd13c07f0c6b9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/eje-eures/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 52992c0fc1204899301e7dc41971b8583563c4e3fa8ea2e61c4dd13c07f0c6b9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A quiénes presta sus servicios la red EURES?
+          options:
+              - text: A empleadores
+                correct: true
+                explanation: Reciben información, orientación y servicios de contratación.
+              - text: A personas solicitantes de empleo
+                correct: true
+                explanation: Son destinatarias de los servicios de información, orientación y colocación.
+              - text: Solo a las autoridades nacionales, para diseñar sus leyes
+                correct: false
+                explanation: Las autoridades pueden participar en el eje, pero los servicios de la red se dirigen a empleadores, solicitantes de empleo y ciudadanos.
+              - text: Únicamente a trabajadores despedidos por grandes empresas
+                correct: false
+                explanation: Está abierta a cualquier ciudadano que quiera aprovechar la libre circulación de trabajadores.
+    - id: is-01/eje-eures/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: bb5174bfd1ae1cce5ad57e9cd78e671191dc3ae1a936e4c3aec824f51d3321e1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El apoyo de EURES a la colocación puede continuar después de que la persona haya sido colocada en el puesto.
+          correct: true
+          explanation: "Es verdadero: cubre todas las fases, desde la preparación previa a la contratación hasta la asistencia posterior a la colocación."
+    - id: is-01/eje-eures/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 34
+          quote_sha256: 52992c0fc1204899301e7dc41971b8583563c4e3fa8ea2e61c4dd13c07f0c6b9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien busca trabajar en otro país de la Unión Europea puede acudir a EURES, una red centrada en la {{1}} laboral que ofrece información, {{2}} y servicios de colocación.
+          gaps:
+              - movilidad
+              - orientación
+          distractors:
+              - protección
+              - microfinanciación
+          explanation: EURES es una red europea de movilidad laboral que proporciona información, orientación y servicios de contratación y colocación.

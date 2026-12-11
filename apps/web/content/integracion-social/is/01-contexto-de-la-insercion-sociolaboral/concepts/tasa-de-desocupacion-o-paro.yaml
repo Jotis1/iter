@@ -1,0 +1,68 @@
+id: is-01/tasa-de-desocupacion-o-paro
+section: is-01/3.3
+order: 4
+name: Tasa de desocupación o paro
+definition: Porcentaje de personas que están en edad de trabajar pero se encuentran en situación de desempleo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 9abdd6ed742d227e311b24399d1cd0bdf037b03131c06601d032c64fca38b3d0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/tasa-de-desocupacion-o-paro/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9abdd6ed742d227e311b24399d1cd0bdf037b03131c06601d032c64fca38b3d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un técnico de inserción quiere saber qué porcentaje de personas en edad de trabajar está sin empleo. ¿Qué indicador debe consultar?
+          options:
+              - text: La tasa de desocupación o paro
+                correct: true
+                explanation: Mide el porcentaje de personas en edad de trabajar que se encuentran en situación de desempleo.
+              - text: La tasa de actividad
+                correct: false
+                explanation: Reúne a quienes trabajan y a quienes buscan trabajo, por lo que no aísla el desempleo.
+              - text: La tasa de ocupación
+                correct: false
+                explanation: Se refiere a las personas ocupadas, es decir, a las que sí tienen un empleo.
+    - id: is-01/tasa-de-desocupacion-o-paro/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9abdd6ed742d227e311b24399d1cd0bdf037b03131c06601d032c64fca38b3d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La tasa de paro se centra en las personas que, estando en edad de trabajar, se encuentran desempleadas.
+          correct: true
+          explanation: "Es verdadera: es el porcentaje de personas en edad de trabajar que están en situación de desempleo."
+    - id: is-01/tasa-de-desocupacion-o-paro/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9abdd6ed742d227e311b24399d1cd0bdf037b03131c06601d032c64fca38b3d0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un informe quiere mostrar qué porcentaje de las personas en edad de trabajar se encuentra en situación de desempleo. El indicador que debe utilizar es la tasa de {{1}}.
+          gaps:
+              - desocupación
+          distractors:
+              - actividad
+              - ocupación
+          explanation: La tasa de desocupación, o de paro, es el porcentaje de personas en edad de trabajar que se encuentran en situación de desempleo. La tasa de actividad se refiere a la población que está trabajando o buscando trabajo, y la tasa de ocupación, a las personas que desarrollan un empleo.

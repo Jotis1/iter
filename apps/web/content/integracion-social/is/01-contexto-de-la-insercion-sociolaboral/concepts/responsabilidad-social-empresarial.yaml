@@ -1,0 +1,73 @@
+id: is-01/responsabilidad-social-empresarial
+section: is-01/4
+order: 1
+name: Responsabilidad social empresarial
+definition: Compromiso de las empresas de considerar las repercusiones que sus actuaciones tienen sobre la sociedad y de contribuir a una sociedad mejor y a un medio ambiente más sostenible.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: f483db005a2e1d391ca7ec8d337b3d00355c1831b9d5e18575aa1066179637c7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/responsabilidad-social-empresarial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: f483db005a2e1d391ca7ec8d337b3d00355c1831b9d5e18575aa1066179637c7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué describe mejor la responsabilidad social empresarial?
+          options:
+              - text: El compromiso de la empresa de considerar el impacto de sus actuaciones y contribuir a una sociedad mejor y más sostenible
+                correct: true
+                explanation: "Correcto: recoge las repercusiones sobre la sociedad y la contribución a la mejora social y ambiental."
+              - text: El cumplimiento estricto de las obligaciones que la ley impone a la empresa, sin ir más allá
+                correct: false
+                explanation: "Incorrecto: la responsabilidad social supera el mero cumplimiento de la legislación."
+              - text: Un programa público que obliga a las empresas a financiar los servicios de empleo
+                correct: false
+                explanation: "Incorrecto: se trata de un compromiso de las propias empresas, generalmente voluntario."
+              - text: La estrategia de una empresa para aumentar beneficios sin atender a sus efectos sociales
+                correct: false
+                explanation: "Incorrecto: su base es precisamente tener en cuenta las repercusiones sobre la sociedad."
+    - id: is-01/responsabilidad-social-empresarial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: f483db005a2e1d391ca7ec8d337b3d00355c1831b9d5e18575aa1066179637c7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La responsabilidad social empresarial se ocupa de las repercusiones sobre las personas, pero deja fuera las cuestiones medioambientales.
+          correct: false
+          explanation: "Es falso: también busca contribuir a un medio ambiente más sostenible."
+    - id: is-01/responsabilidad-social-empresarial/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: f483db005a2e1d391ca7ec8d337b3d00355c1831b9d5e18575aa1066179637c7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Mediante la responsabilidad social, la empresa asume un {{1}}: atender a los efectos de lo que hace y colaborar para lograr un medio ambiente más {{2}}."
+          gaps:
+              - compromiso
+              - sostenible
+          distractors:
+              - trámite
+              - requisito
+              - rentable
+          explanation: La responsabilidad social se define como un compromiso de las empresas, orientado a una sociedad mejor y a un medio ambiente más sostenible.

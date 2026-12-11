@@ -1,0 +1,75 @@
+id: is-01/oferta-y-demanda-de-trabajo
+section: is-01/3
+order: 2
+name: Oferta y demanda de trabajo
+definition: Son las dos variables del mercado laboral. La oferta es el conjunto de trabajadores que ponen sus servicios a disposición de las empresas, y la demanda está compuesta por las empresas o empleadores que compran esos servicios. Su interacción determina los salarios que se pagan en la economía.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: a52e757ac80a1152f200e2c7ebcca13d6b3286ae7846fad59cf766af2bf92b83
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/oferta-y-demanda-de-trabajo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 6eaa6d52cf5824e4673bfc49455127207ad6eff8da42da47ad2a8b0ed4f93ee3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona desempleada pone sus servicios a disposición de las empresas de su municipio. Según los conceptos del mercado laboral, ¿qué afirmaciones son correctas?
+          options:
+              - text: Esa persona forma parte de la oferta de trabajo
+                correct: true
+                explanation: "Es correcto: la oferta la forman los trabajadores que ponen sus servicios a disposición de las empresas."
+              - text: Esa persona forma parte de la demanda de trabajo
+                correct: false
+                explanation: "Es incorrecto: la demanda de trabajo está compuesta por las empresas o empleadores, aunque en el habla común se diga que la persona demanda un puesto."
+              - text: Las empresas que compran esos servicios forman la demanda de trabajo
+                correct: true
+                explanation: "Es correcto: las empresas o empleadores componen la demanda porque compran los servicios de los trabajadores."
+              - text: Las empresas que podrían contratarla forman la oferta de trabajo
+                correct: false
+                explanation: "Es incorrecto: la oferta de trabajo corresponde a los trabajadores, no a las empresas."
+    - id: is-01/oferta-y-demanda-de-trabajo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 6eaa6d52cf5824e4673bfc49455127207ad6eff8da42da47ad2a8b0ed4f93ee3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento del mercado laboral con lo que le corresponde.
+          pairs:
+              - left: Oferta de trabajo
+                right: Conjunto de los trabajadores
+              - left: Demanda de trabajo
+                right: Empresas o empleadores
+              - left: Lo que hacen quienes forman la oferta
+                right: Poner sus servicios a disposición de las empresas
+              - left: Lo que hacen quienes forman la demanda
+                right: Comprar los servicios de los trabajadores
+          explanation: En el mercado laboral, los trabajadores ofrecen sus servicios y las empresas o empleadores los demandan y los compran.
+    - id: is-01/oferta-y-demanda-de-trabajo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: a52e757ac80a1152f200e2c7ebcca13d6b3286ae7846fad59cf766af2bf92b83
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los salarios que se pagan en la economía dependen de la interacción entre la oferta y la demanda de trabajo.
+          correct: true
+          explanation: "Es verdadero: la interacción entre estas dos variables, la oferta y la demanda, determina los salarios."

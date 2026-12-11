@@ -1,0 +1,76 @@
+id: is-01/formacion-en-tecnicas-de-busqueda-de-empleo
+section: is-01/8.3
+order: 4
+name: Formación en técnicas de búsqueda de empleo
+definition: "Formación que imparte el insertor/a, habitualmente en grupo, en módulos de cursos y en seminarios para quienes siguen un itinerario sin estar en un programa formativo. Entre sus contenidos se citan cuatro: dónde encontrar trabajo, cómo hacer un currículum, la carta de presentación y la preparación de la entrevista."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 64
+    quote_sha256: 11f8140b823c7f9f62563ee12c6f7c0f7edc2c31945364ec7f4f23bf4dbd9584
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/formacion-en-tecnicas-de-busqueda-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 11f8140b823c7f9f62563ee12c6f7c0f7edc2c31945364ec7f4f23bf4dbd9584
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos contenidos son propios de la formación en técnicas de búsqueda de empleo que imparte el insertor/a?
+          options:
+              - text: La elaboración de la carta de presentación
+                correct: true
+                explanation: Es uno de los contenidos citados sobre búsqueda de empleo.
+              - text: El manejo de las herramientas propias de un oficio concreto
+                correct: false
+                explanation: Es un contenido de especialidad, no una técnica de búsqueda de empleo.
+              - text: La preparación de la entrevista de trabajo
+                correct: true
+                explanation: Preparar la entrevista figura entre las técnicas de búsqueda de empleo.
+              - text: El cálculo de las tasas de actividad y de paro
+                correct: false
+                explanation: Son indicadores del mercado de trabajo, no técnicas de búsqueda de empleo.
+              - text: Dónde encontrar trabajo
+                correct: true
+                explanation: Conocer dónde encontrar trabajo es parte de esta formación.
+    - id: is-01/formacion-en-tecnicas-de-busqueda-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 6aeae885da053d06429ac75f481a282f327a598de7896c360cadc9dc2a7a8f71
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona que sigue un itinerario individualizado de inserción, aunque no esté inscrita en un programa formativo, también recibe sesiones sobre cómo buscar empleo.
+          correct: true
+          explanation: "Es verdadero: el insertor/a también forma en técnicas de búsqueda de empleo a quienes están en un itinerario sin cursar un programa formativo."
+    - id: is-01/formacion-en-tecnicas-de-busqueda-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: ae25d96d8684fb5543c2f56ea6744a77f39ed2e6210b27edb3ba4e248c09b8f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los seminarios sobre canales e instrumentos para buscar empleo tienen formato {{1}} y llegan también a personas sin curso que siguen un {{2}} individualizado de inserción.
+          gaps:
+              - grupal
+              - itinerario
+          distractors:
+              - virtual
+              - contrato
+              - convenio
+          explanation: El insertor/a imparte seminarios grupales también a quienes participan en un itinerario individualizado sin estar inscritos en un programa formativo.

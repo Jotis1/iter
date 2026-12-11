@@ -1,0 +1,73 @@
+id: is-01/motivos-y-objetivo-de-la-formacion-continua
+section: is-01/6.2.2.3
+order: 2
+name: Motivos y objetivo de la formación continua
+definition: El progreso tecnológico y los avances en la organización y gestión de las empresas obligan a actualizar conocimientos, por lo que la formación continua tiene como objetivo perfeccionar los conocimientos profesionales o adaptarlos a los constantes cambios.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 05d9b2dfa1f912c4158b9576f0beac7d2b30ef12a3df0ad72321c162c64aef4f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/motivos-y-objetivo-de-la-formacion-continua/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 05d9b2dfa1f912c4158b9576f0beac7d2b30ef12a3df0ad72321c162c64aef4f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué factores hacen necesario que las personas en activo actualicen sus conocimientos mediante la formación continua?
+          options:
+              - text: La evolución de la tecnología
+                correct: true
+                explanation: El progreso tecnológico es uno de los factores que obligan a actualizar los conocimientos.
+              - text: Los cambios en la forma de organizar y gestionar las empresas
+                correct: true
+                explanation: El adelanto en la organización y la gestión empresarial, junto con la tecnología, obliga a mantenerse al día.
+              - text: La pérdida de validez oficial de los títulos anteriores cuando surgen titulaciones nuevas
+                correct: false
+                explanation: El material indica que las nuevas titulaciones abren oportunidades de empleo, no que anulen los títulos anteriores.
+              - text: La necesidad de dar una primera cualificación a quienes buscan su primer empleo
+                correct: false
+                explanation: La formación continua, o de reciclaje, se dirige a trabajadores en activo para perfeccionar o adaptar sus conocimientos.
+    - id: is-01/motivos-y-objetivo-de-la-formacion-continua/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: dd387bc1f2ec81d98002467601df6963959c8a51f9e004c3b7b6356fe3aba5f6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de formación continua buscan perfeccionar los conocimientos profesionales de quienes trabajan o adaptarlos a los cambios constantes.
+          correct: true
+          explanation: "Es verdadera: ese es el objetivo con el que se desarrollan estos programas para las personas en activo."
+    - id: is-01/motivos-y-objetivo-de-la-formacion-continua/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 05d9b2dfa1f912c4158b9576f0beac7d2b30ef12a3df0ad72321c162c64aef4f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La formación continua responde a los avances en la {{1}} y en la gestión de las empresas, y busca la {{2}} de los conocimientos de quienes ya están trabajando.
+          gaps:
+              - tecnología
+              - actualización
+          distractors:
+              - legislación
+              - acreditación
+              - convalidación
+          explanation: El progreso tecnológico, organizativo y de gestión obliga a la actualización de los conocimientos, para que las personas en activo estén al día, se adapten a los cambios y progresen en su ocupación. El material no presenta la acreditación ni la convalidación como finalidad de esta formación.

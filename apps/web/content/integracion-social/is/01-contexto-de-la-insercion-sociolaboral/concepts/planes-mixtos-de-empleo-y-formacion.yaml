@@ -1,0 +1,73 @@
+id: is-01/planes-mixtos-de-empleo-y-formacion
+section: is-01/6.2.2.2
+order: 2
+name: Planes mixtos de empleo y formación
+definition: Medidas de las políticas activas de empleo que combaten el desempleo combinando formación profesional y práctica laboral, como las Escuelas Taller, las Casas de Oficios y los Talleres de Empleo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 49
+    quote_sha256: b18835fca79c7b901e12b3240d479fb8645c08e108124a2a32d5456c6305db0d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/planes-mixtos-de-empleo-y-formacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 9a8a8326308b36a60be382aaf4c3bb1392f6158fe7c07290da092b983741dd72
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué entidades pueden promover una Escuela Taller, una Casa de Oficios o un Taller de Empleo?
+          options:
+              - text: Entidades Locales con competencias en promoción de empleo
+                correct: true
+                explanation: Los entes públicos locales con competencias en promoción de empleo figuran entre los posibles promotores.
+              - text: Fundaciones y asociaciones sin ánimo de lucro
+                correct: true
+                explanation: Las asociaciones, fundaciones y otras entidades sin ánimo de lucro pueden promoverlos.
+              - text: Organismos autónomos de la Administración General del Estado con competencias en promoción de empleo
+                correct: true
+                explanation: Los organismos autónomos y entes públicos estatales con esas competencias pueden ser promotores.
+              - text: Cualquier empresa privada con ánimo de lucro
+                correct: false
+                explanation: Entre los promotores solo figuran entes públicos y entidades sin ánimo de lucro.
+    - id: is-01/planes-mixtos-de-empleo-y-formacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: a2d6824c54239b26bb15e6e89e0a2b0082f141431860468e2e73ddfd4c6ed2be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En las Escuelas Taller, Casas de Oficios y Talleres de Empleo, la práctica profesional se realiza mediante trabajo en obra real.
+          correct: true
+          explanation: Son centros de trabajo y formación en los que la formación ocupacional se alterna con la práctica profesional en obra real.
+    - id: is-01/planes-mixtos-de-empleo-y-formacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: b18835fca79c7b901e12b3240d479fb8645c08e108124a2a32d5456c6305db0d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los planes mixtos pertenecen a las políticas {{1}} de empleo y unen el aprendizaje de una profesión con la {{2}} laboral.
+          gaps:
+              - activas
+              - práctica
+          distractors:
+              - pasivas
+              - prestación
+              - intermediación
+          explanation: Forman parte de las políticas activas de empleo y actúan mediante formación profesional y práctica laboral.

@@ -1,0 +1,74 @@
+id: is-01/estrategia-contra-la-pobreza-y-la-exclusion-social-2019-2023
+section: is-01/2.2
+order: 6
+name: Estrategia contra la pobreza y la exclusión social 2019-2023
+definition: Estrategia nacional cuyo objetivo 2.2, sobre formación y empleo, incluye entre sus líneas de actuación potenciar las políticas activas para las personas desempleadas y con mayor riesgo de exclusión laboral.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 00be8e7da444ea26b64c801bcbbb16cb9464473408c07f72382ca2131a470235
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/estrategia-contra-la-pobreza-y-la-exclusion-social-2019-2023/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 231ee6da73ec8cb3b93e59edf1b237a5d0b2a9ca34563a410a8d1c146b6af3b6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Estrategia Nacional de Prevención y Lucha contra la Pobreza y la Exclusión Social 2019-2023 considera la situación del empleo un factor clave para prevenir la pobreza y la exclusión.
+          correct: true
+          explanation: Su diagnóstico sitúa el empleo entre los factores clave de prevención, ya que las rentas del trabajo son la principal fuente de ingresos de las familias.
+    - id: is-01/estrategia-contra-la-pobreza-y-la-exclusion-social-2019-2023/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 96e7b3542957aebdcab7fae215a6dcc8c924cf11e8f60679ff71d69b7653b41d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Sobre la calidad y la igualdad en el trabajo, ¿qué propone la Estrategia contra la pobreza y la exclusión social 2019-2023?
+          options:
+              - text: Impulsar la figura del falso autónomo para facilitar la contratación
+                correct: false
+                explanation: La Estrategia propone medidas contra los falsos autónomos.
+              - text: Establecer medidas contra el empleo precario
+                correct: true
+                explanation: Es una de sus líneas de actuación.
+              - text: Prevenir toda forma de discriminación en el ámbito laboral
+                correct: true
+                explanation: Incluye la discriminación por edad, sexo, discapacidad, origen étnico o religión, entre otros motivos.
+              - text: Limitar la prevención de la discriminación a los motivos de edad
+                correct: false
+                explanation: Abarca toda forma de discriminación, no solo la de edad.
+    - id: is-01/estrategia-contra-la-pobreza-y-la-exclusion-social-2019-2023/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 4713edb0c61c1782d3ae9166163b204f1df274dacbcd5f13d0063fa02beace15
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para favorecer la formación y el empleo, la Estrategia contra la pobreza y la exclusión social 2019-2023 propone perfeccionar los mecanismos de {{1}} laboral, ofrecer una atención {{2}} y mejorar el modelo de colaboración {{3}}.
+          gaps:
+              - intermediación
+              - individualizada
+              - público-privada
+          distractors:
+              - protección
+              - grupal
+              - interadministrativa
+          explanation: Una de las líneas de actuación de la Estrategia pide mejorar los mecanismos de intermediación del empleo, la atención individualizada y el modelo de colaboración público-privada, además de los servicios públicos de empleo.

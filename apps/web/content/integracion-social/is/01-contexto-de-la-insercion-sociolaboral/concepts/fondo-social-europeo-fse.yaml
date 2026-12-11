@@ -1,0 +1,73 @@
+id: is-01/fondo-social-europeo-fse
+section: is-01/5
+order: 1
+name: Fondo Social Europeo (FSE)
+definition: Antiguo Fondo Estructural de la Unión Europea, creado para reducir las diferencias en el nivel de vida entre regiones y Estados miembros y promover la cohesión social y económica, con el fomento del empleo como objetivo fundamental.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 31
+    quote_sha256: a238a9cb489cd08b580b230b567ecca017f15b736c868734059c9e7b54156678
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/fondo-social-europeo-fse/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: a238a9cb489cd08b580b230b567ecca017f15b736c868734059c9e7b54156678
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál era el objetivo fundamental del antiguo Fondo Social Europeo (FSE)?
+          options:
+              - text: Fomentar el empleo en la Unión Europea
+                correct: true
+                explanation: Era su objetivo fundamental, junto con ayudar a mejorar la preparación de las empresas y de la población activa.
+              - text: Reforzar sobre todo a las economías más desarrolladas de la Unión
+                correct: false
+                explanation: Sus fondos se dirigían fundamentalmente a los Estados con menor desarrollo económico.
+              - text: Modernizar la producción del sector agrario europeo
+                correct: false
+                explanation: El FSE se orientaba al empleo y a la cohesión, no a la modernización agraria.
+              - text: Frenar la globalización para proteger el mercado europeo
+                correct: false
+                explanation: No pretendía frenarla, sino preparar a las empresas y a la población activa para afrontar sus desafíos.
+    - id: is-01/fondo-social-europeo-fse/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 5a36f1f472e767582b111ea755d4380ea712ec27ba825d710e495362975ddcab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Fondo Social Europeo se creó al margen de los Fondos Estructurales de la Unión Europea y sin relación con las diferencias entre regiones.
+          correct: false
+          explanation: El FSE era uno de los Fondos Estructurales y se creó precisamente para reducir las diferencias en el nivel de vida entre regiones y Estados miembros.
+    - id: is-01/fondo-social-europeo-fse/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 5d8be043a0c7d5facf3625a04aaf9bed062fadb90a8fe2f3b5ce5cb2f1b2eae7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Con el FSE se pretendía acortar las distancias en el {{1}} de los distintos territorios europeos y favorecer así la {{2}} social y económica.
+          gaps:
+              - nivel de vida
+              - cohesión
+          distractors:
+              - nivel de precios
+              - competencia
+              - autonomía
+          explanation: El FSE se creó para reducir las diferencias en el nivel de vida y, por tanto, para promover la cohesión social y económica.

@@ -1,0 +1,73 @@
+id: is-01/prejuicios-y-labor-del-insertor-sociolaboral
+section: is-01/1.2
+order: 4
+name: Prejuicios y labor del insertor sociolaboral
+definition: Los prejuicios hacia determinados grupos son un elemento fundamental del fracaso de la inserción. El insertor sociolaboral debe cambiar las actitudes del empresariado para que la valía, capacidades y habilidades de la persona prevalezcan sobre los estereotipos negativos.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 2622961bc5b1da39b6a91ada064531b8e3eda8c872c696357a23b6834941e62a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/prejuicios-y-labor-del-insertor-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 2622961bc5b1da39b6a91ada064531b8e3eda8c872c696357a23b6834941e62a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una empresa descarta a una candidata por ideas preconcebidas sobre el grupo al que pertenece. ¿Qué actuación corresponde al insertor sociolaboral?
+          options:
+              - text: Trabajar para cambiar esa actitud, destacando las capacidades y habilidades de la candidata
+                correct: true
+                explanation: Su labor es lograr que la valía de la persona prevalezca sobre los estereotipos negativos.
+              - text: Dejar de proponer a esa empresa personas de ese grupo
+                correct: false
+                explanation: Así se mantendría el prejuicio, cuando la labor del insertor es cambiar la actitud del empresariado.
+              - text: Aconsejar a la candidata que busque solo empleos habituales en su grupo
+                correct: false
+                explanation: Esto reforzaría los estereotipos que condicionan el acceso al trabajo.
+              - text: Aceptar la decisión sin intervenir, porque las actitudes de la empresa quedan fuera de su labor
+                correct: false
+                explanation: Cambiar las actitudes de empresarios y empresarias forma parte de su labor.
+    - id: is-01/prejuicios-y-labor-del-insertor-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 0f02b73c8deb610879e473506b9360adaf4f40bbb98569a1953d0da6db2b98f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los prejuicios hacia determinados grupos son uno de los elementos fundamentales que hacen fracasar la inserción.
+          correct: true
+          explanation: Algunos estudios sobre personas con dificultades de acceso al mercado laboral lo han puesto de manifiesto.
+    - id: is-01/prejuicios-y-labor-del-insertor-sociolaboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 2622961bc5b1da39b6a91ada064531b8e3eda8c872c696357a23b6834941e62a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ante las empresas, el insertor busca que pese más la {{1}} de cada persona que los {{2}} negativos asociados al grupo del que forma parte.
+          gaps:
+              - valía
+              - estereotipos
+          distractors:
+              - edad
+              - informes
+              - nacionalidad
+          explanation: La valía de la persona, con sus capacidades y habilidades, debe prevalecer sobre los estereotipos negativos.

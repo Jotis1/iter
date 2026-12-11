@@ -1,0 +1,73 @@
+id: is-01/medidas-de-las-politicas-activas-ante-las-dificultades-del-mercado
+section: is-01/3.1
+order: 6
+name: Medidas de las políticas activas ante las dificultades del mercado
+definition: "Para reducir las dificultades del mercado laboral, las políticas activas deben orientar sus medidas a tres líneas: mejorar la orientación e intermediación laboral, mejorar la formación ajustándola al mercado y ayudar a las empresas a mejorar sus sistemas de producción."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 922623ee276bca8b6aa093b9775dfb688be472c6e78d5b1f072d3b316d96286b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/medidas-de-las-politicas-activas-ante-las-dificultades-del-mercado/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: c45130eb55e5701fa1e5e8821e15ab54b68f11d99113cd612f849a297b203273
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento sobre el que actúan las políticas activas con lo que se pretende lograr en cada caso.
+          pairs:
+              - left: La persona desempleada
+                right: Que quede conectada con las empresas
+              - left: La formación que se ofrece
+                right: Que responda a las necesidades del mercado laboral
+              - left: Las ayudas a las empresas
+                right: Que estas puedan mejorar sus sistemas de producción
+          explanation: Para reducir las dificultades del mercado laboral, las medidas buscan conectar a la persona desempleada con las empresas mediante la orientación e intermediación, ajustar la formación a lo que se necesita y ayudar a las empresas a mejorar su producción.
+    - id: is-01/medidas-de-las-politicas-activas-ante-las-dificultades-del-mercado/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 922623ee276bca8b6aa093b9775dfb688be472c6e78d5b1f072d3b316d96286b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué actuaciones forman parte de las medidas que deben impulsar las políticas activas para reducir las dificultades del mercado laboral?
+          options:
+              - text: Mejorar los servicios de orientación que conectan a las personas desempleadas con las empresas
+                correct: true
+                explanation: Una de las medidas es mejorar los sistemas de orientación e intermediación laboral, que conectan al desempleado con las empresas.
+              - text: Adaptar la oferta formativa a lo que requiere actualmente el mercado de trabajo
+                correct: true
+                explanation: La formación que se ofrece debe mejorar y ajustarse a las necesidades que presenta el mercado laboral.
+              - text: Ampliar la cuantía y la duración de las prestaciones económicas por desempleo
+                correct: false
+                explanation: Las prestaciones por desempleo son protección económica, propia de las políticas pasivas, y no una de las medidas activas señaladas.
+              - text: Dirigir la formación de las personas desempleadas hacia los puestos tradicionales de baja cualificación
+                correct: false
+                explanation: La formación debe responder a las necesidades del mercado, y esos puestos se están reduciendo por el desarrollo tecnológico y la mecanización.
+    - id: is-01/medidas-de-las-politicas-activas-ante-las-dificultades-del-mercado/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 2575e02560318c889bf0a3a083c1219c36e5533c5c0592c766d24e7fd568e695
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Entre las medidas para afrontar las dificultades del mercado laboral está ayudar a las empresas a mejorar sus sistemas de producción.
+          correct: true
+          explanation: "Es verdadero: se plantea ofrecer ayudas a las empresas para permitir un desarrollo industrial que inicie un cambio estructural."

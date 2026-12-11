@@ -1,0 +1,73 @@
+id: is-01/principios-de-las-politicas-activas-de-empleo
+section: is-01/2.2
+order: 5
+name: Principios de las políticas activas de empleo
+definition: "Entre los principios de las políticas activas de empleo se destacan cuatro: tratamiento individualizado y especializado a personas desempleadas y ocupadas, respuesta a las necesidades de las empresas, fomento del autoempleo y la iniciativa emprendedora, e igualdad de oportunidades y no discriminación en el acceso al empleo."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 57f1a2f098866c27045f53d9d53447f8565352affa952c580f97c7037098f1c2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/principios-de-las-politicas-activas-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 8dbc05f33e748487511f2011df4dbefa68de372ebf115e0aa62952125e707614
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes ideas son principios de las políticas activas de empleo?
+          options:
+              - text: Aplicar un trato uniforme a todas las personas, sin especialización
+                correct: false
+                explanation: El principio es el tratamiento individualizado y especializado.
+              - text: Responder a las necesidades de las empresas en capital humano, empleo y formación
+                correct: true
+                explanation: Es uno de los principios que se enumeran.
+              - text: Fomentar el autoempleo y la iniciativa emprendedora
+                correct: true
+                explanation: Figura entre los principios de las políticas activas.
+              - text: Priorizar el pago de prestaciones sobre la mejora de la empleabilidad
+                correct: false
+                explanation: Las políticas activas buscan mejorar la empleabilidad, y el pago de prestaciones no aparece entre sus principios.
+    - id: is-01/principios-de-las-politicas-activas-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: bb6d478aecd9802bd250664fc0c866fa664abc520f557b8ad5d3ec6eeec4467a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las políticas activas impulsan el {{1}} y las ganas de emprender, y defienden la {{2}} para que nadie sufra discriminación al acceder a un empleo.
+          gaps:
+              - autoempleo
+              - igualdad de oportunidades
+          distractors:
+              - subsidio
+              - antigüedad
+              - reserva de plazas
+          explanation: Dos de sus principios son el fomento del autoempleo y la iniciativa emprendedora, y la igualdad de oportunidades y no discriminación.
+    - id: is-01/principios-de-las-politicas-activas-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 57f1a2f098866c27045f53d9d53447f8565352affa952c580f97c7037098f1c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El tratamiento individualizado de las políticas activas de empleo se dirige solo a personas desempleadas y deja fuera a quienes ya trabajan.
+          correct: false
+          explanation: También alcanza a las personas ocupadas, para contribuir a la calidad y al mantenimiento de su empleo.

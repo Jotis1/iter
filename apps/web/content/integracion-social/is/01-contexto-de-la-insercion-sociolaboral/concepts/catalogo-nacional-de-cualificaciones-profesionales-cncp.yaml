@@ -1,0 +1,73 @@
+id: is-01/catalogo-nacional-de-cualificaciones-profesionales-cncp
+section: is-01/6.2.2
+order: 3
+name: Catálogo Nacional de Cualificaciones Profesionales (CNCP)
+definition: Instrumento del Sistema Nacional de Cualificaciones y Formación Profesional que ordena las cualificaciones susceptibles de reconocimiento y acreditación, identificadas en el sistema productivo según las competencias apropiadas para el ejercicio profesional. El INCUAL se encarga de definirlo, elaborarlo y mantenerlo actualizado.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 45
+    quote_sha256: f93b3d82e545d3a872578928091f688a500fb8617d08fbcf470d80ceb9f26a0a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/catalogo-nacional-de-cualificaciones-profesionales-cncp/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: f93b3d82e545d3a872578928091f688a500fb8617d08fbcf470d80ceb9f26a0a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones sobre el Catálogo Nacional de Cualificaciones Profesionales son correctas?
+          options:
+              - text: Es un instrumento del Sistema Nacional de Cualificaciones y Formación Profesional
+                correct: true
+                explanation: El Catálogo forma parte de ese sistema como instrumento de ordenación.
+              - text: Ordena las cualificaciones que se pueden reconocer y acreditar
+                correct: true
+                explanation: "Esa es su función: ordenar las cualificaciones susceptibles de reconocimiento y acreditación."
+              - text: Es el organismo encargado de elaborar y actualizar las cualificaciones
+                correct: false
+                explanation: "El Catálogo es un instrumento, no un organismo: de elaborarlo y actualizarlo se encarga el INCUAL."
+              - text: Recoge las ofertas de empleo disponibles en cada Comunidad Autónoma
+                correct: false
+                explanation: El Catálogo ordena cualificaciones profesionales, no ofertas de empleo.
+    - id: is-01/catalogo-nacional-de-cualificaciones-profesionales-cncp/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 95ab059cbeb4f372342c5a58d2fd8d9560e667a70402e554ce7531cf85084e1a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Instituto Nacional de las Cualificaciones (INCUAL) tiene entre sus funciones mantener actualizado el Catálogo Nacional de Cualificaciones Profesionales.
+          correct: true
+          explanation: "Es verdadera: al INCUAL le corresponde, entre otras funciones, definir, elaborar y mantener actualizado el Catálogo."
+    - id: is-01/catalogo-nacional-de-cualificaciones-profesionales-cncp/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: f93b3d82e545d3a872578928091f688a500fb8617d08fbcf470d80ceb9f26a0a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las cualificaciones que ordena el Catálogo se identifican en el sistema {{1}}, atendiendo a las {{2}} adecuadas para ejercer una profesión.
+          gaps:
+              - productivo
+              - competencias
+          distractors:
+              - sanitario
+              - prestaciones
+              - bonificaciones
+          explanation: El Catálogo toma como referencia las cualificaciones identificadas en el sistema productivo en función de las competencias profesionales.

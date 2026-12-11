@@ -1,0 +1,72 @@
+id: is-01/relacion-entre-insercion-laboral-e-insercion-sociolaboral
+section: is-01/1.1
+order: 2
+name: Relación entre inserción laboral e inserción sociolaboral
+definition: "La inserción sociolaboral es un concepto más amplio que la inserción laboral: la inserción laboral es necesaria y forma parte de la sociolaboral, que además atiende de forma global otras necesidades de la persona."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: a66fc5751f7c31c9ac6d697b98c8c130facfa386a0e7f010584f12d9d4bf0899
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/relacion-entre-insercion-laboral-e-insercion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a66fc5751f7c31c9ac6d697b98c8c130facfa386a0e7f010584f12d9d4bf0899
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué relación hay entre la inserción laboral y la inserción sociolaboral?
+          options:
+              - text: La inserción laboral forma parte de la inserción sociolaboral, que es más amplia
+                correct: true
+                explanation: La sociolaboral requiere la inserción laboral y además interviene en otras necesidades de la persona.
+              - text: Son dos nombres para un mismo concepto
+                correct: false
+                explanation: "No son sinónimos: la inserción sociolaboral es un concepto más amplio."
+              - text: La inserción sociolaboral es una de las fases de la inserción laboral
+                correct: false
+                explanation: "La relación es la inversa: la laboral está incluida en la sociolaboral."
+              - text: Son procesos independientes, de modo que la sociolaboral no necesita la laboral
+                correct: false
+                explanation: Para conseguir los fines de la inserción sociolaboral se requiere la inserción laboral.
+    - id: is-01/relacion-entre-insercion-laboral-e-insercion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a66fc5751f7c31c9ac6d697b98c8c130facfa386a0e7f010584f12d9d4bf0899
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La inserción laboral es necesaria para la inserción sociolaboral, aunque la intervención no se limita a ese ámbito.
+          correct: true
+          explanation: "Es verdadera: se requiere la inserción laboral, pero también se interviene en las demás necesidades de la persona."
+    - id: is-01/relacion-entre-insercion-laboral-e-insercion-sociolaboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a66fc5751f7c31c9ac6d697b98c8c130facfa386a0e7f010584f12d9d4bf0899
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una actuación centrada únicamente en que la persona consiga un empleo trabaja la inserción {{1}}. Si además atiende de forma global otras necesidades, como la vivienda, la formación o las habilidades sociales, trabaja la inserción {{2}}, que es más amplia e incluye a la anterior.
+          gaps:
+              - laboral
+              - sociolaboral
+          distractors:
+              - formativa
+              - socioeducativa
+          explanation: La inserción laboral se refiere al área del empleo. La inserción sociolaboral requiere de ella, pero además interviene de manera global en las distintas necesidades de la persona, por lo que es un concepto más amplio.

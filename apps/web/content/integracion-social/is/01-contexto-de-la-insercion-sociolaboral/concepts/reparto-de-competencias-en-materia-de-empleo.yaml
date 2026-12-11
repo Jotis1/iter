@@ -1,0 +1,73 @@
+id: is-01/reparto-de-competencias-en-materia-de-empleo
+section: is-01/6
+order: 2
+name: Reparto de competencias en materia de empleo
+definition: Las comunidades autónomas asumen la intermediación laboral y las políticas activas de empleo, excepto en Ceuta y Melilla, donde las gestiona el SEPE. La tramitación, gestión y resolución de las prestaciones económicas sigue siendo competencia del SEPE.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 37
+    quote_sha256: 848a53692ee5e6ef403ac2d2979b0d616b1d87bb0754be361b3073c552fbf9e3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/reparto-de-competencias-en-materia-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 9acfebabbedd395c7bef86560a46dfd3ad9733b87b3f8379d3c3a9762329026c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona desempleada que vive en Andalucía quiere tramitar su prestación por desempleo. ¿Qué organismo es competente para gestionarla y resolverla?
+          options:
+              - text: El Servicio Andaluz de Empleo
+                correct: false
+                explanation: El servicio autonómico asume la intermediación y las políticas activas, pero no las prestaciones económicas.
+              - text: El Servicio Público de Empleo Estatal
+                correct: true
+                explanation: Las prestaciones económicas siguen siendo competencia del SEPE.
+              - text: El Ayuntamiento de su municipio
+                correct: false
+                explanation: La competencia sobre estas prestaciones no es municipal, sino del SEPE.
+              - text: Una agencia de colocación autorizada
+                correct: false
+                explanation: Las agencias de colocación realizan intermediación laboral, no resuelven prestaciones.
+    - id: is-01/reparto-de-competencias-en-materia-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 2b0e74a24bc6faa9b501f0b281dc32358dbc7bd04a58216b1d98699669cde571
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En Ceuta y Melilla, el Servicio Público de Empleo Estatal gestiona tanto la intermediación laboral como las prestaciones económicas.
+          correct: true
+          explanation: En estas dos ciudades autónomas, la intermediación, la formación y las prestaciones económicas dependen del SEPE.
+    - id: is-01/reparto-de-competencias-en-materia-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 848a53692ee5e6ef403ac2d2979b0d616b1d87bb0754be361b3073c552fbf9e3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Como regla general, la intermediación laboral está en manos de las {{1}}. La excepción son Ceuta y Melilla, donde se encarga de ella el {{2}}.
+          gaps:
+              - Comunidades Autónomas
+              - SEPE
+          distractors:
+              - Entidades Locales
+              - Consejo de Ministros
+              - INE
+          explanation: Las comunidades autónomas han asumido la intermediación laboral, salvo en Ceuta y Melilla, que siguen siendo gestionadas por el SEPE.

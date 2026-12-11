@@ -1,0 +1,71 @@
+id: is-01/financiacion-de-los-proyectos-del-fse
+section: is-01/5
+order: 3
+name: Financiación de los proyectos del FSE+
+definition: El FSE+ no financia proyectos directamente desde Bruselas, sino a través de los Estados miembros y las regiones. Cada Estado acuerda con la Comisión Europea programas operativos por 6 años, y el beneficiario diseña un proyecto, solicita financiación y, si se la conceden, lo ejecuta.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 31
+    quote_sha256: e76d067cceb8986601a159bd150ad62ce7684025398381d3b5747e3ee1237248
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/financiacion-de-los-proyectos-del-fse/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: e76d067cceb8986601a159bd150ad62ce7684025398381d3b5747e3ee1237248
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué vía llega la financiación del FSE+ a los proyectos?
+          options:
+              - text: Se canaliza a través de los Estados miembros y las regiones
+                correct: true
+                explanation: "El fondo no financia directamente: el dinero pasa por los Estados miembros y las regiones."
+              - text: La entrega Bruselas directamente a cada entidad que presenta un proyecto
+                correct: false
+                explanation: El FSE+ no financia proyectos directamente desde Bruselas.
+              - text: Cada ONG acuerda su propio programa operativo con la Comisión Europea
+                correct: false
+                explanation: Los programas operativos los acuerda cada Estado miembro con la Comisión Europea.
+              - text: Se reparte en pagos directos a las personas participantes para que elijan proyecto
+                correct: false
+                explanation: Es el beneficiario quien diseña el proyecto y solicita la financiación; las personas participan en él.
+    - id: is-01/financiacion-de-los-proyectos-del-fse/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 558f35d2c47a8d35c798bcc110981c163294e70bb6b405975bfb5cf143079fe8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los pasos que sigue un beneficiario para sacar adelante un proyecto con financiación del FSE+.
+          items:
+              - Diseñar el proyecto
+              - Solicitar la financiación
+              - Obtener la concesión de la ayuda
+              - Llevar el proyecto a la práctica
+          explanation: Primero se diseña el proyecto, después se pide la financiación y, solo si se concede, se pone en práctica.
+    - id: is-01/financiacion-de-los-proyectos-del-fse/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 7d62a77f13745c8ad271cb67eb1be057585cdc7a138e1b9297a4d99852b36c3d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el FSE+, la Comisión Europea fija por sí sola los programas operativos de cada país, sin acordarlos con el Estado miembro.
+          correct: false
+          explanation: Cada Estado miembro acuerda, juntamente con la Comisión Europea, uno o más programas operativos.

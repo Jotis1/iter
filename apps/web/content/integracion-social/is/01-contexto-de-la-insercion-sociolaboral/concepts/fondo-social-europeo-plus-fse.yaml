@@ -1,0 +1,74 @@
+id: is-01/fondo-social-europeo-plus-fse
+section: is-01/5
+order: 2
+name: Fondo Social Europeo Plus (FSE+)
+definition: Principal instrumento de la Unión Europea para invertir en las personas. Heredero del FSE, cuenta con casi 99 300 millones de euros para 2021-2027, contribuye a las políticas de empleo, sociales, educativas y de competencias, y apoya la cohesión y la recuperación tras la pandemia.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 31
+    quote_sha256: 91251150b6e12acbae2ee19d7e57c36e0cb6c4f90b8d6641c95ce18c3eaf2ac1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/fondo-social-europeo-plus-fse/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 5cfb778ed1aaf8f17b7837476d83da72a2404a82afda2a6e75b35c0a309e157d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A cuáles de estas políticas de la Unión Europea está llamado a contribuir el Fondo Social Europeo Plus (FSE+)?
+          options:
+              - text: Políticas de empleo, para favorecer la participación de las personas en el mercado laboral
+                correct: true
+                explanation: El empleo es uno de los ámbitos a los que el FSE+ aporta una importante contribución.
+              - text: Políticas de infraestructuras, para comunicar mediante obras las regiones menos desarrolladas
+                correct: false
+                explanation: Aunque el FSE+ busca reducir las disparidades entre regiones, es el instrumento para invertir en las personas, y las infraestructuras no figuran entre sus ámbitos.
+              - text: Políticas sociales, para apoyar la inclusión y hacer frente a las desigualdades
+                correct: true
+                explanation: Las políticas sociales figuran entre las que reciben la contribución del FSE+.
+              - text: Políticas industriales, para renovar la maquinaria y los sistemas de producción de las empresas
+                correct: false
+                explanation: La renovación productiva de las empresas no está entre los ámbitos del FSE+, que se centra en el empleo, lo social, la educación y las competencias.
+              - text: Políticas educativas y de competencias, para que las personas adquieran nuevas aptitudes
+                correct: true
+                explanation: El FSE+ también contribuye a la educación y las competencias, por ejemplo con formación sobre nuevas aptitudes.
+    - id: is-01/fondo-social-europeo-plus-fse/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 34f5e68511a71dde39a62a45aef50447fba1431cb3888e4ee7dc811eb46091b8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El FSE+ tiene un papel destacado en la recuperación social y económica de la Unión Europea frente a los efectos de la pandemia del coronavirus.
+          correct: true
+          explanation: El material presenta al FSE+ como una de las piedras angulares de la recuperación socioeconómica de la UE de la pandemia, y como un instrumento clave para que los Estados miembros afronten sus consecuencias.
+    - id: is-01/fondo-social-europeo-plus-fse/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 91251150b6e12acbae2ee19d7e57c36e0cb6c4f90b8d6641c95ce18c3eaf2ac1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El FSE+ mantiene la ideología del fondo que le precedió y es hoy la principal herramienta con la que la Unión Europea invierte en {{1}}.
+          gaps:
+              - las personas
+          distractors:
+              - las infraestructuras
+              - las grandes empresas
+          explanation: El FSE+ es el principal instrumento de la UE para invertir en las personas.

@@ -1,0 +1,76 @@
+id: is-01/sistema-nacional-de-empleo
+section: is-01/2.2
+order: 3
+name: Sistema Nacional de Empleo
+definition: "Conjunto de estructuras, medidas y acciones para promover y desarrollar la política de empleo, integrado por el SEPE y los servicios de empleo autonómicos. Se coordina principalmente con tres instrumentos: la Estrategia Española de Activación para el Empleo, los Planes Anuales de Política de Empleo y el Sistema de Información de los Servicios Públicos de Empleo."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 020aea26eb95ea54c4054d3690f8c8178c54e66a2f8ac493b6a213d5ec76d92b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/sistema-nacional-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 24a0358cf39fb0da450777debfc0dd9eb140fa36d1f58354bd9b5537ce0f35ec
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son instrumentos de coordinación del Sistema Nacional de Empleo?
+          options:
+              - text: La Estrategia Española de Activación para el Empleo
+                correct: true
+                explanation: Es uno de los instrumentos de coordinación, regulado en el artículo 10.
+              - text: Los Planes Anuales de Política de Empleo
+                correct: true
+                explanation: Figuran entre los instrumentos de coordinación, en el artículo 11.
+              - text: La Estrategia Nacional de Prevención y Lucha contra la Pobreza y la Exclusión Social
+                correct: false
+                explanation: Es una estrategia relacionada con la inserción, pero no se cita como instrumento de coordinación del Sistema.
+              - text: El Sistema de Información de los Servicios Públicos de Empleo
+                correct: true
+                explanation: Es el tercer instrumento de coordinación, regulado en el artículo 12.
+              - text: La Encuesta de Población Activa
+                correct: false
+                explanation: No figura entre los instrumentos de coordinación que señala la ley.
+    - id: is-01/sistema-nacional-de-empleo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 6d4cef35b7c90e07906c3f2f3a4b0f9e353c8b0e39f3a380dd49b6c19d4d5815
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento de la política de empleo con lo que lo caracteriza.
+          pairs:
+              - left: Sistema Nacional de Empleo
+                right: Conjunto de estructuras, medidas y acciones para desarrollar la política de empleo
+              - left: SEPE
+                right: Organismo autónomo estatal que ordena, desarrolla y sigue los programas de empleo
+              - left: Servicios de empleo autonómicos
+                right: Tienen prácticamente transferidas las competencias en políticas activas
+          explanation: El Sistema Nacional de Empleo es el conjunto, y en él participan el SEPE, de ámbito estatal, y los servicios de las comunidades autónomas.
+    - id: is-01/sistema-nacional-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 020aea26eb95ea54c4054d3690f8c8178c54e66a2f8ac493b6a213d5ec76d92b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Sistema Nacional de Empleo está formado exclusivamente por organismos estatales, sin participación de los servicios de empleo autonómicos.
+          correct: false
+          explanation: Lo integran el Servicio Público de Empleo Estatal y los servicios públicos de empleo de las comunidades autónomas.

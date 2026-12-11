@@ -1,0 +1,76 @@
+id: is-01/colectivos-que-pueden-contratar-las-empresas-de-insercion
+section: is-01/6.2.1
+order: 4
+name: Colectivos que pueden contratar las empresas de inserción
+definition: "Personas en exclusión social, desempleadas e inscritas en los Servicios Públicos de Empleo, de cinco colectivos: perceptores de rentas mínimas de inserción o similares; jóvenes mayores de 18 y menores de 30 años procedentes de instituciones de protección de menores; personas con drogodependencia en rehabilitación; internos en tercer grado, liberados condicionales y ex reclusos; y personas de servicios de prevención e inserción social o de alojamiento alternativo autorizado."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 43
+    quote_sha256: 0aa5680476b7114660721c642d3c04b7544b3d1a61434c7d3712f8fa32a70f3f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/colectivos-que-pueden-contratar-las-empresas-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 0aa5680476b7114660721c642d3c04b7544b3d1a61434c7d3712f8fa32a70f3f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Además de pertenecer a uno de los colectivos previstos, ¿qué condiciones debe reunir una persona para que la contrate una empresa de inserción?
+          options:
+              - text: Estar en situación de exclusión social
+                correct: true
+                explanation: Es la condición básica de las personas que contratan estas empresas.
+              - text: Estar desempleada
+                correct: true
+                explanation: Las personas contratadas deben estar desempleadas.
+              - text: Estar inscrita en el Servicio Público de Empleo
+                correct: true
+                explanation: La inscripción como desempleada en los Servicios Públicos de Empleo es un requisito.
+              - text: Tener experiencia previa en una cooperativa
+                correct: false
+                explanation: "No se exige experiencia previa: se atiende a personas con especiales dificultades de integración laboral."
+              - text: Ser mayor de 45 años
+                correct: false
+                explanation: No es un requisito general para contratar en estas empresas.
+    - id: is-01/colectivos-que-pueden-contratar-las-empresas-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 1eb75e05e26b205dfa6f5b75d1547087303d3f092b3517ce986a5748c4ed986b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas que han estado en prisión forman parte de los colectivos a los que puede contratar una empresa de inserción.
+          correct: true
+          explanation: Se incluyen los ex reclusos, los liberados condicionales y los internos cuya situación penitenciaria les permita acceder a un empleo.
+    - id: is-01/colectivos-que-pueden-contratar-las-empresas-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 0bb91439e0e18f392710491ad0c37a4cf0e39fd40e278077516c73d3ff8da0d2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para que una empresa de inserción contrate a un joven que procede de una institución de protección de menores, este debe ser mayor de {{1}} años y menor de {{2}}.
+          gaps:
+              - "18"
+              - "30"
+          distractors:
+              - "16"
+              - "25"
+              - "35"
+          explanation: Según el material, este colectivo abarca a jóvenes mayores de dieciocho años y menores de treinta que proceden de Instituciones de Protección de Menores.

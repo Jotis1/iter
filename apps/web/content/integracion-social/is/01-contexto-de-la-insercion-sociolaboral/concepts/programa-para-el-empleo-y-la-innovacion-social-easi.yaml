@@ -1,0 +1,72 @@
+id: is-01/programa-para-el-empleo-y-la-innovacion-social-easi
+section: is-01/5.1
+order: 1
+name: Programa para el Empleo y la Innovación Social (EaSI)
+definition: Instrumento financiero de la UE, gestionado directamente por la Comisión Europea, para promover un empleo de calidad y sostenible, una protección social correcta, la lucha contra la exclusión y la pobreza y mejores condiciones de trabajo. En 2021-2027 es un capítulo del FSE+.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 33
+    quote_sha256: d53c760250f661158b7dc73acf87094360bbfb18cb7ec00127985479826e320d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/programa-para-el-empleo-y-la-innovacion-social-easi/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 03f4d1881f046285ce26957d2e08590368d20a0b5b0b1c36124c56fdafc99ee9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son propósitos del programa europeo EaSI?
+          options:
+              - text: Combatir el desempleo de larga duración y la exclusión social
+                correct: true
+                explanation: Es uno de los propósitos que EaSI se plantea, junto con la lucha contra la pobreza.
+              - text: Promover la equidad entre hombres y mujeres
+                correct: true
+                explanation: EaSI se propone combatir las discriminaciones y promover esa equidad.
+              - text: Pagar las pensiones de las personas jubiladas en cada Estado
+                correct: false
+                explanation: EaSI busca una protección social correcta y empleo de calidad, no el pago de pensiones.
+              - text: Garantizar los salarios pendientes cuando una empresa es insolvente
+                correct: false
+                explanation: Esa función corresponde al FOGASA en España, no a EaSI.
+    - id: is-01/programa-para-el-empleo-y-la-innovacion-social-easi/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 51640333e56b2e74065b3483049910c504e8b392f370d9b741ec71befefa21b3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El programa EaSI lo gestiona cada Estado miembro por su cuenta, sin intervención directa de la Comisión Europea.
+          correct: false
+          explanation: "Es falso: EaSI está gestionado directamente por la Comisión Europea."
+    - id: is-01/programa-para-el-empleo-y-la-innovacion-social-easi/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 9ed03df32d4b7697588776f9218834dd43739c75ba9a1aa0ce863413e446b4d4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para los años 2021 a 2027, EaSI deja de ir por libre y se integra como un {{1}} dentro del {{2}}.
+          gaps:
+              - capítulo
+              - Fondo Social Europeo Plus
+          distractors:
+              - organismo
+              - Fondo Europeo de Adaptación a la Globalización
+          explanation: En el período 2021-2027, EaSI se convierte en un capítulo del Fondo Social Europeo Plus (FSE+).

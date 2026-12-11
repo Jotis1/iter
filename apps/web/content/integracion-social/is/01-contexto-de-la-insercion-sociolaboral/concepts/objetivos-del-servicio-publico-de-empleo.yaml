@@ -1,0 +1,73 @@
+id: is-01/objetivos-del-servicio-publico-de-empleo
+section: is-01/6
+order: 3
+name: Objetivos del Servicio Público de Empleo
+definition: "Son cuatro: fomentar la creación de puestos de trabajo, sobre todo para personas con más dificultades de inserción; ofrecer a trabajadores y empresarios un servicio público, gratuito, eficaz y de calidad para gestionar ofertas; facilitar información a demandantes y empresarios para encontrar empleo o cubrir vacantes; y asegurar que las políticas activas respeten el principio de igualdad."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 37
+    quote_sha256: 43e22683fd840f57061abbab55cac212d687985ebf47a9e291ff1e8c4edd2e92
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/objetivos-del-servicio-publico-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: b3aa16f5e0b9db019883cc77f44e96b5a7addbf9f5565e4981a31bca8c116473
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas actuaciones responde a un objetivo fundamental del Servicio Público de Empleo?
+          options:
+              - text: Cobrar a los empresarios una tarifa por gestionar sus ofertas de trabajo
+                correct: false
+                explanation: El Servicio Público de Empleo busca ofrecer un servicio público y gratuito tanto a trabajadores como a empresarios.
+              - text: Garantizar el pago de salarios e indemnizaciones pendientes cuando una empresa es insolvente
+                correct: false
+                explanation: Esa garantía corresponde al FOGASA y no figura entre los objetivos del Servicio Público de Empleo.
+              - text: Dar información que ayude a los demandantes a encontrar trabajo y a los empresarios a cubrir sus vacantes
+                correct: true
+                explanation: Facilitar esa información a ambas partes es uno de sus objetivos fundamentales.
+              - text: Elaborar el Plan Anual para el Empleo
+                correct: false
+                explanation: Ese plan lo elabora el Consejo de Ministros y no figura entre los objetivos del Servicio Público de Empleo.
+    - id: is-01/objetivos-del-servicio-publico-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: f6f1070591d21f6f98f038276b1e1598c84aa38d64d817968b2e60e8d42340f7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Servicio Público de Empleo busca gestionar ofertas gratis para las personas trabajadoras, mientras que los empresarios deben pagar por ese servicio.
+          correct: false
+          explanation: El objetivo es ofrecer un servicio público y gratuito tanto a trabajadores como a empresarios.
+    - id: is-01/objetivos-del-servicio-publico-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: f9506a6f902289716538365b34948569d07226d3fce87334f5950f842a8a2c72
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entre las metas del Servicio Público de Empleo está impulsar que surjan nuevos {{1}}, pensando sobre todo en quienes tienen mayores {{2}} para insertarse laboralmente.
+          gaps:
+              - puestos de trabajo
+              - dificultades
+          distractors:
+              - convenios de prácticas
+              - posibilidades
+              - cualificaciones
+          explanation: El objetivo es fomentar la creación de puestos de trabajo, dirigidos principalmente a personas con mayores dificultades de inserción laboral.

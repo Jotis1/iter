@@ -1,0 +1,72 @@
+id: is-01/ingreso-minimo-vital
+section: is-01/6.3
+order: 4
+name: Ingreso Mínimo Vital
+definition: Prestación económica de la Seguridad Social, configurada como derecho subjetivo, que previene el riesgo de pobreza y exclusión de personas solas o en unidades de convivencia sin recursos básicos y les garantiza un nivel mínimo de renta.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 55
+    quote_sha256: d2492ffda3d78cddd499f052b9e2e573f5581f8627717aa729efa6164abcbf81
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/ingreso-minimo-vital/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 71bd4d247a4cb013642a4fdd4baf7bc27895c3a88e58e21f0bfa7729459e51be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones sobre el Ingreso Mínimo Vital son correctas?
+          options:
+              - text: Es un derecho subjetivo que forma parte de la acción protectora de la Seguridad Social
+                correct: true
+                explanation: "Correcto: así está configurado."
+              - text: Garantiza un nivel mínimo de renta a quienes están en vulnerabilidad económica
+                correct: true
+                explanation: "Correcto: esa es la garantía que ofrece."
+              - text: Es un programa propio de cada comunidad autónoma, integrado en sus Servicios Sociales
+                correct: false
+                explanation: Eso corresponde a las rentas de inserción autonómicas; este ingreso pertenece a la Seguridad Social.
+              - text: Garantiza el pago de indemnizaciones por despido pendientes de cobro
+                correct: false
+                explanation: Esa cobertura corresponde al Fondo de Garantía Salarial.
+    - id: is-01/ingreso-minimo-vital/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: 1c69a4c70a44a0e0874cb40c51aa8555dd2df287a51eb0eab178ac5a06e5c043
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Ingreso Mínimo Vital se limita a entregar dinero y no prevé incentivos para el empleo ni para la inclusión.
+          correct: false
+          explanation: "Es falso: su diseño contiene incentivos al empleo y a la inclusión, mediante fórmulas de cooperación entre administraciones."
+    - id: is-01/ingreso-minimo-vital/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 55
+          quote_sha256: c6cf94e406e19c32b4f9a632c1651a90601d34e4d12b4a700b6c752c786f2629
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El Ingreso Mínimo Vital funciona como una red de {{1}} que busca facilitar el paso desde la {{2}} hasta la participación social.
+          gaps:
+              - protección
+              - exclusión
+          distractors:
+              - formación
+              - integración
+          explanation: Es una red de protección que permite transitar desde la exclusión hacia la participación en la sociedad.

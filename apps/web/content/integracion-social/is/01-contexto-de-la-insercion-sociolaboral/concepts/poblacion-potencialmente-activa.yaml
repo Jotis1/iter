@@ -1,0 +1,73 @@
+id: is-01/poblacion-potencialmente-activa
+section: is-01/3.3
+order: 1
+name: Población potencialmente activa
+definition: Es la población total que tiene 16 años o más.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 82a1c11e73dbb8e91882bdf8190dbac2182c69698094275db286f5331815b108
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/poblacion-potencialmente-activa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 82a1c11e73dbb8e91882bdf8190dbac2182c69698094275db286f5331815b108
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A quiénes incluye la población potencialmente activa?
+          options:
+              - text: A la población total que tiene 16 años o más
+                correct: true
+                explanation: "Es la definición: se considera a toda la población a partir de los 16 años."
+              - text: Únicamente a las personas que tienen un empleo
+                correct: false
+                explanation: "No se limita a quienes trabajan: abarca a la población total de 16 años o más."
+              - text: Únicamente a las personas desempleadas que buscan trabajo
+                correct: false
+                explanation: La situación de desempleo no define este grupo, que incluye a toda la población de 16 años o más.
+              - text: A toda la población, sin importar la edad
+                correct: false
+                explanation: "Hay un límite de edad: solo se cuenta a partir de los 16 años."
+    - id: is-01/poblacion-potencialmente-activa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 82a1c11e73dbb8e91882bdf8190dbac2182c69698094275db286f5331815b108
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La población potencialmente activa está formada solo por las personas de 16 años o más que trabajan o buscan trabajo.
+          correct: false
+          explanation: "Es falsa: la población potencialmente activa es la población total de 16 años o más, sin limitarse a quienes trabajan o buscan trabajo."
+    - id: is-01/poblacion-potencialmente-activa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 82a1c11e73dbb8e91882bdf8190dbac2182c69698094275db286f5331815b108
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al hablar de población potencialmente activa se cuenta a la población {{1}} a partir de los {{2}} años.
+          gaps:
+              - total
+              - "16"
+          distractors:
+              - ocupada
+              - "18"
+              - "25"
+          explanation: La población potencialmente activa es la población total que tiene 16 años o más.

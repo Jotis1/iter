@@ -1,0 +1,73 @@
+id: is-01/caracteristicas-de-la-responsabilidad-social
+section: is-01/4
+order: 2
+name: Características de la responsabilidad social
+definition: "Son tres: es una iniciativa generalmente voluntaria, con actuaciones que van más allá de cumplir la ley; debe considerarse una inversión y no un gasto, y asumirse a nivel internacional y europeo, en toda la cadena de producción de la empresa; y sus prácticas comerciales respetuosas con las personas y el medio ambiente pueden aumentar la competitividad de las empresas."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 64c4f3f7aa07e5e3bb550118d71d9262ca11c88e742d6454e18bff0e3e667bcf
+review:
+    verdict: approved
+    by: person
+activities:
+    - id: is-01/caracteristicas-de-la-responsabilidad-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 67c6164097a39579f485d06bceda617a94def2e7f4881215f4b37f50f545a130
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una empresa quiere plantear bien su política de responsabilidad social. ¿Qué enfoque es el adecuado?
+          options:
+              - text: Tratarla como una inversión y asumirla en toda su cadena de producción
+                correct: true
+                explanation: "Correcto: debe considerarse una inversión y aplicarse a lo largo de toda la cadena de producción."
+              - text: Tratarla como un gasto que conviene reducir al mínimo
+                correct: false
+                explanation: "Incorrecto: la responsabilidad social no debe considerarse un gasto, sino una inversión."
+              - text: Aplicarla solo en la sede central, dejando fuera el resto de la producción
+                correct: false
+                explanation: "Incorrecto: debe abarcar toda la cadena de producción."
+              - text: Limitarla a lo que ya exige la legislación
+                correct: false
+                explanation: "Incorrecto: se refiere a actuaciones que superan el mero cumplimiento de la ley."
+    - id: is-01/caracteristicas-de-la-responsabilidad-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 67c6164097a39579f485d06bceda617a94def2e7f4881215f4b37f50f545a130
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada aspecto de la responsabilidad social empresarial con la característica que le corresponde.
+          pairs:
+              - left: Consideración económica que debe recibir
+                right: Una inversión y no un gasto
+              - left: Niveles en los que debe asumirse
+                right: Internacional y europeo
+              - left: Alcance dentro de la actividad productiva
+                right: Toda la cadena de producción de la empresa
+          explanation: "Las tres parejas describen cómo debe entenderse la responsabilidad social: se considera una inversión, se asume a nivel internacional y europeo, y abarca toda la cadena de producción."
+    - id: is-01/caracteristicas-de-la-responsabilidad-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 64c4f3f7aa07e5e3bb550118d71d9262ca11c88e742d6454e18bff0e3e667bcf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La responsabilidad social empresarial se refiere a actuaciones que van más allá de lo que la ley obliga a cumplir.
+          correct: true
+          explanation: "Es verdadero: es una iniciativa generalmente voluntaria que supera el mero cumplimiento de la legislación."

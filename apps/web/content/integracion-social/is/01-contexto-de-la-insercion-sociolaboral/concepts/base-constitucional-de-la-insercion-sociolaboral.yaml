@@ -1,0 +1,73 @@
+id: is-01/base-constitucional-de-la-insercion-sociolaboral
+section: is-01/2.2
+order: 1
+name: Base constitucional de la inserción sociolaboral
+definition: "Son tres las referencias de la Constitución Española: el artículo 9.2 (remover obstáculos y facilitar la participación ciudadana), el artículo 35.1 (deber de trabajar y derecho al trabajo) y los artículos 40 y 41 (relacionados con la política de empleo)."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: a163dc9d0f039f6771453a4d3c15f19a59b7b32af9c6393a6245f8b770cf80e0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/base-constitucional-de-la-insercion-sociolaboral/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 8c7121e09471f9ef3c68a2b50093540f4bc3c94a3a1c6afc3b912d9eced1d107
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada referencia de la Constitución Española con su contenido.
+          pairs:
+              - left: Artículo 9.2
+                right: Remover los obstáculos y facilitar la participación de la ciudadanía en la vida social y económica
+              - left: Artículo 35.1
+                right: Deber de trabajar, derecho al trabajo y libre elección de profesión u oficio
+              - left: Artículos 40 y 41
+                right: Política de empleo orientada, entre otros fines, al pleno empleo
+          explanation: "La Constitución ofrece la base de la inserción sociolaboral: participación de toda la ciudadanía, derecho al trabajo y política de empleo."
+    - id: is-01/base-constitucional-de-la-insercion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 1cbab348292d40a5c24d6c3c6831c1cb30d660960c3f1738e5289b6a51d1bc17
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué reconoce o establece el artículo 35.1 de la Constitución Española respecto al trabajo?
+          options:
+              - text: El derecho al trabajo, pero ningún deber de trabajar
+                correct: false
+                explanation: El artículo recoge a la vez el deber de trabajar y el derecho al trabajo.
+              - text: La libre elección de profesión u oficio
+                correct: true
+                explanation: Es uno de los derechos que enumera el artículo 35.1.
+              - text: El derecho a una remuneración suficiente para la persona y su familia
+                correct: true
+                explanation: El artículo reconoce una remuneración suficiente para satisfacer sus necesidades y las de su familia.
+              - text: La asignación de la profesión por parte de los poderes públicos
+                correct: false
+                explanation: "El artículo establece lo contrario: la elección de profesión u oficio es libre."
+    - id: is-01/base-constitucional-de-la-insercion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 634ce50a87659cb937575069501ad516c7283881b54722d2a05c61978399687d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según la Constitución Española, facilitar la participación de la ciudadanía en la vida económica y social queda fuera de las responsabilidades de los poderes públicos.
+          correct: false
+          explanation: El artículo 9.2 asigna expresamente a los poderes públicos la tarea de facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social.

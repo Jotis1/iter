@@ -1,0 +1,76 @@
+id: is-01/itinerarios-y-medidas-de-acompanamiento-en-las-empresas-de-insercion
+section: is-01/6.2.1
+order: 5
+name: Itinerarios y medidas de acompañamiento en las empresas de inserción
+definition: Plan de inserción sociolaboral que la persona contratada debe aceptar y que busca su paso al mercado ordinario. Sus medidas de intervención y acompañamiento son servicios, prestaciones, orientación, tutoría y procesos personalizados y asistidos de trabajo remunerado, formación en el puesto y habituación laboral y social.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 43
+    quote_sha256: df6f111cad2aeb0efe0c8073fc81c1c1f6405210cee89b96ea485eb9f02f76dc
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/itinerarios-y-medidas-de-acompanamiento-en-las-empresas-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: be914f18f9ee272bb342f219d58ba23ea9aec97ac37c9048f6ec24087d96a9db
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas actuaciones corresponden a las medidas de intervención y acompañamiento de una empresa de inserción?
+          options:
+              - text: Orientación y tutoría de la persona durante su itinerario en la empresa
+                correct: true
+                explanation: Las acciones de orientación y la tutoría forman parte del conjunto de medidas de acompañamiento.
+              - text: Formación en el propio puesto mientras la persona desempeña un trabajo remunerado
+                correct: true
+                explanation: Las medidas incluyen procesos asistidos de trabajo remunerado y formación en el puesto de trabajo.
+              - text: Habituación laboral y social para afrontar dificultades derivadas de la exclusión
+                correct: true
+                explanation: La habituación laboral y social se incluye para resolver problemáticas que dificultan el desarrollo del itinerario.
+              - text: Prácticas sin remuneración que la persona debe superar antes de ser contratada
+                correct: false
+                explanation: Las medidas se basan en procesos de trabajo remunerado, y la empresa de inserción contrata a estas personas como trabajadoras.
+              - text: Acreditación, por la propia empresa, de la situación de exclusión de la persona
+                correct: false
+                explanation: La situación de exclusión la acreditan los Servicios Sociales Públicos competentes, no la empresa de inserción.
+    - id: is-01/itinerarios-y-medidas-de-acompanamiento-en-las-empresas-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 35a0099a6d25bf1807aaad64a6db7e7c082e63dae9ce237f31459adeb826cfa1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La persona contratada por una empresa de inserción debe seguir el itinerario que se le asigne aunque no esté de acuerdo con él.
+          correct: false
+          explanation: El itinerario tiene que ser aceptado por la persona en situación de exclusión social contratada.
+    - id: is-01/itinerarios-y-medidas-de-acompanamiento-en-las-empresas-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: df6f111cad2aeb0efe0c8073fc81c1c1f6405210cee89b96ea485eb9f02f76dc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En las empresas de inserción, los {{1}} de inserción sociolaboral se ajustan a los criterios de los {{2}} competentes y de los Servicios Públicos de Empleo.
+          gaps:
+              - itinerarios
+              - Servicios Sociales Públicos
+          distractors:
+              - contratos
+              - Servicios Sanitarios Públicos
+              - juzgados
+          explanation: Los itinerarios se aplican según los criterios que establecen los Servicios Sociales Públicos y los Servicios Públicos de Empleo, de acuerdo con las propias empresas.

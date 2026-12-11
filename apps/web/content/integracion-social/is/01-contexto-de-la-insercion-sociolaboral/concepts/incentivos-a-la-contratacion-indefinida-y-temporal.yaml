@@ -1,0 +1,76 @@
+id: is-01/incentivos-a-la-contratacion-indefinida-y-temporal
+section: is-01/6.2.1
+order: 2
+name: Incentivos a la contratación indefinida y temporal
+definition: La contratación indefinida se fomenta con ayudas económicas, incentivos fiscales y bonificaciones o reducciones de cotizaciones a la Seguridad Social, para ciertos colectivos y para transformar contratos en indefinidos. La temporal se favorece con bonificaciones en las cuotas para personas con discapacidad, víctimas de violencia de género, doméstica, terrorismo o trata, y colectivos en exclusión social.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 42
+    quote_sha256: d5b2a10f5b91068d406e95886b7f3df41723136d3bf99033b77da5e4c275eba8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/incentivos-a-la-contratacion-indefinida-y-temporal/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 42
+          quote_sha256: 646b1cbe3fad9da4f47048dc47d8752a30786d02074f0852600b45c186cd2c42
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Dentro del apoyo a la contratación, ¿a quiénes se señala expresamente como destinatarios de las medidas para favorecer la contratación temporal?
+          options:
+              - text: Trabajadores con discapacidad
+                correct: true
+                explanation: Son uno de los grupos cuya contratación temporal se favorece mediante bonificaciones en las cuotas a la Seguridad Social.
+              - text: Víctimas de violencia de género
+                correct: true
+                explanation: Figuran entre los destinatarios, junto con las víctimas de violencia doméstica, terrorismo y trata de seres humanos.
+              - text: Colectivos en exclusión social
+                correct: true
+                explanation: Están incluidos expresamente entre los destinatarios de las medidas para la contratación temporal.
+              - text: Personas desempleadas mayores de 45 años
+                correct: false
+                explanation: Aunque suelen tener dificultades de inserción, no aparecen entre los grupos señalados para estas medidas de contratación temporal.
+              - text: Personas cuyo contrato en prácticas se transforma en indefinido
+                correct: false
+                explanation: La transformación de contratos en prácticas en indefinidos forma parte del fomento de la contratación indefinida, no de la temporal.
+    - id: is-01/incentivos-a-la-contratacion-indefinida-y-temporal/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 42
+          quote_sha256: ca72f0ac6247dd6d24fe902a4809f29ce2a441b7d70500662e93cab11962b355
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para fomentar la contratación indefinida se recurre tanto a ayudas económicas e incentivos fiscales como a rebajas en las cotizaciones a la Seguridad Social.
+          correct: true
+          explanation: El fomento de la contratación indefinida combina ayudas económicas, incentivos fiscales y bonificaciones o reducciones de las cotizaciones a la Seguridad Social. Se aplica a la contratación de determinados colectivos y a la transformación de ciertos contratos en indefinidos.
+    - id: is-01/incentivos-a-la-contratacion-indefinida-y-temporal/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 42
+          quote_sha256: 1088f2b5f12d5575d4677ea066bc2f9fa6cc412b4d751e1e9817645a20e2b9fd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para impulsar los contratos indefinidos se usan ayudas económicas, incentivos {{1}} y rebajas o bonificaciones en las {{2}} a la Seguridad Social.
+          gaps:
+              - fiscales
+              - cotizaciones
+          distractors:
+              - arancelarios
+              - sanciones
+              - deudas
+          explanation: El fomento de la contratación indefinida combina ayudas económicas, incentivos fiscales y bonificaciones o reducciones de las cotizaciones a la Seguridad Social.

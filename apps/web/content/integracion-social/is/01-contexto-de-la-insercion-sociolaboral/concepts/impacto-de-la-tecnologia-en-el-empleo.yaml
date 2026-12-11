@@ -1,0 +1,73 @@
+id: is-01/impacto-de-la-tecnologia-en-el-empleo
+section: is-01/3.1
+order: 1
+name: Impacto de la tecnología en el empleo
+definition: "El avance tecnológico marca el mercado laboral de dos formas: extiende el uso de las TIC, lo que exige competencias básicas y capacidad de adaptación, y aumenta la mecanización, con lo que crece la producción pero se reducen puestos de baja cualificación."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: ea5636e8f20ba44fafc568b532629ceafe4583286b98fdfac6fefd31bb5ab874
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/impacto-de-la-tecnologia-en-el-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 71a7c18f9b4d5d0df21abfdf3fbd9bb7f5ce6fca9dbab16caf3c81f2f071a463
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué exige la extensión de las tecnologías de la información y la comunicación en el mercado laboral actual?
+          options:
+              - text: Que quienes buscan empleo tengan competencias básicas para manejar estas tecnologías
+                correct: true
+                explanation: Como el uso de estas tecnologías está muy extendido, las personas demandantes de empleo necesitan competencias básicas en su manejo.
+              - text: Aprender y adaptarse a los cambios tecnológicos en muchas profesiones u oficios
+                correct: true
+                explanation: El material señala que en muchas profesiones u oficios existe la necesidad de aprender y adaptarse a los cambios tecnológicos.
+              - text: Contar con estudios especializados en informática para optar a cualquier empleo
+                correct: false
+                explanation: Lo que se requiere a las personas demandantes de empleo son competencias básicas en el manejo de estas tecnologías, no una especialización en informática.
+              - text: Formarse una sola vez, porque las herramientas de cada oficio permanecen estables
+                correct: false
+                explanation: Muchas profesiones u oficios se han ido adaptando a las nuevas tecnologías, por lo que es necesario aprender y adaptarse a los cambios.
+    - id: is-01/impacto-de-la-tecnologia-en-el-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: ea5636e8f20ba44fafc568b532629ceafe4583286b98fdfac6fefd31bb5ab874
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Gracias al desarrollo tecnológico, el aumento de la producción ha venido acompañado de más puestos de trabajo para personas con baja cualificación.
+          correct: false
+          explanation: "Es falso: la producción aumenta, pero el desarrollo tecnológico y la mecanización reducen los puestos que tradicionalmente ocupaba la mano de obra poco cualificada."
+    - id: is-01/impacto-de-la-tecnologia-en-el-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: ea5636e8f20ba44fafc568b532629ceafe4583286b98fdfac6fefd31bb5ab874
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Hoy se produce más, pero la {{1}} de los sectores hace desaparecer empleos que solían ocupar personas con {{2}} cualificación.
+          gaps:
+              - mecanización
+              - baja
+          distractors:
+              - contratación
+              - temporalidad
+              - alta
+          explanation: La mecanización, unida al desarrollo tecnológico, reduce los puestos destinados a mano de obra con baja cualificación.

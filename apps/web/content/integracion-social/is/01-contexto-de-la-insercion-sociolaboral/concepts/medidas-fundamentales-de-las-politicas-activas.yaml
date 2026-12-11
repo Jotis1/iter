@@ -1,0 +1,73 @@
+id: is-01/medidas-fundamentales-de-las-politicas-activas
+section: is-01/6.2
+order: 3
+name: Medidas fundamentales de las políticas activas
+definition: "Son dos las medidas que utilizan las políticas activas de empleo para conseguir sus objetivos: el apoyo a la contratación y el fomento de la Formación Profesional."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 41
+    quote_sha256: 133c7b6ef645e966e288def29e3a9aa04796f3c1b90a952ab6edf398fbdcfbde
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/medidas-fundamentales-de-las-politicas-activas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 133c7b6ef645e966e288def29e3a9aa04796f3c1b90a952ab6edf398fbdcfbde
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué medidas fundamentales utilizan las políticas activas de empleo para conseguir sus objetivos?
+          options:
+              - text: El apoyo a la contratación
+                correct: true
+                explanation: Es una de las dos medidas fundamentales de las políticas activas de empleo.
+              - text: El fomento de la Formación Profesional
+                correct: true
+                explanation: Es la otra medida fundamental de las políticas activas de empleo.
+              - text: El pago de prestaciones por desempleo
+                correct: false
+                explanation: "Las prestaciones económicas no figuran entre las dos medidas fundamentales de las políticas activas: son propias de las pasivas."
+              - text: La concesión de rentas mínimas a las familias sin recursos
+                correct: false
+                explanation: Es un apoyo económico, no una de las dos medidas fundamentales de las políticas activas.
+    - id: is-01/medidas-fundamentales-de-las-politicas-activas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 133c7b6ef645e966e288def29e3a9aa04796f3c1b90a952ab6edf398fbdcfbde
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Formación Profesional queda fuera de las políticas activas de empleo, que se limitan a apoyar la contratación.
+          correct: false
+          explanation: "Es falsa: el fomento de la Formación Profesional es una de las dos medidas fundamentales de las políticas activas, junto con el apoyo a la contratación."
+    - id: is-01/medidas-fundamentales-de-las-politicas-activas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 133c7b6ef645e966e288def29e3a9aa04796f3c1b90a952ab6edf398fbdcfbde
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Las políticas activas actúan en dos frentes: favorecen que las personas sean empleadas, mediante el apoyo a la {{1}}, e impulsan su cualificación, mediante el fomento de la {{2}}."
+          gaps:
+              - contratación
+              - Formación Profesional
+          distractors:
+              - intermediación
+              - protección económica
+              - Educación Secundaria
+          explanation: Las dos medidas fundamentales de las políticas activas son el apoyo a la contratación y el fomento de la Formación Profesional.

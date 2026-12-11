@@ -1,0 +1,76 @@
+id: is-01/apoyos-y-beneficiarios-del-feag
+section: is-01/5.1
+order: 6
+name: Apoyos y beneficiarios del FEAG
+definition: "El FEAG puede cofinanciar cinco tipos de medidas: ayuda para buscar trabajo; orientación profesional; educación, formación y reentrenamiento; tutoría y coaching; y emprendimiento y creación de empresas, además de subsidios. Beneficia a trabajadores despedidos, no a empresas, y no cubre pensiones ni prestaciones por desempleo."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 35
+    quote_sha256: 7453f2b89ade9fd25fce295f59884ac0b6f9b473395f293a8ca0bf4f381bd3b4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/apoyos-y-beneficiarios-del-feag/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: 5134adc1a63595c43addf7844b22ca8a5a2bc059897b8f9a525983b65b28e19a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas medidas puede cofinanciar el FEAG para las personas despedidas?
+          options:
+              - text: Orientación profesional
+                correct: true
+                explanation: Figura entre las medidas que puede cofinanciar.
+              - text: Formación y reentrenamiento
+                correct: true
+                explanation: La educación, la formación y el reentrenamiento están entre sus medidas.
+              - text: Apoyo al emprendimiento y a la creación de empresas
+                correct: true
+                explanation: También forma parte de las medidas cofinanciables.
+              - text: Pensiones para los trabajadores de más edad
+                correct: false
+                explanation: El FEAG no cofinancia medidas de protección social como las pensiones.
+              - text: La reestructuración de la empresa que ha despedido
+                correct: false
+                explanation: No ayuda a las empresas a mantenerse, modernizarse o reestructurarse.
+    - id: is-01/apoyos-y-beneficiarios-del-feag/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: bf59fc24f63544ebe4efba71ddc1aac6ee026df8fb2a66d4a30278efc5d15d9e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas autónomas y las que tenían un contrato temporal pueden beneficiarse de los proyectos del FEAG si pierden su trabajo.
+          correct: true
+          explanation: "Es verdadero: entre los trabajadores despedidos se incluyen autónomos, temporales y de duración determinada."
+    - id: is-01/apoyos-y-beneficiarios-del-feag/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 3fb95666edafdb475ddf7b90fcb8b9120d3f1e54c4d24cf0c5f48c779ff71981
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Frente a la estrategia de largo plazo de los Fondos Estructurales, el FEAG da a cada persona un apoyo {{1}}, que se presta una sola vez y está acotado en el {{2}}.
+          gaps:
+              - individual
+              - tiempo
+          distractors:
+              - colectivo
+              - permanente
+              - territorio
+          explanation: El FEAG ofrece a los trabajadores una ayuda individual, única y limitada en el tiempo.

@@ -1,0 +1,86 @@
+id: is-01/funciones-en-relacion-a-la-empresa
+section: is-01/8
+order: 4
+name: Funciones en relación a la empresa
+definition: "Son cinco: sensibilizar sobre su responsabilidad y las ventajas de contratar a colectivos con dificultades; analizar los puestos que ofrece y sus necesidades; conocer las necesidades formativas para la formación de reciclaje; supervisar a la persona integrada; y ofertar convenios de prácticas y visitas con grupos."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 59
+    quote_sha256: 9114ddf9d4f0668e5f681dddcc1bfbf3b3bd5bc825d5f29e2697bc11b21d7e4f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/funciones-en-relacion-a-la-empresa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: a73157abdc67d2d44a49650f9d73eda74fc78ffaa17527cff7497c88515ed2c4
+      review:
+          verdict: approved
+          by: person
+      data:
+          question: ¿Cuáles de estas tareas son funciones del técnico de inserción sociolaboral en relación a la empresa?
+          options:
+              - text: Analizar los puestos que ofrece la empresa y sus necesidades de contratación
+                correct: true
+                explanation: Es una de sus funciones en relación a la empresa.
+              - text: Supervisar a la persona ya integrada en la empresa
+                correct: true
+                explanation: La supervisión, a través del servicio de inserción sociolaboral, es una función en relación a la empresa.
+              - text: Ofertar convenios de prácticas para alumnado de formación ocupacional
+                correct: true
+                explanation: También es una de sus funciones en relación a la empresa, junto con las visitas con grupos.
+              - text: Coordinarse con Servicios Sociales y ONG para derivar o recibir personas usuarias
+                correct: false
+                explanation: Es una función en relación al entorno, no a la empresa.
+              - text: Asesorar a la persona sobre ayudas económicas o subsidios
+                correct: false
+                explanation: Es una función en relación a las personas usuarias.
+    - id: is-01/funciones-en-relacion-a-la-empresa/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: e17959a694b8eaab419cff219b58d945f5b67bbebd09da60a141a4431df4badf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada función con empresas con la acción que la concreta.
+          pairs:
+              - left: Sensibilización
+                right: Mostrar las ventajas de contratar a colectivos con dificultades
+              - left: Análisis de puestos
+                right: Estudiar las necesidades de contratación y los requisitos de los perfiles
+              - left: Detección de necesidades formativas
+                right: Saber qué se requiere para organizar formación de reciclaje
+              - left: Supervisión
+                right: Seguir a la persona ya integrada en la plantilla
+              - left: Convenios de prácticas
+                right: Ofrecer que alumnado de formación ocupacional practique en la empresa
+          explanation: Las funciones con la empresa van desde sensibilizar y analizar sus necesidades hasta supervisar incorporaciones y ofrecer prácticas.
+    - id: is-01/funciones-en-relacion-a-la-empresa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 9114ddf9d4f0668e5f681dddcc1bfbf3b3bd5bc825d5f29e2697bc11b21d7e4f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Con las empresas, el técnico de inserción realiza una labor de {{1}} acerca de la responsabilidad que tienen y les da a conocer las {{2}} de incorporar a personas con más dificultades para acceder a un empleo.
+          gaps:
+              - sensibilización
+              - ventajas
+          distractors:
+              - supervisión
+              - obligaciones
+              - dinamización
+          explanation: El técnico sensibiliza a la empresa sobre su responsabilidad y las ventajas de estas contrataciones, sin presentarlas como obligaciones. La supervisión se refiere a la persona ya integrada en la empresa y la dinamización es una función en relación al entorno.

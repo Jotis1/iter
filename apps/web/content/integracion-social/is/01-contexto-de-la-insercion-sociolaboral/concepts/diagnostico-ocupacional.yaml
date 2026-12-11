@@ -1,0 +1,70 @@
+id: is-01/diagnostico-ocupacional
+section: is-01/8.2
+order: 2
+name: Diagnóstico ocupacional
+definition: Análisis individual de los factores de ocupabilidad y empleabilidad, previo a la orientación, que determina en qué situación se encuentra la persona y sirve de base para proponer su itinerario profesional.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 63
+    quote_sha256: 9c1429d98df6f1baade08c7cc8fa0df15469903364965f68e29250919d7e2a07
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/diagnostico-ocupacional/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: 404f1a154dc3a473176993c84d1e9ebc14e26f6b7608709e2b6fba7ee761fe15
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los pasos que sigue el orientador/a desde el análisis inicial hasta la propuesta a la persona usuaria.
+          items:
+              - Analizar de forma individual los factores de ocupabilidad y empleabilidad
+              - Determinar en qué situación se encuentra la persona
+              - Elaborar con la persona usuaria una propuesta de itinerario profesional
+          explanation: El análisis individual permite hacer el diagnóstico, que determina la situación de la persona, y a partir de él se elabora el itinerario de forma conjunta.
+    - id: is-01/diagnostico-ocupacional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: 573227eb33e4822c2565ba17f13ffba66f16446cacee99ef1c7defa1656ee1fa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se analiza para realizar el diagnóstico ocupacional de una persona?
+          options:
+              - text: Sus factores de ocupabilidad y empleabilidad, de forma individual
+                correct: true
+                explanation: El diagnóstico se basa en el análisis individual de estos factores.
+              - text: Las necesidades de contratación de las empresas del entorno
+                correct: false
+                explanation: El diagnóstico se centra en la persona atendida, no en las empresas.
+              - text: Los nuevos yacimientos de empleo del territorio
+                correct: false
+                explanation: Su exploración es propia de la prospección, no del diagnóstico de la persona.
+              - text: Los factores comunes de un grupo de personas usuarias, sin distinguir casos
+                correct: false
+                explanation: El análisis debe hacerse de forma individual.
+    - id: is-01/diagnostico-ocupacional/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: 3758cb29697e71533552939101ed12c2e48800632e110e0ef6534c6f6ffa5ea7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Tras el diagnóstico ocupacional, la persona usuaria debe recibir información completa sobre su situación y sobre las posibles consecuencias de no intervenir.
+          correct: true
+          explanation: Como el itinerario se elabora conjuntamente, el insertor/a debe informar de la situación y de lo que puede ocurrir si no se interviene.
