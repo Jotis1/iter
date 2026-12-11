@@ -164,7 +164,7 @@ ${s.outline}
 Tarea: genera el contenido del apartado ${s.number} «${s.title}»${pagesOf(s)}.
 
 1. lesson: el texto de la lección de este apartado, en Markdown sin HTML y sin título (el título ya lo pone la app). Explica lo que dice el material, con tus palabras y sin inventar nada que no esté en él. Si el apartado tiene subapartados, aquí va solo su introducción.
-2. concepts: entre ${AMOUNTS.conceptsMin} y ${AMOUNTS.conceptsMax} conceptos clave del apartado, según lo denso que sea (ninguno si es solo una introducción). Cada uno con su nombre, una definición breve y autocontenida y ${AMOUNTS.activitiesPerConcept} actividades de tipos distintos entre sí. ${TYPE_CHOICE}
+2. concepts: entre ${AMOUNTS.conceptsMin} y ${AMOUNTS.conceptsMax} conceptos clave del apartado, según lo denso que sea (ninguno si es solo una introducción). Cada uno con su nombre, una definición breve y autocontenida (si el concepto es una lista, como unas características, unas fases o unas funciones, la definición dice cuántos elementos tiene y los nombra todos) y ${AMOUNTS.activitiesPerConcept} actividades de tipos distintos entre sí. ${TYPE_CHOICE}
 
 ${activityInstructions()}`;
 }
@@ -211,7 +211,7 @@ ${activityInstructions()}`;
 export type VerifyItem = { key: string; kind: "lección" | "concepto" | "actividad"; content: unknown };
 
 const LESSON_RUBRIC = `Lección: apruébala solo si todo lo que afirma está en el material, explica el apartado de forma clara y ordenada, no copia párrafos enteros del material y no contiene HTML.`;
-const CONCEPT_RUBRIC = `Concepto: apruébalo solo si es un concepto importante del apartado y su definición es correcta según el material, breve y se entiende sin leer el resto.`;
+const CONCEPT_RUBRIC = `Concepto: apruébalo solo si es un concepto importante del apartado y su definición es correcta según el material, breve y se entiende sin leer el resto. Si el concepto es una lista, la definición nombra todos sus elementos.`;
 
 export function verificationPrompt(s: SectionContext, items: readonly VerifyItem[], context = ""): string {
 	const rubrics = [

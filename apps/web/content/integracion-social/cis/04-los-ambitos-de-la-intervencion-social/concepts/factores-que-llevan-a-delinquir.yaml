@@ -2,7 +2,7 @@ id: cis-04/factores-que-llevan-a-delinquir
 section: cis-04/2.8
 order: 2
 name: Factores que llevan a delinquir
-definition: Elementos que ayudan a explicar por qué una persona delinque, como el factor económico y los factores biológicos y psicológicos.
+definition: "Elementos que ayudan a explicar por qué una persona delinque. Son dos: el factor económico, porque delinquen tanto las personas con más recursos como las más pobres, aunque por motivos distintos, y los factores biológicos y psicológicos."
 status: reviewed
 source:
     file: CIS_04_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: ac8273bae167ee9100a3d7a31e35e49d2df3129b57ae22f4879a8f2cb2d20478
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-04/factores-que-llevan-a-delinquir/test-1
       type: test

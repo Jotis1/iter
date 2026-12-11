@@ -2,18 +2,15 @@ id: cis-02/personas-integradas-excluidas-y-en-riesgo-de-exclusion
 section: cis-02/1.1
 order: 4
 name: Personas integradas, excluidas y en riesgo de exclusión
-definition: Clasificación útil en intervención social que diferencia a las personas integradas, que participan dignamente en su medio y tienen cubiertas sus necesidades, de las marginadas o excluidas, que no participan, y de las que están en riesgo de exclusión.
-status: draft
+definition: "Clasificación útil en intervención social que distingue tres grupos: las personas integradas, que participan y se desenvuelven dignamente en su medio y tienen cubiertas sus necesidades; las marginadas o excluidas, que no participan, de forma voluntaria o impuesta, y carecen de los recursos para salir de esa situación; y las que están en riesgo de exclusión, porque la línea entre integración y marginación no es clara: incluye a quienes ya están marginados y a quienes están en peligro de caer en ello."
+status: reviewed
 source:
     file: CIS_02_Contenidos_VI.pdf
     page: 3
-    quote_sha256: d29324002dc337da5f566fd0fa5d8e6081c0601a7fbfcecc8af258426dd3411a
+    quote_sha256: e2985a04fc58d3f5b6c5af07b3c1c6bd88a6c28c4660543df5e431fa8d531bf1
 review:
-    verdict: rejected
-    reasons:
-        - "La cita no respalda todo el elemento: no menciona a las personas en riesgo de exclusión, que figuran en el nombre y en la definición."
-        - "La cita está cortada a media idea: termina en «no participan», cuando la frase sigue con «ya sea de forma voluntaria o impuesta...»."
-        - "La definición no explica la tercera categoría: solo repite «en riesgo de exclusión», sin decir que la línea entre integración y marginación no es clara o que están en peligro de caer en ella."
+    verdict: approved
+    by: person
 activities:
     - id: cis-02/personas-integradas-excluidas-y-en-riesgo-de-exclusion/matching-1
       type: matching

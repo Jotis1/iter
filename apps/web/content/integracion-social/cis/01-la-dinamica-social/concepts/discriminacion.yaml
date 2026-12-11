@@ -37,33 +37,6 @@ activities:
               - text: En rechazar de forma puntual la opinión de una persona concreta durante una discusión.
                 correct: false
                 explanation: Un desacuerdo puntual con una persona no es discriminación. El material la define como un trato que priva a un grupo humano de los derechos que disfrutan otros.
-    - id: cis-01/discriminacion/test-2
-      type: test
-      status: draft
-      source:
-          file: CIS_01_Contenidos_VI.pdf
-          page: 19
-          quote_sha256: b33f28578b0ef7b435ef8846ae4f83535cdd688691385d780df61b0474d20587
-      review:
-          verdict: rejected
-          reasons:
-              - "Repite la actividad concepto-1-actividad-1: la pregunta es idéntica, igual que la opción correcta y la cita."
-              - Dos de sus distractores (prejuicio como actitud y estereotipo como creencia) son los mismos que en concepto-1-actividad-1, así que no evalúa nada nuevo del concepto.
-      data:
-          question: Según el material, ¿en qué consiste discriminar a un grupo humano?
-          options:
-              - text: En privarle de los mismos derechos que disfrutan otros grupos.
-                correct: true
-                explanation: "Es la definición que da el material: discriminar consiste en privar a un grupo humano de los mismos derechos que disfrutan otros."
-              - text: En tener hacia ese grupo una actitud desfavorable, aunque no se traduzca en ninguna conducta.
-                correct: false
-                explanation: Eso describe el prejuicio, que el material presenta como una actitud. La discriminación es una conducta que priva al grupo de derechos que otros sí disfrutan.
-              - text: En atribuir a todo el grupo características generalizadas y simplificadas.
-                correct: false
-                explanation: Eso corresponde al estereotipo, que es una creencia. Discriminar implica privar al grupo de los derechos que disfrutan otros.
-              - text: En reconocer que el grupo tiene costumbres distintas a las de la mayoría.
-                correct: false
-                explanation: Reconocer diferencias no supone quitar derechos. Según el material, discriminar es privar al grupo de derechos que otros sí disfrutan.
     - id: cis-01/discriminacion/matching-1
       type: matching
       status: reviewed

@@ -14,16 +14,14 @@ review:
 activities:
     - id: cis-02/clasificacion-de-necesidades-de-bradshaw/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: CIS_02_Contenidos_VI.pdf
           page: 17
-          quote_sha256: 0085c29c625bf0e1f897c3d777c8f92032065f5b8ad538bb343538bbbd4a2a44
+          quote_sha256: 0b1d718599352a7a5f458c5ee41d84659aff740308f0d93f57069858fbd450cb
       review:
-          verdict: rejected
-          reasons:
-              - "La cita no respalda la pareja «Normativa»: no incluye la frase sobre la norma o estándar establecido generalmente por expertos."
-              - La cita empieza a media frase («es aquella que las personas sienten») y omite que se refiere a la necesidad sentida.
+          verdict: approved
+          by: person
       data:
           instruction: Relaciona cada categoría de necesidad de Bradshaw con la forma en que se identifica.
           pairs:

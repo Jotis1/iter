@@ -2,18 +2,15 @@ id: cis-01/condiciones-de-las-redes-comunitarias
 section: cis-01/4
 order: 2
 name: Condiciones de las redes comunitarias
-definition: "Requisitos que debe reunir una red para considerarse comunitaria. La primera condición es la independencia: la red no debe depender de sectores gubernamentales, empresariales ni de otros que representen intereses ajenos a los de la comunidad en la que surge."
-status: draft
+definition: "Requisitos que debe reunir una red para ser comunitaria. Son diez: ser independiente de sectores gubernamentales, empresariales o con intereses ajenos a la comunidad; ser representativa de los intereses que apoya; ser participativa; tener una organización horizontal, sin jerarquías; promover y proteger valores sin imponerlos; ser activa e interactiva; ser estable; ser transparente en sus actividades y motivaciones; tener pluralidad y diversidad de miembros; y admitir, sin poder excluirlos, a grupos, personas u organizaciones de distintos sectores y localidades."
+status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
     page: 28
-    quote_sha256: 3061c038852e42e5dd95426f90d7384c74c52dc3151953a148a04be87404855b
+    quote_sha256: a28213c2e56c74478911a78fafb3fc61d57cc49fbd222252abf8c745e5a832fe
 review:
-    verdict: rejected
-    reasons:
-        - "La definición no explica el concepto en conjunto: dice que son requisitos y luego solo desarrolla la independencia, que es una de las once condiciones de la página 28."
-        - Quien la lea sin ver el resto puede pensar que la independencia es lo esencial de las condiciones. Faltan ideas clave del material, como la participación, la organización horizontal o la pluralidad de miembros.
-        - La cita solo respalda la independencia, no el concepto general de condiciones que deben tener las redes comunitarias.
+    verdict: approved
+    by: person
 activities:
     - id: cis-01/condiciones-de-las-redes-comunitarias/test-1
       type: test

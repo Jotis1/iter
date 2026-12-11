@@ -1,8 +1,8 @@
 id: cis-03/movimiento-obrero-y-modelo-asistencial
 section: cis-03/1.1
 order: 3
-name: Movimiento obrero y modelo asistencial
-definition: Momento en que, ante la insuficiencia de la acción privada y con la presión del movimiento obrero, el Estado asume el papel benéfico y regula unos servicios mínimos.
+name: Beneficencia estatal
+definition: Segunda etapa de la evolución de la Intervención Social. Con el movimiento obrero, el Estado asume el papel benéfico, surgen los primeros intentos de profesionalización y se desarrolla el modelo asistencial, con servicios mínimos regulados por el Estado.
 status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: 0540c8c346d550dafb81f1d63c3baaaa662d717eafab9c6d80f42c11fc8eda6a
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-03/movimiento-obrero-y-modelo-asistencial/matching-1
       type: matching
@@ -41,7 +41,7 @@ activities:
           quote_sha256: 0540c8c346d550dafb81f1d63c3baaaa662d717eafab9c6d80f42c11fc8eda6a
       review:
           verdict: approved
-          reasons: []
+          by: person
       data:
           question: ¿Qué cambios se asocian al movimiento obrero en la historia de la Intervención Social?
           options:
@@ -54,9 +54,9 @@ activities:
               - text: Los gremios pasan a ser los únicos responsables de la protección
                 correct: false
                 explanation: La protección gremial es propia de la época medieval.
-              - text: La caridad privada resulta suficiente para cubrir las necesidades
+              - text: Se ofrecen servicios accesibles a todos los ciudadanos, como la enseñanza y la sanidad
                 correct: false
-                explanation: La acción de las instituciones privadas se considera insuficiente.
+                explanation: Los servicios accesibles a toda la ciudadanía llegan después, con el Estado de bienestar.
     - id: cis-03/movimiento-obrero-y-modelo-asistencial/true-false-1
       type: true-false
       status: reviewed

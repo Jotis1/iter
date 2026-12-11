@@ -14,32 +14,29 @@ review:
 activities:
     - id: cis-04/exclusion-social-como-proceso/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_04_Contenidos_VI.pdf
           page: 2
-          quote_sha256: 1a4333999495326c5300cef5ba57205efd48db93fbb94f7f1a7af7754e270644
+          quote_sha256: 7e3a5e82e01701c88f7a1cc47d55d86d957039bcff10a208b63cdd1207762c40
       review:
-          verdict: rejected
-          reasons:
-              - "La pregunta no evalúa el concepto del que cuelga: pide describir la exclusión social en general, no su carácter de proceso."
-              - Las dos opciones correctas (obstáculos solos o combinados y ámbitos de participación) no tratan del proceso ni de su carácter cambiante. Solo una opción incorrecta roza el concepto.
-              - La cita tampoco menciona que la exclusión sea un proceso.
+          verdict: approved
+          by: person
       data:
-          question: ¿Qué afirmaciones describen correctamente la exclusión social?
+          question: ¿Qué afirmaciones describen la exclusión social como proceso?
           options:
-              - text: Los obstáculos que la provocan pueden actuar solos o combinados
+              - text: Es un proceso y no una situación estable
                 correct: true
-                explanation: El material indica que las privaciones y obstáculos pueden presentarse solos o combinados.
-              - text: Puede limitar la participación en ámbitos como la salud, la cultura o el empleo
+                explanation: El material insiste en que la exclusión es un proceso, no una situación estable.
+              - text: Afecta de forma cambiante a personas y colectivos
                 correct: true
-                explanation: Estos son algunos de los ámbitos en los que las privaciones impiden una participación social plena.
-              - text: Se reduce exclusivamente a la falta de ingresos económicos
+                explanation: Por ser un proceso, afecta de forma cambiante a personas y colectivos.
+              - text: Afecta siempre a los mismos grupos, definidos de antemano
                 correct: false
-                explanation: Las privaciones son de diverso tipo y afectan a muchos ámbitos, no solo al económico.
-              - text: Solo afecta a ciertos grupos definidos de antemano
+                explanation: No afecta a grupos predeterminados, sino de forma cambiante a personas y colectivos.
+              - text: Quien llega a la zona de exclusión permanece en ella de forma estable
                 correct: false
-                explanation: Es un proceso que afecta de forma cambiante a personas y colectivos, no a grupos predeterminados.
+                explanation: "La exclusión no es una situación estable: es un proceso en el que se distinguen zonas de integración, vulnerabilidad y exclusión."
     - id: cis-04/exclusion-social-como-proceso/true-false-1
       type: true-false
       status: reviewed

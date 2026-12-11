@@ -2,7 +2,7 @@ id: cis-01/principios-de-la-influencia
 section: cis-01/3.4
 order: 4
 name: Principios de la influencia
-definition: "Bases en las que se apoya la influencia persuasiva. Un ejemplo es el principio de reciprocidad: cuando una persona recibe cierto trato, suele responder de la misma manera."
+definition: "Bases en las que se apoya la influencia persuasiva. Son seis: reciprocidad (quien recibe cierto trato suele responder igual); escasez (cuanto más difícil es conseguir algo, más se valora); validación social (tendemos a actuar como la gente que nos rodea); simpatía (tendemos a hacer lo que desea la gente que nos gusta); autoridad (obedecemos a la autoridad legítima y también a sus símbolos); y coherencia (importa ser congruente con las actuaciones y los compromisos anteriores)."
 status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: 222ac25c126560fe190bbace23442549b17640d78652e632e44b0edc1492ed8d
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-01/principios-de-la-influencia/test-1
       type: test

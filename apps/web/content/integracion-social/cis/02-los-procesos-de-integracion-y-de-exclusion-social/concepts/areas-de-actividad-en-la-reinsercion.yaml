@@ -2,18 +2,15 @@ id: cis-02/areas-de-actividad-en-la-reinsercion
 section: cis-02/5.1
 order: 5
 name: Áreas de actividad en la reinserción
-definition: Distintos ámbitos o áreas en los que se dividen las actividades de reinserción social.
-status: draft
+definition: "Las actividades de reinserción social se dividen en cinco áreas: personal (entrevistas, orientación, evaluación y sesiones terapéuticas), recreativa (deporte, juegos de mesa, celebraciones), educativa (charlas, círculos de confianza y módulos educativos), socio-recreativa (clases de oficios como cerámica, carpintería o peluquería) y familiar (escuela de padres, orientación e intervención familiar, terapia de pareja)."
+status: reviewed
 source:
     file: CIS_02_Contenidos_VI.pdf
     page: 25
-    quote_sha256: b95a9b4160f977bf7bab6962a3a3045ea52ce6730de2df09bd3fb92c5cc0685c
+    quote_sha256: 2c9b4b933a7d3462c139927eeeabedf0dd39ee2e80aca3f71ea556d9fd4bd325
 review:
-    verdict: rejected
-    reasons:
-        - "La definición es circular: dice que las áreas son los ámbitos en que se dividen las actividades."
-        - No nombra ninguna área (personal, recreativa, educativa, socio-recreativa, familiar), así que no aporta contenido.
-        - La cita solo anuncia que hay diversas áreas, sin decir cuáles.
+    verdict: approved
+    by: person
 activities:
     - id: cis-02/areas-de-actividad-en-la-reinsercion/matching-1
       type: matching

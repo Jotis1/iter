@@ -2,7 +2,7 @@ id: cis-03/sectores-destinatarios
 section: cis-03/9.3
 order: 3
 name: Sectores destinatarios
-definition: Colectivos concretos a los que se dirige la atención especializada, como infancia, tercera edad, mujer, personas con deficiencias, toxicómanos, minorías étnicas o colectivos marginados.
+definition: "Colectivos a los que se dirigen los Servicios Sociales Especializados. Son nueve: infancia, familia y juventud; tercera edad; mujer; personas con deficiencias físicas, psíquicas o sensoriales; toxicómanos y alcohólicos; minorías étnicas, especialmente los gitanos; grupos con conductas disociales (delincuencia, presos y ex reclusos); colectivos marginados, pobreza y transeúntes; y otros colectivos, como personas emigrantes, refugiadas, asiladas o inmigrantes."
 status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: 3d95c5031a599527fba6641148ec678f679502e11c1384077ae991003e16a009
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-03/sectores-destinatarios/test-1
       type: test

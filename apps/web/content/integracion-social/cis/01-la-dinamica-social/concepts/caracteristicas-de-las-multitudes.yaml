@@ -2,18 +2,15 @@ id: cis-01/caracteristicas-de-las-multitudes
 section: cis-01/3.1
 order: 4
 name: Características de las multitudes
-definition: "Dos de los rasgos principales de las multitudes: se forman por sí mismas, sin limitaciones naturales, y en ellas no se tienen en cuenta las diferencias entre sus miembros, de modo que predomina la igualdad."
-status: draft
+definition: "Son cuatro: se autogeneran y no tienen limitaciones naturales; se ignoran las diferencias entre sus miembros y domina la igualdad; se reduce al mínimo el espacio privado de cada persona, lo que ayuda a explicar la agresión y el pánico; y se siente el anonimato, aunque sus miembros son conscientes de la influencia que ejercen sobre ellos otras personas."
+status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
     page: 23
-    quote_sha256: 3b523c40d6aa8a5a6e577f0af7369867716116b14c40c2e66051417c2c933bd3
+    quote_sha256: 6704d921281c3470f4e6b52539b62974ec4b375b9c2ab7e4536cb50fc928396b
 review:
-    verdict: rejected
-    reasons:
-        - El concepto se llama «Características de las multitudes», pero la definición solo da dos de las cuatro que enumera el material en la página 23. Faltan la reducción al mínimo del espacio privado y la sensación de anonimato.
-        - "Como definición del concepto con ese nombre, queda incompleta: quien la lea sin el resto entenderá que las características son solo esas dos."
-        - La cita junta dos puntos distintos de la lista en lugar de ser una sola frase del material.
+    verdict: approved
+    by: person
 activities:
     - id: cis-01/caracteristicas-de-las-multitudes/test-1
       type: test

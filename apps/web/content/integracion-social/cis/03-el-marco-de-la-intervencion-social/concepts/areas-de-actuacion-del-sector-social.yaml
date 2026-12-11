@@ -2,7 +2,7 @@ id: cis-03/areas-de-actuacion-del-sector-social
 section: cis-03/2.1
 order: 3
 name: Áreas de actuación del sector social
-definition: "Son los campos de intervención del sector social, identificados según el grupo al que se dirige la acción: por ejemplo, infancia y familia, tercera edad, minorías étnicas o discapacidad."
+definition: "Campos de intervención del sector social, según el grupo al que se dirige la acción. Son diez: familia e infancia; juventud; tercera edad; personas drogodependientes y alcohólicas; delincuencia y problemas relacionados; necesidades por razón de sexo; minorías étnicas; personas extranjeras; pobreza y marginación; y discapacidad."
 status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: cbd1b0f0def6a534eb808db3573b40c930113b9119656cdf11c8da6924550b30
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-03/areas-de-actuacion-del-sector-social/test-1
       type: test

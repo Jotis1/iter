@@ -1,19 +1,16 @@
 id: cis-03/proximidad-y-participacion-ciudadana
 section: cis-03/2.1
 order: 2
-name: Proximidad y participación ciudadana
-definition: Forma de actuar de la Intervención Social que refuerza los espacios de proximidad, mejora el intercambio entre niveles de gobierno, promueve la transversalidad, genera cooperación entre el sector público y el privado y, sobre todo, fortalece la participación ciudadana en sus múltiples formas.
-status: draft
+name: Medios para atender las nuevas necesidades sociales
+definition: "Medios con los que la Intervención Social busca regular la flexibilidad laboral, promover la inserción laboral, ampliar las prestaciones sociales hacia nuevos servicios de proximidad y atender a las nuevas necesidades. Son cinco: reforzar los espacios de proximidad, mejorar el intercambio entre niveles de gobierno, promover la transversalidad, generar cooperación entre el sector público y el privado y, sobre todo, fortalecer la participación ciudadana en todas sus formas."
+status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
     page: 8
-    quote_sha256: ae94b199f823862b0fb4c8462c747d7f94de46eecd3541cae7bb2b2ce16ffa67
+    quote_sha256: 7c9df53cc302849f6281de63311b0aceed80755dfe0438880b7292af2a6689a8
 review:
-    verdict: rejected
-    reasons:
-        - "El nombre no corresponde a la definición: el intercambio entre niveles de gobierno, la transversalidad y la cooperación público-privada no son lo mismo que proximidad o participación ciudadana."
-        - "El material no presenta «Proximidad y participación ciudadana» como un concepto: enumera varios medios distintos, y la definición los agrupa bajo ese nombre."
-        - Omite para qué sirven esos medios según el material (inserción laboral, nuevos servicios de proximidad, nuevas necesidades), por lo que no se entiende bien por sí sola.
+    verdict: approved
+    by: person
 activities:
     - id: cis-03/proximidad-y-participacion-ciudadana/test-1
       type: test

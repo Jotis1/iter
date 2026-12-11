@@ -14,17 +14,14 @@ review:
 activities:
     - id: cis-02/programa-de-reinsercion-social/ordering-1
       type: ordering
-      status: draft
+      status: reviewed
       source:
           file: CIS_02_Contenidos_VI.pdf
           page: 25
-          quote_sha256: 0241ab97164aac09fa9a9aef58833373322bda1d18eb0212050eff1a97a6b510
+          quote_sha256: a1d6724887f5b951c2073dedd92a891c1e371b9a12b98afbda1959abc6306a71
       review:
-          verdict: rejected
-          reasons:
-              - "La cita empieza a media idea: omite «tras un trabajo de»."
-              - Sin «tras», la cita no respalda que el trabajo de maduración sea el primer paso del orden.
-              - Se puede citar desde «tras un trabajo de» hasta «contacto con el entorno» sin pasar de 40 palabras, o ajustar el tramo para incluir el marcador de orden.
+          verdict: approved
+          by: person
       data:
           instruction: Ordena el recorrido de una persona en un programa de reinserción, desde el comienzo hasta la meta.
           items:

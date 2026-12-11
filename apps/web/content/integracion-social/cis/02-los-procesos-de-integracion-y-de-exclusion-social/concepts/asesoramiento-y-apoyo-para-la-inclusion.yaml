@@ -14,27 +14,24 @@ review:
 activities:
     - id: cis-02/asesoramiento-y-apoyo-para-la-inclusion/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: CIS_02_Contenidos_VI.pdf
           page: 27
-          quote_sha256: 7f1b494fb4cf4efba18aa6bd0cb1fdc3bfae1d7c382b553e9136805f780dfd37
+          quote_sha256: 589fa5cbb81e33ee49f65372c93274a5849a4684ebd936656298d3119ecd7b3b
       review:
-          verdict: rejected
-          reasons:
-              - '"Servicios puente" también encaja con "Se dirigen a personas con dificultad de integración social": según el material, esos servicios son para esas mismas personas.'
-              - '"Asesoramiento técnico y apoyo" también puede encajar con "Capacitan a las personas para acceder a los recursos", porque los servicios puente que capacitan forman parte de ese mismo objetivo.'
-              - El concepto declarado incluye "Formación", pero ninguna pareja la evalúa, y su nombre no coincide con el del concepto-3 ("Asesoramiento y apoyo para la inclusión"), que no incluye la cooperación.
+          verdict: approved
+          by: person
       data:
-          instruction: Relaciona cada elemento del apoyo y la cooperación para la inclusión con lo que le corresponde en la labor del integrador social.
+          instruction: Relaciona cada aspecto del asesoramiento y apoyo del integrador social con lo que le corresponde.
           pairs:
-              - left: Asesoramiento técnico y apoyo
-                right: Se dirigen a personas con dificultad de integración social
-              - left: Servicios "puente"
-                right: Capacitan a las personas para acceder a los recursos
-              - left: Cooperación con otros servicios públicos y privados
-                right: Busca actuaciones complementarias
-          explanation: El integrador social apoya a las personas con dificultad de integración, favorece que puedan llegar a los recursos y coopera con otros servicios para complementar las actuaciones.
+              - left: A quién se dirige
+                right: Personas con dificultad de integración social
+              - left: Qué servicios favorece
+                right: Servicios «puente»
+              - left: Para qué sirven esos servicios
+                right: Capacitar a las personas para acceder a los recursos
+          explanation: El integrador social asesora técnicamente y apoya a las personas con dificultad de integración social, favoreciendo servicios «puente» que las capaciten para acceder a los recursos.
     - id: cis-02/asesoramiento-y-apoyo-para-la-inclusion/test-1
       type: test
       status: reviewed

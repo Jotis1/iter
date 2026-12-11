@@ -2,18 +2,15 @@ id: cis-03/objetivos-generales-del-area-sociosanitaria
 section: cis-03/2.4
 order: 5
 name: Objetivos generales del área sociosanitaria
-definition: "Metas del área: apoyar y atender a personas con problemas derivados del consumo de alcohol y otras drogas, cubrir las necesidades básicas de las personas en riesgo de exclusión social y con otras enfermedades de larga duración y generadoras de incapacidad, ofrecer atención psicosocial complementaria a personas reclusas con conductas adictivas, prestar el servicio de tutela y apoyar a diferentes colectivos con otras necesidades sociosanitarias."
-status: draft
+definition: "Son cinco: (A) apoyar y atender a las personas con problemas derivados del consumo de alcohol y otras drogas, con una cobertura integral en las comunidades terapéuticas; (B) garantizar la cobertura de sus necesidades básicas a las personas en riesgo de exclusión social y con otras enfermedades de larga duración y generadoras de incapacidad; (C) ofrecer, con programas de atención psicosocial, una atención complementaria a la que promueven los centros penitenciarios para personas reclusas con conductas adictivas; (D) el servicio de tutela, y (E) el apoyo a diferentes colectivos con otras necesidades sociosanitarias."
+status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
     page: 14
-    quote_sha256: 1646585851d498b8db3e3508f092779ff597993847bacffcbb0ce5f81aedfe3e
+    quote_sha256: 5295cfc760e72d260d167a5922ded1c2ecb14f3e49b0360a1f8765ac3e582cff
 review:
-    verdict: rejected
-    reasons:
-        - "La definición no es breve: enumera los cinco objetivos casi como en el material."
-        - La cita solo respalda uno de los cinco objetivos (necesidades básicas); los otros cuatro quedan sin respaldo.
-        - Dice «atención psicosocial complementaria» sin aclarar que complementa la que promueven los centros penitenciarios.
+    verdict: approved
+    by: person
 activities:
     - id: cis-03/objetivos-generales-del-area-sociosanitaria/test-1
       type: test

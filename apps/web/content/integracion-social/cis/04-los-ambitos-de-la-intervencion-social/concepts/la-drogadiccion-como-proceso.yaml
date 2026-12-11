@@ -14,16 +14,14 @@ review:
 activities:
     - id: cis-04/la-drogadiccion-como-proceso/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_04_Contenidos_VI.pdf
           page: 13
           quote_sha256: fe5f53f8bbc9aed3769918ef94a13b348beb724ca85a7055ad5d56367d49ee90
       review:
-          verdict: rejected
-          reasons:
-              - "La opción «El consumo ocupa cada vez más espacio, pero deja al margen el trabajo y la familia» es ambigua: «deja al margen» puede leerse como «aparta o desplaza el trabajo y la familia», que según el material es verdadero."
-              - Una opción marcada como incorrecta no es claramente falsa. Conviene redactarla, por ejemplo, como «no afecta al trabajo ni a la familia».
+          verdict: approved
+          by: person
       data:
           question: ¿Cuáles de estas afirmaciones describen correctamente el proceso de la drogadicción?
           options:
@@ -36,7 +34,7 @@ activities:
               - text: Se desarrolla solo en quienes ya se encontraban en situación de exclusión social
                 correct: false
                 explanation: Muchas personas adictas a sustancias como el alcohol o la cocaína se encuentran integradas en la sociedad.
-              - text: El consumo ocupa cada vez más espacio, pero deja al margen el trabajo y la familia
+              - text: El consumo ocupa cada vez más espacio, pero no afecta al trabajo ni a la familia
                 correct: false
                 explanation: El consumo va desplazando otras actividades, entre ellas el trabajo, las relaciones familiares y personales y el ocio.
               - text: La persona suele frenarlo por sí misma en cuanto se propone controlar el consumo

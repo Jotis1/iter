@@ -14,17 +14,14 @@ review:
 activities:
     - id: cis-04/entidades-para-colectivos-especificos-de-discapacidad/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: CIS_04_Contenidos_VI.pdf
           page: 21
-          quote_sha256: 9ccb7c4fa577abd041ab7d14a63772d339f5a5e2a1be7b24b4e1627782efd554
+          quote_sha256: bfc1a211ce75864a9dbaafc0b97a2313ab5a1a45d5f552acc376be586994edea
       review:
-          verdict: rejected
-          reasons:
-              - La cita solo respalda la pareja de FEDER.
-              - 'La cita no contiene nada que vincule a DOWN ESPAÑA con el síndrome de Down: solo aparece "Web de DOWN ESPAÑA".'
-              - La cita no menciona la Confederación Autismo España ni a las personas con TEA.
+          verdict: approved
+          by: person
       data:
           instruction: Relaciona cada entidad con el colectivo al que se dirige.
           pairs:

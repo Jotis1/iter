@@ -2,7 +2,7 @@ id: cis-02/factores-de-riesgo-para-la-reinsercion
 section: cis-02/5.2
 order: 1
 name: Factores de riesgo para la reinserción
-definition: Circunstancias sociales, comunitarias, familiares e individuales que concurren en el problema de la reinserción social y pueden dificultarla.
+definition: "Factores que concurren en el problema de la reinserción social y pueden dificultarla. Son de cuatro tipos: sociales (marginación social de minorías étnicas, prejuicios, racismo y desempleo); propios de la comunidad (carencia de servicios públicos y de facilidades de ocio y tiempo libre, y desempleo); familiares (problemas familiares y pobreza); e individuales (pobre repertorio de respuestas ante situaciones conflictivas, falta de habilidades de resiliencia y carencia de opciones por un bajo nivel educativo)."
 status: reviewed
 source:
     file: CIS_02_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: e1dff349dd20fb1b43ea7976bc2e58dcdbb0ddb2bda25315fd2051e329389ae3
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-02/factores-de-riesgo-para-la-reinsercion/matching-1
       type: matching

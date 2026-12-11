@@ -39,16 +39,14 @@ activities:
                 explanation: Incorrecta. Las órdenes de una autoridad corresponden a la obediencia. Las minorías usan vías íntimas y subjetivas.
     - id: cis-01/vias-de-influencia-de-las-minorias/test-2
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_01_Contenidos_VI.pdf
           page: 24
-          quote_sha256: 921642ccd5be5d352471cc32d0f1e52c459f17eb1f5829c8f8e959a2e3363e7a
+          quote_sha256: 03b740682e10936d90a8fe5b9383e4f922568a838e79ad49000dd4d3bdf9d2d8
       review:
-          verdict: rejected
-          reasons:
-              - "La pregunta no evalúa el concepto del que cuelga. En el material, las «vías» de influencia de las minorías son las vías más íntimas y subjetivas, como las conversaciones personales más frecuentes. La pregunta, en cambio, trata de los factores con los que el material relaciona el fenómeno: nivel de instrucción, escolarización, medios, etc."
-              - La cita empieza a media frase («ejercida por minorías, que...»), sin el sujeto «la influencia, la contaminación y la sugestión», así que la idea queda cortada.
+          verdict: approved
+          by: person
       data:
           question: ¿Con qué factores relaciona el material la influencia que ejercen las minorías?
           options:
