@@ -1,0 +1,76 @@
+id: is-01/formacion-profesional-reglada
+section: is-01/6.2.2.1
+order: 1
+name: Formación Profesional reglada
+definition: "Formación Profesional del sistema educativo, formada por ciclos formativos de organización modular, referidos al Catálogo Nacional de Cualificaciones Profesionales y agrupados en familias profesionales. Tiene tres niveles: Formación Profesional Básica, Ciclos Formativos de Grado Medio y Ciclos Formativos de Grado Superior."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 47
+    quote_sha256: 867f53f11e8fe7617aeaf7c25cce907e04c28623f2e9a3e94882163f6e5410b2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/formacion-profesional-reglada/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: c1376c376d9eebe79f89635891cdfed43b1e10c5085ab71dee383b9c42c7127c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones describen correctamente la Formación Profesional reglada?
+          options:
+              - text: Sus ciclos formativos tienen una organización modular.
+                correct: true
+                explanation: "Es correcta: la Formación Profesional del sistema educativo comprende ciclos formativos organizados en módulos."
+              - text: Sus ciclos formativos toman como referencia el Catálogo Nacional de Cualificaciones Profesionales.
+                correct: true
+                explanation: "Es correcta: los ciclos están referidos a ese catálogo, que recoge las cualificaciones más significativas del sistema productivo."
+              - text: Depende del Ministerio de Trabajo y Economía Social, a través del Servicio Público de Empleo Estatal.
+                correct: false
+                explanation: "Es incorrecta: esa vinculación corresponde a la Formación Profesional para el empleo. La reglada depende del Ministerio de Educación y Formación Profesional y de las administraciones educativas autonómicas."
+              - text: Es la formación de reciclaje, destinada a actualizar los conocimientos de los trabajadores en activo.
+                correct: false
+                explanation: "Es incorrecta: esa es la formación continua, que forma parte de la Formación Profesional para el Empleo."
+              - text: Sus ciclos de grado medio forman parte de la educación superior.
+                correct: false
+                explanation: "Es incorrecta: los ciclos de grado medio pertenecen a la enseñanza secundaria postobligatoria, y los de grado superior a la educación superior."
+    - id: is-01/formacion-profesional-reglada/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: f4d15cdf6ba049644753673e778a47037e9f7c7098a66fd3272b75000bc8d5b5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los ciclos de la Formación Profesional reglada toman como referencia el {{1}} y recogen cualificaciones organizadas en niveles y {{2}}.
+          gaps:
+              - Catálogo Nacional de Cualificaciones Profesionales
+              - familias profesionales
+          distractors:
+              - Plan Anual de Política de Empleo
+              - ramas universitarias
+              - bolsas de trabajo
+          explanation: Los ciclos están referidos al Catálogo Nacional de Cualificaciones Profesionales, cuyas cualificaciones se organizan en familias profesionales y niveles.
+    - id: is-01/formacion-profesional-reglada/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: 4fb4bce2f90a789c68595bbbb5a69d1cfcdbce5d38f2cb0e617bbdfde1295b99
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El título obtenido al cursar un Ciclo Formativo solo tiene validez académica y profesional en la Comunidad Autónoma donde se realizaron los estudios.
+          correct: false
+          explanation: "Es falsa: los títulos de los ciclos formativos son oficiales y tienen la misma validez académica y profesional en todo el territorio nacional."

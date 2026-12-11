@@ -1,0 +1,72 @@
+id: is-01/beneficios-de-la-formacion-de-reciclaje
+section: is-01/6.2.2.3
+order: 3
+name: Beneficios de la formación de reciclaje
+definition: "La formación de reciclaje aporta tres beneficios: adaptar el perfil a las necesidades del mercado, permanecer en mejores condiciones laborales y prevenir situaciones que pongan en peligro la estabilidad laboral y el desarrollo profesional."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 53
+    quote_sha256: 258f7b2dea8c253ca7af43ae60aacd9a749b6fe7b96995a2e6946bdd42b6fe8b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/beneficios-de-la-formacion-de-reciclaje/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: b59efd01fbddb9f880c665060a6d8bff3c196d5304a7032fbcdafd1037278e8c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué puede conseguir una persona trabajadora gracias a la formación de reciclaje?
+          options:
+              - text: Adaptar su perfil a las necesidades del mercado
+                correct: true
+                explanation: "Es el beneficio del que derivan los demás: actualizar el perfil según lo que pide el mercado."
+              - text: Prevenir situaciones que amenacen su estabilidad laboral
+                correct: true
+                explanation: Mantener el perfil actualizado ayuda a prevenir riesgos para la estabilidad laboral y el desarrollo profesional.
+              - text: Asegurarse un ascenso inmediato en su empresa
+                correct: false
+                explanation: El reciclaje ayuda a permanecer en mejores condiciones laborales, pero no garantiza ascensos.
+              - text: Obtener un título oficial de Formación Profesional reglada
+                correct: false
+                explanation: El reciclaje es formación continua, parte de la Formación Profesional para el Empleo, y no de la reglada.
+    - id: is-01/beneficios-de-la-formacion-de-reciclaje/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 258f7b2dea8c253ca7af43ae60aacd9a749b6fe7b96995a2e6946bdd42b6fe8b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al reciclarnos ajustamos nuestro {{1}} a lo que pide el mercado y podemos evitar riesgos para nuestra {{2}} en el trabajo.
+          gaps:
+              - perfil
+              - estabilidad
+          distractors:
+              - salario
+              - movilidad
+          explanation: El reciclaje adapta el perfil a las necesidades del mercado y previene situaciones que amenacen la estabilidad laboral.
+    - id: is-01/beneficios-de-la-formacion-de-reciclaje/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 53
+          quote_sha256: 7537d797a60ef9057eaa9805e9fe289ec34a0928749799fa8a4f0dac4fa35b11
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La formación de reciclaje permite al trabajador actualizar sus conocimientos, pero no le ayuda a prevenir riesgos para su estabilidad laboral ni para su desarrollo profesional.
+          correct: false
+          explanation: "Es falsa: al adaptar el perfil a las necesidades del mercado, la formación de reciclaje permite permanecer en mejores condiciones laborales y prevenir situaciones que puedan poner en peligro la estabilidad laboral y el desarrollo profesional."

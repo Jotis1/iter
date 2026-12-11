@@ -1,0 +1,73 @@
+id: is-01/funcion-de-intermediacion-del-insertor-a-laboral
+section: is-01/8.4
+order: 1
+name: Función de intermediación del insertor/a laboral
+definition: Consiste en mediar entre las ofertas de empleo disponibles y los demandantes de empleo, manteniendo contacto con las empresas y con las personas que buscan trabajo. Equivale a la gestión de la bolsa de trabajo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 66
+    quote_sha256: 301cec7c1bee99fe876f3474cb23b79be697b3992d2a19763b742ac94a334ba5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/funcion-de-intermediacion-del-insertor-a-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: c92c9c7098562c28199490031ea062b3460d6970eee4760b36c434b168f656ba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué acciones corresponden al insertor/a laboral cuando actúa como intermediador/a con las empresas?
+          options:
+              - text: Ofrecerles el servicio de intermediación
+                correct: true
+                explanation: El intermediador/a contacta con las empresas para ofrecerles este servicio.
+              - text: Asesorarlas sobre la realidad de los perfiles disponibles en el servicio
+                correct: true
+                explanation: Informar de qué perfiles hay realmente forma parte del contacto con las empresas.
+              - text: Aceptar siempre las condiciones de la oferta sin proponer cambios
+                correct: false
+                explanation: En algunos casos el intermediador/a ajusta las condiciones de la oferta.
+              - text: Impartirles los cursos de técnicas de búsqueda de empleo
+                correct: false
+                explanation: La intermediación consiste en mediar entre ofertas y demandantes, no en formar a las empresas en búsqueda de empleo.
+    - id: is-01/funcion-de-intermediacion-del-insertor-a-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: c92c9c7098562c28199490031ea062b3460d6970eee4760b36c434b168f656ba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al intermediar, el insertor/a laboral puede, en algunos casos, ajustar las condiciones de la oferta que plantea una empresa.
+          correct: true
+          explanation: "Es verdadero: además de ofrecer el servicio y asesorar sobre los perfiles disponibles, en algunos casos ajusta las condiciones de la oferta."
+    - id: is-01/funcion-de-intermediacion-del-insertor-a-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: eb7d038876e241d4e909404daaadab6e9feabb264107af0b296c2d96b50cc59d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Intermediar supone gestionar la {{1}} de trabajo y estar en contacto con los {{2}} de empleo para que conozcan los requisitos de cada oferta.
+          gaps:
+              - bolsa
+              - demandantes
+          distractors:
+              - agencia
+              - yacimientos
+              - orientadores
+          explanation: La intermediación laboral se entiende como la gestión de la bolsa de trabajo, y a los demandantes de empleo se les informa de los requisitos de las ofertas.

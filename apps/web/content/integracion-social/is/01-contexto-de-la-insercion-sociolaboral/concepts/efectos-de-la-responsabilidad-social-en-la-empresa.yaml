@@ -1,0 +1,75 @@
+id: is-01/efectos-de-la-responsabilidad-social-en-la-empresa
+section: is-01/4
+order: 3
+name: Efectos de la responsabilidad social en la empresa
+definition: La responsabilidad social puede tener en la empresa efectos directos, como un mejor entorno de trabajo, más productivo y con mayor implicación de los trabajadores, y efectos indirectos, que pueden conseguirse cuando consumidores e inversores prestan más atención a la empresa.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: a87abb1db476523f0ed4d2accecb3c242d8e823adacb4412eed7e48635f6d22b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/efectos-de-la-responsabilidad-social-en-la-empresa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 4db5ce7a9357e21737bf36f57d15a4c2f889f45bc2f5e4b7adf517476e907dc1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son efectos directos de la responsabilidad social en una empresa?
+          options:
+              - text: Un entorno de trabajo mejor y más productivo
+                correct: true
+                explanation: "Correcto: es uno de los efectos directos."
+              - text: Una mayor implicación de los trabajadores
+                correct: true
+                explanation: "Correcto: la implicación de la plantilla forma parte de los efectos directos."
+              - text: Una mayor atención por parte de los consumidores
+                correct: false
+                explanation: "Incorrecto: es una vía de los efectos indirectos."
+              - text: Una mayor atención por parte de los inversores
+                correct: false
+                explanation: "Incorrecto: también pertenece a los efectos indirectos."
+    - id: is-01/efectos-de-la-responsabilidad-social-en-la-empresa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 1f7bab0ea5ccfc49e7de2d05a5ac21a9b2ecd02ba977112b3a10d9412045bab9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las empresas que ya aplican medidas sociales y medioambientales señalan que estas tienden a perjudicar sus resultados y a frenar su crecimiento.
+          correct: false
+          explanation: "Es falso: indican que estas acciones pueden mejorar los resultados, generar crecimiento y aumentar los beneficios."
+    - id: is-01/efectos-de-la-responsabilidad-social-en-la-empresa/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: a87abb1db476523f0ed4d2accecb3c242d8e823adacb4412eed7e48635f6d22b
+      review:
+          verdict: rejected
+          reasons:
+              - "El distractor «negativo» no es plausible: el texto habla de logros favorables para la empresa y se descarta sin dominar el concepto."
+              - El distractor «secundario» es casi sinónimo de «indirecto» en el segundo hueco y vuelve ambigua la respuesta.
+              - El material presenta la mayor atención de consumidores e inversores como la vía para conseguir efectos indirectos, no como el efecto en sí.
+      data:
+          text: Para una empresa responsable, lograr un entorno de trabajo más productivo es un efecto {{1}}, mientras que atraer más la atención de consumidores e inversores es un efecto {{2}}.
+          gaps:
+              - directo
+              - indirecto
+          distractors:
+              - negativo
+              - secundario
+          explanation: Según el material, un mejor entorno de trabajo, más productivo, es un efecto directo, y los efectos indirectos pueden conseguirse al aumentar la atención de consumidores e inversores.

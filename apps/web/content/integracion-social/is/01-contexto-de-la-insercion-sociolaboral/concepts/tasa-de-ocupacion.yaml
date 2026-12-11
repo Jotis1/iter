@@ -1,0 +1,70 @@
+id: is-01/tasa-de-ocupacion
+section: is-01/3.3
+order: 3
+name: Tasa de ocupación
+definition: Porcentaje de personas ocupadas, que desarrollan un empleo, de entre 16 y 64 años, sobre la población total de 16 años o más.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 3ca945c44559ce863c6e1e55c5b30627309afa9296b4ce126f3049cc14af1469
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/tasa-de-ocupacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 3ca945c44559ce863c6e1e55c5b30627309afa9296b4ce126f3049cc14af1469
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué expresa la tasa de ocupación?
+          options:
+              - text: El porcentaje de personas con empleo, de 16 a 64 años, sobre la población total de 16 años o más
+                correct: true
+                explanation: Compara a las personas ocupadas con la población total de 16 años o más.
+              - text: El porcentaje de la población en edad de trabajar que trabaja o busca trabajo
+                correct: false
+                explanation: Esa descripción corresponde a la tasa de actividad, que también incluye a quienes buscan empleo.
+              - text: El porcentaje de personas en edad de trabajar que están desempleadas
+                correct: false
+                explanation: Esa descripción corresponde a la tasa de desocupación o paro.
+    - id: is-01/tasa-de-ocupacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 3ca945c44559ce863c6e1e55c5b30627309afa9296b4ce126f3049cc14af1469
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la tasa de ocupación se cuentan como ocupadas las personas que no tienen empleo pero lo están buscando.
+          correct: false
+          explanation: "Es falsa: las personas ocupadas son las que están desarrollando un empleo."
+    - id: is-01/tasa-de-ocupacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 3ca945c44559ce863c6e1e55c5b30627309afa9296b4ce126f3049cc14af1469
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para la tasa de ocupación se toman las personas {{1}} de 16 a 64 años y se calcula qué porcentaje representan sobre la población {{2}} de 16 años o más.
+          gaps:
+              - ocupadas
+              - total
+          distractors:
+              - desempleadas
+              - activa
+              - inactiva
+          explanation: La tasa de ocupación relaciona a las personas ocupadas de 16 a 64 años con la población total de 16 años o más.

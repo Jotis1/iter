@@ -1,0 +1,75 @@
+id: is-01/principios-de-la-intermediacion-laboral
+section: is-01/6.1
+order: 3
+name: Principios de la intermediación laboral
+definition: "Los agentes de intermediación deben respetar tres principios fundamentales: igualdad de oportunidades y no discriminación en el acceso al empleo, protección de los datos personales y gratuidad de los servicios para las personas trabajadoras."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 39
+    quote_sha256: e157dc9dd04ab71bcee0943f8fce903979e2bb1aa7e07ad080f0fb4113daa9c3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/principios-de-la-intermediacion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: e157dc9dd04ab71bcee0943f8fce903979e2bb1aa7e07ad080f0fb4113daa9c3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles son principios fundamentales que deben cumplir los agentes de intermediación laboral?
+          options:
+              - text: La protección de los datos personales
+                correct: true
+                explanation: Es uno de los tres principios fundamentales.
+              - text: La gratuidad de los servicios para las personas trabajadoras
+                correct: true
+                explanation: "Es uno de los tres principios: la persona trabajadora no paga por la intermediación."
+              - text: La igualdad de oportunidades y no discriminación en el acceso al empleo
+                correct: true
+                explanation: Es uno de los tres principios que todo agente debe respetar.
+              - text: La preferencia por los candidatos de menor edad
+                correct: false
+                explanation: Contradice el principio de no discriminación, que incluye la edad entre los motivos prohibidos.
+              - text: El reparto de los gastos entre empleador y trabajador
+                correct: false
+                explanation: El servicio es gratuito para la persona trabajadora.
+    - id: is-01/principios-de-la-intermediacion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: f3ca740a4c18434d4fbe250e3b2d4f1aad0f90be5fdf5b9ad3a9b45546cb6eef
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando la intermediación la realiza una empresa privada, la persona que busca empleo debe asumir una parte de los gastos.
+          correct: false
+          explanation: "Es falsa: el servicio siempre es gratuito para la persona trabajadora y, en las empresas privadas, el empleador asume la totalidad de los gastos."
+    - id: is-01/principios-de-la-intermediacion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 9e33f72298620e216abd34458d01fd242cb56987efcea50c3c766a14a9d73ad9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un agente de intermediación debe actuar con plena {{1}} en su funcionamiento y asegurar que no exista {{2}} al acceder a un empleo.
+          gaps:
+              - transparencia
+              - discriminación
+          distractors:
+              - rentabilidad
+              - temporalidad
+          explanation: La Ley de Empleo exige respetar la igualdad de oportunidades y la no discriminación, y garantizar la transparencia.

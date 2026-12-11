@@ -1,0 +1,75 @@
+id: is-01/recursos-locales-de-insercion-sociolaboral
+section: is-01/7
+order: 1
+name: Recursos locales de inserción sociolaboral
+definition: "A nivel local hay cuatro recursos: los Planes de Empleo, los Centros de iniciativa empresarial, los Servicios de intermediación laboral y las Unidades de Promoción y Desarrollo. Los tres primeros son accesibles para los habitantes del municipio y el último se dirige a planificar programas de formación adecuados para la zona."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 57
+    quote_sha256: f8ce3d0cf0fcc993e3a46d852d4ad5d68638f73f942dde3ed3f1c6100db693c4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/recursos-locales-de-insercion-sociolaboral/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 58
+          quote_sha256: 20d0b34504a4cfe038a2c2a437ae3175f63e46e697e6433b0384fc49d90b1764
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada recurso local de inserción sociolaboral con su función principal.
+          pairs:
+              - left: Unidades de Promoción y Desarrollo
+                right: Colaborar en la preparación, acompañamiento y evaluación de proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo
+              - left: Planes de Empleo
+                right: Contratar a personas desocupadas para realizar obras y servicios de interés general y social
+              - left: Centros de iniciativa empresarial
+                right: Ayudar al lanzamiento de las pequeñas empresas
+              - left: Servicios de intermediación laboral
+                right: Orientar al ciudadano en su proceso de inserción y formación
+          explanation: "Cada recurso local cumple una función distinta: los Planes de Empleo contratan a personas desocupadas, los Centros de iniciativa empresarial apoyan a las empresas que se inician, los Servicios de intermediación laboral orientan al ciudadano y las Unidades de Promoción y Desarrollo colaboran en los proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo."
+    - id: is-01/recursos-locales-de-insercion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 57
+          quote_sha256: ca1e2229aaf8c3d873377c510ae2c9abd455d30ddc9769b0e8de831b79db5943
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona quiere crear su propio negocio y pide asesoramiento en su municipio. ¿A qué recurso local de inserción sociolaboral conviene derivarla?
+          options:
+              - text: A un Centro de iniciativa empresarial
+                correct: true
+                explanation: Es el recurso local que asesora a nuevos emprendedores y ayuda al lanzamiento de pequeñas empresas.
+              - text: A un Plan de Empleo
+                correct: false
+                explanation: Los Planes de Empleo son programas que contratan a personas desocupadas para realizar obras y servicios de interés general y social, no asesoran la creación de negocios.
+              - text: A un Servicio de intermediación laboral
+                correct: false
+                explanation: Estos servicios orientan en el proceso de inserción y formación y apoyan la búsqueda de empleo, pero no son el recurso específico para poner en marcha una empresa.
+              - text: A una Unidad de Promoción y Desarrollo
+                correct: false
+                explanation: Estas unidades colaboran en los proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo.
+    - id: is-01/recursos-locales-de-insercion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 57
+          quote_sha256: 41820e08c8abfe6a0021df1fd77fa3e8986ae33248bb4d448c3e1f1a62043e9a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En todos los territorios se da el mismo énfasis al desarrollo de cada recurso de inserción, con independencia de sus necesidades.
+          correct: false
+          explanation: "Es falso: cada territorio, en función de sus necesidades, da más énfasis al desarrollo de unos recursos u otros."

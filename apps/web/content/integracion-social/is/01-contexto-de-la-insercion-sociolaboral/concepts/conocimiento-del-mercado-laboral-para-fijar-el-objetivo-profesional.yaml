@@ -1,0 +1,72 @@
+id: is-01/conocimiento-del-mercado-laboral-para-fijar-el-objetivo-profesional
+section: is-01/3
+order: 3
+name: Conocimiento del mercado laboral para fijar el objetivo profesional
+definition: Conocer las tendencias actuales del mercado laboral y los sectores que generan empleo permite situarse en la realidad del mundo del trabajo. Para definir un buen objetivo profesional es imprescindible conocer el funcionamiento del mercado laboral de la zona y el comportamiento de las ocupaciones.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 4aa56fd1e740fe4efdee95ab444ab5a2e653bb41409a965f21e12d570f3bbd8b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/conocimiento-del-mercado-laboral-para-fijar-el-objetivo-profesional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 4aa56fd1e740fe4efdee95ab444ab5a2e653bb41409a965f21e12d570f3bbd8b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una técnica de inserción va a ayudar a una persona de su municipio a definir un buen objetivo profesional. ¿Qué información sobre el mercado de trabajo le resulta imprescindible?
+          options:
+              - text: Cómo funciona el mercado de trabajo en la zona
+                correct: true
+                explanation: "Es correcto: para definir un buen objetivo profesional es imprescindible conocer el funcionamiento del mercado laboral de la zona."
+              - text: Cómo se están comportando las distintas ocupaciones
+                correct: true
+                explanation: "Es correcto: el comportamiento de las ocupaciones, junto con el funcionamiento del mercado de la zona, es un conocimiento imprescindible."
+              - text: Las cifras generales del país, porque cada municipio reproduce la misma situación
+                correct: false
+                explanation: "Es incorrecto: las características generales no sustituyen al conocimiento de la situación del mercado de trabajo local."
+              - text: Los sectores que más empleaban en la zona años atrás, porque su peso apenas cambia
+                correct: false
+                explanation: "Es incorrecto: el mercado laboral es dinámico y cambia, por lo que hay que mantener actualizado el conocimiento sobre su evolución."
+    - id: is-01/conocimiento-del-mercado-laboral-para-fijar-el-objetivo-profesional/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: c989f320a57fb7d32a2e6f4003e97ba55fe20143041a4158e455bdb1f823012b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las tendencias del mercado laboral y los sectores que generan empleo son datos secundarios, que se pueden ignorar para situarse en la realidad del mundo del trabajo.
+          correct: false
+          explanation: "Es falso: el conocimiento de las tendencias actuales y de los sectores que generan empleo es básico para situarse en la realidad del trabajo."
+    - id: is-01/conocimiento-del-mercado-laboral-para-fijar-el-objetivo-profesional/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 4aa56fd1e740fe4efdee95ab444ab5a2e653bb41409a965f21e12d570f3bbd8b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Antes de fijar con un usuario una buena meta profesional, hay que saber cómo funciona el mercado de trabajo de su {{1}} y cómo se comportan las {{2}}.
+          gaps:
+              - zona
+              - ocupaciones
+          distractors:
+              - familia
+              - titulaciones
+          explanation: Para definir un buen objetivo profesional es imprescindible conocer el mercado laboral de la zona y el comportamiento de las ocupaciones.

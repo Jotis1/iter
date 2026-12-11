@@ -1,0 +1,73 @@
+id: is-01/tecnico-a-de-insercion-laboral
+section: is-01/8
+order: 1
+name: Técnico/a de inserción laboral
+definition: "Profesional, también llamado técnico/a de ocupación, que acompaña a la persona en la consecución de sus objetivos profesionales. Se relaciona con seis puestos: técnico de inserción ocupacional, mediador ocupacional y/o laboral, dinamizador ocupacional y/o laboral, preparador laboral, técnico en empleo con apoyo y técnico de acompañamiento laboral."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 59
+    quote_sha256: 255fdc9e84a2a5c522eb7d702c4b7bdda12520a74363947fd3d32c916fe14614
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/tecnico-a-de-insercion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 255fdc9e84a2a5c522eb7d702c4b7bdda12520a74363947fd3d32c916fe14614
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones describen el papel del técnico o técnica de inserción laboral?
+          options:
+              - text: Acompaña a la persona para que logre sus objetivos profesionales.
+                correct: true
+                explanation: El acompañamiento hacia los objetivos profesionales es la función que define a esta figura.
+              - text: Puede apoyar a quien ya tiene trabajo y quiere mejorar su empleo.
+                correct: true
+                explanation: El material incluye tanto a quien busca trabajo como a quien quiere una mejora de empleo.
+              - text: Atiende únicamente a personas que no tienen ningún empleo.
+                correct: false
+                explanation: También acompaña a quienes buscan mejorar el empleo que ya tienen.
+              - text: Decide en lugar de la persona qué objetivos profesionales debe perseguir.
+                correct: false
+                explanation: Su función es acompañar a la persona en la consecución de sus propios objetivos.
+    - id: is-01/tecnico-a-de-insercion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 952e93a8c290ba90bbb4d4792277683b82127b872565876d6ad6ccda5697e14d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El preparador laboral y el técnico en empleo con apoyo figuran entre las ocupaciones y puestos de trabajo del técnico de inserción laboral.
+          correct: true
+          explanation: El material los incluye entre las ocupaciones y puestos de trabajo del técnico relacionadas con el módulo, junto con otros como el mediador ocupacional y/o laboral y el técnico de acompañamiento laboral.
+    - id: is-01/tecnico-a-de-insercion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 255fdc9e84a2a5c522eb7d702c4b7bdda12520a74363947fd3d32c916fe14614
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La figura del técnico de inserción ofrece un {{1}} a la persona para que alcance sus objetivos {{2}}, tanto si busca trabajo como si desea mejorar el que tiene.
+          gaps:
+              - acompañamiento
+              - profesionales
+          distractors:
+              - control
+              - académicos
+              - asistenciales
+          explanation: La función de esta figura es el acompañamiento de la persona en la consecución de sus objetivos profesionales.

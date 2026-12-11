@@ -1,0 +1,73 @@
+id: is-01/insercion-sociolaboral
+section: is-01/1.1
+order: 1
+name: Inserción sociolaboral
+definition: Concepto cuyo objetivo es lograr la integración social de las personas en situación de vulnerabilidad o exclusión social, interviniendo de forma global en sus distintas necesidades y no solo en el empleo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 53c983657e91b68c2e7c27614e84cbee0e6b096bf427b7a61a223e5fe79bb570
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/insercion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 53c983657e91b68c2e7c27614e84cbee0e6b096bf427b7a61a223e5fe79bb570
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el objetivo de la inserción sociolaboral?
+          options:
+              - text: Conseguir la integración social de las personas en situación de vulnerabilidad o exclusión social
+                correct: true
+                explanation: "Este es el objetivo de la inserción sociolaboral: la integración social de esas personas."
+              - text: Conseguir un contrato de trabajo para la persona, sin atender a sus otras necesidades
+                correct: false
+                explanation: La inserción laboral es necesaria, pero la intervención abarca de manera global las demás necesidades de la persona.
+              - text: Cubrir las vacantes de las empresas en el menor tiempo posible
+                correct: false
+                explanation: El objetivo se centra en la integración social de las personas, no en las necesidades de contratación de las empresas.
+              - text: Garantizar una prestación económica a toda persona sin empleo
+                correct: false
+                explanation: El objetivo no es asegurar un pago, sino lograr la integración social.
+    - id: is-01/insercion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a66fc5751f7c31c9ac6d697b98c8c130facfa386a0e7f010584f12d9d4bf0899
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La inserción sociolaboral actúa únicamente en el área del empleo y deja fuera las demás necesidades de la persona.
+          correct: false
+          explanation: "Es falsa: se requiere la inserción laboral, pero se interviene de manera global en las diferentes necesidades que pueda presentar la persona."
+    - id: is-01/insercion-sociolaboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a66fc5751f7c31c9ac6d697b98c8c130facfa386a0e7f010584f12d9d4bf0899
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La inserción sociolaboral necesita de la inserción {{1}}, pero no se limita a ella: interviene de manera {{2}} en las distintas necesidades que puede tener la persona."
+          gaps:
+              - laboral
+              - global
+          distractors:
+              - educativa
+              - sectorial
+              - puntual
+          explanation: "La inserción laboral es necesaria, pero la inserción sociolaboral es más amplia: no actúa solo en el área del empleo, sino de manera global en las necesidades de la persona."

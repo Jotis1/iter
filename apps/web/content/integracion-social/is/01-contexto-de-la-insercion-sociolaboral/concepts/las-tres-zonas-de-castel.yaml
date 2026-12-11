@@ -1,0 +1,70 @@
+id: is-01/las-tres-zonas-de-castel
+section: is-01/1
+order: 4
+name: Las tres zonas de Castel
+definition: "Son tres: zona de integración (trabajo estable y relaciones sólidas), zona de vulnerabilidad (precariedad laboral o desempleo y frecuente fragilidad de apoyos) y zona de exclusión (falta prolongada de trabajo y aislamiento social)."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 6c5bf0e8f66876fff8d0e543e7853bdf473fa9d9157cd0ce072119daaec3dc09
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/las-tres-zonas-de-castel/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: b7f314d1dcac07835fb772ea42e0fae13b69ff3ad9f6951290433355d0b930a0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada zona con la situación que la caracteriza.
+          pairs:
+              - left: Zona de integración
+                right: Empleo estable y vínculos sólidos con familia y amistades
+              - left: Zona de vulnerabilidad
+                right: Trabajo precario o desempleo, a menudo con apoyos frágiles
+              - left: Zona de exclusión
+                right: Falta total de trabajo durante largo tiempo y aislamiento social
+          explanation: Cada zona combina un grado de inserción laboral con una determinada solidez de las relaciones familiares y sociales.
+    - id: is-01/las-tres-zonas-de-castel/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 9e6c7d30b83fb0edcba7095000621cf226db5d23af647997b932e53af0327ee2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona encadena empleos temporales con un salario bajo y apenas tiene apoyo de su familia. Según Castel, ¿en qué zona se encuentra?
+          options:
+              - text: En la zona de integración
+                correct: false
+                explanation: Esa zona requiere un trabajo estable y relaciones sólidas.
+              - text: En la zona de vulnerabilidad
+                correct: true
+                explanation: La temporalidad, el bajo salario y la fragilidad de los apoyos son propios de esta zona inestable.
+              - text: En la zona de exclusión
+                correct: false
+                explanation: La exclusión implica falta absoluta de trabajo durante un tiempo prolongado, y esta persona sí trabaja.
+    - id: is-01/las-tres-zonas-de-castel/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: c8af900254e4808ae7fdaa4090ced93e77a69a46765c26c9fd016283bfe5cd14
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la zona de integración, el apoyo familiar y social ayuda a que una falta puntual de trabajo no se prolongue ni dañe la participación en la sociedad.
+          correct: true
+          explanation: "Es verdadero: en esta zona puede haber problemas puntuales, pero los apoyos sólidos evitan que perduren o que afecten a la participación social."

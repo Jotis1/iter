@@ -1,0 +1,75 @@
+id: is-01/centros-de-iniciativa-empresarial
+section: is-01/7
+order: 3
+name: Centros de iniciativa empresarial
+definition: Centros que ayudan al lanzamiento de pequeñas empresas viables, a las que acogen desde los 6 meses hasta los 3 años con formación, asesoramiento, locales, recursos materiales y asistencia técnica.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 57
+    quote_sha256: 2db10eda5fa3eba788dd248ea64cfd422e83e591d8cf4d9f406af7084b17c5e9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/centros-de-iniciativa-empresarial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 57
+          quote_sha256: ab1bcdbb323eee23e3777992ba5fb4da3d816d7e8212c9fe1d1cbb74a8f16d1d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona quiere montar un pequeño negocio y acude a un Centro de iniciativa empresarial. ¿Qué apoyo puede encontrar allí?
+          options:
+              - text: Asesoramiento legal y financiero
+                correct: true
+                explanation: Forma parte del apoyo que reciben las empresas en estos centros.
+              - text: Ayuda en el estudio de mercado
+                correct: true
+                explanation: Es uno de los apoyos que estos centros ofrecen a las empresas que se inician.
+              - text: Un contrato temporal de inserción para realizar obras de interés general
+                correct: false
+                explanation: Ese contrato corresponde a los Planes de Empleo.
+              - text: La tramitación de la prestación por desempleo
+                correct: false
+                explanation: Estos centros ayudan al lanzamiento de pequeñas empresas, no gestionan prestaciones.
+    - id: is-01/centros-de-iniciativa-empresarial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 57
+          quote_sha256: e8c7d11b2fe89a6360fec50452d7ba59a9166737a4dff9615ebf744b2f49d6e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Un Centro de iniciativa empresarial asesora a cualquier proyecto de empresa, aunque no se haya reconocido como viable.
+          correct: false
+          explanation: "Es falso: para recibir el asesoramiento, las empresas tienen que ser reconocidas como viables."
+    - id: is-01/centros-de-iniciativa-empresarial/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 57
+          quote_sha256: 3181c6a859e1745aba49dcbc76c59f8835059001f191cc07c0e46316e99121f8
+      review:
+          verdict: rejected
+          reasons:
+              - La explicación atribuye el límite de dos años a "los proyectos de las Unidades de Promoción y Desarrollo".
+              - Según el material, son proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo. Las Unidades solo colaboran en ellos.
+      data:
+          text: Un negocio que está naciendo recibe asesoramiento de un centro de iniciativa empresarial si se le reconoce como {{1}}, y ese centro puede acogerlo desde los 6 meses hasta los {{2}}.
+          gaps:
+              - viable
+              - 3 años
+          distractors:
+              - innovador
+              - solidario
+              - 2 años
+          explanation: Según el material, para recibir el asesoramiento la empresa tiene que ser reconocida como viable, sin que se exija que sea innovadora o solidaria. La acogida va desde los 6 meses hasta los 3 años, mientras que el límite de dos años corresponde a la duración de los proyectos de las Unidades de Promoción y Desarrollo.

@@ -1,0 +1,73 @@
+id: is-01/labor-de-orientacion
+section: is-01/8.2
+order: 1
+name: Labor de orientación
+definition: Rol en el que el insertor/a laboral atiende e informa a la persona usuaria, parte de un diagnóstico ocupacional para elaborar con ella un itinerario personalizado de inserción y la asesora sobre la búsqueda de empleo, buscando decisiones realistas entre su perfil y el objetivo profesional.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 63
+    quote_sha256: f1c5b3405eb5395d7040144f54b41997923c55cfa60ca21af791b5a45af5c5b1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/labor-de-orientacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: ac462d793f10bf2b6d11d4cde37022214896bfea33710eee17ef0356e11027c4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas tareas corresponden al insertor/a laboral cuando atiende a una persona en su rol de orientador/a?
+          options:
+              - text: Explicarle en qué consiste el proceso de inserción sociolaboral
+                correct: true
+                explanation: Es una de las primeras tareas del orientador/a al atender a la persona usuaria.
+              - text: Ofrecerle la información que precise
+                correct: true
+                explanation: El orientador/a atiende sus necesidades y le proporciona la información que necesite.
+              - text: Gestionar la bolsa de trabajo y enviar su candidatura a las empresas
+                correct: false
+                explanation: La gestión de la bolsa de trabajo corresponde al rol de intermediación laboral.
+              - text: Visitar empresas del entorno para ofrecerles los servicios del centro
+                correct: false
+                explanation: El contacto y las visitas a empresas para ofrecer servicios corresponden al rol de prospección.
+    - id: is-01/labor-de-orientacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: 11cbf7db58dd71f9af9504884fa11ff4b91b584aad3aec0792c00a95c0862f1e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En su labor de orientación, el insertor/a laboral atiende solo a quienes solicitan el servicio por iniciativa propia, no a las personas derivadas.
+          correct: false
+          explanation: El orientador/a atiende tanto a la persona que demanda el servicio como a la que ha sido derivada.
+    - id: is-01/labor-de-orientacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: fe0bc63045e49e9d829ce3a5ce37458a5ce49eb31491ef76b783b432c5d63473
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al orientar, se busca que la persona decida de manera {{1}}, poniendo en relación el perfil que tiene con el {{2}} que se propone.
+          gaps:
+              - realista
+              - objetivo profesional
+          distractors:
+              - inmediata
+              - salario máximo
+              - subsidio disponible
+          explanation: El orientador/a asesora para que haya una toma de decisiones realista entre el perfil disponible y el objetivo profesional propuesto.

@@ -1,0 +1,76 @@
+id: is-01/empresas-de-insercion
+section: is-01/6.2.1
+order: 3
+name: Empresas de inserción
+definition: Sociedades cooperativas o mercantiles, calificadas por los organismos autonómicos competentes, que producen bienes y servicios y tienen como fin la integración y formación sociolaboral de personas en exclusión social, como tránsito al empleo ordinario.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 43
+    quote_sha256: 749b10228c4ade8ab674af1ad9053b481f0352b82635b75fa491acb54394c62f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/empresas-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 2b02999f25f3ff69138854ea1a63e5f5eb6c2da09fa2f049735ecf9da77c5089
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos corresponden a una empresa de inserción?
+          options:
+              - text: Está constituida como sociedad cooperativa o mercantil
+                correct: true
+                explanation: Es una de las formas legales exigidas a estas empresas.
+              - text: Está calificada por el organismo autonómico competente
+                correct: true
+                explanation: Necesita esa calificación para ser considerada empresa de inserción.
+              - text: Realiza una actividad económica de producción de bienes y servicios
+                correct: true
+                explanation: Son empresas con actividad económica, además de tener un fin de integración.
+              - text: Se limita a dar orientación laboral, sin actividad económica
+                correct: false
+                explanation: Estas empresas sí producen bienes y servicios y contratan trabajadores.
+              - text: Es una agencia que solo pone en contacto ofertas y demandantes
+                correct: false
+                explanation: "No se limita a intermediar: es una empresa con actividad productiva propia."
+    - id: is-01/empresas-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 749b10228c4ade8ab674af1ad9053b481f0352b82635b75fa491acb54394c62f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una empresa de inserción está pensada para ser el destino laboral definitivo de las personas en exclusión social que contrata.
+          correct: false
+          explanation: Su fin es la integración y formación sociolaboral como tránsito al empleo ordinario, es decir, como paso intermedio.
+    - id: is-01/empresas-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 43
+          quote_sha256: 749b10228c4ade8ab674af1ad9053b481f0352b82635b75fa491acb54394c62f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las empresas de inserción forman e integran a personas en situación de {{1}} para que después puedan pasar al empleo {{2}}.
+          gaps:
+              - exclusión social
+              - ordinario
+          distractors:
+              - discapacidad
+              - protegido
+              - autónomo
+          explanation: El objeto social de las empresas de inserción es la integración y formación sociolaboral de personas en situación de exclusión social, como tránsito al empleo ordinario.

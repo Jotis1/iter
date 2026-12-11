@@ -1,0 +1,75 @@
+id: is-01/competencia-general-de-los-profesionales-de-la-insercion
+section: is-01/8
+order: 2
+name: Competencia general de los profesionales de la inserción
+definition: "Conjunto de ocho acciones: informar, asesorar, orientar, programar y organizar acciones formativas, desarrollar competencias, evaluar acciones, intermediar y realizar prospección. Su objetivo es mejorar las posibilidades de acceso al mercado laboral de las personas usuarias."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 59
+    quote_sha256: 3c2eed90bcce5e094d0721060e7dd8093475c9dfbebf1426f1a6efd387470f30
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/competencia-general-de-los-profesionales-de-la-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: af59457e3a86f8e2999fabc381af965d4bd15259737898814b8246ce1feeb48d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué objetivo persiguen las acciones que forman la competencia general de los profesionales de la inserción sociolaboral?
+          options:
+              - text: Mejorar las posibilidades de acceso de las personas usuarias al mercado laboral.
+                correct: true
+                explanation: Es el objetivo que el material señala para todas esas acciones.
+              - text: Tramitar y resolver las prestaciones económicas por desempleo.
+                correct: false
+                explanation: La competencia general no incluye la gestión de prestaciones, sino acciones orientadas al acceso al mercado laboral.
+              - text: Garantizar a cada persona usuaria un contrato indefinido.
+                correct: false
+                explanation: Se busca mejorar las posibilidades de acceso, no garantizar un tipo de contrato.
+              - text: Reducir los costes de contratación de las empresas del territorio.
+                correct: false
+                explanation: El objetivo se centra en las personas usuarias y en su acceso al mercado laboral.
+    - id: is-01/competencia-general-de-los-profesionales-de-la-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 3c2eed90bcce5e094d0721060e7dd8093475c9dfbebf1426f1a6efd387470f30
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La competencia general de los profesionales de la inserción sociolaboral se limita a informar y orientar, y deja fuera las acciones formativas y la intermediación.
+          correct: false
+          explanation: Además de informar y orientar, incluye programar y organizar acciones formativas e intermediar, entre otras acciones.
+    - id: is-01/competencia-general-de-los-profesionales-de-la-insercion/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 3c2eed90bcce5e094d0721060e7dd8093475c9dfbebf1426f1a6efd387470f30
+      review:
+          verdict: rejected
+          reasons:
+              - "La cita no contiene lo que hace correctas las respuestas: solo enumera las acciones de la competencia general."
+              - La cita no dice que la prospección estudie las empresas y los yacimientos de empleo, ni que la intermediación conecte ofertas y demandantes. Eso está en otras páginas (66 y 68).
+      data:
+          text: Como parte de su competencia general, quien trabaja en inserción sociolaboral realiza acciones de {{1}} cuando estudia las necesidades de las empresas del entorno y explora nuevos yacimientos de empleo, y de {{2}} cuando pone en contacto las ofertas de trabajo con las personas que buscan empleo.
+          gaps:
+              - prospección
+              - intermediación
+          distractors:
+              - orientación
+              - formación
+              - evaluación
+          explanation: La prospección se dirige a conocer las empresas y los yacimientos de empleo del territorio, y la intermediación media entre las ofertas y los demandantes. La orientación, la formación y la evaluación también son tareas de estos profesionales, pero no consisten en lo que describe el texto.

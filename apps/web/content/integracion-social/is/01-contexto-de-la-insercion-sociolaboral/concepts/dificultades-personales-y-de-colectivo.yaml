@@ -1,0 +1,70 @@
+id: is-01/dificultades-personales-y-de-colectivo
+section: is-01/1.2
+order: 2
+name: Dificultades personales y de colectivo
+definition: Los destinatarios de la inserción sociolaboral viven situaciones únicas y personales, a las que se añaden dificultades por el solo hecho de pertenecer a un determinado colectivo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 526bf4cc9594b8015457bca529efdbc021455d9ffc05db901bdb518ed995b1c2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/dificultades-personales-y-de-colectivo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 526bf4cc9594b8015457bca529efdbc021455d9ffc05db901bdb518ed995b1c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo se debe entender la situación de una persona destinataria de un proceso de inserción sociolaboral?
+          options:
+              - text: Como un caso único y personal, que además puede tener dificultades ligadas a su colectivo
+                correct: true
+                explanation: Se combinan las circunstancias individuales con las dificultades añadidas por pertenecer a un grupo.
+              - text: Como un caso idéntico al de las demás personas de su colectivo
+                correct: false
+                explanation: Cada destinatario tiene una situación única y personal, aunque comparta colectivo con otros.
+              - text: Como un caso exclusivamente individual, en el que el colectivo no influye
+                correct: false
+                explanation: Pertenecer a un determinado colectivo supone por sí mismo dificultades añadidas.
+    - id: is-01/dificultades-personales-y-de-colectivo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 526bf4cc9594b8015457bca529efdbc021455d9ffc05db901bdb518ed995b1c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la inserción sociolaboral, pertenecer a un determinado colectivo no añade ninguna dificultad a la situación personal de cada destinatario.
+          correct: false
+          explanation: "Es falso: además de su situación única y personal, los destinatarios tienen dificultades añadidas solo por pertenecer a un determinado colectivo."
+    - id: is-01/dificultades-personales-y-de-colectivo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 526bf4cc9594b8015457bca529efdbc021455d9ffc05db901bdb518ed995b1c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cada persona que sigue un proceso de inserción vive una situación {{1}}, a la que pueden sumarse obstáculos por formar parte de un {{2}} concreto.
+          gaps:
+              - única
+              - colectivo
+          distractors:
+              - idéntica
+              - municipio
+              - sindicato
+          explanation: Las situaciones de los destinatarios son únicas y personales, y la pertenencia a un colectivo añade dificultades.

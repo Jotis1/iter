@@ -1,0 +1,70 @@
+id: is-01/acceso-personalizado-a-los-servicios-publicos-de-empleo
+section: is-01/2.2
+order: 4
+name: Acceso personalizado a los servicios públicos de empleo
+definition: La persona desempleada accede mediante su inscripción y recogida de datos en una entrevista inicial, que conlleva una valoración de los servicios que requiere y la elaboración de un itinerario personalizado de inserción sociolaboral.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 28797c037fcaf1dc9f16014b5cb48db8c4ae8a4b0d2ed6b7114fd2cd5826eba6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/acceso-personalizado-a-los-servicios-publicos-de-empleo/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 28797c037fcaf1dc9f16014b5cb48db8c4ae8a4b0d2ed6b7114fd2cd5826eba6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los pasos que sigue una persona desempleada al acceder a los servicios públicos de empleo.
+          items:
+              - Inscripción y recogida de datos en una entrevista inicial
+              - Valoración de los servicios que requiere para su inserción laboral
+              - Elaboración de un itinerario personalizado de inserción sociolaboral
+          explanation: Primero se recogen los datos, con ellos se valoran las necesidades y, a partir de ahí, se elabora el itinerario.
+    - id: is-01/acceso-personalizado-a-los-servicios-publicos-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 28797c037fcaf1dc9f16014b5cb48db8c4ae8a4b0d2ed6b7114fd2cd5826eba6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo refleja la Ley de Empleo el enfoque personalizado en la atención a las personas desempleadas?
+          options:
+              - text: Asigna el mismo paquete de servicios a todas las personas inscritas
+                correct: false
+                explanation: Los servicios se valoran según lo que requiere cada persona.
+              - text: Valora qué servicios requiere cada persona para su inserción laboral
+                correct: true
+                explanation: La entrevista inicial conlleva esa valoración individual.
+              - text: Prevé elaborar un itinerario de inserción adaptado a cada persona
+                correct: true
+                explanation: La ley recoge la elaboración de un itinerario personalizado de inserción sociolaboral.
+              - text: Reserva la atención individual a quienes ya tienen empleo
+                correct: false
+                explanation: El artículo 28 se refiere precisamente al acceso de las personas desempleadas.
+    - id: is-01/acceso-personalizado-a-los-servicios-publicos-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 7977b7db2904d188502bd9ef72fff165660dce6cb245b8a9c7969225c73074e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La entrevista inicial en el servicio público de empleo sirve para recoger datos de la persona desempleada y valorar los servicios que necesita para insertarse laboralmente.
+          correct: true
+          explanation: El acceso se efectúa con la inscripción y la recogida de datos en una entrevista inicial, que conlleva la valoración de los servicios requeridos.

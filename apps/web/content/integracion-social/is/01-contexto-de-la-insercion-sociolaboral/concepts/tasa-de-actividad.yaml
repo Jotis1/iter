@@ -1,0 +1,71 @@
+id: is-01/tasa-de-actividad
+section: is-01/3.3
+order: 2
+name: Tasa de actividad
+definition: Porcentaje de la población en edad de trabajar, entre 16 y 64 años, que está activa, es decir, trabajando o buscando un trabajo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: a6d6829c959bbeacfd1e272eda9e9d916dcf7f68950e24190839b5acdcbd198f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/tasa-de-actividad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: a6d6829c959bbeacfd1e272eda9e9d916dcf7f68950e24190839b5acdcbd198f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al calcular la tasa de actividad, ¿cuáles de estas personas de 30 años cuentan como activas?
+          options:
+              - text: Una persona que tiene un empleo
+                correct: true
+                explanation: Quien está trabajando forma parte de la población activa.
+              - text: Una persona sin empleo que está buscando trabajo
+                correct: true
+                explanation: Buscar un trabajo también significa estar activo.
+              - text: Una persona que no trabaja ni busca trabajo
+                correct: false
+                explanation: Para estar activa hay que estar trabajando o buscando un trabajo.
+    - id: is-01/tasa-de-actividad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: a6d6829c959bbeacfd1e272eda9e9d916dcf7f68950e24190839b5acdcbd198f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La tasa de actividad tiene en cuenta tanto a las personas que trabajan como a las que están buscando un trabajo.
+          correct: true
+          explanation: "Es verdadera: la población activa que recoge esta tasa es la que está trabajando o buscando un trabajo."
+    - id: is-01/tasa-de-actividad/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: a6d6829c959bbeacfd1e272eda9e9d916dcf7f68950e24190839b5acdcbd198f
+      review:
+          verdict: rejected
+          reasons:
+              - "El distractor «inactivas» no es plausible: «son activas ... también las inactivas» es una contradicción que se descarta sin dominar el concepto."
+      data:
+          text: Para la tasa de actividad se mira a la población de entre 16 y {{1}} años. Dentro de ese grupo, son activas las personas que tienen un empleo y también las {{2}}.
+          gaps:
+              - "64"
+              - desempleadas que buscan trabajo
+          distractors:
+              - "65"
+              - inactivas
+              - dedicadas al cuidado del hogar
+          explanation: La tasa de actividad se refiere a la población de 16 a 64 años que está activa, es decir, trabajando o buscando un trabajo. Quienes se dedican al cuidado del hogar forman parte de la población inactiva, que no busca empleo.

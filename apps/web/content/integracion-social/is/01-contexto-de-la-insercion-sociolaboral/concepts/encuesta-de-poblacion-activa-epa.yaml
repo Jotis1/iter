@@ -1,0 +1,73 @@
+id: is-01/encuesta-de-poblacion-activa-epa
+section: is-01/3.2
+order: 1
+name: Encuesta de Población Activa (EPA)
+definition: Investigación estadística del Instituto Nacional de Estadística (INE), continua, trimestral y dirigida a las familias, que obtiene datos sobre la fuerza de trabajo (ocupados y parados) y sobre la población inactiva.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 2076d03b0efff66288bf0ba6cd52205a12f31d332c9e1c75473cc78d9eda9a8d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/encuesta-de-poblacion-activa-epa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 2076d03b0efff66288bf0ba6cd52205a12f31d332c9e1c75473cc78d9eda9a8d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas características corresponden a la Encuesta de Población Activa (EPA)?
+          options:
+              - text: Se realiza con periodicidad trimestral
+                correct: true
+                explanation: La EPA es una investigación continua y trimestral.
+              - text: Va dirigida a las familias
+                correct: true
+                explanation: Las familias son el destinatario de la encuesta.
+              - text: Va dirigida a las empresas que ofrecen empleo
+                correct: false
+                explanation: La encuesta no se dirige a las empresas, sino a las familias.
+              - text: Se realiza una sola vez cada año
+                correct: false
+                explanation: "No es anual: es continua y de periodicidad trimestral."
+    - id: is-01/encuesta-de-poblacion-activa-epa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 3466ba404ee0fdccc2946f03b3bc424e5cfc22d1f28469b82097fa6c016b4b5d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Encuesta de Población Activa solo recoge datos de las personas ocupadas y paradas, y deja fuera a la población inactiva.
+          correct: false
+          explanation: Además de la fuerza de trabajo (ocupados y parados), la EPA obtiene datos de la población ajena al mercado laboral, es decir, los inactivos.
+    - id: is-01/encuesta-de-poblacion-activa-epa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 2076d03b0efff66288bf0ba6cd52205a12f31d332c9e1c75473cc78d9eda9a8d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La EPA es una encuesta continua que se realiza con una periodicidad {{1}} y que recoge la información dirigiéndose a las {{2}}.
+          gaps:
+              - trimestral
+              - familias
+          distractors:
+              - anual
+              - empresas
+              - mensual
+          explanation: La EPA es una investigación de periodicidad trimestral dirigida a las familias.

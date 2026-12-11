@@ -1,0 +1,72 @@
+id: is-01/mercado-laboral-o-mercado-de-trabajo
+section: is-01/3
+order: 1
+name: Mercado laboral o mercado de trabajo
+definition: Lugar donde confluyen la oferta y la demanda de empleo. Se diferencia de otros mercados, como el financiero o el inmobiliario, porque está regulado por el Gobierno a través del derecho laboral y de un amplio desarrollo normativo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 19492c4f79cb05105e714dbd050be9d7394409fa05fb05f1a9174eb853519780
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/mercado-laboral-o-mercado-de-trabajo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 1f3b9a51821dc0edc9b02841c605a4af1d67128b51c53d14507670ee2bfbafe0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos permiten diferenciar el mercado laboral de otros mercados, como el financiero o el inmobiliario?
+          options:
+              - text: El Gobierno lo regula a través del derecho laboral
+                correct: true
+                explanation: "Es correcto: la regulación del Gobierno mediante el derecho laboral es lo que permite distinguirlo de otros mercados."
+              - text: Cuenta con un amplio desarrollo normativo
+                correct: true
+                explanation: "Es correcto: además del derecho laboral, el material destaca su amplio desarrollo a nivel de normas."
+              - text: Funciona sin intervención pública, solo mediante acuerdos entre empresas y trabajadores
+                correct: false
+                explanation: "Es incorrecto: el mercado laboral se encuentra regulado por el Gobierno."
+              - text: Las empresas empleadoras son las únicas que fijan sus normas
+                correct: false
+                explanation: "Es incorrecto: la regulación corresponde al Gobierno, no a las empresas."
+    - id: is-01/mercado-laboral-o-mercado-de-trabajo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 19492c4f79cb05105e714dbd050be9d7394409fa05fb05f1a9174eb853519780
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El mercado de trabajo está formado únicamente por las vacantes que publican las empresas, sin incluir a las personas que ofrecen sus servicios.
+          correct: false
+          explanation: "Es falso: el mercado de trabajo es el lugar donde confluyen la oferta y la demanda de empleo, por lo que incluye tanto a los trabajadores que ofrecen sus servicios como a las empresas que los compran."
+    - id: is-01/mercado-laboral-o-mercado-de-trabajo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 19492c4f79cb05105e714dbd050be9d7394409fa05fb05f1a9174eb853519780
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Se habla de mercado de trabajo para referirse al punto en el que se encuentran la oferta y la {{1}} de {{2}}.
+          gaps:
+              - demanda
+              - empleo
+          distractors:
+              - inversión
+              - capital
+          explanation: El mercado de trabajo es el lugar donde confluyen la oferta y la demanda de empleo.

@@ -1,0 +1,75 @@
+id: is-01/funciones-en-relacion-a-las-personas-usuarias
+section: is-01/8
+order: 3
+name: Funciones en relación a las personas usuarias
+definition: "Son cuatro: atención individualizada con orientación sobre el itinerario personalizado de inserción; recogida de demandas, información del servicio y derivación a otros servicios; asesoramiento sobre posibilidades de inserción, mercado laboral y ayudas; y formación en habilidades laborales, competencias transversales, búsqueda de empleo, motivación y aspectos laborales."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 59
+    quote_sha256: a867928d244bd46b7c4f09d8abcee369f08047ca02f2580051ebb837be4ff7d8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/funciones-en-relacion-a-las-personas-usuarias/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 2303dfea49442962c14e381cf0276d16d3e56f51f5f9ae9ba4ec8ac9468108f6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas tareas realiza el técnico de inserción sociolaboral en relación directa con las personas usuarias?
+          options:
+              - text: Asesorarlas sobre el estado del mercado laboral y las posibles ayudas económicas.
+                correct: true
+                explanation: El asesoramiento sobre mercado laboral, inserción y ayudas es una función dirigida a las personas usuarias.
+              - text: Formarlas en técnicas de búsqueda de empleo y competencias transversales.
+                correct: true
+                explanation: La formación de las personas usuarias figura entre estas funciones.
+              - text: Analizar los puestos de trabajo ofertados y las necesidades de contratación.
+                correct: false
+                explanation: Esta función se realiza en relación con la empresa.
+              - text: Participar en la dinamización local vinculada al mercado de trabajo.
+                correct: false
+                explanation: Esta función corresponde a la relación con el entorno.
+    - id: is-01/funciones-en-relacion-a-las-personas-usuarias/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: a867928d244bd46b7c4f09d8abcee369f08047ca02f2580051ebb837be4ff7d8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la atención a las personas usuarias, el técnico de inserción aplica un mismo itinerario a todas ellas, sin diferenciar cada caso.
+          correct: false
+          explanation: La atención es individualizada y orienta a cada persona respecto a su itinerario personalizado de inserción.
+    - id: is-01/funciones-en-relacion-a-las-personas-usuarias/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 59
+          quote_sha256: 17eb0b53de1b4deea9ffb33e311a8e9c95af7f1479e32e31f057ede8d3be2d25
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada función dirigida a las personas usuarias con su contenido.
+          pairs:
+              - left: Atención individualizada
+                right: Orientar sobre el itinerario personalizado de inserción
+              - left: Derivación
+                right: Remitir el caso a otros servicios
+              - left: Asesoramiento
+                right: Explicar las posibilidades de inserción, el mercado laboral y las ayudas
+              - left: Formación
+                right: Trabajar habilidades laborales y técnicas de búsqueda de empleo
+          explanation: "Cada función cubre una necesidad distinta de la persona usuaria: orientarla, derivarla, asesorarla y formarla."

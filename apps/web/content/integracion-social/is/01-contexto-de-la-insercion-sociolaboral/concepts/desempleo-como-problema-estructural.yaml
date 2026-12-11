@@ -1,0 +1,72 @@
+id: is-01/desempleo-como-problema-estructural
+section: is-01/3.1
+order: 5
+name: Desempleo como problema estructural
+definition: "Situación en la que el paro no es algo puntual: en España las tasas de desempleo y de parados de larga duración se mantienen históricamente altas, y las crisis, como la gran recesión o la pandemia, han agravado las dificultades."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: b3d0f432c9ce997f2b9f3829aab100da9b61780764069414727692a1669d586e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/desempleo-como-problema-estructural/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: b3d0f432c9ce997f2b9f3829aab100da9b61780764069414727692a1669d586e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En España, el desempleo es un problema pasajero que apareció con la pandemia, ya que antes las cifras de paro se mantenían bajas.
+          correct: false
+          explanation: "Es falso: el desempleo es un problema estructural y las tasas de paro y de parados de larga duración se han mantenido históricamente altas."
+    - id: is-01/desempleo-como-problema-estructural/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 514deb06cd2964415c3f7b285fe9beb698e83dfdf94714d630ad42b531177743
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena la cadena de causas y consecuencias que puede desencadenar el desempleo, desde la situación que la origina hasta su efecto más amplio en la sociedad.
+          items:
+              - Búsqueda de empleo que no da resultado
+              - Desánimo ante la falta de éxito
+              - Muchas personas quedan fuera del mercado laboral
+              - Crece el número de personas en riesgo de exclusión social
+              - Se agravan la pobreza y la desigualdad en el país
+          explanation: El desánimo surge ante una búsqueda de empleo sin éxito y lleva a muchas personas a quedar excluidas del mercado laboral. Esto aumenta el número de personas en riesgo de exclusión social y, con ello, se agravan la pobreza y la desigualdad.
+    - id: is-01/desempleo-como-problema-estructural/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: e122cb9c1cb3acfe90b9891de0e5b3cdd4b4a84341251e2db31a6349d55db644
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un contexto de desempleo estructural, ¿qué puede provocar el desánimo de buscar empleo sin éxito?
+          options:
+              - text: Que muchas personas queden excluidas del mercado laboral
+                correct: true
+                explanation: El desánimo ante una búsqueda sin éxito puede acabar dejando fuera del mercado laboral a muchas personas.
+              - text: Que aumente el número de personas en riesgo de exclusión social
+                correct: true
+                explanation: La salida del mercado laboral incrementa el riesgo de exclusión social, y agrava la pobreza y la desigualdad.
+              - text: Que disminuya la desigualdad, al haber menos personas compitiendo por un empleo
+                correct: false
+                explanation: "El efecto es el contrario: se agravan la pobreza y la desigualdad."
+              - text: Que el paro deje de ser un problema para quienes abandonan la búsqueda
+                correct: false
+                explanation: "Dejar de buscar no resuelve el problema: aumenta el riesgo de exclusión social."

@@ -1,0 +1,76 @@
+id: is-01/poblacion-activa
+section: is-01/3.2
+order: 2
+name: Población activa
+definition: "Personas de 16 años o más que, según su situación en la semana de referencia, pertenecen a uno de estos tres grupos: ocupadas, desocupadas con una ocupación anterior o desocupadas que buscan empleo por primera vez."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: 6a786f2a0451d38313c4f555624ba3aff64ad0326a605aa551d8c05bd9aea5f9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/poblacion-activa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 6a786f2a0451d38313c4f555624ba3aff64ad0326a605aa551d8c05bd9aea5f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas personas forman parte de la población activa según la EPA?
+          options:
+              - text: Una persona de 35 años que tiene un empleo
+                correct: true
+                explanation: Las personas ocupadas forman parte de la población activa.
+              - text: Una persona que perdió su empleo y está buscando otro
+                correct: true
+                explanation: Las personas desocupadas con una ocupación anterior se incluyen en la población activa.
+              - text: Una persona disponible que busca su primer empleo
+                correct: true
+                explanation: Quienes buscan ocupación por primera vez también son población activa.
+              - text: Un estudiante que no busca trabajo
+                correct: false
+                explanation: Si no trabaja ni busca empleo, pertenece a la población inactiva.
+              - text: Una persona jubilada que no busca trabajo
+                correct: false
+                explanation: La población jubilada se clasifica como inactiva.
+    - id: is-01/poblacion-activa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 6a786f2a0451d38313c4f555624ba3aff64ad0326a605aa551d8c05bd9aea5f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona de 18 años que nunca ha trabajado y está buscando su primer empleo puede formar parte de la población activa.
+          correct: true
+          explanation: La población activa incluye a las personas desocupadas que buscan ocupación por primera vez, siempre que tengan 16 años o más.
+    - id: is-01/poblacion-activa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 6a786f2a0451d38313c4f555624ba3aff64ad0326a605aa551d8c05bd9aea5f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Pertenecen a la población activa las personas a partir de los {{1}} años que están ocupadas o {{2}}, tanto si ya han trabajado antes como si buscan su primer empleo.
+          gaps:
+              - "16"
+              - desocupadas
+          distractors:
+              - "18"
+              - inactivas
+              - "25"
+          explanation: La población activa parte de los 16 años y reúne a las personas ocupadas y a las desocupadas, con o sin ocupación anterior.

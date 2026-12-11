@@ -1,0 +1,73 @@
+id: is-01/poblacion-activa-ocupada
+section: is-01/3.2
+order: 3
+name: Población activa ocupada
+definition: "Personas de 16 años o más dedicadas en la semana de referencia a producir bienes o servicios: asalariadas o por cuenta propia, del sector público o privado, a tiempo completo o parcial. Incluye a quien trabajó al menos una hora a cambio de salario y a quien tiene un puesto pero falta temporalmente por vacaciones o enfermedad."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: a5d556ddcaddf06f025176a849f2c030d7522886683f2458330d300c654c1a5a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/poblacion-activa-ocupada/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 37d5fea527de7e3cf174407a6a2cd5aa765a434b294402dde93b7af24ce44bbb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas personas se consideran población ocupada en la EPA?
+          options:
+              - text: Quien trabajó una hora a cambio de salario en la semana de referencia
+                correct: true
+                explanation: Basta con haber trabajado al menos una hora a cambio de salario.
+              - text: Quien tiene un puesto de trabajo, pero está ausente temporalmente por enfermedad
+                correct: true
+                explanation: Una ausencia temporal por enfermedad no saca a la persona de la población ocupada.
+              - text: Quien no tiene empleo y está enviando candidaturas a empresas
+                correct: false
+                explanation: Enviar candidaturas es búsqueda activa de empleo, propia de la población desocupada.
+              - text: Quien se dedica al cuidado de su hogar y no busca trabajo
+                correct: false
+                explanation: Esta persona pertenece a la población inactiva.
+    - id: is-01/poblacion-activa-ocupada/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 48154a403a4d81602d6ec9d8f24de3e92dbcddd4b2d41bbbc07d824db20fedd2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas que trabajan por cuenta propia quedan fuera de la población ocupada, porque en ella solo se cuentan las asalariadas.
+          correct: false
+          explanation: La población ocupada incluye tanto a las personas asalariadas como a las que trabajan por cuenta propia.
+    - id: is-01/poblacion-activa-ocupada/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 37d5fea527de7e3cf174407a6a2cd5aa765a434b294402dde93b7af24ce44bbb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuenta como ocupada la persona que trabajó al menos {{1}} a cambio de salario en la semana de referencia, y también la que tiene un puesto pero falta temporalmente por vacaciones o por {{2}}.
+          gaps:
+              - una hora
+              - enfermedad
+          distractors:
+              - una semana
+              - jubilación
+              - un mes
+          explanation: El mínimo es una hora de trabajo remunerado, y las ausencias temporales por vacaciones o enfermedad no cambian la condición de ocupada.

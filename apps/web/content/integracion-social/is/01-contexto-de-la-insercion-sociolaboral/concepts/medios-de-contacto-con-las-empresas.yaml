@@ -1,0 +1,70 @@
+id: is-01/medios-de-contacto-con-las-empresas
+section: is-01/4.1
+order: 4
+name: Medios de contacto con las empresas
+definition: "Son tres: el correo electrónico, útil para llegar a muchas empresas con información general; el teléfono, más personalizado y concreto; y las visitas presenciales, que exigen más tiempo pero son el medio más productivo."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 56c2f43bf2f1d535ce34809138e1215a36f5ccc2ac54a67556ebcdfaff9b55e2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/medios-de-contacto-con-las-empresas/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 0379688e9a0b55b28039475b5430c364a6766545cb88a6dc9f9438424b00fe5a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada medio de contacto con las empresas con su rasgo característico.
+          pairs:
+              - left: Correo electrónico
+                right: Permite llegar a un mayor número de empresas con información más general
+              - left: Contacto telefónico
+                right: Es más personalizado que un escrito y ayuda a concertar una visita
+              - left: Visita presencial
+                right: Es el más productivo, porque la información fluye en ambas direcciones
+          explanation: "Cada medio tiene una utilidad propia: el correo da alcance, el teléfono personaliza y la visita es la que más facilita el intercambio y los acuerdos."
+    - id: is-01/medios-de-contacto-con-las-empresas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 68e8bbb022db096350e5d0643437fe2a8185c2c2090076c63f096f9f2231c97a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un técnico de inserción quiere resolver las dudas de una empresa y cerrar los detalles de un acuerdo de colaboración. ¿Qué medio de contacto lo facilita más?
+          options:
+              - text: Un correo electrónico con información sobre el servicio
+                correct: false
+                explanation: El correo sirve sobre todo para difundir información general a muchas empresas.
+              - text: Una llamada telefónica
+                correct: false
+                explanation: Es personalizada y útil para concertar una visita, pero no es el medio más productivo.
+              - text: Una visita presencial a la empresa
+                correct: true
+                explanation: Favorece el intercambio en ambas direcciones, despeja dudas y permite concretar acuerdos con más facilidad.
+    - id: is-01/medios-de-contacto-con-las-empresas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 124f567ecbb18d4d3d071f8d0401922c611f950313d4686e325df46ffde13fe2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una llamada telefónica a una empresa puede servir como paso previo para acordar una visita presencial.
+          correct: true
+          explanation: "Es verdadero: aunque a veces cueste dar con la persona indicada, el teléfono es un medio útil para concretar una visita."

@@ -1,0 +1,78 @@
+id: is-01/agentes-de-la-intermediacion-laboral
+section: is-01/6.1
+order: 2
+name: Agentes de la intermediación laboral
+definition: Son los únicos que pueden realizar acciones de intermediación laboral. Entre ellos están los Servicios Públicos de Empleo de las comunidades autónomas y, en las ciudades autónomas de Ceuta y Melilla, el Servicio Público de Empleo Estatal.
+status: draft
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 39
+    quote_sha256: 5a278d74cbd7028d11f1b1cc601a79a2d903c2fd717b59627e2a215fd56efc79
+review:
+    verdict: rejected
+    reasons:
+        - "El concepto es una lista y la definición no nombra todos sus elementos: omite las agencias de colocación autorizadas."
+        - La fórmula "Entre ellos están" deja la lista de agentes incompleta.
+        - La cita se corta a media frase y solo respalda el primer tipo de agente.
+activities:
+    - id: is-01/agentes-de-la-intermediacion-laboral/test-1
+      type: test
+      status: draft
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 26f20b843c092029e2b74328caeca991b2aad8f9d302a39405cccc1cb2c99b6a
+      review:
+          verdict: rejected
+          reasons:
+              - 'La única opción incorrecta no es plausible: el enunciado ya presenta los Servicios Públicos de Empleo como algo distinto de las agencias de colocación ("Además de...").'
+              - "La respuesta se deduce del propio enunciado: basta marcar todo menos el Servicio Público de Empleo."
+      data:
+          question: Además de los Servicios Públicos de Empleo, existen las agencias de colocación autorizadas. ¿Cuáles de estas entidades pueden ser una de esas agencias?
+          options:
+              - text: Una Empresa de Trabajo Temporal
+                correct: true
+                explanation: Las empresas privadas, como las Empresas de Trabajo Temporal, pueden ser agencias de colocación si cuentan con la debida autorización.
+              - text: Un sindicato
+                correct: true
+                explanation: Las asociaciones profesionales, como los sindicatos y los colegios profesionales, pueden ser agencias de colocación autorizadas.
+              - text: Una organización sin ánimo de lucro
+                correct: true
+                explanation: Las organizaciones o asociaciones sin ánimo de lucro figuran entre las entidades que pueden ser agencias de colocación autorizadas.
+              - text: El Servicio Público de Empleo de una comunidad autónoma
+                correct: false
+                explanation: Realiza intermediación laboral, pero como Servicio Público de Empleo, que es un tipo de agente distinto de las agencias de colocación.
+    - id: is-01/agentes-de-la-intermediacion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 5526913fe2d4a68fadb527e949297de25f8bf9d1f31bf41e13bbbab4b8a4417b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En Ceuta y Melilla, el servicio público que realiza la intermediación laboral es el Servicio Público de Empleo Estatal, porque estas ciudades no tienen asumidas las competencias de empleo.
+          correct: true
+          explanation: "Es verdadera: las comunidades autónomas intermedian a través de sus propios servicios, mientras que en Ceuta y Melilla lo hace el servicio estatal."
+    - id: is-01/agentes-de-la-intermediacion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 55e56eacbf332e543781fcbebffb5647810b5ba725c2d1afdf753841014db352
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Junto a los Servicios Públicos de Empleo, también pueden intermediar las {{1}}, siempre que tengan la {{2}} del Sistema Nacional de Empleo.
+          gaps:
+              - agencias de colocación
+              - autorización
+          distractors:
+              - empresas de inserción
+              - subvención
+              - inscripción
+          explanation: El segundo tipo de agente son las agencias de colocación, que deben contar con la debida autorización.

@@ -1,0 +1,70 @@
+id: is-01/politicas-activas-frente-a-politicas-pasivas
+section: is-01/6
+order: 4
+name: Políticas activas frente a políticas pasivas
+definition: Las políticas de empleo se dividen en dos tipos. Las activas surgen en Europa desde la segunda mitad de los años ochenta como respuesta al creciente desempleo estructural. Las pasivas son las medidas asistenciales tradicionales, basadas exclusivamente en el pago de prestaciones.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 38
+    quote_sha256: 314e943983731a900fe88cccd778795c31fffac4111cc7716c71a0669dab5788
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/politicas-activas-frente-a-politicas-pasivas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 314e943983731a900fe88cccd778795c31fffac4111cc7716c71a0669dab5788
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a las políticas pasivas de empleo frente a las activas?
+          options:
+              - text: Surgen en los años ochenta como respuesta al desempleo estructural
+                correct: false
+                explanation: Ese es el origen del concepto de políticas activas.
+              - text: Corresponden a las medidas asistenciales tradicionales, centradas en pagar prestaciones
+                correct: true
+                explanation: Las medidas basadas en exclusiva en el pago de prestaciones pasan a denominarse políticas pasivas.
+              - text: Se centran en la orientación y la formación para mejorar el acceso al empleo
+                correct: false
+                explanation: La orientación y la formación son propias de las políticas activas.
+    - id: is-01/politicas-activas-frente-a-politicas-pasivas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 697336d7429e9398fc6d081fcb43fd598f7019e2f8148d26b35c4e99d422ff24
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las políticas activas de empleo surgieron como respuesta a un desempleo estructural cada vez mayor.
+          correct: true
+          explanation: El concepto aparece en Europa desde la segunda mitad de los años ochenta ante el crecimiento del desempleo estructural.
+    - id: is-01/politicas-activas-frente-a-politicas-pasivas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 38
+          quote_sha256: 314e943983731a900fe88cccd778795c31fffac4111cc7716c71a0669dab5788
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando apareció el nuevo enfoque de empleo, las medidas que se limitaban a pagar {{1}} recibieron el nombre de políticas {{2}}.
+          gaps:
+              - prestaciones
+              - pasivas
+          distractors:
+              - cotizaciones
+              - activas
+              - preventivas
+          explanation: Las medidas asistenciales tradicionales, basadas solo en el pago de prestaciones, pasaron a llamarse políticas pasivas.

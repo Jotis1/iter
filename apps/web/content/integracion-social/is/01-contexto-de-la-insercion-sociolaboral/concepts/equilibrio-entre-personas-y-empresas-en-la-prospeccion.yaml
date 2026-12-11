@@ -1,0 +1,73 @@
+id: is-01/equilibrio-entre-personas-y-empresas-en-la-prospeccion
+section: is-01/8.5
+order: 3
+name: Equilibrio entre personas y empresas en la prospección
+definition: Principio según el cual la prospección debe hacerse sin tomar partido, con igual dedicación a las personas y a las empresas, superando los posibles prejuicios hacia la empresa y poniendo en contacto a ambas partes en el momento adecuado.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 68
+    quote_sha256: 5150b3bbeba1aece7cb38791d6fe40e0c0002547c4554f3990c3d4583c89ee46
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/equilibrio-entre-personas-y-empresas-en-la-prospeccion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: 18aa50f32837cdc4dd994f92bf027c4ae1afc844f2613ced7117f198da8737f1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una técnica de inserción está muy sensibilizada con las personas vulnerables y desconfía de las empresas. ¿Desde qué posición debe hacer la prospección?
+          options:
+              - text: Desde el equilibrio entre las partes, atendiendo por igual a personas y empresas
+                correct: true
+                explanation: La prospección se realiza desde el equilibrio; otra posición puede hacer que la tarea pierda efectividad.
+              - text: Desde la defensa prioritaria de la persona usuaria, aunque la empresa quede en segundo plano
+                correct: false
+                explanation: Inclinarse por una de las partes rompe el equilibrio que exige la prospección.
+              - text: Desde la prioridad a la empresa, porque es la que ofrece los puestos de trabajo
+                correct: false
+                explanation: "Tampoco se debe favorecer a la empresa: la dedicación ha de ser igual para ambas partes."
+              - text: Limitando el trato con las empresas al mínimo para centrarse en las personas
+                correct: false
+                explanation: La prospección requiere dedicar a las empresas el mismo esfuerzo que a las personas.
+    - id: is-01/equilibrio-entre-personas-y-empresas-en-la-prospeccion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: 5150b3bbeba1aece7cb38791d6fe40e0c0002547c4554f3990c3d4583c89ee46
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para que la prospección sea eficaz, el técnico/a debe dedicar más tiempo y atención a las personas en situación de vulnerabilidad que a las empresas.
+          correct: false
+          explanation: "Es falso: la prospección requiere una igual dedicación a personas y empresas."
+    - id: is-01/equilibrio-entre-personas-y-empresas-en-la-prospeccion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: 173b9e1d75f6faa161ac653c4d0faac9f4f05aab5e227c2ccffe4acd3576eb8a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el ámbito social pueden existir {{1}} hacia las empresas, pero quien hace prospección debe actuar buscando el {{2}} entre las partes.
+          gaps:
+              - prejuicios
+              - equilibrio
+          distractors:
+              - incentivos
+              - distanciamiento
+              - conflicto
+          explanation: El profesional suele tener algunos prejuicios respecto a la empresa, y la prospección ha de realizarse desde el equilibrio de las partes.

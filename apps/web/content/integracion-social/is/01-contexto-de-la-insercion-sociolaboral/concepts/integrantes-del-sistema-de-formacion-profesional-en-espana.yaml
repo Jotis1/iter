@@ -1,0 +1,73 @@
+id: is-01/integrantes-del-sistema-de-formacion-profesional-en-espana
+section: is-01/6.2.2
+order: 4
+name: Integrantes del Sistema de Formación Profesional en España
+definition: "Está formado por dos tipos de formación: la formación profesional reglada, que depende del Ministerio de Educación y Formación Profesional y de las administraciones educativas de las Comunidades Autónomas, y la formación profesional para el empleo, vinculada al Ministerio de Trabajo y Economía Social."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 46
+    quote_sha256: fe20f715026ab8014f5de23c80a4a60183c36bfeddb31222b625dd9a52b01f7f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/integrantes-del-sistema-de-formacion-profesional-en-espana/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 67e9aa0bd37bdf7129d7fdf1742a12616091907f950d63a3c61df76e515dae74
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a la formación profesional para el empleo dentro del sistema español de Formación Profesional?
+          options:
+              - text: Está vinculada al Ministerio de Trabajo y Economía Social
+                correct: true
+                explanation: Es el ministerio al que se vincula este tipo de formación.
+              - text: Se articula a través del Servicio Público de Empleo Estatal y de las Comunidades Autónomas
+                correct: true
+                explanation: Ambos intervienen en la formación profesional para el empleo.
+              - text: Depende de las administraciones educativas de las Comunidades Autónomas
+                correct: false
+                explanation: Esa dependencia corresponde a la formación profesional reglada.
+              - text: Es competencia exclusiva de los ayuntamientos
+                correct: false
+                explanation: No se atribuye a los ayuntamientos, sino que se vincula al Ministerio de Trabajo, al SEPE y a las Comunidades Autónomas.
+    - id: is-01/integrantes-del-sistema-de-formacion-profesional-en-espana/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 30742a45bf54717b0cf4002777ae4b2e4288872b156caa9901dbf4db28dc9b4c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En España, la formación profesional reglada y la formación profesional para el empleo dependen del mismo ministerio.
+          correct: false
+          explanation: "Es falsa: la reglada depende del Ministerio de Educación y Formación Profesional, y la formación para el empleo se vincula al Ministerio de Trabajo y Economía Social."
+    - id: is-01/integrantes-del-sistema-de-formacion-profesional-en-espana/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 30742a45bf54717b0cf4002777ae4b2e4288872b156caa9901dbf4db28dc9b4c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En España, la formación profesional {{1}} está en manos del ámbito educativo, mientras que la formación profesional para el empleo se vincula al Ministerio de {{2}} y Economía Social.
+          gaps:
+              - reglada
+              - Trabajo
+          distractors:
+              - continua
+              - Comercio
+              - Industria
+          explanation: La formación reglada depende de las administraciones de Educación, y la formación para el empleo, del Ministerio de Trabajo y Economía Social.

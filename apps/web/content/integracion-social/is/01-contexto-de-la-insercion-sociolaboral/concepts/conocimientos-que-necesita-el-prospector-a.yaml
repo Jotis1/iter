@@ -1,0 +1,72 @@
+id: is-01/conocimientos-que-necesita-el-prospector-a
+section: is-01/8.5
+order: 4
+name: Conocimientos que necesita el prospector/a
+definition: "El prospector/a debe dominar seis ámbitos: la realidad del mercado laboral, las características y necesidades de las empresas del territorio, la legislación laboral, la situación de la economía, la oferta formativa del entorno y las convalidaciones, homologaciones y cualificaciones profesionales."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 68
+    quote_sha256: 1ad2cee9adc5d66eb2717bb569a1eb48b40808116f45004b9b3675baa473385a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/conocimientos-que-necesita-el-prospector-a/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: d4fdfb01d6ff8866b0fd8ed92d6b607eb9a9c798ed6ef12759753d1beb7b9bc8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Para qué le sirve al prospector/a conocer el mercado laboral, las empresas del territorio y la situación económica?
+          options:
+              - text: Para identificar las ocupaciones con más posibilidades de inserción en la zona
+                correct: true
+                explanation: Es una de las finalidades de mantener estos conocimientos.
+              - text: Para detectar los nuevos yacimientos de empleo
+                correct: true
+                explanation: El prospector/a necesita saber cuáles son los nuevos yacimientos de empleo.
+              - text: Para fijar los salarios que las empresas deben pagar a las personas contratadas
+                correct: false
+                explanation: Fijar salarios no es una tarea del prospector/a.
+              - text: Para resolver las solicitudes de prestaciones económicas de los usuarios/as
+                correct: false
+                explanation: La resolución de prestaciones no forma parte de la prospección.
+    - id: is-01/conocimientos-que-necesita-el-prospector-a/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: 0f5ac889d050e8364ad0c108d938802220d559b79dfff4f498689dff4d3b1ac6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El prospector/a necesita estar al día de la oferta formativa del entorno y también de las convalidaciones y homologaciones de titulaciones.
+          correct: true
+          explanation: "Es verdadero: además del mercado laboral, debe actualizarse en oferta formativa, convalidaciones, homologaciones y cualificaciones profesionales."
+    - id: is-01/conocimientos-que-necesita-el-prospector-a/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 68
+          quote_sha256: 1ad2cee9adc5d66eb2717bb569a1eb48b40808116f45004b9b3675baa473385a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para hacer bien la prospección hay que dominar la {{1}} laboral y seguir de cerca cómo está la {{2}} en cada momento.
+          gaps:
+              - legislación
+              - economía
+          distractors:
+              - psicología
+              - demografía
+          explanation: Entre los conocimientos del prospector/a figuran la legislación laboral y la situación de la economía en cada momento.

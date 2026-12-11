@@ -1,0 +1,74 @@
+id: is-01/servicios-de-intermediacion-laboral
+section: is-01/7
+order: 4
+name: Servicios de intermediación laboral
+definition: Espacios locales donde profesionales orientan al ciudadano en su inserción y formación, imparten cursos de técnicas de búsqueda de empleo, desarrollan itinerarios individualizados y suelen disponer de un espacio con medios para buscar trabajo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 58
+    quote_sha256: 32f58c1cfed588df37bee7bd92083eb27ed64177bdcf04a1ca0f0d33262a955b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/servicios-de-intermediacion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 58
+          quote_sha256: eda725c779e08b6d8927209ec9737ee8e488f04bf76756ff7d453b18880e76f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En los Servicios de intermediación laboral se desarrollan los itinerarios individualizados de inserción de las personas usuarias.
+          correct: true
+          explanation: "Es verdadero: además de orientar y dar cursos de búsqueda de empleo, en estos espacios se llevan a cabo los itinerarios individualizados de inserción."
+    - id: is-01/servicios-de-intermediacion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 58
+          quote_sha256: 7c45cacac61bb6ffb8a51aff9ddfc208d24b00ddf1b33ad140ab352b8b8713cb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué puede encontrar habitualmente una persona en el espacio de búsqueda de empleo de un servicio local de intermediación?
+          options:
+              - text: Una bolsa de trabajo
+                correct: true
+                explanation: Es uno de los servicios disponibles para buscar empleo.
+              - text: Acceso a ordenador y consulta de ofertas en Internet
+                correct: true
+                explanation: Estos medios forman parte del espacio de búsqueda de empleo.
+              - text: Prensa especializada para consultar
+                correct: true
+                explanation: La consulta de prensa especializada es uno de los servicios que se ofrecen.
+              - text: Locales cedidos para instalar su propia empresa
+                correct: false
+                explanation: Aportar locales es propio de los Centros de iniciativa empresarial.
+    - id: is-01/servicios-de-intermediacion-laboral/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 58
+          quote_sha256: 33ae404211d7d5b87d68c441c3970e91a689e78359416b97703e43e4a9a0698c
+      review:
+          verdict: rejected
+          reasons:
+              - El texto copia casi literalmente las dos frases del material de la página 58. Solo quita unas pocas palabras y añade una introducción.
+      data:
+          text: En los servicios municipales de intermediación laboral, los profesionales {{1}} al ciudadano en su inserción y formación, y realizan cursos sobre técnicas de {{2}} de empleo.
+          gaps:
+              - orientan
+              - búsqueda
+          distractors:
+              - contratan
+              - subvencionan
+              - creación
+          explanation: Estos servicios son espacios donde los profesionales orientan al ciudadano en su proceso de inserción y formación, y realizan cursos sobre técnicas de búsqueda de empleo. La contratación de personas desocupadas corresponde, en cambio, a los Planes de Empleo.

@@ -1,0 +1,73 @@
+id: is-01/cualificaciones-unidades-de-competencia-y-modulos
+section: is-01/6.2.2.1
+order: 2
+name: Cualificaciones, unidades de competencia y módulos
+definition: Cada cualificación profesional está formada por un bloque coherente de unidades de competencia, y cada unidad lleva asociado un módulo con especificaciones de la formación, que sirve de referente para diseñar títulos, certificados de profesionalidad y otras formaciones.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 47
+    quote_sha256: ccea762ee36d38943393eb38d738ae3a8152de6b6a48558fe7c45ec8238e5cff
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/cualificaciones-unidades-de-competencia-y-modulos/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 33fa44028a349c4e9bfdc7336c22469604c4d4e987d39a609fa2f1baffd4c965
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento con la descripción que le corresponde.
+          pairs:
+              - left: Cualificación profesional
+                right: Está formada por un bloque coherente de unidades de competencia
+              - left: Unidad de competencia
+                right: Lleva asociado un módulo formativo
+              - left: Módulo
+                right: Contiene las especificaciones de la formación
+          explanation: "Los tres elementos se encadenan: la cualificación agrupa unidades de competencia y cada unidad tiene un módulo que especifica la formación."
+    - id: is-01/cualificaciones-unidades-de-competencia-y-modulos/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 97739fa5eb41cc7b3d8cd38187b3d11435fd2ee68f4db07463a4619e267028cc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Para el diseño de qué sirve de referente el módulo asociado a una unidad de competencia?
+          options:
+              - text: Los títulos de Formación Profesional del sistema educativo.
+                correct: true
+                explanation: "Es correcta: el módulo, con sus especificaciones de formación, es el referente para diseñar estos títulos."
+              - text: Los certificados de profesionalidad.
+                correct: true
+                explanation: "Es correcta: el módulo también es el referente para diseñar los certificados de profesionalidad."
+              - text: El Catálogo Nacional de Cualificaciones Profesionales.
+                correct: false
+                explanation: "Es incorrecta: el Catálogo ordena las cualificaciones identificadas en el sistema productivo y es la referencia de los ciclos formativos, no una formación diseñada a partir de un módulo."
+              - text: Los itinerarios personalizados de inserción sociolaboral.
+                correct: false
+                explanation: "Es incorrecta: el itinerario es una propuesta de acciones que se elabora a partir del diagnóstico de cada persona, aunque puede incluir acciones formativas."
+    - id: is-01/cualificaciones-unidades-de-competencia-y-modulos/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: ccea762ee36d38943393eb38d738ae3a8152de6b6a48558fe7c45ec8238e5cff
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una unidad de competencia está formada por un bloque de varias cualificaciones profesionales.
+          correct: false
+          explanation: "Es falsa: la relación es la inversa, cada cualificación profesional está formada por un bloque coherente de unidades de competencia."

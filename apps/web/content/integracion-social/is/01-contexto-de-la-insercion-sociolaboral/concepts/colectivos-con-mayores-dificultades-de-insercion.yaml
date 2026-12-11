@@ -1,0 +1,73 @@
+id: is-01/colectivos-con-mayores-dificultades-de-insercion
+section: is-01/1.2
+order: 1
+name: Colectivos con mayores dificultades de inserción
+definition: "Son nueve grupos con más dificultades para acceder al mercado laboral: jóvenes, mujeres, personas mayores de 45 años, desocupados de larga duración, personas inmigrantes, personas con discapacidad, personas que han cumplido condena en prisión, personas sin hogar y personas exdrogodependientes."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 77011c01e7d25304c50d7d4cb96d83b74c57dfdfd477f1ae76190fac35e2fa73
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/colectivos-con-mayores-dificultades-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 77011c01e7d25304c50d7d4cb96d83b74c57dfdfd477f1ae76190fac35e2fa73
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes grupos se incluyen entre los colectivos con mayores dificultades para acceder al mercado laboral?
+          options:
+              - text: Personas que han cumplido condena en prisión
+                correct: true
+                explanation: Figuran expresamente entre los colectivos con mayores dificultades de acceso al empleo.
+              - text: Personas sin hogar
+                correct: true
+                explanation: Son uno de los colectivos identificados con mayores dificultades de inserción.
+              - text: Personas que llevan pocas semanas en desempleo
+                correct: false
+                explanation: El colectivo señalado es el de los desocupados de larga duración, no el de quienes acaban de quedarse sin empleo.
+              - text: Personas que residen en zonas rurales
+                correct: false
+                explanation: El lugar de residencia no aparece entre los criterios con los que se definen estos colectivos.
+    - id: is-01/colectivos-con-mayores-dificultades-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 77011c01e7d25304c50d7d4cb96d83b74c57dfdfd477f1ae76190fac35e2fa73
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las personas inmigrantes y las personas exdrogodependientes forman parte de los colectivos con mayores dificultades para acceder al mercado laboral.
+          correct: true
+          explanation: Ambos grupos están incluidos en la relación de colectivos con mayores dificultades de acceso al empleo.
+    - id: is-01/colectivos-con-mayores-dificultades-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 77011c01e7d25304c50d7d4cb96d83b74c57dfdfd477f1ae76190fac35e2fa73
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En relación con la edad y el tiempo sin trabajo, tienen más dificultades de inserción las personas mayores de {{1}} años y quienes sufren una desocupación de {{2}} duración.
+          gaps:
+              - "45"
+              - larga
+          distractors:
+              - "35"
+              - corta
+              - "55"
+          explanation: Entre los colectivos señalados están las personas mayores de 45 años y los desocupados de larga duración.

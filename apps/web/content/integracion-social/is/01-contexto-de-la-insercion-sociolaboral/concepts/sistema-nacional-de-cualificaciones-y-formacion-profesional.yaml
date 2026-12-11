@@ -1,0 +1,73 @@
+id: is-01/sistema-nacional-de-cualificaciones-y-formacion-profesional
+section: is-01/6.2.2
+order: 2
+name: Sistema Nacional de Cualificaciones y Formación Profesional
+definition: Conjunto de instrumentos y acciones necesarios para integrar las ofertas de formación profesional, mediante el Catálogo Nacional de Cualificaciones Profesionales, y para evaluar y acreditar las competencias profesionales, favoreciendo el desarrollo de las personas y cubriendo las necesidades del sistema productivo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 45
+    quote_sha256: 69c626f95e3f8a97ff9ae50928ad6a59ddf270c06f6459fe8d9b33020d54be6d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/sistema-nacional-de-cualificaciones-y-formacion-profesional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 69c626f95e3f8a97ff9ae50928ad6a59ddf270c06f6459fe8d9b33020d54be6d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el cometido del Sistema Nacional de Cualificaciones y Formación Profesional?
+          options:
+              - text: Integrar las ofertas de formación profesional y permitir evaluar y acreditar las competencias profesionales
+                correct: true
+                explanation: Reúne los instrumentos y acciones necesarios para esa integración, evaluación y acreditación.
+              - text: Tramitar y resolver las prestaciones económicas por desempleo
+                correct: false
+                explanation: Las prestaciones no forman parte de este sistema, que se ocupa de formación y cualificaciones.
+              - text: Poner en contacto las ofertas de trabajo con las personas que buscan empleo
+                correct: false
+                explanation: Esa es la intermediación laboral, no el cometido de este sistema.
+              - text: Contratar a personas en situación de exclusión social como paso al empleo ordinario
+                correct: false
+                explanation: Esa función es propia de las empresas de inserción.
+    - id: is-01/sistema-nacional-de-cualificaciones-y-formacion-profesional/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 1691a55f60d13be5bff3767bf2e243f0dd5768a620f688f9dbcfc51783128cf2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Sistema Nacional de Cualificaciones y Formación Profesional busca cubrir las necesidades de las empresas y deja fuera el desarrollo de las personas.
+          correct: false
+          explanation: "Es falsa: persigue a la vez favorecer el desarrollo profesional y social de las personas y cubrir las necesidades del sistema productivo."
+    - id: is-01/sistema-nacional-de-cualificaciones-y-formacion-profesional/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 69c626f95e3f8a97ff9ae50928ad6a59ddf270c06f6459fe8d9b33020d54be6d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El Sistema Nacional de Cualificaciones y Formación Profesional integra las ofertas formativas mediante el {{1}} Nacional de Cualificaciones Profesionales, y también se ocupa de evaluar y {{2}} las competencias profesionales.
+          gaps:
+              - Catálogo
+              - acreditar
+          distractors:
+              - Plan
+              - subvencionar
+              - contratar
+          explanation: La integración de las ofertas se realiza a través del Catálogo, y el sistema incluye la evaluación y acreditación de competencias.

@@ -1,0 +1,76 @@
+id: is-01/informacion-y-orientacion-a-las-empresas
+section: is-01/4.1
+order: 1
+name: Información y orientación a las empresas
+definition: "Tarea del insertor sociolaboral que, en relación con las empresas, abarca cuatro actuaciones: informar sobre los beneficios de contratar a determinados colectivos, sobre las capacidades y el perfil de los usuarios que se ajustan a sus necesidades y sobre la formación de los usuarios y cómo adaptarla, además de mantener el contacto para favorecer convenios de colaboración."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 97852032a752accf9e298416abbea4ac617715ada13b8394f50d60fb3b71dca7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/informacion-y-orientacion-a-las-empresas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 184b51b48245acf9a107b40f5d2c9601ffed74a5b454eb247e2fc3c29894a155
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En su labor de intermediación, ¿sobre cuáles de estos asuntos debe un insertor sociolaboral informar y orientar a las empresas?
+          options:
+              - text: Los beneficios relacionados con la contratación de determinados colectivos
+                correct: true
+                explanation: Es parte de la información que debe ofrecer a las empresas, por ejemplo sobre la contratación de mujeres, jóvenes o personas con discapacidad.
+              - text: Las dificultades propias de cada colectivo, para que la empresa valore los riesgos de contratar a sus miembros
+                correct: false
+                explanation: La información sobre los colectivos se centra en los beneficios de contratarlos. Además, el insertor procura que la valía de la persona prevalezca sobre los estereotipos negativos.
+              - text: Las capacidades y el perfil de los usuarios que se ajustan a lo que la empresa necesita
+                correct: true
+                explanation: El insertor debe dar a conocer a la empresa las capacidades y perfiles que responden a sus necesidades.
+              - text: Las ayudas económicas y los subsidios por desempleo a los que puede optar cada candidato
+                correct: false
+                explanation: El asesoramiento sobre ayudas económicas o subsidios es una función dirigida a los usuarios, no a las empresas.
+              - text: Los problemas personales y familiares que han llevado a cada candidato a su situación actual
+                correct: false
+                explanation: A la empresa se le informa de capacidades y perfiles. La intermediación debe respetar además la protección de los datos personales.
+    - id: is-01/informacion-y-orientacion-a-las-empresas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 08f551e726ba3bbf23338ce1e125734e1465f40799c230c39e5c9381a5d4af2a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El insertor mantiene el contacto con las empresas para favorecer posibles {{1}} de colaboración, y les explica cómo podría adaptarse la {{2}} que reciben los usuarios a lo que ellas necesitan.
+          gaps:
+              - convenios
+              - formación
+          distractors:
+              - subsidios
+              - remuneración
+              - expedientes
+          explanation: El técnico mantiene el contacto para favorecer convenios de colaboración, como los de prácticas laborales o formativos, e informa de cómo ajustar la formación de los usuarios a lo que precisa la empresa.
+    - id: is-01/informacion-y-orientacion-a-las-empresas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 5ed503c80e00172f9fe753f1e080bb39dd40d59b81003ec43b0cf897e1473f91
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al orientar a una empresa, el insertor sociolaboral debe reservarse la información sobre las capacidades de los usuarios y hablar solo de la normativa de contratación.
+          correct: false
+          explanation: "Es falso: entre sus tareas está informar a las empresas sobre las capacidades y el perfil de los usuarios que se ajustan a lo que requieren."

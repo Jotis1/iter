@@ -1,0 +1,73 @@
+id: is-01/asesoramiento-para-la-busqueda-de-empleo
+section: is-01/8.2
+order: 4
+name: Asesoramiento para la búsqueda de empleo
+definition: Ayuda del orientador/a sobre los canales e instrumentos de búsqueda de empleo, en sesiones individuales o grupales donde se trabajan aspectos como el currículum vitae, la entrevista de trabajo y las pruebas psicotécnicas, entre otros.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 63
+    quote_sha256: 68e4264fe60a2b5e97c59b194da25aeaa1fc2f7ea122c1d058910f3d2e29ebc4
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/asesoramiento-para-la-busqueda-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: 81504856425bcd1aa1fe33eb21526f0b75f2129c3aeddc0a4fe217ef80e4d97c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué aspectos se pueden trabajar en las sesiones de asesoramiento sobre búsqueda de empleo que realiza el orientador/a?
+          options:
+              - text: El currículum vitae
+                correct: true
+                explanation: Es uno de los aspectos que se trabajan en estas sesiones.
+              - text: Las pruebas psicotécnicas
+                correct: true
+                explanation: Forman parte de los aspectos que se trabajan para preparar la búsqueda de empleo.
+              - text: La difusión de las ofertas de las empresas en un panel
+                correct: false
+                explanation: La difusión de ofertas es una tarea de intermediación, no un contenido de estas sesiones.
+              - text: El análisis de las demandas de las empresas del entorno
+                correct: false
+                explanation: Estudiar las demandas empresariales corresponde a la prospección.
+    - id: is-01/asesoramiento-para-la-busqueda-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: 9d0102ad84e5ba48f29ed831f1459074d788672897e934f7cbb2f211a73b6db0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El asesoramiento sobre cómo buscar empleo puede realizarse tanto en sesiones individuales como en sesiones de grupo.
+          correct: true
+          explanation: El orientador/a puede realizar sesiones individuales o bien grupales.
+    - id: is-01/asesoramiento-para-la-busqueda-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 63
+          quote_sha256: 6617749658e65e386a1c341fa6fe5b5da0031ce8d7957436cb4317bef0d8fcc3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien orienta ayuda a conocer los {{1}} e instrumentos para encontrar empleo y a preparar, por ejemplo, la {{2}} de trabajo.
+          gaps:
+              - canales
+              - entrevista
+          distractors:
+              - convenios
+              - nómina
+              - jornada
+          explanation: El asesoramiento trata sobre los canales e instrumentos de búsqueda de empleo, y entre los aspectos trabajados está la entrevista de trabajo.

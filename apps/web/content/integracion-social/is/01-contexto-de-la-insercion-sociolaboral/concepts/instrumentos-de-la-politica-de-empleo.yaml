@@ -1,0 +1,77 @@
+id: is-01/instrumentos-de-la-politica-de-empleo
+section: is-01/6
+order: 1
+name: Instrumentos de la política de empleo
+definition: "Son los tres medios que establece la Ley de Empleo para desarrollar la política de empleo: la intermediación laboral, las políticas activas de empleo y la coordinación entre las políticas activas y la protección económica frente al desempleo (políticas pasivas)."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 37
+    quote_sha256: 3a118ee6aa878bbbbcc98734b20ef1a6253f0444cd5175c6413fac020db8d9b6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/instrumentos-de-la-politica-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 3a118ee6aa878bbbbcc98734b20ef1a6253f0444cd5175c6413fac020db8d9b6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son instrumentos de la política de empleo según la Ley de Empleo?
+          options:
+              - text: La intermediación laboral
+                correct: true
+                explanation: Es uno de los tres instrumentos que establece la ley.
+              - text: La responsabilidad social de las empresas
+                correct: false
+                explanation: Es un compromiso de las empresas, no uno de los instrumentos que fija la ley.
+              - text: Las políticas activas de empleo
+                correct: true
+                explanation: Figuran entre los tres instrumentos establecidos.
+              - text: La Encuesta de Población Activa
+                correct: false
+                explanation: Es un estudio estadístico sobre el mercado laboral, no un instrumento de la política de empleo.
+              - text: La coordinación entre las políticas activas y la protección económica frente al desempleo
+                correct: true
+                explanation: Es el tercer instrumento, ligado a las políticas pasivas.
+    - id: is-01/instrumentos-de-la-politica-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 3a118ee6aa878bbbbcc98734b20ef1a6253f0444cd5175c6413fac020db8d9b6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley de Empleo reconoce la intermediación laboral como único instrumento de la política de empleo y deja fuera las políticas activas.
+          correct: false
+          explanation: "La ley establece tres instrumentos: la intermediación laboral, las políticas activas de empleo y la coordinación de estas con la protección económica frente al desempleo."
+    - id: is-01/instrumentos-de-la-politica-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 37
+          quote_sha256: 3a118ee6aa878bbbbcc98734b20ef1a6253f0444cd5175c6413fac020db8d9b6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para desarrollar la política de empleo se cuenta con la {{1}} laboral, con las políticas {{2}} de empleo y con la coordinación de estas con la protección económica frente al {{3}}.
+          gaps:
+              - intermediación
+              - activas
+              - desempleo
+          distractors:
+              - prospección
+              - preventivas
+              - absentismo
+          explanation: Los tres instrumentos son la intermediación laboral, las políticas activas de empleo y su coordinación con la protección económica frente al desempleo.

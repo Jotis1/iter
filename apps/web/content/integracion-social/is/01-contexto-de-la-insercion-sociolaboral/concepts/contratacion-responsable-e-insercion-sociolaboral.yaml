@@ -1,0 +1,73 @@
+id: is-01/contratacion-responsable-e-insercion-sociolaboral
+section: is-01/4
+order: 5
+name: Contratación responsable e inserción sociolaboral
+definition: Contratación, en especial no discriminatoria, que facilita el empleo de personas desempleadas de larga duración, mayores de 45 años, mujeres y personas en riesgo de exclusión. El técnico de inserción acerca la responsabilidad social a las empresas mediante la prospección y la intermediación.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 42f15c000cb5f7cd495930293cbb8ba84cdf9383cc771c3c1b2b07708b09efd9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/contratacion-responsable-e-insercion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 1477be1d7c6533dd2f1170c07af832eba3cc46b915d0b32bc277ea3cd3e76b39
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué le corresponde hacer al técnico de inserción sociolaboral respecto a la responsabilidad social de las empresas?
+          options:
+              - text: Acercar sus conceptos a las empresas mediante la prospección y la intermediación
+                correct: true
+                explanation: "Correcto: a través de esas dos labores debe aproximar a las empresas a la responsabilidad social."
+              - text: Sancionar a las empresas que no la apliquen
+                correct: false
+                explanation: "Incorrecto: su labor es acercar estos conceptos a las empresas, no sancionarlas."
+              - text: Dejar el tema en manos de las empresas y centrarse solo en los usuarios
+                correct: false
+                explanation: "Incorrecto: el técnico debe trabajar activamente la responsabilidad social con las empresas."
+              - text: Tratarla únicamente con las grandes empresas, porque las pymes no pueden asumirla
+                correct: false
+                explanation: "Incorrecto: muchas pymes han asumido su responsabilidad social y se les debe facilitar orientación."
+    - id: is-01/contratacion-responsable-e-insercion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 85a5148f3ff95e19c6284f1886138db52bd95aa9359a91f1dbb9c33db77996e7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La contratación de una persona en riesgo de exclusión social es una acción ajena a la responsabilidad social de la empresa.
+          correct: false
+          explanation: "Es falso: brindar esa oportunidad es una práctica fundamental de la responsabilidad social de la empresa."
+    - id: is-01/contratacion-responsable-e-insercion-sociolaboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 42f15c000cb5f7cd495930293cbb8ba84cdf9383cc771c3c1b2b07708b09efd9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando una empresa contrata de forma responsable, sobre todo con prácticas no {{1}}, puede abrir el empleo a quienes llevan en paro un periodo de {{2}} duración.
+          gaps:
+              - discriminatorias
+              - larga
+          distractors:
+              - voluntarias
+              - remuneradas
+              - corta
+          explanation: Las prácticas responsables, en particular las no discriminatorias, pueden facilitar la contratación de personas desempleadas de larga duración.

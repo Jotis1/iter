@@ -1,0 +1,74 @@
+id: is-01/politicas-pasivas-de-empleo
+section: is-01/6.3
+order: 1
+name: Políticas pasivas de empleo
+definition: "Medidas que complementan a las políticas activas y actúan de forma residual: ofrecen apoyo económico durante la búsqueda de empleo cuando las activas no son posibles o no logran la inserción sociolaboral."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 54
+    quote_sha256: d9ab192bc94fcfc0a8ea079eb1f1cf7f20e35a4d9104231a3fbddeddd1f0cb5f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/politicas-pasivas-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: d9ab192bc94fcfc0a8ea079eb1f1cf7f20e35a4d9104231a3fbddeddd1f0cb5f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones describen el papel de las políticas pasivas de empleo?
+          options:
+              - text: Intervienen cuando las medidas activas no son posibles o no consiguen la inserción
+                correct: true
+                explanation: "Correcto: en esos casos actúan de forma residual."
+              - text: Son la acción principal, y las políticas activas solo las complementan
+                correct: false
+                explanation: "Es al revés: las pasivas complementan a las acciones principales, que son las activas."
+              - text: Ofrecen apoyo económico mientras la persona busca empleo
+                correct: true
+                explanation: "Correcto: ese es el tipo de ayuda que aportan durante la búsqueda."
+              - text: Comienzan a aplicarse una vez que la persona ya ha logrado la inserción sociolaboral
+                correct: false
+                explanation: Actúan precisamente cuando la inserción no se ha podido conseguir.
+    - id: is-01/politicas-pasivas-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 21c47d346c0b02ccf2f561a58e98fc390c81b97f26e98a93dc58e996adbbb399
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las políticas pasivas de empleo, igual que las activas, comparten un marco común con el resto de los países de la Unión Europea.
+          correct: false
+          explanation: "Es falso: a diferencia de las activas, las pasivas no comparten un marco común, ya que cada Estado miembro las delimita según sus necesidades."
+    - id: is-01/politicas-pasivas-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 54
+          quote_sha256: 2ba6e5724404c04c73fa1bf669329bcd6597251b9a3cda1104556c72ed5d54f3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Cuando las medidas activas no son posibles o no logran la inserción sociolaboral, las políticas pasivas actúan de forma {{1}}: ofrecen un apoyo {{2}} mientras dura la {{3}}."
+          gaps:
+              - residual
+              - económico
+              - búsqueda de empleo
+          distractors:
+              - preventiva
+              - formativo
+              - formación profesional
+          explanation: "Las políticas pasivas complementan a las activas: actúan de forma residual cuando estas no son posibles o no consiguen la inserción, y ofrecen apoyo económico durante el proceso de búsqueda de empleo. La formación profesional, en cambio, es una medida de las políticas activas."

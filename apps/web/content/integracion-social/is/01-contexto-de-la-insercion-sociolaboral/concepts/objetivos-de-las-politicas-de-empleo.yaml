@@ -1,0 +1,73 @@
+id: is-01/objetivos-de-las-politicas-de-empleo
+section: is-01/6.2
+order: 2
+name: Objetivos de las políticas de empleo
+definition: "Son seis: garantizar la igualdad de oportunidades en el acceso al trabajo, mantener una protección eficaz en situación de paro, prevenir el paro crónico con atención individualizada, potenciar la integración laboral de los colectivos con mayores dificultades, asegurar la libre circulación de los trabajadores y coordinar la política de ocupación con el fenómeno migratorio."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 41
+    quote_sha256: 8989d9b9b099e9603cc6499d3a266bb1092025c23e244a15332413d26a3c4a91
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/objetivos-de-las-politicas-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: a068e900284c3bb1542fc28cdceeee2e3b4fd34ae54d686cc412a4a80464de4c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son objetivos de las políticas de empleo?
+          options:
+              - text: Garantizar que todas las personas tengan igualdad de oportunidades para acceder al mercado de trabajo
+                correct: true
+                explanation: "Es uno de los objetivos: la igualdad de oportunidades en el acceso al trabajo para todas las personas."
+              - text: Mantener una protección eficaz para quienes están en paro
+                correct: true
+                explanation: "Es uno de los objetivos: mantener una situación eficaz de protección en situación de paro."
+              - text: Restringir la movilidad geográfica para que cada persona trabaje en su territorio
+                correct: false
+                explanation: "El objetivo es el contrario: asegurar la libre circulación de los trabajadores y facilitar la movilidad geográfica."
+              - text: Ofrecer la misma atención general a todas las personas desocupadas, sin personalizarla
+                correct: false
+                explanation: Los objetivos incluyen proporcionar atención individualizada a las personas desocupadas.
+    - id: is-01/objetivos-de-las-politicas-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 95f58044e7209fcd7eef1511304aa315ab3bfeadee9c2d951f0579b1f8838852
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Respecto al paro crónico, el objetivo de las políticas de empleo es intervenir solo cuando la situación ya se ha consolidado, sin atención individualizada.
+          correct: false
+          explanation: "Es falsa: se busca un enfoque preventivo ante el paro crónico y proporcionar atención individualizada a las personas desocupadas."
+    - id: is-01/objetivos-de-las-politicas-de-empleo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 8989d9b9b099e9603cc6499d3a266bb1092025c23e244a15332413d26a3c4a91
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada ámbito con lo que las políticas de empleo se proponen hacer en él.
+          pairs:
+              - left: Colectivos con mayores dificultades de acceso
+                right: Potenciar su integración laboral
+              - left: Libre circulación de los trabajadores
+                right: Facilitar la movilidad geográfica
+              - left: Fenómeno migratorio
+                right: Coordinarlo con la política de ocupación
+          explanation: "Son tres de los objetivos de las políticas de empleo: integración de colectivos con dificultades, movilidad de los trabajadores y coordinación con la migración."

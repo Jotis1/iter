@@ -1,0 +1,73 @@
+id: is-01/competencia-general-del-tsis
+section: is-01/1
+order: 1
+name: Competencia general del TSIS
+definition: "Según el Real Decreto 1074/2012, consiste en cuatro acciones sobre las intervenciones de integración social: programar, organizar, implementar y evaluar, aplicando estrategias y técnicas específicas, promoviendo la igualdad de oportunidades, respetando a las personas destinatarias y garantizando entornos seguros."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 7e8ee1d54d57644242ddefd0c304422949d52d9907772711e6ea4a6b9a5de1af
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/competencia-general-del-tsis/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: d4658225f02b4836faca9961468b5eec86f81671ab382e609dbb83f37c4d40df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la competencia general del Técnico Superior en Integración Social, ¿cómo debe actuar este profesional?
+          options:
+              - text: Con una actitud de respeto hacia las personas destinatarias
+                correct: true
+                explanation: La competencia general pide actuar en todo momento con respeto hacia las personas destinatarias.
+              - text: Garantizando entornos seguros para las personas destinatarias y para el propio profesional
+                correct: true
+                explanation: La seguridad del entorno debe garantizarse tanto para las personas destinatarias como para el profesional.
+              - text: Garantizando la seguridad solo de las personas destinatarias, ya que la del profesional queda al margen
+                correct: false
+                explanation: La competencia general incluye expresamente la seguridad del profesional.
+              - text: Mostrando respeto solo en la fase de evaluación de la intervención
+                correct: false
+                explanation: La actitud de respeto se exige en todo momento, no en una fase concreta.
+    - id: is-01/competencia-general-del-tsis/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 30b070a256ce92d6cfb38dbfc1b2aa3bc7b7f160fbfeeccc17d47d880cd55f7e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La competencia general del Técnico Superior en Integración Social se limita a aplicar intervenciones diseñadas por otros profesionales, sin ocuparse de programarlas ni de evaluarlas.
+          correct: false
+          explanation: "Es falso: su competencia general incluye programar, organizar, implementar y evaluar las intervenciones de integración social."
+    - id: is-01/competencia-general-del-tsis/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 7e8ee1d54d57644242ddefd0c304422949d52d9907772711e6ea4a6b9a5de1af
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El TSIS se ocupa de programar, organizar, implementar y {{1}} intervenciones de integración social, y al hacerlo promueve la {{2}} de oportunidades.
+          gaps:
+              - evaluar
+              - igualdad
+          distractors:
+              - financiar
+              - diversidad
+              - gratuidad
+          explanation: La competencia general incluye evaluar las intervenciones y promover la igualdad de oportunidades.

@@ -1,0 +1,74 @@
+id: is-01/rol-de-formador-a-del-insertor-laboral
+section: is-01/8.3
+order: 1
+name: Rol de formador/a del insertor laboral
+definition: "Faceta del insertor/a laboral que reúne dos encargos principales: diseñar y/o solicitar programas de formación adecuados al perfil de las personas usuarias del servicio, e impartir contenidos relacionados con las técnicas de búsqueda de empleo."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 64
+    quote_sha256: 9d8344044425241fd2b01476ab26641647e08f18b2216dc8cd76efab949fa7db
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/rol-de-formador-a-del-insertor-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 9d8344044425241fd2b01476ab26641647e08f18b2216dc8cd76efab949fa7db
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: El insertor laboral puede asumir distintos roles, entre ellos orientador, formador e intermediador. Si varias personas usuarias de un servicio necesitan capacitarse, ¿qué actuaciones corresponden específicamente a su rol de formador?
+          options:
+              - text: Diseñar o solicitar un programa que se ajuste al perfil de esas personas
+                correct: true
+                explanation: El formador se encarga de diseñar o solicitar los programas que considera adecuados para el perfil de los usuarios.
+              - text: Elaborar un diagnóstico ocupacional de cada persona y proponerle un itinerario que incluya acciones formativas
+                correct: false
+                explanation: Aunque el itinerario puede incluir formación, el diagnóstico ocupacional y la propuesta de itinerario corresponden al rol de orientador.
+              - text: Enseñarles a elaborar el currículum y a preparar una entrevista de trabajo
+                correct: true
+                explanation: Al formador le corresponde impartir los contenidos sobre técnicas de búsqueda de empleo, como el currículum y la entrevista.
+              - text: Filtrar los perfiles que mejor se ajustan a una oferta de empleo y facilitarlos a la empresa para una entrevista
+                correct: false
+                explanation: Filtrar perfiles para una oferta y ponerlos en contacto con la empresa es tarea del rol de intermediador.
+    - id: is-01/rol-de-formador-a-del-insertor-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 9d8344044425241fd2b01476ab26641647e08f18b2216dc8cd76efab949fa7db
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Como formador/a, el insertor laboral se limita a gestionar el acceso a la formación y no imparte personalmente ningún contenido.
+          correct: false
+          explanation: "Es falso: además de diseñar o solicitar programas, se encarga de impartir los contenidos relacionados con las técnicas de búsqueda de empleo."
+    - id: is-01/rol-de-formador-a-del-insertor-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 9d8344044425241fd2b01476ab26641647e08f18b2216dc8cd76efab949fa7db
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En su faceta formativa, el insertor/a puede diseñar o {{1}} programas ajustados al {{2}} de las personas usuarias, y enseñarles técnicas para buscar {{3}}.
+          gaps:
+              - solicitar
+              - perfil
+              - empleo
+          distractors:
+              - homologar
+              - salario
+              - alojamiento
+          explanation: El formador/a diseña y/o solicita programas adecuados al perfil de los usuarios e imparte contenidos sobre técnicas de búsqueda de empleo.

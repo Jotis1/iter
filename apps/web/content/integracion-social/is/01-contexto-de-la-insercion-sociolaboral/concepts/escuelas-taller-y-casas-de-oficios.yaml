@@ -1,0 +1,67 @@
+id: is-01/escuelas-taller-y-casas-de-oficios
+section: is-01/6.2.2.2
+order: 3
+name: Escuelas Taller y Casas de Oficios
+definition: "Programas para jóvenes desempleados de 16 a 25 años, de 24 meses (Escuelas Taller) o 12 meses (Casas de Oficios), con dos etapas: una formativa de 6 meses con beca y otra de formación en alternancia con la práctica profesional, con contrato."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 49
+    quote_sha256: 22361112217ecf48c13bff8e763d8de107dab8bc66a52d4cf888f89e7bfc1f2d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/escuelas-taller-y-casas-de-oficios/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: c463a9c3600ad302ba34740e0d0f63170caa69a99b47491cdbbe90489831f32d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada periodo de estos programas con su duración.
+          pairs:
+              - left: Programa completo de Escuela Taller
+                right: 24 meses
+              - left: Programa completo de Casa de Oficios
+                right: 12 meses
+              - left: Etapa en alternancia de una Escuela Taller
+                right: 18 meses
+              - left: Etapa en alternancia de una Casa de Oficios
+                right: 6 meses
+          explanation: Ambos programas empiezan con 6 meses formativos. Después, la etapa en alternancia dura 18 meses en las Escuelas Taller y 6 en las Casas de Oficios, hasta completar 24 y 12 meses.
+    - id: is-01/escuelas-taller-y-casas-de-oficios/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: db034d66b67e87002b80004b6e9a49c4a8c96c25aa1e7ead62d55ae111916165
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena en el tiempo los momentos del recorrido de un participante en una Escuela Taller.
+          items:
+              - Etapa formativa, como alumno que percibe una beca
+              - Etapa en alternancia, como alumno/trabajador contratado
+              - Apoyo de la entidad promotora para buscar empleo, una vez finalizado el proyecto
+          explanation: El programa se compone primero de una etapa formativa y después de otra en alternancia con contrato. El apoyo de la entidad promotora se presta en los seis meses posteriores a la finalización.
+    - id: is-01/escuelas-taller-y-casas-de-oficios/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 49
+          quote_sha256: ffc58e7ca2bfbcbeed790de2c0f8e04e0a0352860aa26d4af79b0dc09bc56ae5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Durante la etapa formativa de una Casa de Oficios, la beca que se percibe es incompatible con trabajar por cuenta propia o ajena.
+          correct: true
+          explanation: En esta primera etapa el participante tiene la consideración de alumno y su beca no se puede compaginar con trabajos por cuenta propia o ajena.

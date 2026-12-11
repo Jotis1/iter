@@ -1,0 +1,73 @@
+id: is-01/aspectos-que-determinan-la-zona-social-segun-castel
+section: is-01/1
+order: 3
+name: Aspectos que determinan la zona social según Castel
+definition: "Según Castel, son los dos aspectos que sitúan a una persona en la zona de integración, de vulnerabilidad o de exclusión social: la red familiar o apoyo social con el que cuenta y su situación en el mercado laboral, es decir, el grado de inserción laboral que presenta."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: c0451fef543b66023cd8813fc2d68f147f474dfa2b1846ba76b24de652557849
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/aspectos-que-determinan-la-zona-social-segun-castel/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: c0451fef543b66023cd8813fc2d68f147f474dfa2b1846ba76b24de652557849
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿En qué aspectos se fija Castel para considerar que una persona está en la zona de integración, de vulnerabilidad o de exclusión?
+          options:
+              - text: En la red familiar o el apoyo social con el que cuenta
+                correct: true
+                explanation: Es uno de los dos aspectos que señala el autor.
+              - text: En su situación en el mercado laboral
+                correct: true
+                explanation: El grado de inserción laboral es el otro aspecto decisivo.
+              - text: En su edad
+                correct: false
+                explanation: La edad no figura entre los dos aspectos que determinan la zona.
+              - text: En su lugar de residencia
+                correct: false
+                explanation: El lugar de residencia no es uno de los aspectos señalados.
+    - id: is-01/aspectos-que-determinan-la-zona-social-segun-castel/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 73424c27600fb04e2804ee2b5ef309c14537831df209240e5364da6dbdff22f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Quien tiene dificultades en el empleo se mantiene integrado gracias a su red familiar, aunque esa red también esté en una situación de inestabilidad.
+          correct: false
+          explanation: "Es falso: si la red familiar también está en zonas de inestabilidad, a la persona le cuesta recuperarse y mantenerse integrada."
+    - id: is-01/aspectos-que-determinan-la-zona-social-segun-castel/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 84d843a3f8c5fa210e84520e1e0b6a8a411f1ce5bed0fa0e70842279ecfd3e38
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Según Castel, cuando la relación de una persona con el {{1}} se vuelve difícil, la {{2}} puede sostenerla con apoyo tanto anímico como económico.
+          gaps:
+              - mercado laboral
+              - red familiar y social
+          distractors:
+              - sistema educativo
+              - prestación por desempleo
+              - agencia de colocación
+          explanation: "La situación en el mercado laboral y la red familiar y social determinan la zona en la que está una persona: ante la inestabilidad o las dificultades para acceder al empleo, esa red ofrece asistencia y soporte anímico y económico."

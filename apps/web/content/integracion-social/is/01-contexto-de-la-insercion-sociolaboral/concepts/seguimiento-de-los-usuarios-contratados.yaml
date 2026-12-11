@@ -1,0 +1,73 @@
+id: is-01/seguimiento-de-los-usuarios-contratados
+section: is-01/4.1
+order: 2
+name: Seguimiento de los usuarios contratados
+definition: "Servicio que se ofrece a la empresa tras contratar a un usuario, con dos finalidades: que el proceso tenga éxito para ambas partes y conocer las necesidades de la empresa en distintos momentos de su ciclo empresarial."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 29
+    quote_sha256: 70e5f273524ebfe01f3de514abdecea20e9bd8c6593f3f35daf17a0de50e9bfa
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/seguimiento-de-los-usuarios-contratados/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 62216e1280c5594864a48151ac6e1c06bdac5b70ed6a56411810ecef87deff52
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Para qué se ofrece a una empresa el seguimiento de las personas usuarias que ha contratado?
+          options:
+              - text: Para que el servicio de inserción evalúe el rendimiento de la persona y decida si debe continuar en el puesto
+                correct: false
+                explanation: "El material no atribuye al servicio ninguna decisión sobre la continuidad en el puesto: el seguimiento busca el éxito del proceso y conocer las necesidades de la empresa."
+              - text: Para que el proceso de contratación resulte un éxito tanto para la empresa como para la persona contratada
+                correct: true
+                explanation: Una de las finalidades del seguimiento es que el proceso sea de éxito para ambas partes.
+              - text: Para apoyar solo a la persona contratada en su adaptación, dejando fuera lo que la empresa pueda requerir
+                correct: false
+                explanation: "El seguimiento no atiende a una sola parte: busca el éxito para ambas y permite conocer las necesidades de la empresa."
+              - text: Para conocer las necesidades que tiene la empresa en los distintos momentos de su ciclo empresarial
+                correct: true
+                explanation: Además de favorecer el éxito del proceso, el seguimiento permite detectar lo que la empresa necesita a lo largo de su ciclo.
+    - id: is-01/seguimiento-de-los-usuarios-contratados/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 290a65c73aee629d7bd617f2a8d161a51e47fb3cde93543e1d530ebb843331df
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El seguimiento de una persona contratada, además de apoyar a la empresa, aporta al servicio de inserción información útil sobre lo que esa empresa necesita.
+          correct: true
+          explanation: "Es verdadero: el seguimiento busca el éxito para ambas partes y permite conocer las necesidades de las empresas en diferentes momentos."
+    - id: is-01/seguimiento-de-los-usuarios-contratados/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 29
+          quote_sha256: 980c4b9c0224b8d04a0132dc8be3416782a68a22490d8d5a7e59fcc82aa667fc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La labor del insertor no termina con la contratación: mantener un {{1}} de la persona en su puesto ayuda a que la experiencia funcione para ella y para la empresa, y además permite detectar qué {{2}} tiene esa empresa en cada etapa de su actividad."
+          gaps:
+              - seguimiento
+              - necesidades
+          distractors:
+              - diagnóstico
+              - itinerario
+              - bonificaciones
+          explanation: El servicio de seguimiento de las personas contratadas busca que el proceso sea un éxito para ambas partes y permite conocer las necesidades de las empresas en distintos momentos de su ciclo empresarial.

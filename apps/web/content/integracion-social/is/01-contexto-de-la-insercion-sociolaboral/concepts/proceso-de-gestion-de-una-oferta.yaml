@@ -1,0 +1,71 @@
+id: is-01/proceso-de-gestion-de-una-oferta
+section: is-01/8.4
+order: 2
+name: Proceso de gestión de una oferta
+definition: "Comprende cinco acciones: recoger la oferta de la empresa, difundirla, filtrar los perfiles que más se ajustan e informar a esas personas, facilitar el perfil adecuado a la empresa para una entrevista y hacer el seguimiento de los candidatos enviados."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 66
+    quote_sha256: fd0ab2b89c56f6c4b795877cb97c42b9a314b6193d6b29848a419589569e8614
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/proceso-de-gestion-de-una-oferta/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: 2dfae36ba746d38940dc7b0e0db5cb356fe052871f40afaf85b9edaaccc7effe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los pasos de la gestión de una oferta de empleo, desde el primero hasta el último.
+          items:
+              - Recoger la oferta de la empresa
+              - Difundir la oferta en la web o en el panel de ofertas
+              - Facilitar a la empresa un perfil adecuado para que lo entreviste
+              - Hacer el seguimiento de los candidatos enviados
+          explanation: Primero se recoge la oferta y después se difunde. Cuando se dispone de un perfil adecuado, se envía a la empresa para la entrevista, y a partir de ese momento empieza el seguimiento.
+    - id: is-01/proceso-de-gestion-de-una-oferta/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: e50beac9d6fd2276c8f031dfd19e7fa010cbdbe4f62e7dd7f769c21cfde3e773
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Con qué finalidad hace el intermediador/a el seguimiento de los candidatos que ha enviado a una empresa?
+          options:
+              - text: Valorar si se adecúan a la oferta e ir ajustando el perfil
+                correct: true
+                explanation: El seguimiento se centra en los candidatos enviados y en su adecuación a la oferta, con la intención de ir ajustando el perfil.
+              - text: Acreditar ante el servicio público de empleo que cada candidato busca trabajo de forma activa
+                correct: false
+                explanation: La búsqueda activa de empleo puede tener que acreditarse para solicitar ciertas prestaciones, pero no es el objetivo del seguimiento en la intermediación.
+              - text: Elaborar el diagnóstico de empleabilidad con el que se diseñará el primer itinerario de cada candidato
+                correct: false
+                explanation: El diagnóstico y la propuesta de itinerario corresponden a la labor de orientación, no al seguimiento de candidatos ya enviados a una oferta.
+              - text: Agilizar la contratación para que la empresa acepte al primer candidato, aunque no encaje del todo
+                correct: false
+                explanation: Aunque las empresas piden rapidez, el seguimiento atiende a la adecuación del candidato a la oferta y busca ajustar el perfil.
+    - id: is-01/proceso-de-gestion-de-una-oferta/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 66
+          quote_sha256: ca037eb2298d014a867ae4a6ba9f0ea53cd7bffffed526bb4a61d850e6bf0eb2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención con la empresa termina obligatoriamente al enviarle un perfil, sin posibilidad de seguir la adaptación del trabajador contratado.
+          correct: false
+          explanation: "Es falso: la relación finaliza cuando la empresa encuentra el perfil solicitado, o puede continuar con el seguimiento de la adaptación del trabajador a la empresa."

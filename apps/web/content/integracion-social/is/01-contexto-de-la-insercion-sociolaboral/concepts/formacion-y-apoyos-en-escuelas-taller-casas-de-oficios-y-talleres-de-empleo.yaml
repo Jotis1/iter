@@ -1,0 +1,78 @@
+id: is-01/formacion-y-apoyos-en-escuelas-taller-casas-de-oficios-y-talleres-de-empleo
+section: is-01/6.2.2.2
+order: 5
+name: Formación y apoyos en Escuelas Taller, Casas de Oficios y Talleres de Empleo
+definition: "Durante los proyectos de Escuelas Taller, Casas de Oficios y Talleres de Empleo, los participantes reciben cuatro cosas: formación profesional con prácticas, formación general de nivel obligatorio si hace falta, información sobre empleo y autoempleo, y formación en materias como prevención de riesgos. Al finalizar, reciben tres: certificado, asesoramiento y apoyo, y preparación para el título de la ESO si se necesita."
+status: draft
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 51
+    quote_sha256: 3005127392a74e966e12b7c765e70f75d42791b96dfec2233ecdf5755c696f3c
+review:
+    verdict: rejected
+    reasons:
+        - La cita solo respalda el certificado de formación, uno de los siete elementos de la definición.
+        - La cita no respalda nada de lo que se recibe durante el proyecto, ni el asesoramiento ni la preparación para el título de la ESO.
+        - "La definición no es breve: junta dos listas distintas (lo que se recibe durante el proyecto y lo que se recibe al finalizar) en un solo concepto."
+activities:
+    - id: is-01/formacion-y-apoyos-en-escuelas-taller-casas-de-oficios-y-talleres-de-empleo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 3005127392a74e966e12b7c765e70f75d42791b96dfec2233ecdf5755c696f3c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada apoyo de estos proyectos con su función.
+          pairs:
+              - left: Monitor especializado
+                right: Fijar pautas y corregir defectos en los trabajos reales
+              - left: Certificado de Formación
+                right: Reflejar los módulos realizados y las horas teórico-prácticas
+              - left: Asesoramiento posterior de la entidad promotora
+                right: Ayudar a encontrar empleo o a emprender tras el proyecto
+              - left: Preparación para las pruebas oficiales
+                right: Optar al título de Graduado en Educación Secundaria Obligatoria
+          explanation: Los participantes aprenden guiados por un monitor y, al terminar, reciben un certificado, apoyo para su inserción y, si lo necesitan, preparación para el título de la ESO.
+    - id: is-01/formacion-y-apoyos-en-escuelas-taller-casas-de-oficios-y-talleres-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 8192a44cba5ed2ca202270316b9359c20fdcd99fbe744feddda9cd7ac46e0806
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al terminar un proyecto de Escuela Taller, Casa de Oficios o Taller de Empleo, ¿qué apoyo ofrece la entidad promotora para la inserción?
+          options:
+              - text: Asesoramiento durante seis meses para buscar empleo o emprender
+                correct: true
+                explanation: El apoyo se presta en los seis meses posteriores, tanto para el empleo por cuenta ajena como para el trabajo autónomo o la creación de pequeñas empresas.
+              - text: Un contrato indefinido en la propia entidad promotora
+                correct: false
+                explanation: Lo que se ofrece es asesoramiento y apoyo, no un contrato indefinido.
+              - text: Una prestación económica durante dos años
+                correct: false
+                explanation: No se contempla ninguna prestación económica posterior, sino asesoramiento y apoyo.
+              - text: Orientación limitada al empleo por cuenta ajena
+                correct: false
+                explanation: El apoyo incluye también el trabajo autónomo y la puesta en marcha de pequeñas empresas.
+    - id: is-01/formacion-y-apoyos-en-escuelas-taller-casas-de-oficios-y-talleres-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 51
+          quote_sha256: 74eb6a15c016f5c0e09d261d5360ed1d8d14b410d583902d819ea65a23953f60
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Estos proyectos pueden preparar a un participante que lo necesite para las pruebas del título de Graduado en Educación Secundaria Obligatoria.
+          correct: true
+          explanation: Entre lo que reciben los alumnos/trabajadores al finalizar está esa preparación, si la necesitan.

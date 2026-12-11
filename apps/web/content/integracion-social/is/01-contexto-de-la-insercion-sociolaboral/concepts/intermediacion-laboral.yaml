@@ -1,0 +1,73 @@
+id: is-01/intermediacion-laboral
+section: is-01/6.1
+order: 1
+name: Intermediación laboral
+definition: "Conjunto de acciones que pone en contacto las ofertas de trabajo con las personas que buscan empleo, para su colocación. Su finalidad es doble: dar a los trabajadores un empleo adecuado a sus características y facilitar a los empleadores los trabajadores más apropiados a sus necesidades."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 39
+    quote_sha256: 5d6821e9d110adcfe82485e786f8b13e4a47b1f88d9df39bbd778882216b4f4e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/intermediacion-laboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 2a939aece96128a0389768d883b21262ede6f6a0e3db5b1db2a315a327a7e0fb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué finalidades persigue la intermediación laboral?
+          options:
+              - text: Proporcionar a los trabajadores un empleo adecuado a sus características
+                correct: true
+                explanation: "Es una de las dos finalidades: ajustar el empleo a las características de la persona trabajadora."
+              - text: Facilitar a los empleadores los trabajadores más apropiados a sus necesidades
+                correct: true
+                explanation: "Es la otra finalidad: responder a los requerimientos y necesidades de quien contrata."
+              - text: Tramitar y resolver las prestaciones económicas por desempleo
+                correct: false
+                explanation: La intermediación pone en contacto ofertas y personas que buscan empleo, no gestiona prestaciones.
+              - text: Impartir los ciclos formativos del sistema educativo
+                correct: false
+                explanation: Su objeto es la colocación de las personas, no impartir formación reglada.
+    - id: is-01/intermediacion-laboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 2a939aece96128a0389768d883b21262ede6f6a0e3db5b1db2a315a327a7e0fb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intermediación laboral se orienta únicamente a cubrir las necesidades de las empresas, sin tener en cuenta las características de quienes buscan empleo.
+          correct: false
+          explanation: "Es falsa: además de facilitar a los empleadores los trabajadores más apropiados, busca proporcionar a los trabajadores un empleo adecuado a sus características."
+    - id: is-01/intermediacion-laboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 5d6821e9d110adcfe82485e786f8b13e4a47b1f88d9df39bbd778882216b4f4e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien realiza intermediación acerca las {{1}} a las personas que quieren trabajar, con el propósito de lograr su {{2}}.
+          gaps:
+              - ofertas de trabajo
+              - colocación
+          distractors:
+              - prestaciones por desempleo
+              - jubilación
+              - formación
+          explanation: La intermediación pone en contacto las ofertas de trabajo con quienes buscan empleo, para su colocación.

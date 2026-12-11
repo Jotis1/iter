@@ -1,0 +1,73 @@
+id: is-01/dimension-local-de-la-politica-de-empleo
+section: is-01/2
+order: 3
+name: Dimensión local de la política de empleo
+definition: Principio de la Ley de Empleo según el cual el diseño y la gestión de la política de empleo deben ajustarse a las necesidades del territorio y apoyar las iniciativas locales de generación de empleo, con colaboración y participación de las entidades locales.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 95463b2f7fb03096a2c0fac1b767211ccd370e786903d821fcd7d610f4c9f43b
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/dimension-local-de-la-politica-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 95463b2f7fb03096a2c0fac1b767211ccd370e786903d821fcd7d610f4c9f43b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se busca al tener en cuenta la dimensión local en la política de empleo?
+          options:
+              - text: Ajustar la política de empleo a las necesidades del territorio
+                correct: true
+                explanation: Es el motivo por el que se debe considerar la dimensión local.
+              - text: Favorecer y apoyar las iniciativas locales de generación de empleo
+                correct: true
+                explanation: La ley señala que debe favorecerlas y apoyarlas.
+              - text: Aplicar un mismo diseño en todos los municipios, sin diferencias
+                correct: false
+                explanation: "Lo que se pide es lo contrario: adaptarla a las necesidades de cada territorio."
+              - text: Traspasar a las entidades locales el control de las prestaciones por desempleo
+                correct: false
+                explanation: La gestión y control de las prestaciones por desempleo corresponde al Gobierno.
+    - id: is-01/dimension-local-de-la-politica-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: faa10a987cd117a248ec7a4dd7e7ca0d16c6ce86803b6dd67e02ca2e977e8416
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las entidades locales pueden participar en la concertación territorial de las políticas activas de empleo mediante su representación en órganos de ámbito autonómico.
+          correct: true
+          explanation: "Es verdadera: la ley prevé su representación y participación en los órganos de participación institucional de ámbito autonómico."
+    - id: is-01/dimension-local-de-la-politica-de-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 95463b2f7fb03096a2c0fac1b767211ccd370e786903d821fcd7d610f4c9f43b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La política de empleo debe considerar su dimensión {{1}}, de modo que responda a lo que necesita cada {{2}}.
+          gaps:
+              - local
+              - territorio
+          distractors:
+              - europea
+              - internacional
+              - ministerio
+          explanation: La ley pide tener en cuenta la dimensión local para ajustar la política de empleo a las necesidades del territorio.

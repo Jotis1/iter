@@ -1,0 +1,72 @@
+id: is-01/los-tres-ejes-de-easi
+section: is-01/5.1
+order: 2
+name: Los tres ejes de EaSI
+definition: "EaSI se organiza en tres ejes: PROGRESS (modernización de las políticas de empleo y sociales), EURES (movilidad geográfica y oportunidades de empleo) y Microfinanciación y emprendimiento social (microfinanciación para grupos vulnerables, microempresas y empresas sociales)."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 33
+    quote_sha256: 7edb7f630b3eb43b67262f927a064b8b36f3980055314988566bc99f551ca19d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/los-tres-ejes-de-easi/matching-1
+      type: matching
+      status: draft
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 3db675d0da125feb90107cf510025c3fcb02bc5f85eafaa5cfd2541cc594052a
+      review:
+          verdict: rejected
+          reasons:
+              - "La cita no respalda la tercera pareja: no incluye nada sobre el eje de Microfinanciación y emprendimiento social."
+              - "La cita se corta a media idea en el eje EURES: omite «y aumentar las oportunidades de empleo, mediante el desarrollo de un mercado de trabajo abierto»."
+      data:
+          instruction: Relaciona cada eje de EaSI con su finalidad.
+          pairs:
+              - left: PROGRESS
+                right: Modernizar las políticas de empleo y sociales
+              - left: EURES
+                right: Promover la movilidad geográfica de las personas trabajadoras
+              - left: Microfinanciación y emprendimiento social
+                right: Hacer más accesibles pequeñas financiaciones a grupos vulnerables
+          explanation: "Cada eje de EaSI cubre un ámbito distinto: PROGRESS moderniza políticas, EURES impulsa la movilidad laboral y el tercero facilita microfinanciación a grupos vulnerables, microempresas y empresas sociales."
+    - id: is-01/los-tres-ejes-de-easi/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: bbe9994f79afde63aaef1eafd9bf22c0e11ddf6f759684efa24cd3cb6be28b6e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona de un grupo vulnerable quiere montar una microempresa y necesita financiación de pequeña cuantía. ¿Qué eje de EaSI está pensado para este caso?
+          options:
+              - text: Microfinanciación y emprendimiento social
+                correct: true
+                explanation: Está destinado a aumentar la disponibilidad y accesibilidad de la microfinanciación para grupos vulnerables y microempresas.
+              - text: PROGRESS
+                correct: false
+                explanation: Se centra en modernizar las políticas de empleo y sociales.
+              - text: EURES
+                correct: false
+                explanation: Se centra en la movilidad geográfica y las oportunidades de empleo.
+    - id: is-01/los-tres-ejes-de-easi/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 33
+          quote_sha256: 7d192d263221c10caf335f6beda39f5c431d9e528fada30b667e95a363dc0b9c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Dentro de EaSI, el eje dedicado a modernizar las políticas sociales y de empleo es EURES.
+          correct: false
+          explanation: "Es falso: la modernización de esas políticas corresponde al eje PROGRESS. EURES promueve la movilidad geográfica."

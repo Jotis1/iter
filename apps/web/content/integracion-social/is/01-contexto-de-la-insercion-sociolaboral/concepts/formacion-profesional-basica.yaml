@@ -1,0 +1,73 @@
+id: is-01/formacion-profesional-basica
+section: is-01/6.2.2.1
+order: 3
+name: Formación Profesional Básica
+definition: "Nivel de la Formación Profesional que busca competencias de cualificaciones de nivel 1 del Catálogo. Tiene tres requisitos de acceso: tener 15 años y no superar los 17, haber cursado 3º de ESO (o excepcionalmente 2º) y haber sido propuesto por el equipo docente a los padres, madres o tutores legales."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 47
+    quote_sha256: b6a23fb5ff24326e8c643a3589fd11e2ab6f85ebaf906f3d5b630d00c6037379
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/formacion-profesional-basica/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: a76b3c66465daa7fef17bb4b7a249f6415b10afc2a5fcdb18a41d97664ca1205
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué condición de edad se exige para acceder a la Formación Profesional Básica?
+          options:
+              - text: Tener cumplidos 15 años y no superar los 17 en el momento del acceso o durante el año natural en curso.
+                correct: true
+                explanation: "Es correcta: ese es el intervalo de edad exigido."
+              - text: Tener cumplidos 16 años y ser menor de 25.
+                correct: false
+                explanation: "Es incorrecta: ese tramo corresponde a las Escuelas Taller y Casas de Oficios, no a la Formación Profesional Básica."
+              - text: Tener 18 años o más.
+                correct: false
+                explanation: "Es incorrecta: la Formación Profesional Básica no admite superar los 17 años en los términos indicados."
+              - text: No hay límite de edad si se ha cursado 3º de ESO.
+                correct: false
+                explanation: "Es incorrecta: haber cursado la ESO no elimina el requisito de edad."
+    - id: is-01/formacion-profesional-basica/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: 9d2cf084e2f55cb37717fa5c5044f2ab7a8c1402621a66de90c34ff50da51c48
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para acceder a la Formación Profesional Básica no es necesario que el equipo docente proponga al alumno.
+          correct: false
+          explanation: "Es falsa: uno de los requisitos es haber sido propuesto por el equipo docente a los padres, madres o tutores legales."
+    - id: is-01/formacion-profesional-basica/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 47
+          quote_sha256: b6a23fb5ff24326e8c643a3589fd11e2ab6f85ebaf906f3d5b630d00c6037379
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Con la Formación Profesional Básica se pretende que el alumnado logre competencias de cualificaciones de {{1}}, según el {{2}}.
+          gaps:
+              - nivel 1
+              - Catálogo Nacional de Cualificaciones Profesionales
+          distractors:
+              - nivel 2
+              - nivel 3
+              - Sistema de Información de los Servicios Públicos de Empleo
+          explanation: El objetivo de la Formación Profesional Básica son las competencias de cualificaciones de nivel 1 del Catálogo Nacional de Cualificaciones Profesionales.

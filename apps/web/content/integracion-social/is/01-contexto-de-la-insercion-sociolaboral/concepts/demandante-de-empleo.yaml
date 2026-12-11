@@ -1,0 +1,73 @@
+id: is-01/demandante-de-empleo
+section: is-01/6.1
+order: 4
+name: Demandante de empleo
+definition: Persona que se ha inscrito como tal en el Servicio Público de Empleo de su residencia. Solo así puede beneficiarse de la intermediación de los Servicios Públicos de Empleo y de las entidades colaboradoras, y de las políticas activas de empleo.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 39
+    quote_sha256: a5f98f46350c78e1488f7a8e2810b76e46d16c5fb6c79322b1fa1d58493c4ede
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/demandante-de-empleo/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: ea9f3489fe047cd942c1555a9ebd51a10eecdf3520568a826222469a9f73ef2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los pasos que sigue una persona para acceder a la intermediación de los Servicios Públicos de Empleo.
+          items:
+              - Inscribirse como demandante en el Servicio Público de Empleo de su residencia
+              - Obtener la consideración de demandante de empleo
+              - Beneficiarse de la intermediación laboral
+          explanation: La inscripción es la que otorga la consideración de demandante, y solo entonces se puede acceder a la intermediación.
+    - id: is-01/demandante-de-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: a5f98f46350c78e1488f7a8e2810b76e46d16c5fb6c79322b1fa1d58493c4ede
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona que busca trabajo pero no se ha inscrito en el Servicio Público de Empleo no tiene la consideración de demandante de empleo.
+          correct: true
+          explanation: "Es verdadera: esa consideración solo se obtiene mediante la inscripción en el Servicio Público de Empleo de la residencia."
+    - id: is-01/demandante-de-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 615ec3632293f8b555d288a7c236af712c6320c3baff8d09d035441a666d0c46
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona desempleada se inscribe como demandante de empleo en el Servicio Público de Empleo de su residencia. ¿A qué le da acceso esa condición?
+          options:
+              - text: A la intermediación laboral de los Servicios Públicos de Empleo y de las entidades colaboradoras
+                correct: true
+                explanation: Con la inscripción como demandante se puede beneficiar de la intermediación de ambos.
+              - text: A los beneficios de las políticas activas de empleo
+                correct: true
+                explanation: La condición de demandante permite, además de la intermediación, beneficiarse de estas políticas.
+              - text: Al cobro automático de la prestación contributiva por desempleo, aunque no haya cotizado antes
+                correct: false
+                explanation: La prestación contributiva depende de una cotización mínima previa, por lo que la inscripción por sí sola no la concede.
+              - text: Al certificado de Búsqueda Activa de Empleo por el solo hecho de haberse inscrito
+                correct: false
+                explanation: Ese certificado recoge las actuaciones y gestiones realizadas para mejorar la empleabilidad, no la mera inscripción.
+              - text: A la intermediación de agencias de colocación privadas a cambio de una cuota reducida
+                correct: false
+                explanation: La intermediación es siempre gratuita para las personas trabajadoras, sea cual sea el agente que la realice.

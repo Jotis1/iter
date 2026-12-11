@@ -1,0 +1,77 @@
+id: is-01/cambios-en-las-relaciones-laborales
+section: is-01/3.1
+order: 3
+name: Cambios en las relaciones laborales
+definition: "Transformación del vínculo entre trabajadores y empresas, que hoy se caracteriza por tres rasgos: diferentes modalidades de contratación temporal, flexibilidad de la jornada según las necesidades de la empresa y coexistencia de periodos de ocupación y paro durante la vida laboral."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 6359e96c143566eb8592e855eee40ab4f52a644f51b2dd4c0cd217306d289fca
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/cambios-en-las-relaciones-laborales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 15b43d6606c23995d08110809d705cd7c3377f1fa27403fcd5fa35ee18482b76
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos fenómenos forman parte de los cambios recientes en las relaciones entre trabajadores y empresas?
+          options:
+              - text: Mayor presencia del teletrabajo
+                correct: true
+                explanation: El teletrabajo tiene ahora una mayor presencia.
+              - text: Aumento del "falso" trabajo por cuenta propia
+                correct: true
+                explanation: Han aumentado los sistemas de contratación mediante el "falso" freelance, como en el caso de los repartidores.
+              - text: Aumento de la contratación temporal
+                correct: true
+                explanation: La contratación temporal ha crecido y va unida a una escasa estabilidad laboral.
+              - text: Mayor estabilidad gracias al predominio de los contratos indefinidos
+                correct: false
+                explanation: Lo que ha aumentado es la contratación temporal, y la estabilidad laboral es escasa.
+              - text: Jornadas fijas que no se adaptan a las necesidades productivas de las empresas
+                correct: false
+                explanation: "Ocurre lo contrario: las jornadas se han adaptado a las necesidades productivas de las empresas."
+    - id: is-01/cambios-en-las-relaciones-laborales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: b62a44a63a454ac57eff29ab09d467135b86322c37a660d12a0c505976d45362
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el mercado actual es característico que una misma persona alterne etapas con empleo y etapas en paro a lo largo de su vida laboral.
+          correct: true
+          explanation: "Es verdadero: la coexistencia de periodos de ocupación y paro es uno de los rasgos de las relaciones laborales actuales."
+    - id: is-01/cambios-en-las-relaciones-laborales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 6b6c354bd070fbc8212cbbde7533538657a225757fea04971b73593d85e224c3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Actualmente la jornada tiende a ser más {{1}} para ajustarse a lo que necesita la {{2}}, y abundan las modalidades de contratación {{3}}.
+          gaps:
+              - flexible
+              - empresa
+              - temporal
+          distractors:
+              - rígida
+              - plantilla
+              - indefinida
+          explanation: Las relaciones laborales se caracterizan por la jornada flexible según las necesidades de la empresa y por la contratación temporal.

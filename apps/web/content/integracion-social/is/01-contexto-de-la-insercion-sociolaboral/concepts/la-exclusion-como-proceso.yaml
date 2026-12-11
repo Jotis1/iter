@@ -1,0 +1,70 @@
+id: is-01/la-exclusion-como-proceso
+section: is-01/1
+order: 2
+name: La exclusión como proceso
+definition: "Idea tomada de Castel (1995): la exclusión no es un estado irreversible, sino un proceso al que se puede llegar tras un recorrido por otras zonas, y en el que la persona puede avanzar o retroceder."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 1b97ef94008b24d5d8156c78b87b7c115238547412fffa6dc643d2b149e668cf
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/la-exclusion-como-proceso/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 1b97ef94008b24d5d8156c78b87b7c115238547412fffa6dc643d2b149e668cf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo entiende Castel la exclusión social?
+          options:
+              - text: Como un proceso al que se puede llegar tras un recorrido por otras zonas
+                correct: true
+                explanation: Para Castel la exclusión es un proceso y no una condición fija.
+              - text: Como un estado que, una vez alcanzado, ya no puede revertirse
+                correct: false
+                explanation: El autor sostiene justamente que no es un estado irreversible.
+              - text: Como una condición de partida que acompaña a ciertas personas durante toda su vida
+                correct: false
+                explanation: Se llega a ella mediante un recorrido, por lo que no es una condición fija de partida.
+    - id: is-01/la-exclusion-como-proceso/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: dc2be72914c8e0083d6e0a982b1cb4660a695ddbd1e3855d523cdd8a3e28e1ab
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona que está en la zona de integración social puede llegar a una situación de exclusión sin proceder de la zona de vulnerabilidad.
+          correct: true
+          explanation: "Es verdadero: no todas las personas en exclusión vienen de la vulnerabilidad. Se puede llegar desde la integración, por ejemplo por enfermedades o drogadicciones."
+    - id: is-01/la-exclusion-como-proceso/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 9f6560769f55d226444a71a88fde4dc83e40f119ce6b09fd8b0636e34e2ba2a6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Estar en una zona u otra no es una situación {{1}}, y los cambios en un sentido o en otro dependen en gran parte de la relación de la persona con el {{2}}.
+          gaps:
+              - definitiva
+              - mercado laboral
+          distractors:
+              - voluntaria
+              - sistema educativo
+              - sistema sanitario
+          explanation: La persona puede avanzar o retroceder entre zonas, y esto depende en gran parte de su relación con el mercado laboral.

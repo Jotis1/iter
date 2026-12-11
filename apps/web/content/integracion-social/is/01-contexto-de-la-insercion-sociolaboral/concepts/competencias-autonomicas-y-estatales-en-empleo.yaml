@@ -1,0 +1,73 @@
+id: is-01/competencias-autonomicas-y-estatales-en-empleo
+section: is-01/2
+order: 2
+name: Competencias autonómicas y estatales en empleo
+definition: "Reparto que recoge la Ley de Empleo: las comunidades autónomas desarrollan en su territorio la política de empleo, el fomento del empleo y la ejecución de la legislación laboral y de los programas transferidos; el Gobierno gestiona y controla las prestaciones por desempleo."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 8da7cc4e506f0bff0e1937d1533e3f0b69071495f7345eb134b941e72177c5f9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/competencias-autonomicas-y-estatales-en-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 7fb01f82b2da85f7b0a8cf4d992202d9d2eb839394f8a493822b0846b35f2248
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué labores realizan fundamentalmente las comunidades autónomas a través de sus Servicios de Empleo?
+          options:
+              - text: La intermediación laboral
+                correct: true
+                explanation: Es una de sus labores fundamentales.
+              - text: El fomento de la creación de autoempleo
+                correct: true
+                explanation: Figura entre sus labores fundamentales.
+              - text: El descubrimiento y desarrollo de actividades ligadas a los yacimientos de empleo
+                correct: true
+                explanation: También es una de sus labores fundamentales.
+              - text: La gestión y control de las prestaciones por desempleo
+                correct: false
+                explanation: Según la Ley de Empleo, corresponde en cualquier caso al Gobierno.
+    - id: is-01/competencias-autonomicas-y-estatales-en-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 1424125cfee1ba474a2a82bbbf857cb5bf5cf64f35db61ab9c26012b1a67652d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Según la Ley de Empleo, la gestión y el control de las prestaciones por desempleo corresponden a cada comunidad autónoma.
+          correct: false
+          explanation: "Es falsa: la ley establece que, en cualquier caso, corresponden al Gobierno a través del Ministerio competente."
+    - id: is-01/competencias-autonomicas-y-estatales-en-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 8da7cc4e506f0bff0e1937d1533e3f0b69071495f7345eb134b941e72177c5f9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En su propio territorio, a las {{1}} les toca desarrollar la política de empleo y ejecutar la legislación {{2}}.
+          gaps:
+              - comunidades autónomas
+              - laboral
+          distractors:
+              - entidades locales
+              - penal
+              - tributaria
+          explanation: La Ley de Empleo atribuye a las comunidades autónomas, en su ámbito territorial, el desarrollo de la política de empleo y la ejecución de la legislación laboral.

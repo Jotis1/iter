@@ -1,0 +1,73 @@
+id: is-01/impacto-psicosocial-y-actividades-de-insercion
+section: is-01/1.3
+order: 3
+name: Impacto psicosocial y actividades de inserción
+definition: "La inestabilidad, la incertidumbre y el desempleo dañan la autoestima, reducen el interés por mejorar y llevan al desánimo. Las actividades de inserción sociolaboral lo contrarrestan de cuatro formas: mantienen activa a la persona, cuidan su autoestima, favorecen la motivación profesional y mejoran su ánimo y el de su familia."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: ebca556c8495b5bd4290208ac80489960b1eadbd6a07f53ed98db8a5ac50c4bd
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/impacto-psicosocial-y-actividades-de-insercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: bb9f47b30a0970321b73c3e6ac001fe8171ab45502da918966678acfd89fe0c2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona lleva meses sin empleo, no se siente valorada por el mercado de trabajo y está desanimada. ¿Qué es lo más adecuado desde la inserción sociolaboral?
+          options:
+              - text: Que siga vinculada a actividades de inserción sociolaboral
+                correct: true
+                explanation: Es necesario no desligarse de ellas, porque mantienen a la persona activa y cuidan su autoestima y su motivación.
+              - text: Que haga una pausa en toda actividad hasta recuperar el ánimo por sí sola
+                correct: false
+                explanation: "Desligarse no ayuda: el desánimo se vuelve cada vez más difícil de superar."
+              - text: Que espere a que aparezca una oferta estable antes de participar en ninguna acción
+                correct: false
+                explanation: La participación es necesaria precisamente mientras no hay empleo, para mantenerse activa.
+              - text: Que deje de lado su mejora profesional para reducir la presión
+                correct: false
+                explanation: Las actividades buscan mantener o mejorar la motivación hacia la mejora profesional, no abandonarla.
+    - id: is-01/impacto-psicosocial-y-actividades-de-insercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: ebca556c8495b5bd4290208ac80489960b1eadbd6a07f53ed98db8a5ac50c4bd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La inestabilidad laboral perjudica la economía de las personas, pero deja intactos su autoestima y su interés por mejorar profesionalmente.
+          correct: false
+          explanation: "Es falso: la inestabilidad, la incertidumbre y el desempleo afectan a la autoestima personal y profesional y reducen el interés por mejorar."
+    - id: is-01/impacto-psicosocial-y-actividades-de-insercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 136fd2d35cade993ddf7758e7cdcd94058adc657d0ba513713db06e9520b7572
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para quien está sin empleo, no desligarse de las actividades de inserción ayuda a cuidar la autoestima y la motivación hacia la {{1}}, y ese efecto positivo en el ánimo alcanza también a todo su entorno {{2}}.
+          gaps:
+              - mejora profesional
+              - familiar
+          distractors:
+              - estabilidad económica
+              - independencia personal
+              - comunitario
+          explanation: Según el material, estas actividades contribuyen a mantener o mejorar la autoestima y la motivación hacia la mejora profesional, y mejoran el estado anímico de la persona y de todo su entorno familiar. La estabilidad económica y la independencia personal no son la meta de la motivación que se describe, y el efecto anímico se refiere a la familia, no a la comunidad.

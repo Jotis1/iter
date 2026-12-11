@@ -1,0 +1,73 @@
+id: is-01/finalidad-del-fomento-de-la-formacion-profesional
+section: is-01/6.2.2
+order: 1
+name: Finalidad del fomento de la Formación Profesional
+definition: Medida de las políticas activas de empleo que pretende dotar a las personas desocupadas de la cualificación necesaria para favorecer su inserción laboral, o de una cualificación que les permita acceder a un puesto de mejor calidad.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 45
+    quote_sha256: 72f256b9996d91ada31ac9357f183a5607189161bfca455b9e1fad2b3f570ab9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/finalidad-del-fomento-de-la-formacion-profesional/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 72f256b9996d91ada31ac9357f183a5607189161bfca455b9e1fad2b3f570ab9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué se pretende conseguir con el fomento de la Formación Profesional como medida de empleo?
+          options:
+              - text: Dotar a las personas desocupadas de la cualificación necesaria para favorecer su inserción laboral
+                correct: true
+                explanation: "Es uno de los fines de esta medida: mejorar las posibilidades de inserción mediante la cualificación."
+              - text: Ofrecer una cualificación que permita acceder a un puesto de mejor calidad
+                correct: true
+                explanation: La medida no solo busca la inserción, también el acceso a un empleo de mejor calidad.
+              - text: Sustituir las rentas de trabajo perdidas mediante una prestación económica
+                correct: false
+                explanation: Eso corresponde a la protección por desempleo, no a la formación, que se centra en la cualificación.
+              - text: Reducir las cotizaciones a la Seguridad Social de las empresas que contratan
+                correct: false
+                explanation: Las bonificaciones en las cotizaciones son medidas de apoyo a la contratación, no de fomento de la Formación Profesional.
+    - id: is-01/finalidad-del-fomento-de-la-formacion-profesional/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 72f256b9996d91ada31ac9357f183a5607189161bfca455b9e1fad2b3f570ab9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Con el fomento de la Formación Profesional se pretende cualificar a las personas desocupadas solo para que consigan un empleo, sin buscar que puedan acceder a puestos de mejor calidad.
+          correct: false
+          explanation: "Es falsa: la finalidad es doble. Se busca dar a las personas desocupadas la cualificación necesaria para favorecer su inserción laboral, o una cualificación que les permita acceder a un puesto de mejor calidad."
+    - id: is-01/finalidad-del-fomento-de-la-formacion-profesional/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 45
+          quote_sha256: 72f256b9996d91ada31ac9357f183a5607189161bfca455b9e1fad2b3f570ab9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al fomentar la Formación Profesional se quiere que las personas {{1}} obtengan la {{2}} que mejore sus opciones de encontrar empleo o de lograr un puesto mejor.
+          gaps:
+              - desocupadas
+              - cualificación
+          distractors:
+              - jubiladas
+              - prestación
+              - bonificación
+          explanation: La medida se dirige a las personas desocupadas y les aporta cualificación para su inserción laboral o para mejorar de puesto.

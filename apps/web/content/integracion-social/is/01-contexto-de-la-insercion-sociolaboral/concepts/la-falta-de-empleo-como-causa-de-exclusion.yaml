@@ -1,0 +1,73 @@
+id: is-01/la-falta-de-empleo-como-causa-de-exclusion
+section: is-01/1.2
+order: 3
+name: La falta de empleo como causa de exclusión
+definition: La falta de empleo es la principal causa de la pobreza, de la exclusión social y de la desigualdad de las personas.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: ad127a907d3bdde9e3ab531b4b8f8fe4b69df26ab57daf6a904c3804c7f75d3a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/la-falta-de-empleo-como-causa-de-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: ad127a907d3bdde9e3ab531b4b8f8fe4b69df26ab57daf6a904c3804c7f75d3a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: "En una reunión, alguien afirma: «Estar sin trabajo es un problema de dinero y nada más». ¿Qué respuesta corrige mejor esa idea?"
+          options:
+              - text: El desempleo, además de empobrecer, puede dejar a la persona al margen de la sociedad y agravar las desigualdades.
+                correct: true
+                explanation: "El material atribuye a la falta de empleo efectos que van más allá de los ingresos: también influye en la exclusión social y en la desigualdad."
+              - text: El desempleo solo tiene efectos sociales en las personas que pertenecen a colectivos con dificultades de inserción.
+                correct: false
+                explanation: La falta de empleo se plantea como causa de exclusión para las personas en general. Pertenecer a ciertos colectivos añade dificultades para acceder a un trabajo.
+              - text: El desempleo afecta a la integración social únicamente mientras dura una crisis sanitaria o económica.
+                correct: false
+                explanation: La crisis ha hecho que más personas estén sin trabajo, pero la relación entre desempleo y exclusión no se limita a esos periodos.
+              - text: La idea es acertada, porque el riesgo de exclusión depende de las características personales y no de tener empleo.
+                correct: false
+                explanation: Las características de ciertos colectivos pueden dificultar la inserción, pero eso no elimina el peso que tiene la falta de empleo en la exclusión.
+    - id: is-01/la-falta-de-empleo-como-causa-de-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: ad127a907d3bdde9e3ab531b4b8f8fe4b69df26ab57daf6a904c3804c7f75d3a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La falta de empleo es un factor secundario a la hora de explicar la exclusión social y la desigualdad.
+          correct: false
+          explanation: "Es falso: la falta de empleo es la principal causa de la pobreza, de la exclusión social y de la desigualdad."
+    - id: is-01/la-falta-de-empleo-como-causa-de-exclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: ad127a907d3bdde9e3ab531b4b8f8fe4b69df26ab57daf6a904c3804c7f75d3a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Carecer de {{1}} es lo que más empuja a las personas hacia la pobreza, la desigualdad y la {{2}} social.
+          gaps:
+              - empleo
+              - exclusión
+          distractors:
+              - apoyo
+              - integración
+              - movilidad
+          explanation: La falta de empleo es la principal causa de la pobreza, de la exclusión social y de la desigualdad.

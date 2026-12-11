@@ -1,0 +1,73 @@
+id: is-01/fondo-europeo-de-adaptacion-a-la-globalizacion-feag
+section: is-01/5.1
+order: 5
+name: Fondo Europeo de Adaptación a la Globalización (FEAG)
+definition: Fondo europeo, fuera del FSE+, que muestra la solidaridad de la UE con trabajadores y autónomos desempleados por reestructuraciones. Como regla general se activa ante más de 200 despidos, lo gestionan autoridades nacionales o regionales y cada caso dura dos años.
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 35
+    quote_sha256: f6ab06c6b0e1b155666d2bec33e36de5b3987648af10d09b2cf12e55ff2b4b22
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/fondo-europeo-de-adaptacion-a-la-globalizacion-feag/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: eaf3c811e67660d99a720b22c31a48806a7b76d5eb00036f6d31b37fb3f1332e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones sobre el Fondo Europeo de Adaptación a la Globalización para Trabajadores Desplazados (FEAG) son correctas?
+          options:
+              - text: Expresa la solidaridad de la UE con quienes han perdido su empleo por reestructuraciones
+                correct: true
+                explanation: Es un instrumento especial de solidaridad con los trabajadores y autónomos desempleados debido a la reestructuración.
+              - text: Busca ayudar a las personas afectadas a encontrar nuevos puestos de trabajo
+                correct: true
+                explanation: Su apoyo se orienta a que las personas desempleadas vuelvan a incorporarse al mercado laboral.
+              - text: Se activa ante cualquier despido individual en cualquier empresa
+                correct: false
+                explanation: "Exige un volumen elevado de despidos: como regla general, más de 200 trabajadores."
+              - text: Es uno de los capítulos que forman el FSE+
+                correct: false
+                explanation: El FEAG es un fondo que queda fuera del FSE+.
+    - id: is-01/fondo-europeo-de-adaptacion-a-la-globalizacion-feag/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: 7ab05364b3f32f47395eef32a77b695cf74d7cdc092cda2c48e85aa593fbb548
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los casos del FEAG los implementan y gestionan directamente las instituciones de Bruselas, sin participación de las autoridades nacionales o regionales.
+          correct: false
+          explanation: "Es falso: son las autoridades nacionales o regionales las que implementan y gestionan los casos."
+    - id: is-01/fondo-europeo-de-adaptacion-a-la-globalizacion-feag/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 35
+          quote_sha256: d131e98f0478cd5ac59bf694ecbfc083412c859bcbe2e8f8eb42e944228e865f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para que intervenga el FEAG deben haberse perdido al menos {{1}} empleos en un periodo de referencia, y cada caso aprobado se desarrolla durante {{2}}.
+          gaps:
+              - "200"
+              - dos años
+          distractors:
+              - "50"
+              - "500"
+              - seis años
+          explanation: El requisito formal es un mínimo de 200 trabajadores afectados, y cada caso dura 2 años.

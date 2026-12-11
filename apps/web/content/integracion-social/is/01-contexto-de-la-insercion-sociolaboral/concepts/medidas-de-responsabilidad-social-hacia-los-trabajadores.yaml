@@ -1,0 +1,80 @@
+id: is-01/medidas-de-responsabilidad-social-hacia-los-trabajadores
+section: is-01/4
+order: 4
+name: Medidas de responsabilidad social hacia los trabajadores
+definition: Son medidas que las empresas pueden aplicar dentro de su responsabilidad social ante el reto de conseguir e integrar personal cualificado. Algunas de ellas son potenciar el aprendizaje permanente, lograr un mayor equilibrio entre trabajo, familia y ocio, y mejorar la comunicación entre empresa y trabajadores.
+status: draft
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 1888060ff6eaaaf880987aa1dd15468d3fea2f0f00f654783c91a9f6ba404db4
+review:
+    verdict: rejected
+    reasons:
+        - El concepto es una lista y la definición solo nombra tres medidas.
+        - Falta la igualdad de retribución y de perspectivas profesionales entre hombres y mujeres.
+        - Falta la participación en los beneficios o en el accionariado.
+        - Falta la seguridad en el lugar de trabajo.
+activities:
+    - id: is-01/medidas-de-responsabilidad-social-hacia-los-trabajadores/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 1888060ff6eaaaf880987aa1dd15468d3fea2f0f00f654783c91a9f6ba404db4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una empresa quiere aplicar, dentro de su responsabilidad social, medidas dirigidas a su plantilla que le ayuden a integrar personal cualificado. ¿Cuáles de estas actuaciones encajan?
+          options:
+              - text: Impulsar que el personal siga formándose a lo largo de su vida laboral
+                correct: true
+                explanation: "Correcto: potenciar el aprendizaje permanente es una de las medidas de responsabilidad social que la empresa puede aplicar."
+              - text: Facilitar que la plantilla compatibilice el trabajo con la familia y el ocio
+                correct: true
+                explanation: "Correcto: un mayor equilibrio entre trabajo, familia y ocio, es decir, la conciliación, es una de las medidas."
+              - text: Mejorar las vías de comunicación entre la empresa y sus trabajadores
+                correct: true
+                explanation: "Correcto: la mejora de los canales de comunicación entre empresa y trabajadores figura entre las medidas."
+              - text: Cumplir con rigor lo que exige la ley laboral, sin añadir actuaciones propias
+                correct: false
+                explanation: "Incorrecto: cumplir la ley es obligatorio, pero la responsabilidad social se refiere a actuaciones que van más allá del mero cumplimiento de la legislación."
+              - text: Ofrecer pagos extra a quienes alarguen de forma habitual su jornada
+                correct: false
+                explanation: "Incorrecto: alargar la jornada dificulta el equilibrio entre trabajo, familia y ocio que se propone favorecer."
+    - id: is-01/medidas-de-responsabilidad-social-hacia-los-trabajadores/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 042d5961f7b52820072f79647d0b28cee0cacd7b67e657fd7d0ca1dac6ea2f2a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Mejorar los canales de comunicación entre la empresa y su plantilla puede formar parte de la responsabilidad social empresarial.
+          correct: true
+          explanation: "Es verdadero: es una de las medidas que las empresas pueden aplicar dentro de su responsabilidad social."
+    - id: is-01/medidas-de-responsabilidad-social-hacia-los-trabajadores/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 042d5961f7b52820072f79647d0b28cee0cacd7b67e657fd7d0ca1dac6ea2f2a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una empresa socialmente responsable puede impulsar el aprendizaje {{1}} y favorecer la {{2}} de la vida familiar con la laboral.
+          gaps:
+              - permanente
+              - conciliación
+          distractors:
+              - puntual
+              - separación
+              - competencia
+          explanation: Entre las medidas están potenciar el aprendizaje permanente y lograr un mayor equilibrio mediante la conciliación de la vida familiar y laboral.

@@ -1,0 +1,73 @@
+id: is-01/seguimiento-y-tutorias-durante-la-formacion
+section: is-01/8.3
+order: 5
+name: Seguimiento y tutorías durante la formación
+definition: "Acompañamiento durante los programas formativos que incluye tres tareas: hacer el seguimiento de las personas usuarias, realizar tutorías para comprobar si la acción formativa elegida es adecuada y contribuir, con el resto de docentes, a mantener la motivación del alumnado."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 64
+    quote_sha256: e91f2e32effacfd863ab23cdffc10249eac01dea0405d14edb28fbe4430383eb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/seguimiento-y-tutorias-durante-la-formacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: e91f2e32effacfd863ab23cdffc10249eac01dea0405d14edb28fbe4430383eb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Con qué finalidad realiza el insertor/a tutorías con el alumnado de un programa formativo?
+          options:
+              - text: Para poner las calificaciones de los contenidos técnicos del curso
+                correct: false
+                explanation: La finalidad señalada para las tutorías no es calificar, sino valorar si la formación elegida es adecuada.
+              - text: Para comprobar si la acción formativa elegida es la adecuada
+                correct: true
+                explanation: Las tutorías sirven para comprobar la adecuación en la elección de la acción formativa.
+              - text: Para tramitar las prestaciones económicas por desempleo
+                correct: false
+                explanation: La tramitación de prestaciones no forma parte de la labor de tutoría.
+              - text: Para enviar candidatos a las ofertas de las empresas
+                correct: false
+                explanation: Enviar candidatos es una tarea de intermediación, no la finalidad de las tutorías.
+    - id: is-01/seguimiento-y-tutorias-durante-la-formacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 998c023ee0bf06abd9d45750a680baf2e98eda04249c93dc48e0ec74aba8b66a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Durante el seguimiento de un curso, el insertor/a colabora con los demás docentes para mantener la motivación del alumnado.
+          correct: true
+          explanation: "Es verdadero: es importante que contribuya, junto con el resto de docentes, a mantener la motivación necesaria para el éxito de la formación."
+    - id: is-01/seguimiento-y-tutorias-durante-la-formacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 64
+          quote_sha256: 998c023ee0bf06abd9d45750a680baf2e98eda04249c93dc48e0ec74aba8b66a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Mientras las personas usuarias se forman, el insertor/a realiza su {{1}} y ayuda a sostener su {{2}}, necesaria para que el programa tenga éxito.
+          gaps:
+              - seguimiento
+              - motivación
+          distractors:
+              - diagnóstico
+              - titulación
+              - selección
+          explanation: Durante el seguimiento, el técnico contribuye a mantener la motivación que requiere el alumnado para el éxito de la formación.

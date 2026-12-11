@@ -1,0 +1,72 @@
+id: is-01/ciclos-formativos-de-grado-superior
+section: is-01/6.2.2.1
+order: 5
+name: Ciclos Formativos de Grado Superior
+definition: "Ciclos que forman parte de la educación superior del sistema educativo. Hay tres vías de acceso: el título de Bachiller, el título de Formación de Grado Medio o, en su defecto, superar una prueba de acceso a ciclos de grado superior."
+status: reviewed
+source:
+    file: IS_IS01_Contenidos_VI.pdf
+    page: 48
+    quote_sha256: 6a0bcde983aa3bacb7d59dcc4c488a5400ea2cdc050598b24e801bfe0c8e5670
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: is-01/ciclos-formativos-de-grado-superior/test-1
+      type: test
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: a8fa5cd180e87b6b9981ab5f496782bdf8845e8d33be3f02f178fcb99e88f726
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas personas cumplen una condición de acceso a un Ciclo Formativo de Grado Superior?
+          options:
+              - text: Quien tiene el título de Bachiller.
+                correct: true
+                explanation: "Es correcta: el título de Bachiller da acceso."
+              - text: Quien tiene el título de Formación de Grado Medio.
+                correct: true
+                explanation: "Es correcta: este título también permite el acceso."
+              - text: Quien solo tiene el título de la ESO y no ha superado ninguna prueba.
+                correct: false
+                explanation: "Es incorrecta: el título de la ESO sirve para el Grado Medio, pero no basta para el Grado Superior."
+              - text: Quien ha sido propuesto por el equipo docente tras cursar 3º de ESO.
+                correct: false
+                explanation: "Es incorrecta: esa propuesta es un requisito de la Formación Profesional Básica."
+    - id: is-01/ciclos-formativos-de-grado-superior/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: a8fa5cd180e87b6b9981ab5f496782bdf8845e8d33be3f02f178fcb99e88f726
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Con el título de Grado Medio se puede acceder a un ciclo de Grado Superior aunque no se tenga el título de Bachiller.
+          correct: true
+          explanation: "Es verdadera: el título de Bachiller y el de Formación de Grado Medio son vías alternativas de acceso."
+    - id: is-01/ciclos-formativos-de-grado-superior/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: IS_IS01_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: 6a0bcde983aa3bacb7d59dcc4c488a5400ea2cdc050598b24e801bfe0c8e5670
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los ciclos formativos para los que se pide el título de Bachiller o el de Grado Medio, o bien superar una prueba de acceso, forman parte de la {{1}} del sistema educativo.
+          gaps:
+              - educación superior
+          distractors:
+              - enseñanza secundaria postobligatoria
+              - educación básica
+              - formación continua
+          explanation: Esos requisitos de acceso son los de los Ciclos Formativos de Grado Superior, que forman parte de la educación superior. La enseñanza secundaria postobligatoria es donde se sitúan los ciclos de Grado Medio.
