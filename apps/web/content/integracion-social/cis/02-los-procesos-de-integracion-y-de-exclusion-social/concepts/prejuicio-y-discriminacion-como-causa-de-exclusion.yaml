@@ -1,0 +1,69 @@
+id: cis-02/prejuicio-y-discriminacion-como-causa-de-exclusion
+section: cis-02/2.5
+order: 2
+name: Prejuicio y discriminación como causa de exclusión
+definition: Los prejuicios y la discriminación hacia determinados grupos, como el racismo, pueden provocar exclusión y aumentar el riesgo de quienes pertenecen a ellos.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: 6723177d8b72ddf0e1b657396acf256fd75a927ce1b92640b733e76d91d00b2a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/prejuicio-y-discriminacion-como-causa-de-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 6723177d8b72ddf0e1b657396acf256fd75a927ce1b92640b733e76d91d00b2a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué explica que las minorías étnicas tengan un riesgo de exclusión social mayor que otros colectivos?
+          options:
+              - text: El racismo y la discriminación, que pueden provocar exclusión
+                correct: true
+                explanation: El racismo y la discriminación son causas de exclusión, y por eso estas minorías sufren un riesgo mayor.
+              - text: Una elección voluntaria de no participar en la sociedad
+                correct: false
+                explanation: El mayor riesgo se vincula con el trato discriminatorio que reciben, no con una elección propia.
+              - text: Los problemas físicos y generacionales propios de sus integrantes
+                correct: false
+                explanation: Esas razones se atribuyen a la vulnerabilidad de las personas ancianas, no a las minorías étnicas.
+    - id: cis-02/prejuicio-y-discriminacion-como-causa-de-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 979fe30bd1be9a7a2099b1ebf096b518bcbbfe45a69ae6ef3e40571c97b2f7f4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las condiciones que ponen a alguien en riesgo de exclusión pueden ser más frecuentes en los grupos que sufren prejuicios y discriminación.
+          correct: true
+          explanation: "El riesgo de exclusión tiene un componente colectivo: puede darse con mayor frecuencia en grupos hacia los que existen prejuicios y discriminación."
+    - id: cis-02/prejuicio-y-discriminacion-como-causa-de-exclusion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 6723177d8b72ddf0e1b657396acf256fd75a927ce1b92640b733e76d91d00b2a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El {{1}} y el trato discriminatorio pueden desembocar en exclusión, y por eso las personas {{2}} afrontan un riesgo más alto que otros colectivos.
+          gaps:
+              - racismo
+              - inmigrantes
+          distractors:
+              - alcoholismo
+              - empleadas
+          explanation: El racismo y la discriminación pueden provocar exclusión, lo que aumenta el riesgo de las personas inmigrantes y las minorías étnicas.

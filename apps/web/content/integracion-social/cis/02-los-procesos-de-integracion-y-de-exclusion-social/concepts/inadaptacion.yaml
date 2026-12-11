@@ -1,0 +1,73 @@
+id: cis-02/inadaptacion
+section: cis-02/1.2
+order: 3
+name: Inadaptación
+definition: Condición de la persona cuyo comportamiento no es el requerido por el grupo de referencia, porque no sigue los cánones impuestos. Puede darse individualmente o en grupos.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 29bfc3d5ddb37a83c668cc7bcf37c282a4ed860e677a0c717330874eb5df94d9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/inadaptacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 29bfc3d5ddb37a83c668cc7bcf37c282a4ed860e677a0c717330874eb5df94d9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué es lo que hace que una persona adquiera la condición de inadaptada?
+          options:
+              - text: Que su comportamiento no es el que requiere el grupo de referencia.
+                correct: true
+                explanation: La inadaptación surge cuando la conducta no es la requerida por el grupo de referencia y no sigue los cánones impuestos.
+              - text: Que carece de recursos económicos suficientes.
+                correct: false
+                explanation: La inadaptación se define por el comportamiento frente a lo que exige el grupo de referencia, no por los recursos.
+              - text: Que pertenece a un grupo con muy pocos miembros.
+                correct: false
+                explanation: El tamaño del grupo no define la inadaptación, que además puede darse individualmente o en grupos.
+              - text: Que sigue estrictamente las normas que marca la mayoría.
+                correct: false
+                explanation: "Es lo contrario: la persona inadaptada no sigue los cánones impuestos."
+    - id: cis-02/inadaptacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 849b39a91bb861d47607101a5da4b2e36cdd1b2b242f2c7cc3ac803082f02026
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Todo comportamiento que discrepa de lo que exige el grupo de referencia coloca necesariamente a la persona en una situación de exclusión.
+          correct: false
+          explanation: Un comportamiento discrepante no tiene por qué suponer una situación de exclusión.
+    - id: cis-02/inadaptacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 29bfc3d5ddb37a83c668cc7bcf37c282a4ed860e677a0c717330874eb5df94d9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Se habla de persona {{1}} cuando su conducta no responde a lo que pide el {{2}}, es decir, cuando no sigue los cánones impuestos.
+          gaps:
+              - inadaptada
+              - grupo de referencia
+          distractors:
+              - integrada
+              - apoyo externo
+              - grupo discrepante
+          explanation: La inadaptación se debe a que el comportamiento no es el requerido por el grupo de referencia.

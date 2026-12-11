@@ -1,0 +1,75 @@
+id: cis-02/integracion-asimilacion-separacion-y-marginacion
+section: cis-02/1.1
+order: 2
+name: Integración, asimilación, separación y marginación
+definition: Cuatro situaciones que se distinguen según el vínculo de la persona con su cultura o grupos de origen y con los nuevos grupos de la sociedad receptora.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 604d0d0e07a6c398e92a1613fc5d17d87d743f8bfc56d465a40dfb4caaed6990
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/integracion-asimilacion-separacion-y-marginacion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 5bebff7bdaa87ddd81288a0f6bb15bec877561507973fa5ddbe6d2362b84a78f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada situación con la actitud que la define ante la cultura de origen y la sociedad receptora.
+          pairs:
+              - left: Integración
+                right: Identificación con la cultura de origen e interés por los nuevos grupos
+              - left: Asimilación
+                right: Rechazo de los rasgos de origen e imitación de la cultura receptora
+              - left: Separación
+                right: Fuerte identificación con los grupos de origen y rechazo del contacto con los nuevos
+              - left: Marginación
+                right: Ausencia de lazos tanto con los grupos de origen como con los nuevos
+          explanation: Las cuatro situaciones se diferencian por lo que ocurre con los vínculos de origen y con la relación con la sociedad receptora.
+    - id: cis-02/integracion-asimilacion-separacion-y-marginacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 69889a876bddd88ba25587f293df480b6fba03b8cf1f020a13ae83f08e1efa27
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona se relaciona casi exclusivamente con gente de su sociedad de origen, se identifica mucho con ella y rechaza el trato con grupos del país de acogida. ¿En qué situación se encuentra?
+          options:
+              - text: Separación
+                correct: true
+                explanation: Mantiene una fuerte identificación con los grupos de origen y rechaza el contacto con los nuevos.
+              - text: Asimilación
+                correct: false
+                explanation: "La asimilación supone lo contrario: rechazar la cultura de origen e imitar la receptora."
+              - text: Marginación
+                correct: false
+                explanation: En la marginación tampoco se mantienen lazos con los grupos de origen.
+              - text: Integración
+                correct: false
+                explanation: La integración exige además interés y valoración hacia los nuevos grupos.
+    - id: cis-02/integracion-asimilacion-separacion-y-marginacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 604d0d0e07a6c398e92a1613fc5d17d87d743f8bfc56d465a40dfb4caaed6990
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Quien conserva la identificación con su cultura de origen y, a la vez, valora a los nuevos grupos de la sociedad de acogida se encuentra en una situación de asimilación.
+          correct: false
+          explanation: Esa situación corresponde a la verdadera integración. La asimilación implica rechazar los rasgos de la cultura de origen.

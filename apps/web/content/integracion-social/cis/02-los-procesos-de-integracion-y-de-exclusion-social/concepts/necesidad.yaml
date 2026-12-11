@@ -1,0 +1,73 @@
+id: cis-02/necesidad
+section: cis-02/4
+order: 1
+name: Necesidad
+definition: Problema que afronta una persona o población y que requiere una respuesta o solución. Doyal y Gough la relacionan con un daño que limita la participación en la sociedad.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: fd71f401a7fa902d148d8f8c7d7084ea982c490ef061d5aa19bd9d229a07b1d8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/necesidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 9b79cbc2b0ba4010027d9e12e197a26a5967912f4a4d32151256a049c34c943c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Doyal y Gough relacionan la necesidad con el daño. ¿Qué implica ese daño según estos autores?
+          options:
+              - text: El deterioro de una capacidad que limita la participación en la sociedad
+                correct: true
+                explanation: "Es la relación que plantean: el daño deteriora una capacidad y eso limita la participación social."
+              - text: Una molestia que solo existe si la persona la percibe como tal
+                correct: false
+                explanation: Para estos autores, las necesidades no se definen por cuestiones subjetivas.
+              - text: La falta de un deseo que la persona querría ver cumplido, sin efectos sobre su vida social
+                correct: false
+                explanation: El daño sí tiene efectos sociales, porque limita la participación en la sociedad.
+              - text: Un problema exclusivamente económico, ajeno a las capacidades de la persona
+                correct: false
+                explanation: El daño se entiende como el deterioro de una capacidad, no como una cuestión solo económica.
+    - id: cis-02/necesidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 8de44204ebff517ea956b981fca744a5eca5c93d8b374aeaa58e4e659e853fe0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para Doyal y Gough, lo que determina si algo es una necesidad es la opinión subjetiva de cada persona sobre su situación.
+          correct: false
+          explanation: "Es falso: consideran que las necesidades son intereses objetivos y que no se definen por cuestiones subjetivas."
+    - id: cis-02/necesidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ed07720fec155e927a1253c9b9f256847654ca8342934e9141ac035741186ce0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para definir una necesidad hay que poner en relación unos {{1}} concretos con las posibles {{2}} que se les pueden dar.
+          gaps:
+              - problemas
+              - soluciones
+          distractors:
+              - deseos
+              - opiniones
+              - sanciones
+          explanation: La necesidad queda determinada por la relación entre problemas concretos y posibles respuestas o soluciones.

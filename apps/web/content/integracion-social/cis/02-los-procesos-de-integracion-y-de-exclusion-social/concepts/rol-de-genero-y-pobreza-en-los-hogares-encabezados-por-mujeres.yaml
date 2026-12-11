@@ -1,0 +1,73 @@
+id: cis-02/rol-de-genero-y-pobreza-en-los-hogares-encabezados-por-mujeres
+section: cis-02/2.6
+order: 4
+name: Rol de género y pobreza en los hogares encabezados por mujeres
+definition: La interiorización del rol de género lleva a las mujeres a asumir casi en exclusiva las cargas familiares, lo que, unido a otros factores, empobrece los hogares que encabezan.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 2a44f4c3cbd823ca433f9eeef735ba2e3e5d11b99361f2ea7c66bd84333b9002
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/rol-de-genero-y-pobreza-en-los-hogares-encabezados-por-mujeres/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 2a44f4c3cbd823ca433f9eeef735ba2e3e5d11b99361f2ea7c66bd84333b9002
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena la cadena de causas y efectos, desde el origen hasta la consecuencia.
+          items:
+              - Interiorización del rol de género
+              - Las mujeres asumen casi en exclusiva las responsabilidades familiares
+              - Los hogares que encabezan con hijas e hijos menores quedan entre los más pobres
+          explanation: El rol de género interiorizado explica que las mujeres asuman las cargas familiares, y esto provoca la pobreza de los hogares que encabezan.
+    - id: cis-02/rol-de-genero-y-pobreza-en-los-hogares-encabezados-por-mujeres/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: d75b0628f63fda4c57c8b156ac917846c555d5d5e1b58307d4b0a65141465212
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Los hogares encabezados por mujeres con hijos menores sufren una precariedad económica que se agrava por la ausencia de oportunidades reales para las mujeres. ¿Cuáles de las siguientes opciones son ejemplos de esa ausencia de oportunidades?
+          options:
+              - text: Tasas de empleo más bajas para las mujeres
+                correct: true
+                explanation: Las menores tasas de empleo son un ejemplo de las oportunidades que la sociedad no les brinda.
+              - text: Empleo a tiempo parcial
+                correct: true
+                explanation: El empleo a tiempo parcial figura entre las situaciones que agravan la precariedad económica del hogar.
+              - text: Limitaciones para acceder a un crédito
+                correct: true
+                explanation: Las limitaciones de acceso al crédito reducen sus oportunidades reales y agravan la situación económica.
+              - text: Falta de interés de las mujeres por tener un empleo remunerado
+                correct: false
+                explanation: El problema no se atribuye a un desinterés de las mujeres, sino a las oportunidades que la sociedad no les ofrece.
+              - text: Poca capacidad de las mujeres para administrar los ingresos del hogar
+                correct: false
+                explanation: La precariedad no se explica por la forma en que ellas administran el dinero, sino por factores como el empleo y el acceso al crédito.
+    - id: cis-02/rol-de-genero-y-pobreza-en-los-hogares-encabezados-por-mujeres/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: fab594d2ff7728613bf2e916093879979094ced52eaa9797962e1a56191ccded
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La falta de información sobre anticonceptivos es uno de los factores demográficos que agravan la pobreza de los hogares encabezados por mujeres.
+          correct: true
+          explanation: "Es verdadero: entre los factores demográficos están la falta de información sobre anticonceptivos y la falta de ingresos para acceder a ellos."

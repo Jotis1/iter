@@ -1,0 +1,71 @@
+id: cis-02/dimension-personal-o-precariedad-cultural
+section: cis-02/1.3
+order: 4
+name: Dimensión personal o precariedad cultural
+definition: Dimensión de la marginación que se caracteriza por la ruptura de la comunicación, la fragilidad cultural para dar sentido a la vida, la falta de confianza y autoestima y la impotencia personal.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 071d68a5e491db18ee1d563882151e7c4c1c73526d347485fe14e290dcfeb6f7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/dimension-personal-o-precariedad-cultural/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 071d68a5e491db18ee1d563882151e7c4c1c73526d347485fe14e290dcfeb6f7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona cree que nada en su vida puede cambiar, ha perdido la confianza en sí misma y apenas se comunica. ¿Qué dimensión de la marginación reflejan sobre todo estos rasgos?
+          options:
+              - text: La dimensión personal o precariedad cultural
+                correct: true
+                explanation: La ruptura de la comunicación, la falta de confianza y la idea de lo inevitable son propias de esta dimensión.
+              - text: La dimensión económica
+                correct: false
+                explanation: Se centra en el desempleo, la desigualdad y la protección social.
+              - text: La dimensión social o vulnerabilidad vital
+                correct: false
+                explanation: Se centra en los cambios demográficos y familiares, la sociedad de riesgo y los servicios de proximidad.
+    - id: cis-02/dimension-personal-o-precariedad-cultural/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 87560d03f392c7cbc0cdf09f2c7a9045d653666f1b74906e037398200fe2c548
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La desmotivación y la sensación de impotencia de una persona pueden considerarse señales de marginación.
+          correct: true
+          explanation: El material destaca especialmente la desmotivación y el sentimiento de impotencia como signos de la marginación.
+    - id: cis-02/dimension-personal-o-precariedad-cultural/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 024227423d3e72dc07c81d3f024eb6319f3d8bfe1a74622d4a90941e29304c77
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "La dimensión personal de la marginación se entiende como una precariedad {{1}}: en el sujeto se rompe la {{2}} y faltan la confianza y la {{3}}."
+          gaps:
+              - cultural
+              - comunicación
+              - autoestima
+          distractors:
+              - económica
+              - solidaridad
+              - protección
+          explanation: "La dimensión personal es la precariedad cultural, que incluye la ruptura de la comunicación y la falta de confianza y autoestima. Los otros términos remiten a otras dimensiones: lo económico y las contradicciones de la protección social pertenecen a la económica, y la solidaridad institucionalizada, a la social."

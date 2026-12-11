@@ -1,0 +1,73 @@
+id: cis-02/necesidades-basicas-segun-la-oit
+section: cis-02/3.1
+order: 2
+name: Necesidades básicas según la OIT
+definition: Para la Organización Internacional del Trabajo incluyen los requerimientos mínimos de consumo de una familia y los servicios esenciales suministrados generalmente de forma comunitaria.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: fa890e36d288d67b7f0e3616fb223d018a57513eebe925d4e53557cbff7996b5
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/necesidades-basicas-segun-la-oit/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 9da882fc658636c0f3e95976a69264775b5198d67c8d51dedc86421291d93550
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la OIT, ¿cuáles de estos ejemplos pertenecen a los servicios esenciales que se suministran generalmente de forma comunitaria?
+          options:
+              - text: Agua potable
+                correct: true
+                explanation: Figura entre los servicios esenciales de tipo comunitario.
+              - text: Transporte y salud pública
+                correct: true
+                explanation: Ambos forman parte de los servicios esenciales comunitarios.
+              - text: Ropa
+                correct: false
+                explanation: Es un requerimiento mínimo de consumo de la familia.
+              - text: Muebles del hogar
+                correct: false
+                explanation: Se incluyen en los requerimientos mínimos de consumo familiar, no en los servicios comunitarios.
+    - id: cis-02/necesidades-basicas-segun-la-oit/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 0ae96c75e620ad650c1a2434661a2e2a0672ebcfb872a2a80e8456ba1dacd1c7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para la OIT, la alimentación adecuada y la vivienda forman parte de los requerimientos mínimos de consumo de una familia.
+          correct: true
+          explanation: El primer elemento de las necesidades básicas comprende alimentación adecuada, vivienda, ropa y ciertos muebles y equipamiento del hogar.
+    - id: cis-02/necesidades-basicas-segun-la-oit/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: fa890e36d288d67b7f0e3616fb223d018a57513eebe925d4e53557cbff7996b5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La OIT combina lo mínimo que una {{1}} necesita consumir con servicios esenciales que suelen prestarse de forma {{2}}.
+          gaps:
+              - familia
+              - comunitaria
+          distractors:
+              - empresa
+              - privada
+              - individual
+          explanation: El primer elemento se refiere al consumo mínimo de una familia y el segundo a servicios suministrados generalmente en forma comunitaria.

@@ -1,0 +1,70 @@
+id: cis-02/diferencia-entre-inadaptacion-y-marginacion
+section: cis-02/1.2
+order: 4
+name: Diferencia entre inadaptación y marginación
+definition: "Se basa en el conocimiento que la persona tiene de su situación: la inadaptada toma conciencia e intenta rebelarse, mientras la marginada o excluida se sitúa fuera, en los límites de lo considerado normal."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 879d0dc46480577735c3d51e320dab05c17f5244c40075a383c5b3d187de8f8c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/diferencia-entre-inadaptacion-y-marginacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 1382e30f2ae6396e4ab1c952439ad5d536a1010c5895079037347987d643e218
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona se da cuenta de la situación en la que está respecto a lo que su entorno considera normal e intenta rebelarse. ¿Cómo se la clasifica?
+          options:
+              - text: Como persona inadaptada.
+                correct: true
+                explanation: La persona inadaptada es la que toma conciencia de su situación e intenta rebelarse.
+              - text: Como persona marginada o excluida.
+                correct: false
+                explanation: La marginada o excluida es la que se sitúa fuera, en los límites de lo establecido como normal.
+              - text: Como miembro del grupo de referencia.
+                correct: false
+                explanation: El grupo de referencia es el que marca lo normal, y esta persona está en desacuerdo con su situación respecto a él.
+    - id: cis-02/diferencia-entre-inadaptacion-y-marginacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 879d0dc46480577735c3d51e320dab05c17f5244c40075a383c5b3d187de8f8c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para distinguir la inadaptación de la marginación es fundamental saber qué conocimiento tiene la persona de su propia situación.
+          correct: true
+          explanation: El material señala ese conocimiento como la clave que diferencia ambos conceptos.
+    - id: cis-02/diferencia-entre-inadaptacion-y-marginacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 1382e30f2ae6396e4ab1c952439ad5d536a1010c5895079037347987d643e218
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A diferencia de la persona marginada, la inadaptada toma {{1}} de lo que le ocurre e intenta {{2}}.
+          gaps:
+              - conciencia
+              - rebelarse
+          distractors:
+              - distancia
+              - resignarse
+              - aislarse
+          explanation: La persona inadaptada es la que toma conciencia de su situación e intenta rebelarse.

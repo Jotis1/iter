@@ -1,0 +1,73 @@
+id: cis-02/inadaptacion-social
+section: cis-02/1.4
+order: 1
+name: Inadaptación social
+definition: Situación que engloba aspectos físicos, psíquicos y sociales, en la que la persona muestra un comportamiento discrepante respecto a las pautas consideradas normales en su contexto, lo que dificulta su incorporación al medio.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 698875c9d1bcff59974ec8c2e843fe656e189c832cdcb0add19a4c5b961c89e1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/inadaptacion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 9f0c7d03b1c28a8e41de2039c2d51dfc90368ec59f72278d078aa3b00cb8d54b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Sobre la conducta de una persona inadaptada y su relación con el medio social al que pertenece, ¿qué afirmación es correcta?
+          options:
+              - text: Sus dificultades frenan su incorporación al medio y se traducen en conductas que este valora negativamente
+                correct: true
+                explanation: La inadaptación influye en problemas que impiden la incorporación al medio y se expresa en conductas que ese medio valora negativamente.
+              - text: El medio la rechaza sin que importe su conducta, ya que no necesita comportarse de ningún modo concreto
+                correct: false
+                explanation: Esto describe la marginación, en la que la persona rechazada no tiene por qué mostrar una conducta específica. La inadaptación sí implica un comportamiento discrepante.
+              - text: Su conducta es el resultado inevitable de un medio hostil, que siempre produce inadaptación
+                correct: false
+                explanation: Según Guerau, hay que diferenciar entre ambos, porque un medio hostil no siempre genera inadaptación.
+              - text: Se considera inadaptada desde que sufre una carencia, como la falta de salud, aunque su conducta no sea discrepante
+                correct: false
+                explanation: "Guerau distingue carencia de inadaptación: se puede carecer de salud y no estar inadaptado."
+    - id: cis-02/inadaptacion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 0c209c9ecfb4f189d7f4850c6c00ba3e065ff858089fc07893b3c6f8983ece02
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La inadaptación de una persona es un fenómeno exclusivamente social, que deja fuera los aspectos físicos y psíquicos.
+          correct: false
+          explanation: "Es falso: la inadaptación del individuo engloba aspectos físicos, psíquicos y sociales."
+    - id: cis-02/inadaptacion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: f95c6877520d346efddd6c08d0b00faecc9b67eff2b8ee48d2cbbe71cfe57bc7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una persona inadaptada actúa de forma {{1}} respecto a las pautas que en un determinado contexto se consideran {{2}}.
+          gaps:
+              - discrepante
+              - normales
+          distractors:
+              - coincidente
+              - minoritarias
+              - indiferentes
+          explanation: La inadaptación se reconoce por un comportamiento discrepante frente a las pautas consideradas normales en un contexto concreto.

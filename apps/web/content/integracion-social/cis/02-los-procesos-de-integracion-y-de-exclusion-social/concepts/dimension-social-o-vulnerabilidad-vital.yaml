@@ -1,0 +1,72 @@
+id: cis-02/dimension-social-o-vulnerabilidad-vital
+section: cis-02/1.3
+order: 3
+name: Dimensión social o vulnerabilidad vital
+definition: Dimensión de la marginación marcada por los cambios demográficos y la desagregación familiar, la sociedad de riesgo y la fragilidad de los servicios de proximidad.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 90b163db54b9b125b710a88d047faa10d8e2ff2b16d9a48368f561ebe8eef077
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/dimension-social-o-vulnerabilidad-vital/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 4b20005c03f0b89e445a6d34c5ef19a65db5c203d37c969219771cc8a88bf54c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada elemento de la dimensión social de la marginación con lo que le corresponde.
+          pairs:
+              - left: Sociedad de peligros
+                right: Catástrofes y guerras
+              - left: Sociedad de riesgos
+                right: Desempleo, inseguridad y deterioro ambiental
+              - left: Transformaciones demográficas
+                right: Desagregación de las familias
+              - left: Estado del Bienestar
+                right: Remisión de los problemas sociales a la institución pública
+          explanation: La vulnerabilidad vital combina cambios en la familia, nuevos riesgos sin causa identificable y una solidaridad cada vez más institucionalizada.
+    - id: cis-02/dimension-social-o-vulnerabilidad-vital/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: e2d7bbbbd5097dece748a0a7517aaeb3e8e6486427aea922db21d37145c9d3e4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Dos comunidades sufren un golpe de la misma intensidad, pero una resulta mucho más dañada. Según el enfoque de la vulnerabilidad vital, ¿cómo se explica?
+          options:
+              - text: Su contexto social es más vulnerable y ofrece menos resistencia ante lo ocurrido
+                correct: true
+                explanation: "El daño depende de la intensidad del golpe y también de las resistencias del contexto: a igual golpe, un contexto más vulnerable sufre más."
+              - text: Mantiene más servicios de proximidad y remite menos problemas al Estado, por lo que queda más expuesta
+                correct: false
+                explanation: "Es al revés: lo que caracteriza esta dimensión es la fragilidad de los servicios de proximidad, que desaparecen cuando los problemas se remiten al Estado."
+              - text: No planificó su respuesta, aunque los riesgos actuales tienen causas identificables y permiten prever el daño
+                correct: false
+                explanation: Según el material, los riesgos de la sociedad actual no tienen una causa identificable ni se pueden planificar.
+    - id: cis-02/dimension-social-o-vulnerabilidad-vital/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 353f1312d6ab3e72cc8c06f8e0bdaa6659ffa5b88bdcdbf4c736e790d0884b46
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Estado del Bienestar ha reforzado las formas tradicionales y cercanas de solidaridad ante la necesidad.
+          correct: false
+          explanation: "Ocurre lo contrario: los problemas se remiten al Estado, desaparecen los servicios de proximidad y se rompen las formas tradicionales de responder."

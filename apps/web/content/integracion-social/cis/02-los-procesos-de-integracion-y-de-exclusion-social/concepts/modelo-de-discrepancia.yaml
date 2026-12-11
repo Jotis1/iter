@@ -1,0 +1,70 @@
+id: cis-02/modelo-de-discrepancia
+section: cis-02/3.2
+order: 1
+name: Modelo de discrepancia
+definition: Modelo de análisis de necesidades, el más utilizado, que define lo que debería ser, evalúa lo que es e identifica las diferencias entre ambas situaciones.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 9121183b9d7138e282449263de997eb0756ca0de1075e8504b1e2c7870b26848
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/modelo-de-discrepancia/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 0a1173baed8cf2d1977afc32535ebec6dc0ab296b9faa40579d1c018f47925e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena las fases del modelo de discrepancia, desde la primera hasta la última.
+          items:
+              - "Establecer los fines y objetivos: definir lo que debería ser"
+              - "Evaluar el nivel de funcionamiento actual: determinar lo que es"
+              - Identificar las diferencias entre ambas situaciones
+          explanation: Primero se fija la situación deseada, después se evalúa el rendimiento actual del servicio y, por último, se identifican las discrepancias entre una y otra.
+    - id: cis-02/modelo-de-discrepancia/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 4a3a442f50c6a92203ed0924db01d47c6acd8a299065b60907aed228bb650f50
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La principal objeción al modelo de discrepancia es que apenas tiene en cuenta el criterio de expertos externos a la comunidad.
+          correct: false
+          explanation: "Es falso: la crítica principal es la contraria, que depende en exceso de las valoraciones de expertos ajenos a la comunidad para identificar y evaluar las necesidades."
+    - id: cis-02/modelo-de-discrepancia/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: da02e2e07659745c327a4f3903508cefcc8a2b4f7fbd99945594841e07788111
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el modelo de discrepancia, ¿qué se hace en la fase de establecimiento de fines y objetivos?
+          options:
+              - text: Se hacen explícitas las expectativas sobre los resultados, es decir, lo que debería ser
+                correct: true
+                explanation: Es la fase inicial, en la que se define la situación deseada.
+              - text: Se mide el rendimiento que tiene el servicio en el momento presente
+                correct: false
+                explanation: Eso corresponde a la segunda fase, que determina lo que es.
+              - text: Se calculan las diferencias entre la situación real y la deseada
+                correct: false
+                explanation: Eso es la identificación de las discrepancias, que constituye la tercera fase.
+              - text: Se analiza la cartera de programas de la organización
+                correct: false
+                explanation: El análisis de la cartera de productos o programas pertenece al modelo de marketing.

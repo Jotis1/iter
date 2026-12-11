@@ -1,0 +1,70 @@
+id: cis-02/inadaptacion-frente-a-condiciones-adversas
+section: cis-02/1.4
+order: 2
+name: Inadaptación frente a condiciones adversas
+definition: "Según Guerau, sufrir una condición adversa no equivale a estar inadaptado: se puede carecer de algo, como la salud, sin estarlo, y un medio hostil no siempre genera inadaptación."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 6
+    quote_sha256: 02d09a59ecb2f5cd33064803b4e60dc79e1cd80b8a96c9dd668446dae8d10917
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/inadaptacion-frente-a-condiciones-adversas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: e257bf5f2c51cc5ef8dce30e7a31488991adcb8e2d4000720bf63402e38acd47
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según Guerau, ¿qué relación existe entre un medio hostil y la inadaptación?
+          options:
+              - text: Un medio hostil produce inadaptación en todos los casos
+                correct: false
+                explanation: Guerau señala que el medio hostil no siempre la genera.
+              - text: Son dos nombres para la misma situación
+                correct: false
+                explanation: Guerau diferencia expresamente entre medio hostil e inadaptación.
+              - text: Un medio hostil no siempre genera inadaptación
+                correct: true
+                explanation: Por eso Guerau distingue entre ambos conceptos.
+    - id: cis-02/inadaptacion-frente-a-condiciones-adversas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 166e62cb5d891ceb8924fedfceedb1f7dd20fe5c7ee0d30ee4fccc688e3a5395
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una sociedad puede marginar a determinadas personas aunque estas no desempeñen ninguna conducta específica.
+          correct: true
+          explanation: "Es verdadero: la marginación es un proceso de rechazo social hacia individuos que no tienen por qué desempeñar una conducta específica."
+    - id: cis-02/inadaptacion-frente-a-condiciones-adversas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 6
+          quote_sha256: 6484a5f4fcdf4d84c7fb3efd0bcde2d4ea891dae2deca0c5f1525c4d8dfd2780
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Ayerbe sitúa la inadaptación en entornos {{1}} y en procesos de {{2}}, con un riesgo mayor cuando faltan instancias sociales que protejan y corrijan.
+          gaps:
+              - carenciales
+              - desestructuración
+          distractors:
+              - normalizados
+              - automatización
+              - reinserción
+          explanation: Para Ayerbe, el problema se manifiesta en ambientes carenciales y en procesos de desestructuración.

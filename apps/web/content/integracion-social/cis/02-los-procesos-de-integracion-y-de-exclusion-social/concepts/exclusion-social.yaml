@@ -1,0 +1,73 @@
+id: cis-02/exclusion-social
+section: cis-02/2.1
+order: 1
+name: Exclusión social
+definition: No participación en el conjunto de la sociedad, con múltiples facetas (laboral, vivienda, educación, salud, acceso a servicios, entre otras), que sitúa a quien la sufre en la categoría de no ciudadano.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: 238b881905b1686b30fa50e737b94f2542735e6454ecf76172b62afb2f716a14
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/exclusion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 238b881905b1686b30fa50e737b94f2542735e6454ecf76172b62afb2f716a14
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué consecuencia directa tiene la exclusión social para quien la sufre?
+          options:
+              - text: Pasa a quedar incluido en la categoría de no ciudadanos
+                correct: true
+                explanation: "Correcto: al no participar en el conjunto de la sociedad, la persona queda incluida en la categoría de no ciudadanos."
+              - text: Pierde únicamente su capacidad de consumo, sin que se vean afectados otros ámbitos
+                correct: false
+                explanation: La exclusión tiene múltiples facetas, como vivienda, educación, salud o acceso a servicios, y no se limita al consumo.
+              - text: Queda fuera del mercado laboral, pero participa con normalidad en el resto de la sociedad
+                correct: false
+                explanation: La exclusión es la no participación en el conjunto de la sociedad, no solo en el trabajo.
+              - text: Pasa a ser considerada extranjera desde el punto de vista jurídico
+                correct: false
+                explanation: La consecuencia que señala el material es la inclusión en la categoría de no ciudadanos, no un cambio de nacionalidad.
+    - id: cis-02/exclusion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 238b881905b1686b30fa50e737b94f2542735e6454ecf76172b62afb2f716a14
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Hablar de exclusión social es hablar de la {{1}} en la sociedad en su conjunto, lo que lleva directamente a la persona a la categoría de {{2}}.
+          gaps:
+              - no participación
+              - no ciudadanos
+          distractors:
+              - participación parcial
+              - personas integradas
+              - trabajadores precarios
+          explanation: La exclusión social se define como la no participación en el conjunto de la sociedad, y su consecuencia directa es la inclusión en la categoría de no ciudadanos.
+    - id: cis-02/exclusion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 66d5fe5f05db90957319bc9164f084476bc30733bbfba0428f1bc6d96a9597cd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La exclusión social es un fenómeno de una sola dimensión, que afecta exclusivamente al ámbito laboral.
+          correct: false
+          explanation: "Es falso: la exclusión social tiene múltiples facetas, entre ellas el trabajo, la vivienda, la educación, la salud y el acceso a servicios."

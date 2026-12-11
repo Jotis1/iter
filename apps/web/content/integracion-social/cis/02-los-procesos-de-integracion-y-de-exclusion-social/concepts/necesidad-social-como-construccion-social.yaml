@@ -1,0 +1,72 @@
+id: cis-02/necesidad-social-como-construccion-social
+section: cis-02/3
+order: 1
+name: Necesidad social como construcción social
+definition: "Idea según la cual la forma de entender las necesidades se construye socialmente: las carencias de las personas varían según el contexto social en el que surgen y el momento histórico."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 06e508271b4d50ab84ced4474010ff9c42589b5d337c09d12f9c838e19b7329d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/necesidad-social-como-construccion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 06e508271b4d50ab84ced4474010ff9c42589b5d337c09d12f9c838e19b7329d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué implica afirmar que la concepción de las necesidades es una construcción social?
+          options:
+              - text: Que las carencias que viven las personas cambian según el contexto social y la época.
+                correct: true
+                explanation: "Es correcta: las carencias varían en función del contexto social donde surgen y del momento histórico."
+              - text: Que todas las sociedades comparten las mismas carencias en cualquier época.
+                correct: false
+                explanation: "Es incorrecta: las carencias no son fijas, varían según el contexto y el momento histórico."
+              - text: Que una necesidad queda bien definida solo con contar cuántas personas la tienen.
+                correct: false
+                explanation: "Es incorrecta: esa definición es cuantitativa y no se ajusta a la realidad de la sociedad actual."
+              - text: Que las necesidades dependen únicamente de factores económicos.
+                correct: false
+                explanation: "Es incorrecta: la necesidad es un concepto pluridisciplinar y la perspectiva psicosocial complementa, entre otras, a la economicista."
+    - id: cis-02/necesidad-social-como-construccion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 25c93f1c89ff28cb8d68df4f857409d22eb5c8ea9a30b5ba904a389d39c18a2c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para definir adecuadamente una necesidad social en la sociedad actual basta con comprobar que afecta a muchas personas de un mismo entorno.
+          correct: false
+          explanation: "Es falsa: definirla por el número de personas afectadas es un criterio cuantitativo que no se ajusta a la realidad de la sociedad actual."
+    - id: cis-02/necesidad-social-como-construccion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 06e508271b4d50ab84ced4474010ff9c42589b5d337c09d12f9c838e19b7329d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Entender las necesidades como una {{1}} supone aceptar que las carencias cambian según el entorno social y según el momento {{2}} que se analice.
+          gaps:
+              - construcción social
+              - histórico
+          distractors:
+              - medida cuantitativa
+              - biológico
+          explanation: La concepción de las necesidades es una construcción social, por lo que las carencias varían según el contexto social y el momento histórico.

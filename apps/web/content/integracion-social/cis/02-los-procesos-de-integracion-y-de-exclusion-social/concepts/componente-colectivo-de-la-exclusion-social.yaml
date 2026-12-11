@@ -1,0 +1,73 @@
+id: cis-02/componente-colectivo-de-la-exclusion-social
+section: cis-02/2.5
+order: 1
+name: Componente colectivo de la exclusión social
+definition: Rasgo por el que el riesgo de exclusión afecta a grupos enteros, ya sea por características compartidas que generan desventaja, por el territorio en que viven o por la transmisión entre generaciones.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 13
+    quote_sha256: a93f21d1ad278958414957416f820a5158d73b7d7246537444e25eb1b0a8d881
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/componente-colectivo-de-la-exclusion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 951bc05bb97ace443569beead66b0ed38273272e4cce2a66e0fbda50b1beb024
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué el territorio puede dar a la exclusión social un carácter colectivo?
+          options:
+              - text: Porque quienes viven en zonas desfavorecidas comparten una situación de vulnerabilidad y desventaja
+                correct: true
+                explanation: Las zonas pobres o sin acceso adecuado a infraestructuras colocan al conjunto de sus habitantes en desventaja.
+              - text: Porque cada habitante de una zona pobre decide por su cuenta apartarse de la sociedad
+                correct: false
+                explanation: El factor territorial se refiere a las condiciones compartidas de la zona, no a decisiones individuales.
+              - text: Porque el lugar de residencia solo afecta a las personas que ya estaban desempleadas
+                correct: false
+                explanation: La desventaja alcanza a los habitantes de la zona, sin limitarse a quienes no tienen empleo.
+              - text: Porque las zonas con acceso insuficiente a infraestructuras limitan las oportunidades de quienes residen en ellas
+                correct: true
+                explanation: La falta de un acceso adecuado a infraestructuras es una de las condiciones que generan vulnerabilidad compartida.
+    - id: cis-02/componente-colectivo-de-la-exclusion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: 1b59a4b55bba5697fb375d418a7f774c047dd333e984613764b0f69c4d36bedf
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El paso de la pobreza de una generación a la siguiente muestra que la exclusión social es un problema exclusivamente individual.
+          correct: false
+          explanation: "Es al contrario: la transmisión de la pobreza y la exclusión entre generaciones es una de las causas que hacen de la exclusión algo colectivo."
+    - id: cis-02/componente-colectivo-de-la-exclusion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: a93f21d1ad278958414957416f820a5158d73b7d7246537444e25eb1b0a8d881
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La exclusión puede ser colectiva porque ciertas {{1}} compartidas por los miembros de un grupo, como el origen étnico cuando existe racismo, los dejan en {{2}} frente al resto de la población.
+          gaps:
+              - características
+              - desventaja
+          distractors:
+              - decisiones
+              - dependencia
+              - conflicto
+          explanation: "El material explica que hay grupos que comparten algunas características que los sitúan en desventaja: no se trata de decisiones que tomen sus miembros. Tampoco se define esa posición como dependencia ni como conflicto con los demás. Por ejemplo, el racismo y la discriminación elevan el riesgo de exclusión de las minorías étnicas."

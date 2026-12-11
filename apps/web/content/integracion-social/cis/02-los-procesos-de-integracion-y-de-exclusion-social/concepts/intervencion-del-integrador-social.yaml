@@ -1,0 +1,74 @@
+id: cis-02/intervencion-del-integrador-social
+section: cis-02/6
+order: 1
+name: Intervención del Integrador Social
+definition: "Actuación del Técnico Superior en Integración Social dirigida especialmente a personas que piden ayuda para salir adelante: suele empezar evaluando a la persona y su contexto y continúa con un proceso de inserción social."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: ae1bfae283ff35bee791322ef4212065c0b87e08a00a430edaea696d4a99fe59
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/intervencion-del-integrador-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 552b56565b682638105a10afc036ac2118a6da9a1c1e3ac3db002065e58cad64
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A quiénes se dirige el trabajo del Técnico Superior en Integración Social?
+          options:
+              - text: Especialmente a personas que piden ayuda para salir adelante
+                correct: true
+                explanation: Son el destinatario al que se dirige especialmente su trabajo.
+              - text: A personas que están en la cárcel o que salen de ella, entre otros ámbitos
+                correct: true
+                explanation: La intervención abarca tanto la estancia en prisión como la salida, y no se limita a este ámbito.
+              - text: A quienes ya están en exclusión, porque las situaciones de riesgo quedan fuera de su labor
+                correct: false
+                explanation: Entre sus objetivos está detectar y diagnosticar factores y situaciones de riesgo, tanto en individuos como en grupos.
+              - text: A la población reclusa mientras cumple condena, con una labor que termina al recuperar la libertad
+                correct: false
+                explanation: La intervención se realiza en la cárcel y también cuando las personas salen de ella, además de en otros ámbitos.
+    - id: cis-02/intervencion-del-integrador-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: ae1bfae283ff35bee791322ef4212065c0b87e08a00a430edaea696d4a99fe59
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El integrador social suele poner en marcha primero el proceso de inserción y deja para el final la evaluación de la persona y de su contexto.
+          correct: false
+          explanation: "El orden es el contrario: normalmente la intervención empieza con la evaluación de la persona y su contexto, y después se inicia el proceso de inserción social."
+    - id: cis-02/intervencion-del-integrador-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: ae1bfae283ff35bee791322ef4212065c0b87e08a00a430edaea696d4a99fe59
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Antes de poner en marcha un proceso de {{1}} social, lo habitual es que el integrador realice una {{2}} de la persona y de su {{3}}.
+          gaps:
+              - inserción
+              - evaluación
+              - contexto
+          distractors:
+              - asimilación
+              - derivación
+              - expediente
+          explanation: La intervención suele comenzar evaluando a la persona y su contexto para iniciar después un proceso de inserción social.

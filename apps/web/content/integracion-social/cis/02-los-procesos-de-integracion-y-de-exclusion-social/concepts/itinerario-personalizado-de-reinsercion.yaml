@@ -1,0 +1,73 @@
+id: cis-02/itinerario-personalizado-de-reinsercion
+section: cis-02/5
+order: 3
+name: Itinerario personalizado de reinserción
+definition: Recorrido largo y lento hacia la integración social, protagonizado por la persona, que avanza a su ritmo y puede incluir retrocesos, recaídas y puntos muertos.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 23
+    quote_sha256: eddac364910099078d4279b61b26523f1da4e416292ab250678d73c72657c0c6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/itinerario-personalizado-de-reinsercion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: eddac364910099078d4279b61b26523f1da4e416292ab250678d73c72657c0c6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un proceso de reinserción, ¿quién decide entrar en él y continuarlo?
+          options:
+              - text: La propia persona
+                correct: true
+                explanation: Es la principal protagonista y es ella quien decide entrar y seguir en el proceso.
+              - text: El equipo profesional que diseña el programa
+                correct: false
+                explanation: El equipo acompaña, pero no sustituye la decisión de la persona.
+              - text: La entidad que financia o gestiona el programa
+                correct: false
+                explanation: Las entidades ofrecen programas, pero la decisión corresponde a la persona.
+              - text: La comunidad del barrio donde vive
+                correct: false
+                explanation: Se busca la participación activa de la comunidad, pero no es ella quien decide por la persona.
+    - id: cis-02/itinerario-personalizado-de-reinsercion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: ab7919012c8c4bd20ae4450db37fb271000f112fa1698dd6af03d03f8d2483f4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una recaída durante el recorrido de inserción forma parte del proceso y no significa que la intervención deba darse por terminada.
+          correct: true
+          explanation: Los retrocesos, las recaídas y los puntos muertos forman parte del proceso y no cierran el círculo de intervención.
+    - id: cis-02/itinerario-personalizado-de-reinsercion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 23
+          quote_sha256: 94fe757b8c855e2fd72ee6f940421196d072babac823e8b4f70f882f17119a37
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La integración social se busca mediante un itinerario {{1}}, cuya duración depende del {{2}} y de la situación de cada persona.
+          gaps:
+              - personalizado
+              - ritmo
+          distractors:
+              - uniforme
+              - presupuesto
+              - calendario oficial
+          explanation: El proceso se plantea desde un itinerario personalizado y su temporalidad depende del ritmo y la situación de cada persona.

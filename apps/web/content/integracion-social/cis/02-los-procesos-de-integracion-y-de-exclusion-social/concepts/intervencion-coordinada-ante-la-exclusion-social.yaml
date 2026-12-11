@@ -1,0 +1,70 @@
+id: cis-02/intervencion-coordinada-ante-la-exclusion-social
+section: cis-02/1
+order: 2
+name: Intervención coordinada ante la exclusión social
+definition: Actuación que entiende la exclusión como un fenómeno estructural, dinámico y multidimensional, y que por ello se coordina con otros programas, como los de educación, sanidad, vivienda o trabajo.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 96e7226bf21566b65e9c85be05936c0861c98baf46f7591c1c55bcd71244176e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/intervencion-coordinada-ante-la-exclusion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 96e7226bf21566b65e9c85be05936c0861c98baf46f7591c1c55bcd71244176e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Al planificar una intervención social con un colectivo en situación de exclusión, ¿qué planteamiento es el adecuado?
+          options:
+              - text: Actuar solo desde los servicios sociales, separados del resto de programas.
+                correct: false
+                explanation: La intervención social está obligada a confluir con las actuaciones de otros programas.
+              - text: Centrarse únicamente en el empleo, porque los demás ámbitos se resolverán solos.
+                correct: false
+                explanation: La exclusión es multidimensional, así que también cuentan ámbitos como la educación, la salud o la vivienda.
+              - text: Coordinarse con las actuaciones de educación, sanidad, vivienda y trabajo.
+                correct: true
+                explanation: La intervención social debe confluir con esos programas, que no son menos importantes.
+    - id: cis-02/intervencion-coordinada-ante-la-exclusion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 96e7226bf21566b65e9c85be05936c0861c98baf46f7591c1c55bcd71244176e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Ante la exclusión social, la intervención desde los servicios sociales debe coordinarse con lo que se hace en otros ámbitos, como la educación, la salud, la vivienda y el empleo.
+          correct: true
+          explanation: "La exclusión es un fenómeno multidimensional, por lo que los servicios sociales no pueden actuar de forma aislada: su intervención debe confluir con la de los programas educativos, sanitarios, de vivienda y de trabajo, entre otros."
+    - id: cis-02/intervencion-coordinada-ante-la-exclusion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: bc1fe01be7bab3f3b778d0217bc8502cbc2f87157e781674ec1253256e44728a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Desde la psicosociología, la exclusión social se reconoce como un fenómeno {{1}} y multidimensional, ante el cual los servicios sociales se consideran un eje de actuación {{2}} para integrar a los colectivos afectados.
+          gaps:
+              - dinámico
+              - transversal
+          distractors:
+              - coyuntural
+              - estático
+              - sectorial
+          explanation: El material reconoce la exclusión social como un fenómeno estructural, dinámico y multidimensional, y considera los servicios sociales un eje de actuación transversal. Por eso la intervención debe confluir con programas de otros ámbitos, como educación, sanidad, vivienda y trabajo.

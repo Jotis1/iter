@@ -1,0 +1,73 @@
+id: cis-02/intervencion-social
+section: cis-02/4
+order: 3
+name: Intervención Social
+definition: Actuación concreta de los profesionales destinada a resolver problemas de una persona o un grupo, adaptada al contexto y apoyada en una metodología específica.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: ec888817d2fc46e0c09f79d1c156427c7a73d7d3684717d0a8692ad1af040150
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/intervencion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: ec888817d2fc46e0c09f79d1c156427c7a73d7d3684717d0a8692ad1af040150
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas descripciones corresponde a la Intervención Social?
+          options:
+              - text: Una actuación concreta para resolver problemas que afectan a una persona o a un grupo
+                correct: true
+                explanation: "Es la definición del material: una actuación concreta dirigida a satisfacer esos problemas."
+              - text: Un estudio que describe las carencias de la población sin llegar a actuar sobre ellas
+                correct: false
+                explanation: La intervención es una actuación, la respuesta de los profesionales ante las necesidades.
+              - text: Una actuación que solo puede dirigirse a grupos, nunca a una persona sola
+                correct: false
+                explanation: Puede atender problemas de una persona o de un grupo.
+              - text: Un procedimiento idéntico que se aplica en cualquier lugar, sea cual sea la realidad
+                correct: false
+                explanation: La respuesta se adapta al contexto social, cultural, económico y geográfico.
+    - id: cis-02/intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: a59b0e66a26d524bc241b3fee7893e22687fbed78d9e7cd347bb366b524611a8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Intervención Social considera que, una vez asegurada la supervivencia de una persona, ya no quedan necesidades que atender.
+          correct: false
+          explanation: "Es falso: las necesidades van más allá de la supervivencia e incluyen un equilibrio personal que permita relaciones satisfactorias."
+    - id: cis-02/intervencion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 0f1f393f9e883ab278439d8ab5222ceabc56cd958c6edf49660e1f31930641b4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien interviene debe ajustar su actuación al {{1}} en el que trabaja y servirse de una {{2}} propia para lograr los objetivos previstos.
+          gaps:
+              - contexto
+              - metodología
+          distractors:
+              - presupuesto
+              - legislación
+              - estadística
+          explanation: Toda intervención se desarrolla en función del contexto y utiliza una metodología específica para alcanzar sus objetivos.

@@ -1,0 +1,73 @@
+id: cis-02/ambitos-de-la-participacion-social
+section: cis-02/2.1
+order: 4
+name: Ámbitos de la participación social
+definition: "La exclusión social supera a la pobreza porque abarca la participación en tres ámbitos: económico, político-legal y social-relacional."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: afebe16ab96c785c92871b53148c30f90f3ad7c7ab08cb96b8bfa063eb54b17a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/ambitos-de-la-participacion-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 0ae4a19c6291798767e37c46675a4d1ab2864015d9157288c5a7af0ab879db00
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada ámbito de participación en la sociedad con los aspectos que incluye.
+          pairs:
+              - left: Económico
+                right: Producción y consumo
+              - left: Político-legal
+                right: Participación política, sistema administrativo y protección social
+              - left: Social-relacional
+                right: Redes sociales y familiares
+          explanation: La exclusión social abarca la participación económica, la político-legal y la social-relacional, por lo que va más allá de la falta de recursos.
+    - id: cis-02/ambitos-de-la-participacion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 6787e868e6f7863d2bf174b9568ce9e04b7483e0dac22bc8a80075fcdcc6cef8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué se considera que el concepto de exclusión social va más allá del de pobreza?
+          options:
+              - text: Porque mide la falta de ingresos con un umbral más alto
+                correct: false
+                explanation: La diferencia no está en el umbral de ingresos, sino en que la exclusión no se define solo en términos económicos.
+              - text: Porque deja fuera los aspectos económicos y se centra solo en las relaciones
+                correct: false
+                explanation: Lo económico, en la producción o el consumo, sigue siendo uno de sus ámbitos.
+              - text: Porque no se define solo en términos económicos, sino como una participación más amplia en la sociedad
+                correct: true
+                explanation: "Correcto: incluye los ámbitos económico, político-legal y social-relacional."
+              - text: Porque se refiere únicamente a quienes no pueden garantizar su supervivencia
+                correct: false
+                explanation: No tener el mínimo para sobrevivir corresponde a la pobreza absoluta.
+    - id: cis-02/ambitos-de-la-participacion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: d8237674ff22cd47ab959ff18572d47323256920b7b4fc7803075b5794a25ba7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los problemas dentro de las redes familiares pueden formar parte de la exclusión social, aunque no sean una carencia económica.
+          correct: true
+          explanation: "Es verdadero: el ámbito social-relacional de la exclusión incluye la ausencia de redes y los problemas dentro de las redes sociales o familiares."

@@ -1,0 +1,73 @@
+id: cis-02/demanda-implicita
+section: cis-02/3.3
+order: 3
+name: Demanda implícita
+definition: Petición que lleva implícitos mensajes que la persona no sabe identificar o desconoce, y que pueden condicionar el resultado de la intervención.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: c46a563c804cdbb6778299a09e4e011e4836ff8f486eab23f26ee9a4e66d9ceb
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/demanda-implicita/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: c46a563c804cdbb6778299a09e4e011e4836ff8f486eab23f26ee9a4e66d9ceb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos describen a una demanda implícita?
+          options:
+              - text: Lo que se pide encierra mensajes que la persona no sabe identificar o desconoce
+                correct: true
+                explanation: Es el rasgo central de la demanda implícita.
+              - text: Esos mensajes pueden condicionar el resultado de la intervención
+                correct: true
+                explanation: Por eso el profesional debe ayudar a aclarar la situación y a encontrar la raíz del problema.
+              - text: Lo que se pide coincide por completo con lo que se necesita
+                correct: false
+                explanation: Esa correspondencia define la demanda explícita.
+              - text: La persona no formula ninguna petición ni acude al servicio
+                correct: false
+                explanation: Eso corresponde a la ausencia de demanda.
+    - id: cis-02/demanda-implicita/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: c93588b642df106640a7725290bade4bf0c82fac84da005daffd99b34c687093
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Ante una demanda implícita, lo habitual es que baste una sola entrevista para llegar al origen del problema.
+          correct: false
+          explanation: "Es falso: normalmente es necesario establecer más de una entrevista."
+    - id: cis-02/demanda-implicita/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 185381edc45547d3f59ebea34af4a161de902766ade6e6e6e40b83f3575b353e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Cuando hay mensajes ocultos en una petición, el profesional ayuda a la persona a {{1}} lo que le pasa y a dar con la {{2}} del problema.
+          gaps:
+              - clarificar
+              - raíz
+          distractors:
+              - justificar
+              - superficie
+              - minimizar
+          explanation: El profesional ayuda a clarificar la situación y a encontrar la raíz del problema.

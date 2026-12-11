@@ -1,0 +1,73 @@
+id: cis-02/demanda-y-necesidad
+section: cis-02/3
+order: 2
+name: Demanda y necesidad
+definition: "Dos conceptos distintos: la demanda, más usada en ámbitos políticos y administrativos, es lo que la población manifiesta, por ejemplo con peticiones; la necesidad es el término más usado por los investigadores académicos."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 07feb4a9cf46b97bc57a38d560453e531624102125879b5a40d02933475c7836
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/demanda-y-necesidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 7878d6260013239ccab98dafc63a039a3b0c6e727355f9a281fba232fb964d84
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Sobre el uso de la demanda y la necesidad en las decisiones políticas, ¿qué afirmaciones son correctas?
+          options:
+              - text: En los ámbitos políticos y administrativos se emplea con más frecuencia el término demanda.
+                correct: true
+                explanation: "Es correcta: demanda es el término más habitual en esos ámbitos."
+              - text: Las decisiones políticas se apoyan más en lo que pide la población que en estudios sobre sus necesidades reales.
+                correct: true
+                explanation: "Es correcta: las decisiones políticas se basan más en las demandas que en investigaciones sobre necesidades reales."
+              - text: Las decisiones políticas parten sobre todo de investigaciones sobre las necesidades reales.
+                correct: false
+                explanation: "Es incorrecta: ocurre lo contrario, pesan más las demandas de la población."
+              - text: En la administración, el término predominante es necesidad, y demanda apenas se utiliza.
+                correct: false
+                explanation: "Es incorrecta: en los ámbitos políticos y administrativos predomina el término demanda."
+    - id: cis-02/demanda-y-necesidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 12da2994cca2a4f48c300bd3a1cdd2c17da4369d411f66bf4562871e668b4e32
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los indicadores objetivos o racionales de necesidad suelen plantearse como una alternativa a las valoraciones de tipo político.
+          correct: true
+          explanation: "Es verdadera: estos indicadores se citan frecuentemente como alternativa a las evaluaciones políticas."
+    - id: cis-02/demanda-y-necesidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 118c0e6a8b0e19e356d9dc42ce02dbc68f3491ebdbec6c1dac61a0a0847f69a7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Un ayuntamiento abre un servicio porque los vecinos lo han reclamado con cartas y manifestaciones: responde así a una {{1}}. En cambio, cuando un equipo investigador detecta con indicadores objetivos un problema que nadie ha reclamado, está identificando una {{2}}."
+          gaps:
+              - demanda
+              - necesidad
+          distractors:
+              - preferencia
+              - expectativa
+              - motivación
+          explanation: La demanda es lo que la población hace llegar, por ejemplo mediante cartas o manifestaciones, y en ella se apoyan sobre todo las decisiones políticas. La necesidad es el concepto más usado por los investigadores, que cuentan con indicadores objetivos como alternativa a las evaluaciones políticas, por lo que puede detectarse aunque no se haya reclamado.

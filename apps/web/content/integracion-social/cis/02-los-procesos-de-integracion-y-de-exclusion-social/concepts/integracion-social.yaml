@@ -1,0 +1,73 @@
+id: cis-02/integracion-social
+section: cis-02/1.1
+order: 1
+name: Integración social
+definition: Proceso dinámico y multifactorial que permite a las personas en situación de marginación participar del nivel mínimo de bienestar sociovital alcanzado en un país.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: 10e9f1c56f1b36e309255da84780bc7a95d75312e74c66de735158a79b25cce3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/integracion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 10e9f1c56f1b36e309255da84780bc7a95d75312e74c66de735158a79b25cce3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué hace posible el proceso de integración social?
+          options:
+              - text: Que las personas en situación de marginación participen del nivel mínimo de bienestar alcanzado en el país
+                correct: true
+                explanation: Es la finalidad que recoge la definición de integración social.
+              - text: Que las personas recién llegadas abandonen los rasgos de su cultura de origen
+                correct: false
+                explanation: Rechazar la cultura de origen es propio de la asimilación, no de la definición de integración.
+              - text: Que todas las personas obtengan la nacionalidad del país en el que residen
+                correct: false
+                explanation: La integración se define por la participación en el bienestar, no por la nacionalidad.
+              - text: Que las personas alcancen una situación fija a partir del empleo como único factor
+                correct: false
+                explanation: Se trata de un proceso dinámico y multifactorial, no de un estado fijo ligado a un solo factor.
+    - id: cis-02/integracion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: ff7d4836c48250b02c36dc2abba7e5c74fca757967687805691b1b00b3c4e705
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para valorar la integración social de una persona basta con atender a su empleo, sin considerar su vivienda, su salud o su familia.
+          correct: false
+          explanation: La integración se entiende desde un punto de vista integral, que incluye educación, empleo, vivienda, salud y familia, entre otros ámbitos.
+    - id: cis-02/integracion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: ff7d4836c48250b02c36dc2abba7e5c74fca757967687805691b1b00b3c4e705
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La integración social puede entenderse como un {{1}}, que solo marcha plenamente si cada uno de sus elementos responde de forma correcta. Además, se contempla siempre desde un punto de vista {{2}}.
+          gaps:
+              - engranaje
+              - integral
+          distractors:
+              - itinerario
+              - económico
+              - jurídico
+          explanation: El material describe la integración como un engranaje que funciona plenamente cuando todas sus tuercas mantienen el mecanismo correcto, y la sitúa siempre en un punto de vista integral, que incluye educación, empleo, vivienda, salud y familia, no solo lo económico o lo jurídico.

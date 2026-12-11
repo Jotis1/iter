@@ -1,0 +1,12 @@
+id: cis-02
+number: 2
+title: Los procesos de integración y de exclusión social
+material:
+    file: CIS_02_Contenidos_VI.pdf
+    sha256: 70450b98f00fb7cb0cc09058e3cd06933c8bb4dcd7dfa1e49eeb9f1e8d78fbbb
+generation:
+    model: claude-sonnet-5-5
+    verifier: claude-sonnet-5-5
+    claude_code: 2.1.345
+    pipeline: 0.2.0
+    date: 2026-12-10

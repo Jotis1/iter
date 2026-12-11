@@ -1,0 +1,73 @@
+id: cis-02/circulo-vicioso-y-privacion-multiple
+section: cis-02/2.6
+order: 1
+name: Círculo vicioso y privación múltiple
+definition: Proceso por el que las limitaciones de una persona excluida se acumulan, concentran problemas encadenados y favorecen nuevas situaciones de marginación que se reproducen.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 15
+    quote_sha256: 9a8bf7bc579a404063d53b8a02886777e0f68179e6443459359f793593c31149
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/circulo-vicioso-y-privacion-multiple/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 9a8bf7bc579a404063d53b8a02886777e0f68179e6443459359f793593c31149
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En el contexto de la exclusión social, ¿a qué se llama «privación múltiple»?
+          options:
+              - text: A la concentración de problemas encadenados que surge de la acumulación de limitaciones
+                correct: true
+                explanation: El efecto acumulativo de las limitaciones da lugar a problemas concatenados, es decir, a la privación múltiple.
+              - text: A la falta de un único recurso básico que no afecta a otros ámbitos
+                correct: false
+                explanation: La privación múltiple implica varios problemas encadenados, no una carencia aislada.
+              - text: A la suma de personas excluidas que viven en un mismo territorio
+                correct: false
+                explanation: El término alude a la concentración de problemas, no al número de personas afectadas.
+              - text: A la decisión voluntaria de renunciar a varios servicios sociales
+                correct: false
+                explanation: No se trata de una renuncia, sino del resultado de limitaciones que se acumulan.
+    - id: cis-02/circulo-vicioso-y-privacion-multiple/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: bffafe1f51f410ee6f1bdd5e3de506aa8f96c93738d7305697459498494bf566
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una vez que una persona sufre exclusión social, el proceso queda cerrado y ya no pueden surgir nuevas situaciones de marginación.
+          correct: false
+          explanation: "Es falso: pueden reaparecer nuevas situaciones de marginación, en un ciclo que se reproduce y limita las oportunidades de desarrollo."
+    - id: cis-02/circulo-vicioso-y-privacion-multiple/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 15
+          quote_sha256: 9a8bf7bc579a404063d53b8a02886777e0f68179e6443459359f793593c31149
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las carencias de una persona excluida tienen un efecto {{1}}, por lo que sus problemas terminan apareciendo {{2}} unos con otros.
+          gaps:
+              - acumulativo
+              - encadenados
+          distractors:
+              - compensatorio
+              - desconectados
+              - pasajero
+          explanation: Las limitaciones se acumulan y dan lugar a una concentración de problemas concatenados.

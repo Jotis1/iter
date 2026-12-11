@@ -1,0 +1,73 @@
+id: cis-02/necesidades-basicas-y-necesidades-sociales
+section: cis-02/3.1
+order: 4
+name: Necesidades básicas y necesidades sociales
+definition: Las básicas son las que se comparten con el resto de los seres vivos; las sociales se originan en el momento histórico y el contexto social, y están definidas por el espacio y el tiempo.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: 891bdf5e67ccf4fd8ab7c17df53cf4b59fdae859e80b76053308e82e0b850bc0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/necesidades-basicas-y-necesidades-sociales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 13588cd2baad5521a036d46e7bb7cea343f57f3782cdda9808257c8d96ccb1fe
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a las necesidades sociales frente a las básicas?
+          options:
+              - text: Las compartimos con el resto de los seres vivos
+                correct: false
+                explanation: Ese rasgo define a las necesidades básicas.
+              - text: Se originan en el momento histórico y el contexto social en el que se vive
+                correct: true
+                explanation: Es el rasgo que define a las necesidades sociales.
+              - text: Están definidas por el espacio y el tiempo
+                correct: true
+                explanation: Al depender del contexto y del momento, quedan definidas por el espacio y el tiempo.
+              - text: Son iguales en cualquier época y lugar
+                correct: false
+                explanation: Dependen del momento histórico y del contexto social, por lo que no son invariables.
+    - id: cis-02/necesidades-basicas-y-necesidades-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 891bdf5e67ccf4fd8ab7c17df53cf4b59fdae859e80b76053308e82e0b850bc0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una necesidad que se origina en las condiciones propias de una época y de un contexto social determinados se clasifica como necesidad social y no como necesidad básica.
+          correct: true
+          explanation: Las necesidades sociales nacen del momento histórico y del contexto social, por lo que están definidas por el espacio y el tiempo. Las básicas, en cambio, son las que las personas comparten con el resto de los seres vivos.
+    - id: cis-02/necesidades-basicas-y-necesidades-sociales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 891bdf5e67ccf4fd8ab7c17df53cf4b59fdae859e80b76053308e82e0b850bc0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las necesidades que un ser humano comparte con otros seres vivos se llaman {{1}}, mientras que las que dependen de la época y del contexto se llaman {{2}}.
+          gaps:
+              - básicas
+              - sociales
+          distractors:
+              - comparativas
+              - expresadas
+              - normativas
+          explanation: Lo compartido con los seres vivos corresponde a las necesidades básicas, y lo originado por el momento histórico y el contexto, a las sociales.

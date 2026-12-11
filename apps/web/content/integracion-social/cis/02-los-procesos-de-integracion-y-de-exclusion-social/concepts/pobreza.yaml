@@ -1,0 +1,73 @@
+id: cis-02/pobreza
+section: cis-02/2.1
+order: 2
+name: Pobreza
+definition: Carencia de recursos para satisfacer necesidades consideradas básicas, que influye en la calidad de vida. Tiene connotaciones sobre todo económicas y conlleva también una categorización social.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: e6996c2e24406469f2d3f067e4f654ca9ad0bc14997f743d32c46bffaa7629b1
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/pobreza/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: e6996c2e24406469f2d3f067e4f654ca9ad0bc14997f743d32c46bffaa7629b1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿A qué se refiere el concepto de pobreza?
+          options:
+              - text: A la falta de participación política y en el sistema administrativo
+                correct: false
+                explanation: Ese es el ámbito político-legal de la exclusión social, un concepto más amplio que el de pobreza.
+              - text: A la carencia de recursos para satisfacer necesidades consideradas básicas
+                correct: true
+                explanation: "Correcto: la pobreza es esa carencia de recursos, que influye en la calidad de vida de las personas."
+              - text: A la ausencia de redes sociales o familiares
+                correct: false
+                explanation: La ausencia de redes pertenece al ámbito social-relacional de la exclusión, no a la definición de pobreza.
+              - text: A la pérdida de la nacionalidad y de los derechos que la acompañan
+                correct: false
+                explanation: La pobreza es un término de connotaciones sobre todo económicas, no jurídicas sobre la nacionalidad.
+    - id: cis-02/pobreza/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 21fcc12b765a362cd676ad644fa5f5fc6670a596af0c4db5bc2fc9cd54db8ecc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Aunque la pobreza es un término principalmente económico, también supone una categorización social de las personas.
+          correct: true
+          explanation: "Es verdadero: la pobreza tiene connotaciones sobre todo económicas, pero también conlleva una categorización social."
+    - id: cis-02/pobreza/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 54d962c7fc5e12a7df6aa2427c8feed89db59d1fe2d423d4035a370c7a4eae57
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al analizar cómo se produce el empobrecimiento, se observa que sus causas son {{1}} y que la pobreza, lejos de ser estática, es {{2}}.
+          gaps:
+              - estructurales
+              - dinámica
+          distractors:
+              - individuales
+              - pasajera
+              - inmutable
+          explanation: Entre los rasgos básicos del proceso de empobrecimiento están que la pobreza tiene causas estructurales y que es dinámica, además de permanecer en el tiempo.

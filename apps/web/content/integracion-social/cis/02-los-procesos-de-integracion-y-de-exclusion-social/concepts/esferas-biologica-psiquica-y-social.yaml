@@ -1,0 +1,73 @@
+id: cis-02/esferas-biologica-psiquica-y-social
+section: cis-02/4
+order: 4
+name: Esferas biológica, psíquica y social
+definition: Tres dimensiones que integran al ser humano como un todo, dentro de un contexto concreto, y que la Intervención Social debe abordar de forma global.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 29521d5639ec08376ce5123f6952cf5e1cf77767e3965bf04cc36900b226cae6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/esferas-biologica-psiquica-y-social/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: e7c2594e96d395f91bf9b916beb2e5f3e66367b999586347b4d5e29afc9d3e66
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada esfera del ser humano con lo que comprende.
+          pairs:
+              - left: Esfera biológica
+                right: Estructura física que permite vivir y desarrollar las etapas del ciclo vital
+              - left: Esfera psíquica
+                right: Factores del comportamiento humano y funciones emocionales
+              - left: Esfera social
+                right: Lugar que se ocupa en el mundo y relaciones con los demás
+          explanation: "Las tres esferas representan al ser humano como un todo: su estructura física, su comportamiento y emociones, y su posición y relaciones con los demás."
+    - id: cis-02/esferas-biologica-psiquica-y-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: af9c95d6b8c72ac518dd38c55d3057a56a5f12da7b4afad02fe64e7a8df9a14e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Al intervenir con una persona, conviene atender de forma conjunta sus dimensiones biológica, psíquica y social.
+          correct: true
+          explanation: "Es verdadero: la Intervención Social debe abordarse desde una perspectiva global de las tres esferas."
+    - id: cis-02/esferas-biologica-psiquica-y-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: af9c95d6b8c72ac518dd38c55d3057a56a5f12da7b4afad02fe64e7a8df9a14e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona llega a un servicio de integración social con problemas de salud, mucha angustia y muy pocas relaciones. Según el enfoque de las esferas biológica, psíquica y social, ¿cómo se debe plantear la intervención?
+          options:
+              - text: Con una mirada de conjunto que tenga en cuenta las tres esferas a la vez
+                correct: true
+                explanation: El ser humano se considera un todo, por lo que la intervención se aborda desde una perspectiva global de las tres esferas.
+              - text: Centrada en la esfera social, por tratarse de una intervención social, dejando fuera las otras dos
+                correct: false
+                explanation: "Que la intervención sea social no la limita a la esfera social: también deben considerarse la biológica y la psíquica."
+              - text: "Por turnos separados: primero la esfera biológica, después la psíquica y al final la social"
+                correct: false
+                explanation: El material no fija un orden entre las esferas, sino que pide abordarlas desde una perspectiva global.
+              - text: Eligiendo la esfera donde esté el problema más grave y actuando únicamente sobre ella
+                correct: false
+                explanation: Actuar sobre una sola esfera pierde de vista a la persona como un todo, aunque un problema destaque sobre los demás.

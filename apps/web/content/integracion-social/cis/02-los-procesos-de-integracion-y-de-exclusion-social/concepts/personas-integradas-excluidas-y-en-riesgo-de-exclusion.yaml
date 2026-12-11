@@ -1,0 +1,76 @@
+id: cis-02/personas-integradas-excluidas-y-en-riesgo-de-exclusion
+section: cis-02/1.1
+order: 4
+name: Personas integradas, excluidas y en riesgo de exclusión
+definition: Clasificación útil en intervención social que diferencia a las personas integradas, que participan dignamente en su medio y tienen cubiertas sus necesidades, de las marginadas o excluidas, que no participan, y de las que están en riesgo de exclusión.
+status: draft
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: d29324002dc337da5f566fd0fa5d8e6081c0601a7fbfcecc8af258426dd3411a
+review:
+    verdict: rejected
+    reasons:
+        - "La cita no respalda todo el elemento: no menciona a las personas en riesgo de exclusión, que figuran en el nombre y en la definición."
+        - "La cita está cortada a media idea: termina en «no participan», cuando la frase sigue con «ya sea de forma voluntaria o impuesta...»."
+        - "La definición no explica la tercera categoría: solo repite «en riesgo de exclusión», sin decir que la línea entre integración y marginación no es clara o que están en peligro de caer en ella."
+activities:
+    - id: cis-02/personas-integradas-excluidas-y-en-riesgo-de-exclusion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 0005ad872674686632b4ba668ff05d08e2ec2d7ea8ecf264f52b9f6717c248a7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada grupo de la clasificación con la descripción que le corresponde.
+          pairs:
+              - left: Personas integradas
+                right: Se desenvuelven dignamente, acceden a los servicios y tienen cubiertas sus necesidades
+              - left: Personas marginadas o excluidas
+                right: No participan y carecen de los recursos necesarios para salir de su situación
+              - left: Personas en riesgo de exclusión
+                right: Grupo que abarca a quienes ya están en la marginación y a quienes pueden caer en ella
+          explanation: La clasificación se basa en el grado de participación en el medio y en la posibilidad de caer en la marginación.
+    - id: cis-02/personas-integradas-excluidas-y-en-riesgo-de-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: da03a928e5f901514d71953a9d858980e2b4b4b5cc4bdd90d33de4fcf7d5ab97
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona sin trabajo puede considerarse integrada si participa en su medio, es aceptada y tiene cubiertas sus necesidades.
+          correct: true
+          explanation: Las personas integradas tienen cubiertas sus necesidades al margen de tener o no un trabajo.
+    - id: cis-02/personas-integradas-excluidas-y-en-riesgo-de-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: d32fc1267454eb101169faed88917a6c185d1a24ee094a469085b8be961fa3a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas afirmaciones sobre las personas marginadas o excluidas son correctas?
+          options:
+              - text: Su falta de participación puede ser voluntaria o impuesta
+                correct: true
+                explanation: El material admite ambas posibilidades.
+              - text: Sus expectativas son inciertas porque les faltan instrumentos y recursos para salir de su situación
+                correct: true
+                explanation: Esa carencia es uno de los rasgos con que se describe a este grupo.
+              - text: Participan con normalidad en su medio, aunque no tengan trabajo
+                correct: false
+                explanation: La participación digna en el medio caracteriza a las personas integradas.
+              - text: Su situación es siempre resultado de una elección personal
+                correct: false
+                explanation: La no participación también puede ser impuesta.

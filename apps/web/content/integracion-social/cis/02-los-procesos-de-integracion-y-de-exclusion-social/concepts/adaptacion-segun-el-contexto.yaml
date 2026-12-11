@@ -1,0 +1,72 @@
+id: cis-02/adaptacion-segun-el-contexto
+section: cis-02/2.3
+order: 2
+name: Adaptación según el contexto
+definition: "Una misma conducta puede ser adaptada o inadaptada según el contexto: puede resultar adaptativa dentro del entorno de la persona y no serlo fuera de él."
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: 4a20e3795d2c2619c92a8db589e767a0955d6928dc37bb4bb2a6361d53032a0e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/adaptacion-segun-el-contexto/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: ebafcedb2cee5d27207e1f5e0d513e734a3b2fadaf5797937c7b6cd861f3a98f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona criada en un entorno desfavorecido usa métodos mal vistos fuera de él para alcanzar sus metas. ¿Cómo se interpreta esa conducta?
+          options:
+              - text: Puede ser adaptada dentro de su entorno e inadaptada fuera de él
+                correct: true
+                explanation: El contexto delimita qué conducta es adaptada y cuál no.
+              - text: Es inadaptada en cualquier contexto en el que se produzca
+                correct: false
+                explanation: La valoración depende del contexto, no es igual en todos.
+              - text: Puede resultar adaptativa para quien la realiza aunque no lo parezca a quien la observa
+                correct: true
+                explanation: La persona que manifiesta la conducta y quien la observa pueden valorarla de forma distinta.
+              - text: Es adaptada en cualquier lugar porque permite lograr metas
+                correct: false
+                explanation: Fuera de su entorno social se considera inadaptada.
+    - id: cis-02/adaptacion-segun-el-contexto/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: 2fe7d3b63b65e31323bcac0558d0ac184fa1ffc2ce492c70960498b246d4fd0f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una conducta puede ser adaptativa para la persona que la realiza y no parecerlo a quien la observa.
+          correct: true
+          explanation: La valoración de la conducta puede cambiar según se mire desde quien la manifiesta o desde quien la observa.
+    - id: cis-02/adaptacion-segun-el-contexto/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: ebafcedb2cee5d27207e1f5e0d513e734a3b2fadaf5797937c7b6cd861f3a98f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien crece en un entorno desfavorecido puede recurrir, para lograr sus metas, a una conducta que en ese entorno resulta {{1}} y que fuera de él se considera {{2}}.
+          gaps:
+              - adaptada
+              - inadaptada
+          distractors:
+              - conformista
+              - pasiva
+          explanation: 'El contexto delimita qué conducta es adaptada y cuál no: una misma forma de actuar es adaptada dentro del entorno social de la persona e inadaptada fuera de él. "Conformista" y "pasiva" no expresan este cambio de valoración según el contexto.'

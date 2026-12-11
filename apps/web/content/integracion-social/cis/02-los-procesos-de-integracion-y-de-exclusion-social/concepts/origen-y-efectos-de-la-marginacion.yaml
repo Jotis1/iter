@@ -1,0 +1,71 @@
+id: cis-02/origen-y-efectos-de-la-marginacion
+section: cis-02/1.3
+order: 1
+name: Origen y efectos de la marginación
+definition: La marginación puede surgir de una discriminación explícita o de fallos en los procedimientos que aseguran la integración. Está vinculada a la estructura social y tiene repercusiones culturales, sociales, educativas, laborales y económicas.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: a06f26b16cde1b97965d800e6e774fe7f38daf70ce656666a8c6084e80c9c8aa
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/origen-y-efectos-de-la-marginacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: aa5f4d0a92a20941e29994f3f2ee4ac1cdbc433c3f30bfade3f7606815e033f5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un grupo queda al margen de la vida social sin que nadie lo discrimine de forma expresa. ¿Qué puede explicar esta situación de marginación?
+          options:
+              - text: Fallan los procedimientos que deberían asegurar su integración y su oportunidad de desarrollarse plenamente
+                correct: true
+                explanation: "Es la vía indirecta: la marginación puede surgir por la deficiencia de los mecanismos que aseguran la integración, sin una discriminación explícita."
+              - text: La pobreza de sus miembros, porque toda situación de pobreza conlleva necesariamente marginación
+                correct: false
+                explanation: La pobreza puede ser un estado de la marginación, pero la existencia de una no implica necesariamente que exista la otra.
+              - text: Solo los rasgos personales de sus miembros, ya que la marginación es independiente de la estructura social
+                correct: false
+                explanation: La discriminación marginal está vinculada con la estructura social y con rezagos originados en patrones históricos y en el desarrollo del territorio.
+    - id: cis-02/origen-y-efectos-de-la-marginacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: c1b0fb9d7ea99fb7780c21f54e2bdb78a3424829b7dd7728b664dc486364f171
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Siempre que una persona es pobre está también marginada, porque pobreza y marginación son inseparables.
+          correct: false
+          explanation: La pobreza puede ser un estado de la marginación y al revés, pero la existencia de una no implica necesariamente la de la otra.
+    - id: cis-02/origen-y-efectos-de-la-marginacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: a06f26b16cde1b97965d800e6e774fe7f38daf70ce656666a8c6084e80c9c8aa
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La discriminación marginal depende de la {{1}} social y se relaciona con rezagos nacidos de patrones {{2}} y del desarrollo de cada {{3}}.
+          gaps:
+              - estructura
+              - históricos
+              - territorio
+          distractors:
+              - genéticos
+              - individuo
+              - personalidad
+          explanation: El material presenta la discriminación marginal como un fenómeno estructural, ligado a la historia y al desarrollo de un territorio.

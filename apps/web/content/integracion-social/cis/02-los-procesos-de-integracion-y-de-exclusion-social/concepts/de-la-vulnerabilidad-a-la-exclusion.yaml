@@ -1,0 +1,70 @@
+id: cis-02/de-la-vulnerabilidad-a-la-exclusion
+section: cis-02/2.3
+order: 4
+name: De la vulnerabilidad a la exclusión
+definition: El proceso comienza cuando un hecho vital hace vulnerable a la persona, pero la exclusión solo se produce cuando pierde realmente su poder de participación.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 11
+    quote_sha256: daff452519efa293574fdb1efec351b14c75931845a25ebeefb70239b4c96507
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/de-la-vulnerabilidad-a-la-exclusion/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: daff452519efa293574fdb1efec351b14c75931845a25ebeefb70239b4c96507
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena los momentos del proceso que puede llevar a una persona a la exclusión social, del primero al último.
+          items:
+              - Ocurre un hecho en su vida, como la pérdida del empleo
+              - La persona queda en una situación de vulnerabilidad
+              - Pierde realmente su poder de participación y se produce la exclusión
+          explanation: Un hecho vital inicia el proceso al hacer vulnerable a la persona, y la exclusión solo llega con la pérdida real de su capacidad de participar.
+    - id: cis-02/de-la-vulnerabilidad-a-la-exclusion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: daff452519efa293574fdb1efec351b14c75931845a25ebeefb70239b4c96507
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una persona puede encontrarse en situación vulnerable sin que todavía se haya producido su exclusión social.
+          correct: true
+          explanation: La vulnerabilidad inicia el proceso, pero la exclusión exige una pérdida real del poder de participación.
+    - id: cis-02/de-la-vulnerabilidad-a-la-exclusion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 11
+          quote_sha256: daff452519efa293574fdb1efec351b14c75931845a25ebeefb70239b4c96507
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Una persona enferma y pide la baja, pero por ahora no ha perdido en la práctica su capacidad de participar en la sociedad. Según el proceso de exclusión social, ¿cuál es su situación?
+          options:
+              - text: La enfermedad puede hacerla vulnerable, pero todavía no se ha producido la exclusión
+                correct: true
+                explanation: Un hecho como la enfermedad inicia el proceso al hacer vulnerable a la persona, pero la exclusión exige una pérdida real del poder de participación.
+              - text: Ya está excluida, porque la exclusión se produce con el primer hecho que la hace vulnerable
+                correct: false
+                explanation: "Ese hecho solo inicia el proceso: ser vulnerable no equivale a estar excluida."
+              - text: No puede considerarse vulnerable mientras no pierda también su empleo
+                correct: false
+                explanation: "La pérdida de empleo es solo un ejemplo: una enfermedad también puede hacer vulnerable a una persona."
+              - text: Está fuera de todo proceso de exclusión, porque una enfermedad es un asunto solo de salud
+                correct: false
+                explanation: La enfermedad es uno de los hechos que pueden iniciar el proceso, que además es multidimensional.

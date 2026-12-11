@@ -1,0 +1,72 @@
+id: cis-02/modelo-de-marketing
+section: cis-02/3.2
+order: 2
+name: Modelo de marketing
+definition: Modelo de planificación organizacional basado en el intercambio, que concibe las necesidades como deseos y analiza qué servicios están dispuestas a utilizar las poblaciones objetivo.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: 27d3b0a885a76ac27806bf1e9fcfa01fd440eb4eb3a241ea316db4b2cc525322
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/modelo-de-marketing/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: e6c2132521b268eaa87346bf8c75183c91d556974f34bec89cae0106d58f7e43
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es el concepto central del modelo de marketing aplicado a la evaluación de necesidades?
+          options:
+              - text: "El intercambio: la organización obtiene recursos ofreciendo algo de valor a quienes los poseen"
+                correct: true
+                explanation: El intercambio es la idea sobre la que se construye este modelo.
+              - text: La discrepancia entre el funcionamiento deseado de un servicio y el actual
+                correct: false
+                explanation: Esa idea es la base del modelo de discrepancia.
+              - text: La explicitación de los valores que intervienen en el análisis
+                correct: false
+                explanation: Es el rasgo que distingue al modelo de toma de decisiones.
+              - text: El criterio de expertos sobre lo que la población debería recibir
+                correct: false
+                explanation: El peso de los expertos es propio del modelo de discrepancia. El marketing atiende a las elecciones que expresa la población objetivo.
+    - id: cis-02/modelo-de-marketing/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 219cf228a97a5e58dca79b1ca5c4bfc17373051b86d8de2d0937409732bf68f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo de marketing, las necesidades de la población objetivo se definen cruzando lo que la organización es capaz de ofrecer con las elecciones que expresa esa población.
+          correct: true
+          explanation: "Es verdadero: este enfoque define las necesidades por la intersección entre las capacidades de la organización y las elecciones expresadas por la población objetivo."
+    - id: cis-02/modelo-de-marketing/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 3ff8af285857b002da426e0654034907af344623002b4df80121c7b07098bda7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Quien aplica el modelo de marketing equipara la necesidad con un {{1}}, algo que genera dificultades cuando se trata de servicios humanos.
+          gaps:
+              - deseo
+          distractors:
+              - daño
+              - déficit
+              - derecho
+          explanation: Para el modelo de marketing la necesidad es un deseo, y aplicar este concepto a los servicios humanos resulta problemático.

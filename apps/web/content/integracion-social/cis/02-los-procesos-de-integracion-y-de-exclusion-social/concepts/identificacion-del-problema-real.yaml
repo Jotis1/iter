@@ -1,0 +1,73 @@
+id: cis-02/identificacion-del-problema-real
+section: cis-02/3.3
+order: 1
+name: Identificación del problema real
+definition: Tarea del profesional o del equipo que, mediante la entrevista, averigua qué le ocurre realmente a la persona para impulsar un cambio en el que ella sea protagonista.
+status: reviewed
+source:
+    file: CIS_02_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: d09f81cabb39d99c279560b2109855bb5be0f413485e6844012ccddba02f4c2e
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-02/identificacion-del-problema-real/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: d09f81cabb39d99c279560b2109855bb5be0f413485e6844012ccddba02f4c2e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Cuando una persona solicita un servicio, ¿para qué debe identificar el profesional el problema real que padece?
+          options:
+              - text: Para movilizar los aspectos que permitan un cambio y una mejora en su situación inicial
+                correct: true
+                explanation: Identificar el problema real sirve para activar aquello que puede mejorar la situación de partida.
+              - text: Para dejar registrada la petición tal como la persona la formuló al llegar
+                correct: false
+                explanation: Lo que se busca es el problema real, ya que las demandas no siempre son claras ni están bien definidas.
+              - text: Para que el profesional asuma en solitario la solución del problema
+                correct: false
+                explanation: La persona debe ser consciente de que necesita ser protagonista en la solución.
+              - text: Para decidir que solo se atienden las demandas bien definidas
+                correct: false
+                explanation: Las demandas poco claras también se atienden, ayudando a la persona a clarificarlas.
+    - id: cis-02/identificacion-del-problema-real/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 89f283df6c3efc9cd553a351f9e852da4c4bfcd7252cfba21e3268c7c3d6bfe1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una buena intervención consiste en que el profesional resuelva el problema sin que la persona tenga que asumir un papel activo.
+          correct: false
+          explanation: "Es falso: el profesional debe hacer consciente a la persona de que necesita ser protagonista en la solución."
+    - id: cis-02/identificacion-del-problema-real/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_02_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 3ce66c751144fefa41f29d662e605c36583209cf02a216730cd12d55db2a040d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Para saber qué le ocurre de verdad a quien acude al servicio, el profesional investiga mediante la {{1}} con el fin de descubrir el {{2}}.
+          gaps:
+              - entrevista
+              - problema real
+          distractors:
+              - encuesta
+              - recurso disponible
+              - estadística
+          explanation: La entrevista es el medio de investigación con el que se identifica el problema real de la persona.
