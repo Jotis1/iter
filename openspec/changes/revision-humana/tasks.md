@@ -15,7 +15,7 @@
 
 - [x] 3.1 En la rama `fix/cis-dudas`, lo corregido a mano lleva `review: {verdict: approved, by: person}` en lugar de no llevar `review`.
 - [x] 3.2 `bun run test`, `bun run lint`, `bun run typecheck`, `bun test scripts/` y `bun run check:dev` en verde.
-- [ ] 3.3 PR con las correcciones y el cambio, con la lista de lo resuelto con la persona responsable y la duda de la página 28 de CIS 1. «CI» en verde. La fusión la hace ella, o el agente con su permiso expreso para esta PR.
+- [x] 3.3 PR con las correcciones y el cambio, con la lista de lo resuelto con la persona responsable y la duda de la página 28 de CIS 1. «CI» en verde. La fusión la hace ella, o el agente con su permiso expreso para esta PR.
 
 ## Workflow follow-up
 
