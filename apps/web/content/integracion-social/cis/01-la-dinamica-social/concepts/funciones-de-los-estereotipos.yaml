@@ -2,17 +2,15 @@ id: cis-01/funciones-de-los-estereotipos
 section: cis-01/2.5
 order: 4
 name: Funciones de los estereotipos
-definition: Los estereotipos cumplen varias funciones. Una de ellas es justificar las actitudes y conductas hacia el grupo estereotipado y, de ese modo, facilitar el mantenimiento del orden social.
-status: draft
+definition: "Son once: defender y proteger el yo mediante el desplazamiento y la proyección; justificar las actitudes y conductas hacia el grupo estereotipado, con lo que se mantiene el orden social; justificar privilegios y diferencias sociales alimentando la negatividad del otro; la economía cognitiva y predictiva, para conocer y predecir conductas; facilitar la identidad social y la integración del individuo; atribuir a sujetos particulares las supuestas características del grupo; ordenar el complejo universo social; simplificar la realidad y clasificar fenómenos sin análisis detallados; facilitar la clasificación de personas y acontecimientos; definir los límites, las virtudes del propio grupo y los vicios del otro; e influir de modo inconsciente, incluso cuando la orientación consciente es otra."
+status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
     page: 17
-    quote_sha256: b45eea050506ba26c3a92820688aedc9284381c7735ef8017f44b07e9303c8d5
+    quote_sha256: 186e028216f9ed7bc452a53a86ce2d311a7829aebefc3cdf81a8defe9b102b4a
 review:
-    verdict: rejected
-    reasons:
-        - La definición solo recoge una de las diez funciones que enumera el material, así que no explica el concepto de funciones de los estereotipos.
-        - Deja fuera funciones centrales del apartado, como la defensa del yo, la economía cognitiva y predictiva o facilitar la identidad social, y no se entiende el concepto sin leer el resto.
+    verdict: approved
+    by: person
 activities:
     - id: cis-01/funciones-de-los-estereotipos/test-1
       type: test

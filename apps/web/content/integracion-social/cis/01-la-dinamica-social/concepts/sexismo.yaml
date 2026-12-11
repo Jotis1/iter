@@ -14,31 +14,29 @@ review:
 activities:
     - id: cis-01/sexismo/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_01_Contenidos_VI.pdf
           page: 21
-          quote_sha256: 511511b6f1b98016ee3aaff1727c65ee1a4def86c5218fe18400bc602666b01b
+          quote_sha256: 936c3bb04da795b4533d1d0737832889de79ee49508b040ae79e0c771cfdfc74
       review:
-          verdict: rejected
-          reasons:
-              - Las dos opciones correctas copian casi literalmente la frase de la autoevaluación de la página 21 («El sexismo es la discriminación... un sexo es superior al otro»).
-              - La cita está cortada a media frase, en «superior al otro».
+          verdict: approved
+          by: person
       data:
-          question: ¿Cuáles de las siguientes afirmaciones describen correctamente el sexismo?
+          question: ¿Qué afirmaciones sobre el sexismo son correctas?
           options:
-              - text: Es la discriminación de las personas según su género sexual.
+              - text: Puede dirigirse tanto hacia las mujeres como hacia los hombres
                 correct: true
-                explanation: Es la definición de sexismo que da el material.
-              - text: Una de sus formas es creer que un sexo es superior al otro.
+                explanation: "El sexo considerado superior puede ser tanto el masculino como el femenino: hay misoginia y misandria."
+              - text: Puede afectar también a personas intersexuales y transexuales
                 correct: true
-                explanation: El material lo presenta como una forma de sexismo.
-              - text: Es el reparto natural de tareas entre hombres y mujeres según su biología.
+                explanation: El material las incluye expresamente.
+              - text: Consiste en reconocer que mujeres y hombres tienen necesidades diferentes
                 correct: false
-                explanation: El reparto de tareas según el género es una construcción cultural, no natural, y no define el sexismo.
-              - text: Es el reconocimiento de que mujeres y hombres tienen necesidades diferentes.
+                explanation: Eso es la equidad de género, que identifica esas diferencias para corregir el desequilibrio, no para discriminar.
+              - text: Se apoya en un reparto de funciones entre los sexos que es un hecho natural o biológico
                 correct: false
-                explanation: Eso corresponde a la equidad de género, que busca corregir el desequilibrio, no discriminar.
+                explanation: La distinción de funciones según el género no es un hecho natural o biológico, sino una construcción cultural.
     - id: cis-01/sexismo/test-2
       type: test
       status: reviewed

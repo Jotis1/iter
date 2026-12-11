@@ -30,13 +30,21 @@ export const sourceRefSchema = z.strictObject({
 /** Where an element comes from. */
 export type SourceRef = z.infer<typeof sourceRefSchema>;
 
-/** The verifier's last verdict on an element, with its reasons when it rejected it. */
+/** Who gave a verdict: the pipeline's verifier, or the responsible person in a corrections PR. */
+export const REVIEWERS = ["verifier", "person"] as const;
+
+/**
+ * The last verdict on an element, with its reasons when it was rejected. Without `by`, it is the verifier's; `by:
+ * person` marks what the responsible person corrected or confirmed by hand (spec course-content, «Estados de
+ * revisión»).
+ */
 export const reviewSchema = z.strictObject({
 	verdict: z.enum(["approved", "rejected"]),
+	by: z.enum(REVIEWERS).optional(),
 	reasons: z.array(z.string().min(1)).default([]),
 });
 
-/** The verifier's last verdict on an element. */
+/** The last verdict on an element. */
 export type Review = z.infer<typeof reviewSchema>;
 
 /** The parts every reviewable element shares. */

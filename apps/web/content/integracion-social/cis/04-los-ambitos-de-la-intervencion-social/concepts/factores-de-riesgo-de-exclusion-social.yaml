@@ -2,7 +2,7 @@ id: cis-04/factores-de-riesgo-de-exclusion-social
 section: cis-04/1
 order: 1
 name: Factores de riesgo de exclusión social
-definition: Circunstancias que sitúan a una persona en riesgo de exclusión, como el paro, la pobreza, la falta de vivienda, la desestructuración familiar, las dificultades educativas o tecnológicas y las necesidades básicas sin cubrir.
+definition: "Circunstancias que sitúan a una persona en riesgo de exclusión. Son ocho: la dificultad de integración laboral, la pérdida de empleo o el paro, la pobreza, la dificultad de acceso a la educación y a unos mínimos educativos, la carencia de vivienda, la desestructuración familiar, las dificultades de acceso y aprendizaje de las nuevas tecnologías y no tener cubiertas las necesidades básicas de alimentación, higiene, etc."
 status: reviewed
 source:
     file: CIS_04_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: 15b0712f706be765078a275b33991df3c070913100a65cf97e1129a9959da440
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-04/factores-de-riesgo-de-exclusion-social/test-1
       type: test

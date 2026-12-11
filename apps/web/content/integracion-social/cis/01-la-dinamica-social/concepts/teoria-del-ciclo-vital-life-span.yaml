@@ -78,16 +78,14 @@ activities:
           explanation: "Verdadero: frente a esa visión tradicional, la teoría indica que el desarrollo se realiza a lo largo de toda la vida."
     - id: cis-01/teoria-del-ciclo-vital-life-span/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: CIS_01_Contenidos_VI.pdf
           page: 3
-          quote_sha256: bdc1bcda40f1f0de1210e3831252f481ea8b7f4471b17d9ab18ab2c4dfa3f0b1
+          quote_sha256: 21eb47d674b4ff743d75612ee7d959d0f7d73c3344800e1fc41a4d7c1e3e43f0
       review:
-          verdict: rejected
-          reasons:
-              - "La cita no respalda el segundo hueco: termina en «a lo largo de toda la vida» y no contiene que el planteamiento tradicional hablaba del desarrollo hasta la «edad adulta»."
-              - La cita corta la idea a la mitad. Debe ampliarse hasta «hasta llegar a la edad adulta», en la misma frase de la página 3, y así sigue dentro de las 40 palabras.
+          verdict: approved
+          by: person
       data:
           text: Para la teoría del ciclo vital, el desarrollo de una persona tiene lugar {{1}}, a diferencia del planteamiento tradicional, que hablaba de desarrollo hasta llegar a la {{2}}.
           gaps:

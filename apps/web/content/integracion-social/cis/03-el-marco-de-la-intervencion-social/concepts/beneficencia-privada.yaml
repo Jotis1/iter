@@ -2,7 +2,7 @@ id: cis-03/beneficencia-privada
 section: cis-03/1.1
 order: 1
 name: Beneficencia privada
-definition: Primera etapa de la evolución de la Intervención Social, en la que la ayuda procede de iniciativas como la protección de los gremios medievales a sus integrantes y la caridad cristiana hacia las personas marginadas.
+definition: "Primera etapa de la evolución de la Intervención Social. Abarca cinco momentos: la época medieval (gremios), la caridad cristiana (siglo XV), el Humanismo, la Revolución francesa (1798) y la industrialización (siglo XIX)."
 status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: 87de534f9d7fa1fc56d03cb2df54c69882e1a1d558f20b9384f0d9b56c24c649
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-03/beneficencia-privada/test-1
       type: test
@@ -39,24 +39,46 @@ activities:
                 explanation: Esto caracteriza al modelo asistencial, muy posterior y con intervención estatal.
     - id: cis-03/beneficencia-privada/ordering-1
       type: ordering
-      status: draft
+      status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
           page: 4
-          quote_sha256: 2b1cfec9ea3ca73899c8711b33296e7d6344dc51999f2668e6b046cac5bdd6e6
+          quote_sha256: 35353b6b7284282ee53ebd1e7c56972580d31784731e9cd6b28f7254a531d663
       review:
-          verdict: rejected
-          reasons:
-              - 'El enunciado presenta el Humanismo como un momento de la beneficencia privada, pero en la tabla de la página 4 el Humanismo se asocia con "Beneficencia pública: filantropía, ayudas públicas, legislación".'
-              - Por eso el tercer elemento no evalúa el concepto "Beneficencia privada" y puede confundir al estudiante sobre qué pertenece a esa etapa.
-              - La cita se corta antes de "BENEFICENCIA PÚBLICA", que es la parte de la fila del Humanismo que contradice el enunciado.
+          verdict: approved
+          by: person
       data:
           instruction: Ordena estos momentos de la beneficencia privada, del más antiguo al más reciente.
           items:
               - Gremios medievales, con una cuota para proteger a sus integrantes
               - Caridad cristiana, con una visión teocéntrica de la ayuda
               - Humanismo, con el cuestionamiento del teocentrismo
-          explanation: Los gremios pertenecen a la época medieval y abren la secuencia. Después viene la caridad cristiana del siglo XV, de carácter teocéntrico, y a continuación el Humanismo, que cuestiona ese teocentrismo.
+          explanation: Los gremios pertenecen a la época medieval y abren la secuencia. Después viene la caridad cristiana del siglo XV, de carácter teocéntrico, y a continuación el Humanismo, que cuestiona ese teocentrismo. Los tres forman parte de la beneficencia privada.
+    - id: cis-03/beneficencia-privada/test-2
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: de213ce715ce6983f7b292d600a99a1c7fb16bb58489ea2dee184e597a74bfd8
+      review:
+          verdict: approved
+          by: person
+      data:
+          question: ¿Qué aporta la Revolución francesa a la evolución de la Intervención Social?
+          options:
+              - text: El reconocimiento de los derechos del ciudadano y la idea de que el Estado tiene una obligación
+                correct: true
+                explanation: La Revolución francesa se asocia a los derechos del ciudadano y a la obligación del Estado, con ayudas estatales.
+              - text: La defensa de la fraternidad, la igualdad y la libertad
+                correct: true
+                explanation: Estos tres principios aparecen vinculados a la Revolución francesa.
+              - text: La creación de cuotas para proteger solo a los miembros de un gremio
+                correct: false
+                explanation: La protección de los integrantes del gremio corresponde a la época medieval.
+              - text: La defensa de la caridad cristiana basada en el teocentrismo
+                correct: false
+                explanation: La caridad cristiana y el teocentrismo son anteriores, del siglo XV.
     - id: cis-03/beneficencia-privada/true-false-1
       type: true-false
       status: reviewed

@@ -50,16 +50,14 @@ activities:
                 explanation: El sector voluntario creó históricamente estos servicios, pero en los sistemas públicos la garantía corresponde a los poderes públicos.
     - id: cis-03/gestion-publica-y-privada-de-los-servicios-sociales/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
           page: 30
           quote_sha256: 352e0117e0afe2243e983a2dcae5b53d4fdd12841445aef2764d852d6f7af76d
       review:
-          verdict: rejected
-          reasons:
-              - "El hueco 2 se resuelve por concordancia: «públicos» es la única opción en plural que encaja tras «sistemas»."
-              - Los distractores «mercantil» y «empresarial» están en singular, así que no son plausibles para el hueco 2.
+          verdict: approved
+          by: person
       data:
           text: En su origen histórico, los servicios sociales fueron obra del sector {{1}}, mientras que en las últimas décadas han ganado cada vez más peso los sistemas {{2}} de servicios sociales, que garantizan a la ciudadanía el derecho a recibirlos.
           gaps:
@@ -67,5 +65,6 @@ activities:
               - públicos
           distractors:
               - mercantil
-              - empresarial
-          explanation: Según el material, los servicios sociales fueron creados históricamente por la iniciativa social o sector no lucrativo, y en las últimas décadas son cada vez más importantes los sistemas públicos, en los que los poderes públicos garantizan este derecho.
+              - privados
+              - empresariales
+          explanation: Según el material, los servicios sociales fueron creados históricamente por la iniciativa social o sector no lucrativo, y en las últimas décadas son cada vez más importantes los sistemas públicos, en los que los poderes públicos garantizan este derecho. Las empresas que operan en el mercado libre han proliferado en los últimos años, pero no son el origen de los servicios sociales.

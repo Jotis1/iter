@@ -78,20 +78,18 @@ activities:
           explanation: "Es verdadera: el crecimiento reúne los cambios biológicos de tipo cuantitativo, es decir, los que se refieren a la cantidad."
     - id: cis-01/crecimiento/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: CIS_01_Contenidos_VI.pdf
           page: 2
           quote_sha256: e9c99c1aa7bdf3d41448d5564605e3571673150e47a427a9bfff518bbc7b1fb3
       review:
-          verdict: rejected
-          reasons:
-              - "La pregunta «¿De qué tipo son los cambios del crecimiento?» admite también «Cuantitativos»: el material dice «cambios de tipo biológico y cuantitativos»."
-              - Un elemento de la izquierda encaja con dos de la derecha. Conviene que la primera pregunta apunte solo al carácter biológico.
+          verdict: approved
+          by: person
       data:
           instruction: Relaciona cada pregunta sobre el crecimiento del ser humano con su respuesta.
           pairs:
-              - left: ¿De qué tipo son los cambios del crecimiento?
+              - left: ¿Son cambios biológicos o psíquicos?
                 right: De tipo biológico
               - left: ¿Son cambios de cantidad o de cualidad?
                 right: Cuantitativos, es decir, de cantidad

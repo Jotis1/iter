@@ -2,7 +2,7 @@ id: cis-01/rasgos-fundamentales-de-la-identidad
 section: cis-01/2.4
 order: 3
 name: Rasgos fundamentales de la identidad
-definition: La identidad es una definición del ser construida socialmente y sobre todo subjetiva, con un fuerte componente emocional. En ella son clave la mismidad, la continuidad espacio-temporal y el reconocimiento por parte de los demás, y está estrechamente ligada a la autoestima.
+definition: "El material señala cinco puntos sobre la identidad: se construye en la interacción con otros; es una definición del ser construida socialmente; en ella son fundamentales la mismidad o sentido del ser, la continuidad espacio-temporal y el reconocimiento de la propia existencia por otros; es un fenómeno sobre todo subjetivo, con un fuerte componente emocional; y su formación implica reconocer y valorar la propia individualidad, por lo que está muy ligada a la autoestima."
 status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: d3d57203776ee4d90fe0d3857db0e7fb775839e5441c5fc90205b2ec8d9bc160
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-01/rasgos-fundamentales-de-la-identidad/test-1
       type: test

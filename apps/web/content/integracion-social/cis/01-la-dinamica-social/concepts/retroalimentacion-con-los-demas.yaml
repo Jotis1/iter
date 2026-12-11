@@ -36,16 +36,14 @@ activities:
                 explanation: La relación con los demás permite crear una y otra vez el propio punto de vista, no fijarlo para siempre.
     - id: cis-01/retroalimentacion-con-los-demas/test-2
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_01_Contenidos_VI.pdf
           page: 7
-          quote_sha256: da7cce8b629b4b975be41f9d5fa49443f48d8d9ad5f6cfe75f1b07a098e643f1
+          quote_sha256: ad31a5c0eac6216e0f6fe2cbab9588a935731cab79ee4d9f91e0a9002aa3e2c6
       review:
-          verdict: rejected
-          reasons:
-              - La cita no contiene la idea de la visión egocéntrica, que es lo que hace correcta la primera opción correcta.
-              - La cita empieza a mitad de frase («sino que también...») y corta la idea.
+          verdict: approved
+          by: person
       data:
           question: Según el material, ¿qué ocurriría si una persona construyera su autoconcepto solo a partir de sus propias experiencias, sin contrastarlas con nadie?
           options:

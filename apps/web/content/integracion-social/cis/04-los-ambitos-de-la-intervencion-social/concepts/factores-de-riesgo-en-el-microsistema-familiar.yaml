@@ -2,7 +2,7 @@ id: cis-04/factores-de-riesgo-en-el-microsistema-familiar
 section: cis-04/2.3
 order: 2
 name: Factores de riesgo en el microsistema familiar
-definition: Circunstancias del entorno familiar que pueden causar desadaptación social en el menor, como la desestructura, el maltrato, el conflicto, la negligencia o la falta de afecto.
+definition: "Circunstancias del entorno familiar que pueden causar desadaptación social en el menor. El material nombra seis: la desestructura familiar, los maltratos infantiles en la familia, la dinámica conflictiva entre padres, madres e hijos, la ausencia o el exceso de disciplina, la negligencia y la ausencia de lazos afectivos."
 status: reviewed
 source:
     file: CIS_04_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: d565cc3725aaf3575c26557c6de90f5cc41f67ed76aca2957508505b332c3bce
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-04/factores-de-riesgo-en-el-microsistema-familiar/test-1
       type: test

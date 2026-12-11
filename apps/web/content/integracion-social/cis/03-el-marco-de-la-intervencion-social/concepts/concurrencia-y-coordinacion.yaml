@@ -2,18 +2,15 @@ id: cis-03/concurrencia-y-coordinacion
 section: cis-03/6
 order: 5
 name: Concurrencia y coordinación
-definition: La concurrencia es la participación de los agentes sociales y la iniciativa privada en la satisfacción de las necesidades sociales, bajo supervisión pública. La coordinación se da entre las administraciones, y entre estas y la iniciativa social o privada.
-status: draft
+definition: La concurrencia es la participación de los agentes sociales y la iniciativa privada en la satisfacción de las necesidades sociales, bajo la supervisión de las administraciones públicas. La coordinación, entre las administraciones y entre estas y la iniciativa social o privada, sirve para establecer actuaciones coherentes y programas conjuntos de actuación.
+status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
     page: 23
-    quote_sha256: 22c1a34549d33121dffc844610fb981f3b42d60b0fa06b772fe9858de3ca1c38
+    quote_sha256: 4adbc3e8e03e8f87715fcfbb3228787b381f9019d349284b538f96e6dcb2f0b6
 review:
-    verdict: rejected
-    reasons:
-        - La definición de coordinación solo dice entre quiénes se da, no en qué consiste ni para qué sirve.
-        - "Omite su finalidad según la página 23: establecer actuaciones coherentes y programas conjuntos de actuación."
-        - La cita corta la frase de coordinación a media idea, justo antes de esa finalidad.
+    verdict: approved
+    by: person
 activities:
     - id: cis-03/concurrencia-y-coordinacion/test-1
       type: test

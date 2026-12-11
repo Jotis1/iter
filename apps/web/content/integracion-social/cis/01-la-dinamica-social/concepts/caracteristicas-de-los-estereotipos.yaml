@@ -2,7 +2,7 @@ id: cis-01/caracteristicas-de-los-estereotipos
 section: cis-01/2.5
 order: 3
 name: Características de los estereotipos
-definition: Los estereotipos surgen de una situación social y se mantienen mientras nada estimule el cambio, aunque pueden extinguirse. Homogeneizan al sujeto con su grupo, pueden ser positivos o negativos y dividen el entorno en endogrupo y exogrupo.
+definition: "Son nueve: no son innatos, sino adquiridos en la interacción social; pueden extinguirse con el tiempo; son producto de una situación social y se mantienen mientras nada estimule el cambio; los más frecuentes se refieren al género, la raza, la etnia y la nación; privan al sujeto de su carácter individual y lo homogeneizan con el grupo; las opiniones que derivan de ellos se concretan en conductas reales; no son necesariamente negativos; los negativos resultan de situaciones de conflicto que crean barreras de comunicación; y dividen el entorno en endogrupo, al que se aplican las características positivas, y exogrupo, al que se aplican las negativas."
 status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: c36ca888edef5c0698b173d0a18bbff8f28fb2bd8762f924fde36bc9adc52373
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-01/caracteristicas-de-los-estereotipos/test-1
       type: test

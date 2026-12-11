@@ -14,15 +14,14 @@ review:
 activities:
     - id: cis-03/clasificacion-en-recursos-humanos-materiales-economicos-y-administrativos/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
-          page: 39
-          quote_sha256: eb767369f8755b38769bb93517e11593489e3ce2e60912828ad03321557893cf
+          page: 38
+          quote_sha256: 92591a82e6052b27fb9b21300d37ad5eef869a8e2afca79f2b9893b91765d4ef
       review:
-          verdict: rejected
-          reasons:
-              - "La cita no respalda la pareja de los recursos económicos: solo habla de recursos humanos y materiales, y no menciona los fondos que la hacen correcta."
+          verdict: approved
+          by: person
       data:
           instruction: Relaciona cada tipo de recurso de la acción social con el caso que le corresponde.
           pairs:

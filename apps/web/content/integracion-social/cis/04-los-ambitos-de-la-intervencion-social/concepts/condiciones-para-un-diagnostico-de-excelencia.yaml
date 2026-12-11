@@ -3,17 +3,14 @@ section: cis-04/4.2
 order: 4
 name: Condiciones para un diagnóstico de excelencia
 definition: "Requisitos para que el diagnóstico de necesidades alcance la excelencia, según el modelo que lo concibe como instrumento para el cambio de la intervención social: ambiente favorable, modelos y estrategias claras, exploración orientada al desarrollo social y prioridades basadas en sus resultados."
-status: draft
+status: reviewed
 source:
     file: CIS_04_Contenidos_VI.pdf
     page: 33
-    quote_sha256: d46af9352d7311351ac9f51245c62467e0b9585496071950708bd04b7b04679f
+    quote_sha256: 45b47f07109e5c3472862b4609c14145f50b682bf8270e8e96a194e0b99af738
 review:
-    verdict: rejected
-    reasons:
-        - "La cita no respalda el concepto: no menciona la excelencia ni que se trate de condiciones para alcanzarla."
-        - La cita solo apoya una de las cuatro condiciones de la definición (exploración orientada al desarrollo social).
-        - "Conviene citar la frase de la página 33 que introduce las condiciones: «El diagnóstico de necesidades para que alcance la excelencia debe realizarse en las condiciones siguientes»."
+    verdict: approved
+    by: person
 activities:
     - id: cis-04/condiciones-para-un-diagnostico-de-excelencia/test-1
       type: test

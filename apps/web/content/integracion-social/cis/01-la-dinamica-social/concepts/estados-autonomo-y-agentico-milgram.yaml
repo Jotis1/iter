@@ -2,19 +2,15 @@ id: cis-01/estados-autonomo-y-agentico-milgram
 section: cis-01/2.1.1
 order: 6
 name: Estados autónomo y agéntico (Milgram)
-definition: Dos estados psicológicos con los que Stanley Milgram explica la obediencia a una autoridad. En el estado autónomo, la persona se guía por su propia conciencia y no por una autoridad externa, por eso no obedece las órdenes que considera incorrectas. En el estado agéntico, la persona siente que forma parte de una estructura mayor, ordenada de manera jerárquica.
-status: draft
+definition: Dos estados psicológicos con los que Stanley Milgram explica la obediencia a una autoridad. En el estado autónomo, la persona se siente responsable de sus actos y se guía por su propia conciencia, por lo que no obedece las órdenes que considera incorrectas. En el estado agéntico, la persona siente que forma parte de una estructura jerárquica mayor, cuyos niveles altos son responsables de sus acciones, y se guía por las órdenes de sus superiores.
+status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
     page: 10
-    quote_sha256: 29f733788e3c6d05d961bf8969c783113491f012f19b534a2feeccbc074d4652
+    quote_sha256: 47c40bcad8698189bc2ba7ce95d7fcc4d729f50af44a513f303d3be10aa5b853
 review:
-    verdict: rejected
-    reasons:
-        - "La definición del estado agéntico está incompleta: omite lo que explica la obediencia, que la persona usa como guía las órdenes de sus superiores y atribuye la responsabilidad a los niveles altos de la jerarquía."
-        - Sin esa parte, la definición no deja claro en qué se diferencian los dos estados respecto a obedecer y no se entiende sin leer el resto.
-        - "La cita corta la idea: empieza sin nombrar el estado autónomo y termina antes de la parte del estado agéntico que explica la obediencia."
-        - La cita reúne varias frases de dos estados distintos en lugar de ser una sola frase entera.
+    verdict: approved
+    by: person
 activities:
     - id: cis-01/estados-autonomo-y-agentico-milgram/test-1
       type: test

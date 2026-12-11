@@ -2,18 +2,15 @@ id: cis-01/enfoques-teoricos-de-la-socializacion
 section: cis-01/1.1
 order: 4
 name: Enfoques teóricos de la socialización
-definition: Son las tres perspectivas teóricas fundamentales desde las que se estudia el proceso de socialización.
-status: draft
+definition: "Son las tres perspectivas fundamentales desde las que se estudia la socialización: las teorías biológicas, que la consideran necesaria para la subsistencia de la especie; las antropológicas, que la relacionan con la transmisión de la cultura y el desarrollo de las sociedades humanas; y las sociológicas, que ven a la persona como resultado de la internalización activa o pasiva de la cultura."
+status: reviewed
 source:
     file: CIS_01_Contenidos_VI.pdf
     page: 3
-    quote_sha256: df634e0fd477a56aab34c25ba3ad2e7a6c2f396964afe3f47b3c4daaa025a6c5
+    quote_sha256: 9d2fa85dd04cb2a4f33f03708c6556db14075a2a2e91f04953ac488063ebc24e
 review:
-    verdict: rejected
-    reasons:
-        - "La definición no dice cuáles son los tres enfoques: teorías biológicas, antropológicas y sociológicas. Así no explica el concepto ni se entiende sin leer el resto."
-        - La definición solo reformula el nombre del concepto y no aporta contenido.
-        - La cita termina justo donde empieza la enumeración, así que corta la idea a medias y no respalda ningún contenido concreto de los enfoques.
+    verdict: approved
+    by: person
 activities:
     - id: cis-01/enfoques-teoricos-de-la-socializacion/test-1
       type: test

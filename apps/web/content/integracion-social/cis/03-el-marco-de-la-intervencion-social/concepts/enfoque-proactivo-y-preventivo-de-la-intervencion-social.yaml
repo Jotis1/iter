@@ -53,23 +53,21 @@ activities:
           explanation: "Es verdadera: sus procedimientos e instrumentos no se limitan a las personas o los grupos, sino que atienden también a las estructuras que los rodean."
     - id: cis-03/enfoque-proactivo-y-preventivo-de-la-intervencion-social/gaps-1
       type: gaps
-      status: draft
+      status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
           page: 6
           quote_sha256: 02df767089341f3fed0fcc505c6b6b230288a6a573ba81263b1d51e9e4f32ec1
       review:
-          verdict: rejected
-          reasons:
-              - "El distractor «bienestar» no es plausible: es positivo y no encaja en la serie «la carencia, el ... o la patología»."
-              - Los otros distractores son adjetivos y no caben en el primer hueco, así que «déficit» se acierta por descarte sin dominar el concepto.
+          verdict: approved
+          by: person
       data:
           text: La intervención social actual ya no se centra en la carencia, el {{1}} o la patología, sino que busca mejorar la calidad de vida mediante una actuación {{2}} y preventiva.
           gaps:
               - déficit
               - proactiva
           distractors:
-              - bienestar
+              - riesgo
               - reactiva
               - paliativa
           explanation: Según el material, se superan los enfoques centrados en la carencia, el déficit y la patología para pasar a una intervención proactiva, preventiva y de mejora de la calidad de vida.

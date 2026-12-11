@@ -21,22 +21,22 @@ activities:
           quote_sha256: 2cc5ef8c797890958c148831f8dd5fb7b9053e296e6ebd91ffb3edd6ad44f451
       review:
           verdict: approved
-          reasons: []
+          by: person
       data:
-          question: ¿Cuáles de estos rasgos caracterizan a la psicosociología?
+          question: Una integradora observa cómo se comunican los miembros de un grupo de jóvenes, analiza lo que ve y propone cambios para mejorar su relación. ¿Qué rasgos de la psicosociología muestra su trabajo?
           options:
-              - text: Se limita a describir los fenómenos sociales, sin intervenir en ellos.
-                correct: false
-                explanation: Además de estudiar y analizar, la psicosociología interviene.
-              - text: Interviene en los procesos de interacción y comunicación humana.
+              - text: Además de estudiar y analizar, interviene
                 correct: true
-                explanation: Estudiar, analizar e intervenir en esos procesos es lo que la define.
-              - text: Aborda la realidad con una mirada inter e intra subjetiva.
+                explanation: "La psicosociología estudia, analiza e interviene: no se queda en la descripción."
+              - text: Su objeto es la interacción y la comunicación entre personas
                 correct: true
-                explanation: Es la mirada desde la que estudia la interacción y la comunicación humana.
-              - text: Se ocupa solo de la persona aislada, al margen de su relación con otras.
+                explanation: Se ocupa de los procesos de interacción y comunicación humana.
+              - text: Se limita a describir lo que ocurre en el grupo
                 correct: false
-                explanation: Su objeto son precisamente los procesos de interacción y comunicación humana.
+                explanation: La psicosociología también interviene en esos procesos.
+              - text: Se fija solo en cada joven por separado, al margen de los demás
+                correct: false
+                explanation: Su objeto son precisamente las relaciones y la comunicación entre las personas.
     - id: cis-02/psicosociologia/true-false-1
       type: true-false
       status: reviewed

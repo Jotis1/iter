@@ -2,7 +2,7 @@ id: cis-04/caracteristicas-de-la-persona-adicta
 section: cis-04/2.7
 order: 4
 name: Características de la persona adicta
-definition: Rasgos como el consumo creciente, la dedicación de gran parte del tiempo a la droga, los intentos inútiles de control y el deterioro físico, emocional, social y laboral.
+definition: "Son ocho: cambia su capacidad de sentir, pensar, percibir la realidad y actuar en ella; consume con más frecuencia, en mayor cantidad o durante más tiempo del que pretendía; emplea la mayor parte de su tiempo en conseguir la droga, consumirla o recuperarse; hace esfuerzos inútiles por controlar o interrumpir el consumo; se alteran su forma de ser, su comportamiento y su salud física y mental; sufre aislamiento, angustia, inestabilidad, inmadurez e irresponsabilidad emocionales; se trastornan sus actividades escolares, sociales, laborales y familiares; y, si intenta dejarlo, aparecen síntomas de abstinencia que cambian según la droga."
 status: reviewed
 source:
     file: CIS_04_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: a5d04bacfbb88cd7244b17536ade8c14716c77092bf6f088d5894d81aad58c7b
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-04/caracteristicas-de-la-persona-adicta/test-1
       type: test

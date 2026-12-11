@@ -22,7 +22,11 @@ Aquí está el contenido que Iter enseña, generado por el pipeline de ingesta (
 ## Estados
 
 - `draft`: no se publica. Es lo que el verificador ha rechazado dos veces, o lo que alguien quiere dejar fuera.
-- `reviewed`: aprobado por el verificador. Se publica al fusionar, si su apartado y su concepto también lo están.
+- `reviewed`: aprobado por el verificador, o corregido a mano y revisado por la persona responsable. Se publica al fusionar, si su apartado y su concepto también lo están.
+
+Lo corregido a mano en una PR de correcciones que pide la persona responsable lleva `review` con `verdict: approved` y `by: person`, sin motivos: el veredicto anterior del verificador era sobre otro texto. La persona solo aprueba; lo que no aprueba se deja en `draft` o se quita.
+
+Una ingesta con `--replace` regenera la unidad entera y pierde lo corregido a mano.
 
 Para retirar algo publicado basta con quitarlo o pasarlo a `draft`: la carga lo marca como retirado y deja de verse, sin borrarlo.
 

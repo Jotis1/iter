@@ -2,51 +2,51 @@ id: cis-03/beneficencia-publica
 section: cis-03/1.1
 order: 2
 name: Beneficencia pública
-definition: Etapa marcada por la filantropía, las ayudas públicas y la legislación, en la que se plantea la obligación del Estado a partir de los derechos del ciudadano.
+definition: Concepción de la ayuda que aparece con el Humanismo, todavía dentro de la etapa de beneficencia privada. Se basa en la filantropía, y sus recursos son las ayudas públicas y la legislación.
 status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
     page: 4
-    quote_sha256: 76bec9ba4a05b84797cb0a679058646afd76f134992243ba2ce61fd5d125e5d0
+    quote_sha256: 9fedb0ee86e606c79d92b1f5148ea59778c48999163c98dd96929c9bc749b8fd
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
-    - id: cis-03/beneficencia-publica/test-1
+    - id: cis-03/beneficencia-publica/test-2
       type: test
       status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
           page: 4
-          quote_sha256: de213ce715ce6983f7b292d600a99a1c7fb16bb58489ea2dee184e597a74bfd8
+          quote_sha256: 9fedb0ee86e606c79d92b1f5148ea59778c48999163c98dd96929c9bc749b8fd
       review:
           verdict: approved
-          reasons: []
+          by: person
       data:
-          question: ¿Qué aporta la Revolución francesa a la evolución de la Intervención Social?
+          question: ¿Qué rasgos acompañan la aparición de la beneficencia pública con el Humanismo?
           options:
-              - text: El reconocimiento de los derechos del ciudadano y la idea de que el Estado tiene una obligación
+              - text: El crecimiento del comercio y la concentración urbana
                 correct: true
-                explanation: La Revolución francesa se asocia a los derechos del ciudadano y a la obligación del Estado.
-              - text: La defensa de la fraternidad, la igualdad y la libertad
+                explanation: El Humanismo se da en un contexto de comercio y concentración urbana.
+              - text: El cuestionamiento del teocentrismo
                 correct: true
-                explanation: Estos tres principios aparecen vinculados a la Revolución francesa.
-              - text: La creación de cuotas para proteger solo a los miembros de un gremio
+                explanation: Con el Humanismo se cuestiona el teocentrismo que marcaba la caridad cristiana.
+              - text: Unos servicios mínimos regulados por el Estado
                 correct: false
-                explanation: La protección de los integrantes del gremio corresponde a la época medieval.
-              - text: La defensa de la caridad cristiana basada en el teocentrismo
+                explanation: Los servicios mínimos regulados por el Estado son el modelo asistencial, en la etapa de beneficencia estatal.
+              - text: El abandono de las teorías liberales de no intervención
                 correct: false
-                explanation: La caridad cristiana y el teocentrismo son anteriores y pertenecen a la beneficencia privada.
+                explanation: Ese abandono se produce tras la II Guerra Mundial, con el Estado de bienestar.
     - id: cis-03/beneficencia-publica/gaps-1
       type: gaps
       status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
           page: 4
-          quote_sha256: 76bec9ba4a05b84797cb0a679058646afd76f134992243ba2ce61fd5d125e5d0
+          quote_sha256: 9fedb0ee86e606c79d92b1f5148ea59778c48999163c98dd96929c9bc749b8fd
       review:
           verdict: approved
-          reasons: []
+          by: person
       data:
           text: En la beneficencia pública, la ayuda se vincula a la {{1}} y se apoya en las ayudas públicas y en la {{2}}.
           gaps:
@@ -56,18 +56,18 @@ activities:
               - limosna
               - cuota gremial
               - caridad cristiana
-          explanation: La beneficencia pública se caracteriza por la filantropía, las ayudas públicas y la legislación. La limosna, la cuota gremial y la caridad cristiana pertenecen a la etapa de beneficencia privada.
-    - id: cis-03/beneficencia-publica/true-false-1
+          explanation: La beneficencia pública, que aparece con el Humanismo, se caracteriza por la filantropía, las ayudas públicas y la legislación. La cuota gremial es de la época medieval, y la limosna y la caridad cristiana, del siglo XV.
+    - id: cis-03/beneficencia-publica/true-false-2
       type: true-false
       status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
           page: 4
-          quote_sha256: de213ce715ce6983f7b292d600a99a1c7fb16bb58489ea2dee184e597a74bfd8
+          quote_sha256: 9fedb0ee86e606c79d92b1f5148ea59778c48999163c98dd96929c9bc749b8fd
       review:
           verdict: approved
-          reasons: []
+          by: person
       data:
-          statement: La beneficencia pública rechaza que el Estado tenga cualquier obligación de ayuda hacia los ciudadanos.
+          statement: La beneficencia pública es una etapa propia, posterior a la beneficencia privada.
           correct: false
-          explanation: "Es falsa: en esta etapa, con la Revolución francesa, se plantean los derechos del ciudadano y la obligación del Estado, además de las ayudas públicas."
+          explanation: "Es falsa: la beneficencia pública aparece con el Humanismo, que forma parte de la etapa de beneficencia privada. Las tres etapas son la beneficencia privada, la beneficencia estatal y el Estado de bienestar."

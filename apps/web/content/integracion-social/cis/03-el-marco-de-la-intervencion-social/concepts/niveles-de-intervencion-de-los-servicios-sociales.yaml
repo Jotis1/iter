@@ -2,7 +2,7 @@ id: cis-03/niveles-de-intervencion-de-los-servicios-sociales
 section: cis-03/9
 order: 2
 name: Niveles de intervención de los servicios sociales
-definition: Planos desde los que se analizan las actuaciones de los servicios sociales. Entre ellos están el grupal, referido a unidades convivenciales con necesidades o a asociaciones, y el comunitario, orientado a la promoción y la vida en comunidad.
+definition: "Planos desde los que se analizan las actuaciones de los servicios sociales. Son tres: el individual, para personas que por edad, sexo, etnia, enfermedad, discapacidad o pobreza no tienen los recursos necesarios para su desarrollo e integración; el grupal, referido a unidades convivenciales con necesidades o a asociaciones; y el comunitario, orientado a la promoción y la vida en comunidad."
 status: reviewed
 source:
     file: CIS_03_Contenidos_VI.pdf
@@ -10,7 +10,7 @@ source:
     quote_sha256: 7a62443f1a2c964fd145ac50e99be427bb62e940793f8a69def534fc23eee36d
 review:
     verdict: approved
-    reasons: []
+    by: person
 activities:
     - id: cis-03/niveles-de-intervencion-de-los-servicios-sociales/matching-1
       type: matching

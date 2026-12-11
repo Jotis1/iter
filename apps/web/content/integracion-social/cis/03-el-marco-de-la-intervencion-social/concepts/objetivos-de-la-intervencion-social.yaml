@@ -14,16 +14,14 @@ review:
 activities:
     - id: cis-03/objetivos-de-la-intervencion-social/test-1
       type: test
-      status: draft
+      status: reviewed
       source:
           file: CIS_03_Contenidos_VI.pdf
           page: 6
           quote_sha256: f6d4b73aedb8f326ca10e28821db7453aa28536e74e434286d19e000d707e927
       review:
-          verdict: rejected
-          reasons:
-              - "Las dos opciones incorrectas no son plausibles: niegan abiertamente la prevención o el desarrollo de habilidades."
-              - Las coletillas «sin tratar de prevenir» y «sin desarrollar sus habilidades» delatan la respuesta sin necesidad de conocer los objetivos.
+          verdict: approved
+          by: person
       data:
           question: ¿Cuáles de las siguientes actuaciones responden a objetivos de la intervención social?
           options:
@@ -33,12 +31,15 @@ activities:
               - text: Aportar profesionales que ayuden a lograr una mayor calidad de vida
                 correct: true
                 explanation: Otro de los objetivos es aportar recursos materiales o profesionales para una mayor calidad de vida.
-              - text: Esperar a que los problemas aparezcan para actuar, sin tratar de prevenir las situaciones de riesgo
+              - text: Reducir o prevenir situaciones de riesgo social y personal
+                correct: true
+                explanation: Es el primero de los tres objetivos que recoge el material.
+              - text: Centrar la actuación en la carencia, el déficit y la patología de las personas
                 correct: false
-                explanation: Entre los objetivos está reducir o prevenir situaciones de riesgo social y personal, y se busca una intervención proactiva y preventiva.
-              - text: Centrar la actuación en las carencias y patologías de las personas, sin desarrollar sus habilidades
+                explanation: La intervención social busca superar los enfoques centrados en la carencia, el déficit y la patología, y pasar a una intervención proactiva y preventiva.
+              - text: Atender únicamente las situaciones de pobreza económica
                 correct: false
-                explanation: La intervención social busca superar los enfoques centrados en la carencia, el déficit y la patología, y desarrollar habilidades y competencias en personas, grupos y comunidades.
+                explanation: Las situaciones de riesgo abarcan también la convivencia y la integración social, la participación, el acceso a la información y a los recursos o la igualdad de oportunidades.
     - id: cis-03/objetivos-de-la-intervencion-social/true-false-1
       type: true-false
       status: reviewed

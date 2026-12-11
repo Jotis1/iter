@@ -21,22 +21,22 @@ activities:
           quote_sha256: 13588cd2baad5521a036d46e7bb7cea343f57f3782cdda9808257c8d96ccb1fe
       review:
           verdict: approved
-          reasons: []
+          by: person
       data:
-          question: ¿Qué caracteriza a las necesidades sociales frente a las básicas?
+          question: Hoy muchas gestiones con la Administración exigen tener acceso a internet, algo que no hacía falta hace treinta años. ¿Qué rasgos tiene esa necesidad?
           options:
-              - text: Las compartimos con el resto de los seres vivos
-                correct: false
-                explanation: Ese rasgo define a las necesidades básicas.
-              - text: Se originan en el momento histórico y el contexto social en el que se vive
+              - text: Es una necesidad social
                 correct: true
-                explanation: Es el rasgo que define a las necesidades sociales.
-              - text: Están definidas por el espacio y el tiempo
+                explanation: Nace del momento histórico y del contexto social, que es lo que define a las necesidades sociales.
+              - text: Depende de la época y del lugar en que se vive
                 correct: true
-                explanation: Al depender del contexto y del momento, quedan definidas por el espacio y el tiempo.
-              - text: Son iguales en cualquier época y lugar
+                explanation: Las necesidades sociales están definidas por el espacio y el tiempo.
+              - text: La compartimos con el resto de los seres vivos
                 correct: false
-                explanation: Dependen del momento histórico y del contexto social, por lo que no son invariables.
+                explanation: Ese rasgo define a las necesidades básicas, no a esta.
+              - text: Sería la misma en cualquier época
+                correct: false
+                explanation: "Hace treinta años no existía: depende del momento histórico, como toda necesidad social."
     - id: cis-02/necesidades-basicas-y-necesidades-sociales/true-false-1
       type: true-false
       status: reviewed

@@ -12,31 +12,6 @@ review:
     verdict: approved
     reasons: []
 activities:
-    - id: cis-01/sociologia/test-1
-      type: test
-      status: reviewed
-      source:
-          file: CIS_01_Contenidos_VI.pdf
-          page: 8
-          quote_sha256: e62ae0118e2085dd211c18c33f62c64a32cbfbb0849fa08d31fe933d68e2c6c0
-      review:
-          verdict: approved
-          reasons: []
-      data:
-          question: ¿Qué aspectos de los grupos sociales analiza la sociología?
-          options:
-              - text: Las formas internas de organización del grupo.
-                correct: true
-                explanation: Es uno de los aspectos que, según el material, analiza la sociología.
-              - text: El grado de cohesión existente en la estructura social.
-                correct: true
-                explanation: El material incluye expresamente la cohesión de la estructura social entre los objetos de análisis de la sociología.
-              - text: Las relaciones que los sujetos mantienen entre sí y con el sistema.
-                correct: true
-                explanation: La sociología estudia tanto las relaciones entre los sujetos como su relación con el sistema.
-              - text: Los cambios celulares y biológicos de cada miembro del grupo.
-                correct: false
-                explanation: Los cambios biológicos no forman parte del objeto de la sociología, que se centra en la organización, las relaciones y la cohesión social.
     - id: cis-01/sociologia/test-2
       type: test
       status: reviewed

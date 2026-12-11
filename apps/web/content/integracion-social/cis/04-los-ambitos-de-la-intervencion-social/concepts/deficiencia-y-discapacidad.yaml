@@ -53,23 +53,21 @@ activities:
           explanation: "Es falsa: una deficiencia puede suponer o no una restricción o ausencia de la capacidad de realizar una actividad de modo normal."
     - id: cis-04/deficiencia-y-discapacidad/matching-1
       type: matching
-      status: draft
+      status: reviewed
       source:
           file: CIS_04_Contenidos_VI.pdf
           page: 11
-          quote_sha256: b55b807fd9fd4107f57b3eab37c207338dfc989b4c5e8bbbc148ebce08d1b28c
+          quote_sha256: c9e5c816cb9683dd8005de5945755e77c3bd14345c412ac0c99382c7d0ccbba9
       review:
-          verdict: rejected
-          reasons:
-              - "Copia la autoevaluación de la página 11: la pareja «Discapacidad» y «Restricción o ausencia de la capacidad de realizar una actividad de modo normal» reproduce literalmente el apartado b con su respuesta."
-              - La tercera pareja reutiliza las «conductas rutinarias o cotidianas» de ese mismo apartado b.
+          verdict: approved
+          by: person
       data:
-          instruction: Relaciona cada elemento sobre deficiencia y discapacidad con la idea que le corresponde.
+          instruction: Relaciona cada elemento con lo que dice de él el material.
           pairs:
               - left: Deficiencia
-                right: Puede dar lugar, o no, a una discapacidad
+                right: Puede ser permanente o transitoria
               - left: Discapacidad
-                right: Restricción o ausencia de la capacidad de realizar una actividad de modo normal
-              - left: Conductas rutinarias o cotidianas
-                right: Lo que la persona se ve impedida de llevar a cabo cuando hay discapacidad
-          explanation: "Una deficiencia puede suponer o no una discapacidad. La discapacidad se sitúa en el nivel funcional: es la restricción o ausencia de la capacidad de realizar una actividad de modo normal, que impide llevar a cabo conductas rutinarias o cotidianas."
+                right: Se sitúa en el nivel funcional
+              - left: Barreras de la sociedad
+                right: Pueden ser el verdadero origen de las dificultades y carencias de estas personas
+          explanation: Las deficiencias pueden ser permanentes o transitorias. La discapacidad se sitúa a nivel funcional, en la capacidad de realizar actividades. Y muchas personas encuentran que sus dificultades y carencias se derivan, en realidad, de los obstáculos o barreras de la sociedad.

@@ -28,16 +28,14 @@ activities:
           explanation: "Es falsa: ambas pueden ser causa o consecuencia, y la OMS destaca la pobreza como una de las principales causas de discapacidad en el mundo."
     - id: cis-04/relacion-entre-discapacidad-y-pobreza/ordering-1
       type: ordering
-      status: draft
+      status: reviewed
       source:
           file: CIS_04_Contenidos_VI.pdf
           page: 11
-          quote_sha256: f50ce0f5e4b330b88e892fc80294e7abc20cdc4ca9b30bba336bb50476c2bac0
+          quote_sha256: 15c10f0b3ef6bed8e6924730e3d4ff575ee206fde97eb2f52ede560d53e362fa
       review:
-          verdict: rejected
-          reasons:
-              - "La cita está cortada a media idea: termina en «sufrir daño» y omite «o discapacidad»."
-              - La cita no respalda que la cadena lleve de la pobreza a la discapacidad, que es lo que pide ordenar la actividad.
+          verdict: approved
+          by: person
       data:
           instruction: Ordena la cadena por la que la pobreza puede llevar a la discapacidad, desde el origen hasta el resultado.
           items:
