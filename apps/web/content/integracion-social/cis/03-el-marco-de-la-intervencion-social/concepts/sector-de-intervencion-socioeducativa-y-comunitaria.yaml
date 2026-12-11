@@ -1,0 +1,74 @@
+id: cis-03/sector-de-intervencion-socioeducativa-y-comunitaria
+section: cis-03/2.3
+order: 1
+name: Sector de Intervención Socioeducativa y comunitaria
+definition: "Recurso que promueve el bienestar de personas en crisis, con especial atención a menores y familias: detecta y previene situaciones de riesgo y apoya las funciones parentales."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: be1ef439526799299cdcb6c3314b9e4ff607278323be402b09297821bfead681
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/sector-de-intervencion-socioeducativa-y-comunitaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: be1ef439526799299cdcb6c3314b9e4ff607278323be402b09297821bfead681
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué pretende el Sector de Intervención Socioeducativa y comunitaria?
+          options:
+              - text: Promover el bienestar de personas en una crisis que obstaculiza su desarrollo personal, familiar, laboral o social
+                correct: true
+                explanation: Es la finalidad con la que se define este sector.
+              - text: Atender de forma conjunta las necesidades sanitarias y psicosociales de personas en situación de dependencia
+                correct: false
+                explanation: Esa atención corresponde al sector sociosanitario.
+              - text: Facilitar la incorporación al mercado laboral mediante la orientación y la formación para el empleo
+                correct: false
+                explanation: Ese es el objetivo propio de la intervención sociolaboral.
+              - text: Impartir la enseñanza escolar reglada a los menores con dificultades
+                correct: false
+                explanation: La práctica de este sector es educativa, pero no escolar.
+    - id: cis-03/sector-de-intervencion-socioeducativa-y-comunitaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 9b70fa1a71e48401dde02dd3d4094eb7f0c351453da4a3a027ca7bcdf82ef6b5
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención socioeducativa trabaja exclusivamente con el menor y deja fuera a su familia.
+          correct: false
+          explanation: Se realizan intervenciones individuales y grupales tanto con el menor como con las familias.
+    - id: cis-03/sector-de-intervencion-socioeducativa-y-comunitaria/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 93bf345a9644cc5428f39167d9cdad9cc2ccd48771225a83616a3fcacf76e6da
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Este sector acompaña la evolución del {{1}}, actúa ante las situaciones de {{2}} y respalda a padres y madres en sus funciones {{3}}.
+          gaps:
+              - menor
+              - riesgo
+              - parentales
+          distractors:
+              - dependencia
+              - laborales
+              - anciano
+          explanation: El sector interviene en el proceso evolutivo del menor, detecta y previene situaciones de riesgo y apoya las funciones parentales.

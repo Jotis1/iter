@@ -1,0 +1,74 @@
+id: cis-03/caracter-socioeducativo-de-la-intervencion
+section: cis-03/2.3
+order: 2
+name: Carácter socioeducativo de la intervención
+definition: Una intervención es socioeducativa cuando actúa en medios sociales con una práctica educativa no escolar, lo que favorece una formación más integral de la persona.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: 912f1fb7bc8473de5b64d7b28ea72581399a68f35ddbc308477f8e24489f7a1c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/caracter-socioeducativo-de-la-intervencion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 912f1fb7bc8473de5b64d7b28ea72581399a68f35ddbc308477f8e24489f7a1c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos permiten calificar una intervención como socioeducativa?
+          options:
+              - text: Actúa en medios sociales, que suelen ser empobrecidos
+                correct: true
+                explanation: El ámbito de actuación son los medios sociales, generalmente empobrecidos.
+              - text: Emplea una práctica educativa no escolar
+                correct: true
+                explanation: Se trata de una práctica educativa no institucionalizada, es decir, no escolar.
+              - text: Se desarrolla dentro del horario y el currículo de la escuela
+                correct: false
+                explanation: La práctica socioeducativa se define precisamente como no escolar.
+              - text: Queda descartada si se impulsa desde una institución
+                correct: false
+                explanation: Puede actuar desde instituciones sin perder su carácter socioeducativo.
+    - id: cis-03/caracter-socioeducativo-de-la-intervencion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 912f1fb7bc8473de5b64d7b28ea72581399a68f35ddbc308477f8e24489f7a1c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una intervención puede ser socioeducativa aunque se lleve a cabo desde una institución.
+          correct: true
+          explanation: Lo determinante es que actúe en medios sociales con una práctica educativa no escolar, aunque lo haga desde instituciones.
+    - id: cis-03/caracter-socioeducativo-de-la-intervencion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 3c57528a1a76924ccb60e3ab6b0a60bdb7362ebd7eef6bd158a254137157cfbd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Gracias a este enfoque la intervención gana un alcance más {{1}} y la persona recibe una formación más {{2}}, porque se tienen en cuenta sus dimensiones sociales, familiares y {{3}}.
+          gaps:
+              - global
+              - integral
+              - educativas
+          distractors:
+              - parcial
+              - sanitarias
+              - especializada
+          explanation: La práctica no escolar posibilita una intervención más global y una formación más integral, al atender las dimensiones sociales, familiares y educativas.

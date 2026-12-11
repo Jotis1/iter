@@ -1,0 +1,74 @@
+id: cis-03/centros-especializados
+section: cis-03/9.3
+order: 4
+name: Centros especializados
+definition: "Centros en los que se desarrollan los Servicios Sociales Especializados: Centros de Día, Centros de Acogida, Residencias, Centros Ocupacionales y Comunidades Terapéuticas."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 36
+    quote_sha256: 5a77ac6a332c68ae726f918f29d4375e2bcae431cd0ad898eec5377ab0b51aa2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/centros-especializados/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 5a77ac6a332c68ae726f918f29d4375e2bcae431cd0ad898eec5377ab0b51aa2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de los siguientes son centros propios de los Servicios Sociales Especializados?
+          options:
+              - text: Centros Ocupacionales
+                correct: true
+                explanation: Figuran entre los centros especializados.
+              - text: Comunidades Terapéuticas
+                correct: true
+                explanation: Son uno de los centros destinados a desarrollar estos servicios.
+              - text: Unidades de Trabajo Social
+                correct: false
+                explanation: "No figuran entre los centros especializados: pertenecen a la organización de los servicios comunitarios."
+              - text: Zonas de Trabajo Social
+                correct: false
+                explanation: Son demarcaciones de los servicios comunitarios, no centros especializados.
+    - id: cis-03/centros-especializados/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 5a77ac6a332c68ae726f918f29d4375e2bcae431cd0ad898eec5377ab0b51aa2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las residencias y los centros de acogida forman parte de los recursos con los que se desarrolla la atención social especializada.
+          correct: true
+          explanation: Ambos aparecen en la lista de centros especializados, junto con los Centros de Día, los Centros Ocupacionales y las Comunidades Terapéuticas.
+    - id: cis-03/centros-especializados/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 5a77ac6a332c68ae726f918f29d4375e2bcae431cd0ad898eec5377ab0b51aa2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La red de centros especializados incluye los Centros de {{1}}, los Centros {{2}} y las Comunidades {{3}}.
+          gaps:
+              - Acogida
+              - Ocupacionales
+              - Terapéuticas
+          distractors:
+              - Información
+              - Cívicos
+              - Vecinales
+          explanation: Los Centros de Acogida, los Centros Ocupacionales y las Comunidades Terapéuticas figuran entre los centros especializados.

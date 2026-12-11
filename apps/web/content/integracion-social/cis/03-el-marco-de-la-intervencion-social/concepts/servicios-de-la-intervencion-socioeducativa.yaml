@@ -1,0 +1,73 @@
+id: cis-03/servicios-de-la-intervencion-socioeducativa
+section: cis-03/2.3
+order: 4
+name: Servicios de la intervención socioeducativa
+definition: "Son cuatro: información, orientación y derivación; intervención educativa individual y grupal; mediación; y sensibilización social."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: cb8cc238545bc56bbe66b7c0ee197aa8323acaa8f014533f74ea66923c0f7d03
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/servicios-de-la-intervencion-socioeducativa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 0b39ae28403b9eb0433ced28be54a950240f23349bdb71fddaccd8cfefbfe6d3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En la intervención socioeducativa, ¿en qué consiste el servicio de mediación?
+          options:
+              - text: En facilitar el tránsito a recursos normalizados
+                correct: true
+                explanation: El paso hacia recursos normalizados forma parte de la mediación.
+              - text: En crear recursos adaptados o adaptar recursos
+                correct: true
+                explanation: La mediación incluye tanto la creación de recursos adaptados como la adaptación de recursos.
+              - text: En concienciar al conjunto de la población
+                correct: false
+                explanation: Eso corresponde al servicio de sensibilización social.
+              - text: En tramitar ayudas económicas de subsistencia para las familias
+                correct: false
+                explanation: La mediación se centra en el acceso, la creación y la adaptación de recursos, no en ayudas económicas.
+    - id: cis-03/servicios-de-la-intervencion-socioeducativa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 4ab71061acd78d3a7902671808f9009eb25731769ccb01ed50636246b313c7b4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El servicio de sensibilización social puede dirigirse a toda la población o a grupos concretos dentro de ella.
+          correct: true
+          explanation: Sus destinatarios son la población en su conjunto o subgrupos específicos.
+    - id: cis-03/servicios-de-la-intervencion-socioeducativa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: cb8cc238545bc56bbe66b7c0ee197aa8323acaa8f014533f74ea66923c0f7d03
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El primer servicio informa, orienta y realiza la {{1}} de menores, jóvenes y {{2}} que se encuentran en situación de riesgo.
+          gaps:
+              - derivación
+              - familias
+          distractors:
+              - tutela
+              - personas mayores
+              - hospitalización
+          explanation: El servicio es de información, orientación y derivación, y se destina a menores, jóvenes y familias en riesgo.

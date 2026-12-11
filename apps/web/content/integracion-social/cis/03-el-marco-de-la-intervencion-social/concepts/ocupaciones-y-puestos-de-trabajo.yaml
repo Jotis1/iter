@@ -1,0 +1,76 @@
+id: cis-03/ocupaciones-y-puestos-de-trabajo
+section: cis-03/11.2
+order: 3
+name: Ocupaciones y puestos de trabajo
+definition: Puestos más relevantes que puede desempeñar el técnico superior en Integración Social, entre ellos perfiles de educador, mediador, monitor y técnico de inserción y empleo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 46
+    quote_sha256: 0b9ef8445c982a138f6e16cd8fda65897e1ffd300beb28ccc1fd93e80d2e8f8c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/ocupaciones-y-puestos-de-trabajo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 0e42e1deb9b0ea4083c2d1243207f9c02dfc94c43f3593289b6db054e0561314
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos puestos figuran entre las ocupaciones más relevantes del técnico superior en Integración Social?
+          options:
+              - text: Mediador o mediadora intercultural
+                correct: true
+                explanation: Figura en la lista de ocupaciones del título.
+              - text: Preparador laboral
+                correct: true
+                explanation: Es una de las ocupaciones relacionadas con el empleo que recoge la lista.
+              - text: Monitor o monitora de rehabilitación psicosocial
+                correct: true
+                explanation: Está incluido entre los puestos de trabajo del título.
+              - text: Trabajador o trabajadora social
+                correct: false
+                explanation: No aparece en la lista; la que sí figura es la de trabajador o trabajadora familiar.
+              - text: Psicólogo o psicóloga
+                correct: false
+                explanation: No figura entre las ocupaciones de este título.
+    - id: cis-03/ocupaciones-y-puestos-de-trabajo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 7368b85aa208d954c1850909e33c47397a753b8a354d086bcddc85bc394a11be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las ocupaciones del técnico superior en Integración Social se limitan a la inserción laboral y no incluyen puestos de carácter educativo.
+          correct: false
+          explanation: La lista incluye varios puestos educativos, como educador de personas con discapacidad o educador de educación familiar.
+    - id: cis-03/ocupaciones-y-puestos-de-trabajo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 46
+          quote_sha256: 7a1dd0e2e97c2f4f952b04b011d2a3f5eec6f3786abc5b5204f776c5ade9813c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el ámbito del empleo, un integrador social puede ejercer como {{1}} laboral o como técnico en empleo con {{2}}.
+          gaps:
+              - preparador
+              - apoyo
+          distractors:
+              - inspector
+              - contrato
+              - auditor
+          explanation: Preparador laboral y técnico en empleo con apoyo figuran entre las ocupaciones del título.

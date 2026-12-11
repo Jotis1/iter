@@ -1,0 +1,74 @@
+id: cis-03/plan-concertado-de-prestaciones-basicas
+section: cis-03/8
+order: 3
+name: Plan Concertado de Prestaciones Básicas
+definition: Convenio administrativo surgido en 1988 entre la Administración del Estado y las Comunidades Autónomas para colaborar con las entidades locales en la prestación y financiación de los Servicios Sociales.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 39d3911e7c1496b23e386cd2d7854ac25bff4619b6085936992b911f9b8782ce
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/plan-concertado-de-prestaciones-basicas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 39d3911e7c1496b23e386cd2d7854ac25bff4619b6085936992b911f9b8782ce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué finalidad tiene el Plan Concertado para el Desarrollo de Prestaciones Básicas?
+          options:
+              - text: Colaborar con las entidades locales en la prestación y financiación de los Servicios Sociales.
+                correct: true
+                explanation: "Correcta: es el objeto de este convenio entre el Estado y las Comunidades Autónomas."
+              - text: Sustituir a las entidades locales para que el Estado preste solo los Servicios Sociales.
+                correct: false
+                explanation: "Incorrecta: el plan busca colaborar con las entidades locales, no sustituirlas."
+              - text: Trasladar la financiación de los Servicios Sociales a la iniciativa privada.
+                correct: false
+                explanation: "Incorrecta: es un convenio entre administraciones para la prestación y financiación."
+              - text: Regular los derechos laborales de los profesionales de los Servicios Sociales.
+                correct: false
+                explanation: "Incorrecta: el plan se ocupa de la prestación y financiación de los Servicios Sociales."
+    - id: cis-03/plan-concertado-de-prestaciones-basicas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: cdc25501fd04be843d33c5e568a4058542beec24b83ecf4ff77310de80d519af
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Plan Concertado busca que los derechos en materia de Servicios Sociales varíen según el territorio en el que resida cada persona.
+          correct: false
+          explanation: "Es falsa: el plan pretende garantizar esos derechos a todos los españoles, con independencia de su ubicación territorial."
+    - id: cis-03/plan-concertado-de-prestaciones-basicas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 89604ec399051c65548ccc8aeb5305a1c5d0cbd71b2d53f71c280e8bca633ea2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En {{1}} nace el Plan Concertado, un {{2}} que firman la Administración del Estado y las {{3}}.
+          gaps:
+              - "1988"
+              - convenio administrativo
+              - Comunidades Autónomas
+          distractors:
+              - "1985"
+              - reglamento interno
+              - empresas privadas
+          explanation: El Plan Concertado surge en 1988 como convenio administrativo entre la Administración del Estado y las Comunidades Autónomas.

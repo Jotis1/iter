@@ -1,0 +1,73 @@
+id: cis-03/recursos-publicos-privados-y-voluntarios
+section: cis-03/10
+order: 5
+name: Recursos públicos, privados y voluntarios
+definition: Los públicos son de titularidad de la Administración Pública y los privados, de titularidad privada, por lo que deben coordinarse entre sí. Los voluntarios pertenecen al sector privado y suelen ser un potencial de ayuda social muy importante.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 39
+    quote_sha256: 70b885a882731e2a086e62bdcbcac441a42bd85585d2d2e59e109627e30cd863
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/recursos-publicos-privados-y-voluntarios/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: c09d1ef9a03b71062e41ec008e67a659f6ee48ebde060396d23854b92f10a743
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué los recursos públicos destinados a la acción social requieren un mayor esfuerzo de coordinación?
+          options:
+              - text: Porque provienen de fuentes institucionales muy diversas
+                correct: true
+                explanation: Según el material, proceder de muy distintas fuentes institucionales es una de las razones de ese mayor esfuerzo.
+              - text: Porque actúan a partir de programas sectoriales que con frecuencia se superponen
+                correct: true
+                explanation: El material señala que los programas sectoriales sobre los que actúan muchas veces se solapan.
+              - text: Porque se gestionan mediante un único programa global que abarca a todos los colectivos
+                correct: false
+                explanation: "El material indica lo contrario: actúan sobre la base de programas sectoriales, no de un programa único."
+              - text: Porque en su mayoría aún no están operativos y se activan a medida que avanza el trabajo
+                correct: false
+                explanation: Esa característica corresponde a los recursos potenciales y no es la razón que se da para coordinar los públicos.
+    - id: cis-03/recursos-publicos-privados-y-voluntarios/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 73ea75eb1a08c623e209cd7002a16b1410c77f912112cebbf3d84a2ecaed0ef1
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los recursos voluntarios forman parte del sector público, porque su titularidad corresponde a la Administración.
+          correct: false
+          explanation: "Es falsa: los recursos voluntarios se sitúan dentro del sector privado, donde a menudo son un potencial de ayuda social muy importante."
+    - id: cis-03/recursos-publicos-privados-y-voluntarios/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 70b885a882731e2a086e62bdcbcac441a42bd85585d2d2e59e109627e30cd863
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Las entidades de titularidad privada deben {{1}} sus recursos con los de origen {{2}} para evitar conflictos.
+          gaps:
+              - coordinar
+              - público
+          distractors:
+              - sustituir
+              - voluntario
+              - separar
+          explanation: Los recursos privados deben coordinarse con los de procedencia pública para que no surjan conflictos.

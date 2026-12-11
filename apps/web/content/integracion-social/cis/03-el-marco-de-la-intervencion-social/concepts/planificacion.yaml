@@ -1,0 +1,72 @@
+id: cis-03/planificacion
+section: cis-03/7
+order: 1
+name: Planificación
+definition: Proceso de la intervención social que consiste en prever y prevenir, es decir, anticiparse y disponer de antemano lo necesario para un fin, en lugar de improvisar o actuar por rutina.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 24
+    quote_sha256: 39b992d4a4b1934fe320a8fd51be3b28f66d8051c6e00aaec9f1d4c7204998bf
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/planificacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 679859bf5d3c7c9d51d98b1cd7eae08e664b1f4e7734d6082edfeccf79b0a2f7
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un equipo de intervención social quiere planificar su trabajo. ¿Cuáles de estas actuaciones responden a lo que significa planificar?
+          options:
+              - text: Establecer de antemano qué acciones relacionadas entre sí se seguirán para alcanzar el objetivo
+                correct: true
+                explanation: "Correcto: planificar consiste en anticipar una secuencia de pasos o acciones relacionadas que permita conseguir un objetivo determinado."
+              - text: Prever con qué recursos se contará y en qué plazo se actuará
+                correct: true
+                explanation: "Correcto: la secuencia de acciones que se anticipa cuenta con unos recursos y un tiempo delimitado."
+              - text: Fijar el objetivo general y decidir cada paso según avance la actuación, para ganar flexibilidad
+                correct: false
+                explanation: "Incorrecto: no basta con tener un objetivo, ya que la secuencia de pasos se anticipa."
+              - text: Esperar a que el problema se manifieste con claridad para organizar una respuesta ajustada a él
+                correct: false
+                explanation: "Incorrecto: planificar supone prever y anticiparse a las dificultades, no actuar solo cuando ya han aparecido."
+    - id: cis-03/planificacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: deb99056385e95b28bec653e6c6f11fc1d552fd1a5590fdad4d365c26a02af31
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el marco de la planificación, prevenir significa actuar sobre un inconveniente solo cuando este ya se ha producido.
+          correct: false
+          explanation: "Es falso: prevenir consiste en disponer con anticipación lo necesario y en adelantarse a los inconvenientes y dificultades."
+    - id: cis-03/planificacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 24
+          quote_sha256: 7e62998edf8455585c70852ce654e828e058c36b64bc33d666bdc83aab5674fb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al planificar, {{1}} supone adelantar lo que puede ocurrir a partir de señales, mientras que {{2}} supone dejar preparado de antemano lo que se necesitará y salir al paso de las dificultades.
+          gaps:
+              - prever
+              - prevenir
+          distractors:
+              - improvisar
+              - evaluar
+          explanation: Prever es ver con anticipación o conjeturar por indicios, y prevenir es disponer con anticipación lo necesario y anticiparse a inconvenientes.

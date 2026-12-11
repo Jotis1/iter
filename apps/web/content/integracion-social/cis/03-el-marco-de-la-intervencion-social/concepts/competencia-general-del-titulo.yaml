@@ -1,0 +1,76 @@
+id: cis-03/competencia-general-del-titulo
+section: cis-03/11
+order: 1
+name: Competencia general del título
+definition: Programar, organizar, implementar y evaluar intervenciones de integración social con estrategias y técnicas específicas, promoviendo la igualdad de oportunidades, respetando a las personas destinatarias y garantizando entornos seguros.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 41
+    quote_sha256: aed316680f6031b93571e1092848fe296a684d9d2c199c8bc67f6d9ccd957024
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/competencia-general-del-titulo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 472a9360d3032b0b0d3b069ef76bbbfe493cd8a2d719f7ebef78a9b357805dc3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas funciones corresponden a la competencia general del título de Técnico Superior en Integración Social?
+          options:
+              - text: Programar y evaluar las intervenciones de integración social
+                correct: true
+                explanation: La competencia general incluye programar, organizar, implementar y evaluar las intervenciones de integración social.
+              - text: Aplicar estrategias y técnicas específicas que promuevan la igualdad de oportunidades
+                correct: true
+                explanation: La competencia general indica que las intervenciones se realizan con estrategias y técnicas específicas, promoviendo la igualdad de oportunidades.
+              - text: Ejecutar las intervenciones que programan otros profesionales, sin participar en su evaluación
+                correct: false
+                explanation: "La función no se limita a ejecutar: el título capacita también para programar y evaluar las intervenciones."
+              - text: Planificar a escala macrosocial las políticas sociales de un territorio
+                correct: false
+                explanation: La competencia general se centra en las intervenciones de integración social, no en la planificación de políticas a gran escala.
+              - text: Gestionar la concesión de ayudas económicas como principal vía contra la exclusión
+                correct: false
+                explanation: La competencia general no plantea las ayudas económicas como vía de intervención, sino la aplicación de estrategias y técnicas específicas de integración social.
+    - id: cis-03/competencia-general-del-titulo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: aed316680f6031b93571e1092848fe296a684d9d2c199c8bc67f6d9ccd957024
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La competencia general del Técnico Superior en Integración Social se limita a ejecutar intervenciones diseñadas por otros profesionales, sin participar en su programación ni en su evaluación.
+          correct: false
+          explanation: "Es falso: la competencia general incluye programar, organizar, implementar y evaluar las intervenciones."
+    - id: cis-03/competencia-general-del-titulo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 52e9aead707d853bdb843130c210507c15f9735cb435bbc2fd1d0ce2a4d69cc0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al intervenir, este técnico debe tratar con {{1}} a quienes reciben la intervención y procurar que los entornos sean {{2}}, tanto para ellos como para el propio profesional.
+          gaps:
+              - respeto
+              - seguros
+          distractors:
+              - autoridad
+              - competitivos
+              - distancia
+          explanation: La competencia general exige una actitud de respeto hacia las personas destinatarias y garantizar entornos seguros para ellas y para el profesional.

@@ -1,0 +1,73 @@
+id: cis-03/globalidad-y-proximidad
+section: cis-03/6
+order: 4
+name: Globalidad y proximidad
+definition: La globalidad supone una atención integral a las necesidades y aspiraciones sociales, y la proximidad, prestar los servicios sociales desde el ámbito más cercano al ciudadano.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: b85ba98d74db977d519f3a53ae13522da04dfb34e487949772e00f6037ade779
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/globalidad-y-proximidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: f3c0e5cf7cd755e9e6259b128c6e629ba13a135c5559b9ccb08ebb6841783b65
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas formas de intervenir responde al principio de globalidad?
+          options:
+              - text: Atender el conjunto de necesidades y aspiraciones sociales, cuidando la prevención, la atención, la promoción y la inserción
+                correct: true
+                explanation: La globalidad es una atención integral que considera especialmente esos cuatro aspectos.
+              - text: Resolver únicamente la necesidad más urgente y dar por terminada la intervención
+                correct: false
+                explanation: Limitarse a una sola necesidad no es una atención integral.
+              - text: Actuar solo cuando el problema ya ha aparecido, sin trabajar la prevención
+                correct: false
+                explanation: La prevención es uno de los aspectos que la globalidad considera de forma especial.
+              - text: Centrarse en las carencias y dejar fuera las aspiraciones sociales de la persona
+                correct: false
+                explanation: La globalidad atiende tanto las necesidades como las aspiraciones sociales.
+    - id: cis-03/globalidad-y-proximidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 712f6e6dbf285a0058d303a599d11ceada0eb8c2fc13626f5bec81c53d9f69e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El principio de proximidad busca que las personas puedan recibir atención y seguir viviendo en su entorno habitual.
+          correct: true
+          explanation: "Es verdadera: los servicios se prestan desde el ámbito más cercano, con un reparto de recursos que permita la atención y la permanencia en el entorno habitual."
+    - id: cis-03/globalidad-y-proximidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: b85ba98d74db977d519f3a53ae13522da04dfb34e487949772e00f6037ade779
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La {{1}} pide una mirada de conjunto sobre las necesidades de la persona, mientras que la {{2}} pide que los servicios se presten cerca del ciudadano.
+          gaps:
+              - globalidad
+              - proximidad
+          distractors:
+              - universalidad
+              - concurrencia
+              - participación
+          explanation: La globalidad es la atención integral y la proximidad, la prestación desde el ámbito más cercano al ciudadano.

@@ -1,0 +1,77 @@
+id: cis-03/intervencion-sociosanitaria
+section: cis-03/2.4
+order: 1
+name: Intervención sociosanitaria
+definition: Intervención basada en un modelo Bio-Psico-Social, que entiende la salud de forma global (física, mental y social) y atiende conjuntamente las necesidades psicosociales y sanitarias de los colectivos que lo precisan.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: 426cc9149d4bdd6d9659e0120dfef7a5d60d99486789a3a1a2da8e91f0aab11f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/intervencion-sociosanitaria/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: ddc755aae90622c1d8a6803a27e2b2893fda531a45b57254b221c06ec2562333
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estos colectivos son destinatarios propios de la intervención sociosanitaria?
+          options:
+              - text: Personas mayores en situación de dependencia
+                correct: true
+                explanation: Figuran entre los colectivos que precisan atención psicosocial y sanitaria a la vez.
+              - text: Pacientes que precisan cuidados paliativos
+                correct: true
+                explanation: Se incluyen expresamente entre los destinatarios de este sector.
+              - text: Personas con problemas de salud mental
+                correct: true
+                explanation: Son uno de los colectivos que atiende la intervención sociosanitaria.
+              - text: Personas sin formación específica que buscan su primer empleo
+                correct: false
+                explanation: Es un colectivo al que se dirige la formación del sector sociolaboral.
+              - text: Profesionales en activo que necesitan reciclarse en nuevas técnicas
+                correct: false
+                explanation: La actualización y el reciclaje pertenecen al sector sociolaboral.
+    - id: cis-03/intervencion-sociosanitaria/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 426cc9149d4bdd6d9659e0120dfef7a5d60d99486789a3a1a2da8e91f0aab11f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La intervención sociosanitaria se ocupa solo de la salud física y deja las necesidades psicosociales a otros sectores.
+          correct: false
+          explanation: La salud se concibe de forma global (física, mental y social) y se atienden conjuntamente las necesidades psicosociales y las sanitarias.
+    - id: cis-03/intervencion-sociosanitaria/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 426cc9149d4bdd6d9659e0120dfef7a5d60d99486789a3a1a2da8e91f0aab11f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En este sector la salud se entiende de manera {{1}}, por lo que las necesidades sanitarias se abordan junto con las {{2}}, de forma {{3}}, es decir, sumando efectos.
+          gaps:
+              - global
+              - psicosociales
+              - sinérgica
+          distractors:
+              - parcial
+              - económicas
+              - aislada
+          explanation: La salud abarca lo físico, lo mental y lo social, y las necesidades psicosociales y sanitarias se atienden de forma sinérgica.

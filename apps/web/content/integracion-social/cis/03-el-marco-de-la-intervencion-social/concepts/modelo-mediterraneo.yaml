@@ -1,0 +1,72 @@
+id: cis-03/modelo-mediterraneo
+section: cis-03/5
+order: 5
+name: Modelo mediterráneo
+definition: Modelo de los países que desarrollaron más tarde el Estado del Bienestar, con menores gastos, fuerte peso de las pensiones y acceso muy condicionado a las prestaciones.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 21
+    quote_sha256: 6e4dd0e9e6ac80ab3bf614e7344e371032f1153ebe5b66549320af61d27b65ad
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/modelo-mediterraneo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 55c0562331c8cbb0e00419739d208e3f6014fceda10c93199f852f3948ecf261
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué rasgos describen el gasto social del modelo mediterráneo, el de países como España, Italia o Grecia?
+          options:
+              - text: Es el que menos gasta de los cuatro modelos sociales europeos
+                correct: true
+                explanation: El modelo mediterráneo es el modelo social con menores gastos.
+              - text: Las pensiones tienen un peso muy fuerte en su gasto
+                correct: true
+                explanation: Este modelo está fuertemente basado en las pensiones.
+              - text: La asistencia social ocupa una parte importante de su gasto
+                correct: false
+                explanation: Sus gastos de asistencia social son muy bajos. Una asistencia social más importante es propia del modelo anglosajón.
+              - text: Sus subsidios se orientan sobre todo a la población en edad de trabajar
+                correct: false
+                explanation: El gasto mediterráneo se basa fuertemente en las pensiones. Orientar más los subsidios a la población en edad de trabajar caracteriza al modelo anglosajón.
+    - id: cis-03/modelo-mediterraneo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: eba69e8333d7db7c495b3700a9d2fe5d50562332ba22c4a4b9a9f1e21edc77a3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo mediterráneo, los derechos de quienes reciben subsidios están muy segmentados y el acceso a las prestaciones tiene muchas condiciones.
+          correct: true
+          explanation: En estos países hay una mayor segmentación de derechos y estatus, que se refleja en un acceso muy condicionado a las prestaciones.
+    - id: cis-03/modelo-mediterraneo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 21
+          quote_sha256: 4dab13c2b392cfe514fbd2ee28f10f6ea18b1e6d7f95dab99ea60361973e0857
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En materia laboral, el modelo mediterráneo destaca por una fuerte {{1}} del empleo y por recurrir a la jubilación {{2}}.
+          gaps:
+              - protección
+              - anticipada
+          distractors:
+              - flexibilización
+              - aplazada
+          explanation: Su mercado de trabajo se caracteriza por una fuerte protección del empleo y por el recurso a la jubilación anticipada.

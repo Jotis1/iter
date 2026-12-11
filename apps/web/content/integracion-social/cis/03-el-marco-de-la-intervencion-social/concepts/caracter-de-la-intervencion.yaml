@@ -1,0 +1,78 @@
+id: cis-03/caracter-de-la-intervencion
+section: cis-03/9
+order: 4
+name: Carácter de la intervención
+definition: Criterio que clasifica las intervenciones en cinco tipos, entre ellos la socioeducativa, que incluye por ejemplo la educación para el ocio y el tiempo libre, y la sociocultural, que incluye la promoción de la participación y el asociacionismo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 24fdaa0b762cf19d3ef4383d9bfbfb7d29e5720b0004d8f3c679eff235bac1f9
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/caracter-de-la-intervencion/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 13421283874ecd73526682f3391df890ce2e1b9b1b26f7feff2553e087ead2d9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada carácter de la intervención con las actuaciones que le corresponden.
+          pairs:
+              - left: Socioeducativa
+                right: Educación permanente y educación popular
+              - left: Sociocultural
+                right: Fomento del asociacionismo
+              - left: Cultura
+                right: Creación y difusión cultural
+          explanation: La intervención socioeducativa se centra en la educación, la sociocultural en la participación y el asociacionismo, y la de cultura en crear y difundir cultura.
+    - id: cis-03/caracter-de-la-intervencion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 2a6b09d24317d8928a4503036fb920e6c6d79582c811de3aa7c5ec02b20a5923
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué finalidades son propias de la intervención de carácter socioasistencial?
+          options:
+              - text: Superar desigualdades y situaciones de marginación
+                correct: true
+                explanation: Es una de las finalidades propias de la intervención socioasistencial.
+              - text: Prevenir desviaciones sociales
+                correct: true
+                explanation: La prevención de desviaciones sociales forma parte de la intervención socioasistencial.
+              - text: Promover el cooperativismo y el autoempleo
+                correct: false
+                explanation: Corresponde a la intervención socioeconómica.
+              - text: Impulsar la educación permanente
+                correct: false
+                explanation: Corresponde a la intervención socioeducativa.
+    - id: cis-03/caracter-de-la-intervencion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: e4e2e091a561795f54c9f2c99149934a8cfeff96b8df233e5fea17f88739f58e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un proyecto que impulsa cooperativas dentro de la economía social tiene carácter {{1}}, mientras que uno que busca sacar a un colectivo de la marginación tiene carácter {{2}}.
+          gaps:
+              - socioeconómico
+              - socioasistencial
+          distractors:
+              - sociocultural
+              - socioeducativo
+          explanation: El cooperativismo y la economía social son propios de la intervención socioeconómica, y la superación de la marginación lo es de la socioasistencial.

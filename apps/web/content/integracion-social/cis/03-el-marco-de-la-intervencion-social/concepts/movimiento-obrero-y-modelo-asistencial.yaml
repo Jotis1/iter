@@ -1,0 +1,73 @@
+id: cis-03/movimiento-obrero-y-modelo-asistencial
+section: cis-03/1.1
+order: 3
+name: Movimiento obrero y modelo asistencial
+definition: Momento en que, ante la insuficiencia de la acción privada y con la presión del movimiento obrero, el Estado asume el papel benéfico y regula unos servicios mínimos.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 5
+    quote_sha256: 0540c8c346d550dafb81f1d63c3baaaa662d717eafab9c6d80f42c11fc8eda6a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/movimiento-obrero-y-modelo-asistencial/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 70c372e74a9db8ed3761fb8a319cf1ea557ef76f712929638794b55b86dc5308
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada corriente de pensamiento con la postura que defendía sobre la ayuda.
+          pairs:
+              - left: Liberales
+                right: No intervención del Estado
+              - left: Religión
+                right: Caridad privada
+              - left: Obreros
+                right: Ayudas sociales
+          explanation: "En este periodo existía un pensamiento divergente: cada grupo proponía una respuesta distinta a las necesidades sociales."
+    - id: cis-03/movimiento-obrero-y-modelo-asistencial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 0540c8c346d550dafb81f1d63c3baaaa662d717eafab9c6d80f42c11fc8eda6a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué cambios se asocian al movimiento obrero en la historia de la Intervención Social?
+          options:
+              - text: El Estado asume el papel benéfico
+                correct: true
+                explanation: Con el movimiento obrero, el Estado pasa a asumir ese papel.
+              - text: Se producen los primeros intentos de profesionalización
+                correct: true
+                explanation: Los primeros intentos de profesionalizar la ayuda se sitúan en este momento.
+              - text: Los gremios pasan a ser los únicos responsables de la protección
+                correct: false
+                explanation: La protección gremial es propia de la época medieval.
+              - text: La caridad privada resulta suficiente para cubrir las necesidades
+                correct: false
+                explanation: La acción de las instituciones privadas se considera insuficiente.
+    - id: cis-03/movimiento-obrero-y-modelo-asistencial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 5
+          quote_sha256: 6256d99e06a113b2d9cfd798f36929030610c00229d6636fbdc1b340bf2647c3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo asistencial, el Estado se mantiene totalmente al margen y no regula ningún servicio.
+          correct: false
+          explanation: "Es falsa: el modelo asistencial se caracteriza por unos servicios mínimos regulados por el Estado."

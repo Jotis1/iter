@@ -1,0 +1,71 @@
+id: cis-03/gestion-publica-y-privada-de-los-servicios-sociales
+section: cis-03/9
+order: 6
+name: Gestión pública y privada de los servicios sociales
+definition: "Cuestión que ha generado una gran polémica en los últimos años: si los servicios sociales deben ser gestionados por entidades públicas o por entidades privadas."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 30
+    quote_sha256: 298169978800a487fd8055df02a6209ed36bdce476960685766efcfa21dc1790
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/gestion-publica-y-privada-de-los-servicios-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 6e37e809c1e6bf00c196189029100afc5f9386c8c02f0ebf15128c1455116859
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Históricamente, los servicios sociales fueron creados por empresas que operaban en el mercado libre.
+          correct: false
+          explanation: Fueron creados por la iniciativa social, es decir, el sector voluntario o no lucrativo. Las empresas prestadoras han proliferado actualmente.
+    - id: cis-03/gestion-publica-y-privada-de-los-servicios-sociales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 6b18aad51865203ae3e6b73015ca8eeaabbda0a97630a957517fcee483c8460d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a los sistemas públicos de servicios sociales, cada vez más importantes en las últimas décadas?
+          options:
+              - text: Los poderes públicos garantizan el derecho de la ciudadanía a los servicios sociales
+                correct: true
+                explanation: Es el rasgo que el material atribuye a los sistemas públicos.
+              - text: El acceso a los servicios depende de las reglas del mercado libre
+                correct: false
+                explanation: El mercado libre es el espacio donde operan las empresas prestadoras, no la base de los sistemas públicos.
+              - text: La garantía de los servicios recae en el voluntariado
+                correct: false
+                explanation: El sector voluntario creó históricamente estos servicios, pero en los sistemas públicos la garantía corresponde a los poderes públicos.
+    - id: cis-03/gestion-publica-y-privada-de-los-servicios-sociales/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 30
+          quote_sha256: 352e0117e0afe2243e983a2dcae5b53d4fdd12841445aef2764d852d6f7af76d
+      review:
+          verdict: rejected
+          reasons:
+              - "El hueco 2 se resuelve por concordancia: «públicos» es la única opción en plural que encaja tras «sistemas»."
+              - Los distractores «mercantil» y «empresarial» están en singular, así que no son plausibles para el hueco 2.
+      data:
+          text: En su origen histórico, los servicios sociales fueron obra del sector {{1}}, mientras que en las últimas décadas han ganado cada vez más peso los sistemas {{2}} de servicios sociales, que garantizan a la ciudadanía el derecho a recibirlos.
+          gaps:
+              - no lucrativo
+              - públicos
+          distractors:
+              - mercantil
+              - empresarial
+          explanation: Según el material, los servicios sociales fueron creados históricamente por la iniciativa social o sector no lucrativo, y en las últimas décadas son cada vez más importantes los sistemas públicos, en los que los poderes públicos garantizan este derecho.

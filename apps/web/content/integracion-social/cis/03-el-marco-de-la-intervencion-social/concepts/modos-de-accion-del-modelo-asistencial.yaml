@@ -1,0 +1,76 @@
+id: cis-03/modos-de-accion-del-modelo-asistencial
+section: cis-03/4
+order: 3
+name: Modos de acción del modelo asistencial
+definition: "Tres formas de abordar la acción social: asilar, protección y reforma, y desinstitucionalización, esta última basada en la normalización y la atención individualizada."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 19
+    quote_sha256: fdadc2ea7355acdd023cbd53271524a3aaeb28441f3075cfb07b130d8ec4bba8
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/modos-de-accion-del-modelo-asistencial/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 5799b9130e906c66da3fc34db6524c6fe6353270aa7458202be7a0e327bdd2bc
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada modo de abordar la acción social con lo que lo caracteriza.
+          pairs:
+              - left: Asilar
+                right: Caridad, comida y dinero para la persona necesitada
+              - left: Protección y reforma
+                right: Centros específicos de carácter paternalista orientados a corregir
+              - left: Desinstitucionalización
+                right: Normalización y recursos como pisos de acogida
+          explanation: "Los tres son modos del modelo asistencial: el asilar se basa en la caridad, el de protección y reforma en centros específicos y la desinstitucionalización en acercar la vida a la normalidad."
+    - id: cis-03/modos-de-accion-del-modelo-asistencial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 10b498b2c736ba4070da334a1796d6e27026bed8645685f5a63a4537b7fb1b8e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de las siguientes medidas son propias del enfoque de desinstitucionalización?
+          options:
+              - text: Buscar una vida lo más parecida posible a la normalidad
+                correct: true
+                explanation: Es el principio de normalización, propio de este enfoque.
+              - text: Ofrecer minirresidencias y pisos de acogida
+                correct: true
+                explanation: Son recursos que concretan la desinstitucionalización.
+              - text: Prestar atención en Centros de Día o en el domicilio, cerca de la familia
+                correct: true
+                explanation: Estos recursos permiten atender a la persona sin alejarla de su familia.
+              - text: Ingresar a las personas en centros específicos para corregirlas de forma paternalista
+                correct: false
+                explanation: Eso corresponde al modo de protección y reforma, que la desinstitucionalización pone en duda.
+              - text: Aplicar la misma actuación a todas las personas usuarias
+                correct: false
+                explanation: Este enfoque plantea una acción totalmente individualizada.
+    - id: cis-03/modos-de-accion-del-modelo-asistencial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 02e902bbb333c9a339d24024b39385641ae448fa9c4c8527591df03f4406ee3e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El enfoque de desinstitucionalización surge para reforzar los planteamientos de protección y reforma mediante más centros específicos de carácter corrector.
+          correct: false
+          explanation: La desinstitucionalización parte de que se pusieron en duda los planteamientos de protección y reforma, y apuesta por la normalización y la cercanía a la familia.

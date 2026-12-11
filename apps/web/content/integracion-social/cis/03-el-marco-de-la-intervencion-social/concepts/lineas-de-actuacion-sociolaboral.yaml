@@ -1,0 +1,73 @@
+id: cis-03/lineas-de-actuacion-sociolaboral
+section: cis-03/2.2
+order: 3
+name: Líneas de actuación sociolaboral
+definition: "Las cuatro vías para facilitar el acceso de los colectivos desfavorecidos al trabajo: formación, orientación hacia el empleo, acompañamiento en el puesto de trabajo y prospección e intermediación laboral."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 2cd8b43f059ea1e5b30e0bf23c6f64c06e0212d52eca61e05e19e7590b8d269f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/lineas-de-actuacion-sociolaboral/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 02d075b147fb7a0aaf8fb3352f9a00a8bf7bdbb36d4a907588f731a107a06756
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Además de la formación y la orientación hacia el empleo, ¿qué otras líneas de actuación tiene la intervención sociolaboral?
+          options:
+              - text: Acompañamiento en el puesto de trabajo
+                correct: true
+                explanation: Es una de las cuatro líneas de actuación.
+              - text: Prospección e intermediación laboral
+                correct: true
+                explanation: Es otra de las cuatro líneas de actuación.
+              - text: Ayuda a domicilio
+                correct: false
+                explanation: No figura entre las líneas de actuación sociolaboral.
+              - text: Servicio de tutela
+                correct: false
+                explanation: No figura entre las líneas de actuación sociolaboral.
+    - id: cis-03/lineas-de-actuacion-sociolaboral/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 2cd8b43f059ea1e5b30e0bf23c6f64c06e0212d52eca61e05e19e7590b8d269f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La formación es la única línea de actuación prevista para que los colectivos desfavorecidos accedan al mercado de trabajo.
+          correct: false
+          explanation: "Es falsa: se distinguen cuatro líneas de actuación, y la formación es solo una de ellas."
+    - id: cis-03/lineas-de-actuacion-sociolaboral/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 2cd8b43f059ea1e5b30e0bf23c6f64c06e0212d52eca61e05e19e7590b8d269f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La intervención sociolaboral organiza su trabajo en {{1}} líneas, pensadas para que los colectivos {{2}} puedan acceder al empleo.
+          gaps:
+              - cuatro
+              - desfavorecidos
+          distractors:
+              - dos
+              - seis
+              - privilegiados
+          explanation: Son cuatro líneas de actuación y se dirigen a facilitar el acceso al trabajo de los colectivos desfavorecidos.

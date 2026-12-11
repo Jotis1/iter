@@ -1,0 +1,73 @@
+id: cis-03/proteccion-social-como-derecho-fundamental
+section: cis-03/3
+order: 1
+name: Protección social como derecho fundamental
+definition: Derecho de todas las personas a acceder a un nivel adecuado de protección social, reconocido por las normas internacionales del trabajo y las Naciones Unidas, que además favorece la paz social y el desarrollo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: bfa3f3546c1fc7a00f3eb7f8885339137c37f980843fdfe357e6d70be15d5b89
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/proteccion-social-como-derecho-fundamental/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 329e0a8b8db466186bd9c9a987d904c441ece52634a60e34dd4bdb39d53ae8ba
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Además de ser un derecho, ¿qué efectos se atribuyen a la protección social?
+          options:
+              - text: Favorece la paz social
+                correct: true
+                explanation: Se considera que favorece la paz social y que es indispensable para lograrla.
+              - text: Mejora el crecimiento equitativo y la estabilidad social
+                correct: true
+                explanation: Ambos figuran entre los aspectos que la protección social ayuda a mejorar.
+              - text: Reduce la competitividad a cambio de lograr más igualdad
+                correct: false
+                explanation: "Ocurre lo contrario: al mejorar el desempeño económico, contribuye a la competitividad."
+              - text: Beneficia a quien la recibe, pero no influye en la economía
+                correct: false
+                explanation: La protección social también mejora el desempeño económico.
+    - id: cis-03/proteccion-social-como-derecho-fundamental/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: bfa3f3546c1fc7a00f3eb7f8885339137c37f980843fdfe357e6d70be15d5b89
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El acceso a una protección social adecuada es un derecho reservado a las personas que tienen un empleo.
+          correct: false
+          explanation: Es un derecho fundamental de todos los individuos, no solo de quienes trabajan.
+    - id: cis-03/proteccion-social-como-derecho-fundamental/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 0e0cab7683c4094a3b156b7b50b0faf75708a9a5bdaa62cb0477966602813d91
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Aunque la protección social es un derecho fundamental, en el mundo solo {{1}} de las personas cuenta con una protección adecuada, y {{2}} no tiene cobertura alguna.
+          gaps:
+              - el 20 %
+              - más de la mitad
+          distractors:
+              - el 10 %
+              - el 40 %
+              - el 50 %
+          explanation: Según el material, solo el 20 % de la población mundial tiene una protección social adecuada y más de la mitad no tiene ninguna cobertura, a pesar de que se reconoce como un derecho fundamental.

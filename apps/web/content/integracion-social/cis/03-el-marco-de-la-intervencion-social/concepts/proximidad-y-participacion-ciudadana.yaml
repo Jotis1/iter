@@ -1,0 +1,79 @@
+id: cis-03/proximidad-y-participacion-ciudadana
+section: cis-03/2.1
+order: 2
+name: Proximidad y participación ciudadana
+definition: Forma de actuar de la Intervención Social que refuerza los espacios de proximidad, mejora el intercambio entre niveles de gobierno, promueve la transversalidad, genera cooperación entre el sector público y el privado y, sobre todo, fortalece la participación ciudadana en sus múltiples formas.
+status: draft
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: ae94b199f823862b0fb4c8462c747d7f94de46eecd3541cae7bb2b2ce16ffa67
+review:
+    verdict: rejected
+    reasons:
+        - "El nombre no corresponde a la definición: el intercambio entre niveles de gobierno, la transversalidad y la cooperación público-privada no son lo mismo que proximidad o participación ciudadana."
+        - "El material no presenta «Proximidad y participación ciudadana» como un concepto: enumera varios medios distintos, y la definición los agrupa bajo ese nombre."
+        - Omite para qué sirven esos medios según el material (inserción laboral, nuevos servicios de proximidad, nuevas necesidades), por lo que no se entiende bien por sí sola.
+activities:
+    - id: cis-03/proximidad-y-participacion-ciudadana/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 2d65360fcb62d2acf17a4a7700212ab45decd3b4588fd2611886a8389ad08e9b
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué vías son adecuadas para que la Intervención Social atienda nuevas necesidades desde la proximidad?
+          options:
+              - text: Mejorar las dinámicas de intercambio entre niveles de gobierno
+                correct: true
+                explanation: Es una de las vías que se proponen.
+              - text: Generar espacios de cooperación entre el sector público y el privado
+                correct: true
+                explanation: La cooperación entre ambos sectores figura entre las vías propuestas.
+              - text: Promover la transversalidad
+                correct: true
+                explanation: La transversalidad es una de las vías que se plantean.
+              - text: Concentrar toda la gestión en un único nivel de gobierno, sin intercambio con los demás
+                correct: false
+                explanation: "Se propone lo contrario: mejorar el intercambio entre niveles de gobierno."
+              - text: Mantener separadas las actuaciones del sector público y del privado
+                correct: false
+                explanation: Se propone generar espacios de cooperación entre ambos.
+    - id: cis-03/proximidad-y-participacion-ciudadana/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 9acc0b17a4ece295992a34a5c82ed23b20b024557561fe9b83a5d619b9df2fd6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para fortalecer la participación ciudadana conviene limitarla a los agentes que ya se consideran los únicos representantes de la ciudadanía.
+          correct: false
+          explanation: La participación debe fortalecerse en todas sus formas posibles, sin reducirla a quienes creen tener el monopolio representativo.
+    - id: cis-03/proximidad-y-participacion-ciudadana/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 6c8e0c27c79555e31b81c4f7d7fed5b1227e940ddfe8d71b427d5813e4b7e070
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Responder a las nuevas necesidades pide actuar con {{1}} entre distintas áreas y, ante todo, dar más fuerza a la {{2}} de los ciudadanos.
+          gaps:
+              - transversalidad
+              - participación
+          distractors:
+              - centralización
+              - vigilancia
+              - competencia
+          explanation: Se propone promover la transversalidad y, sobre todo, fortalecer la participación ciudadana.

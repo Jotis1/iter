@@ -1,0 +1,73 @@
+id: cis-03/relacion-de-la-is-con-los-centros-de-salud
+section: cis-03/2.4
+order: 3
+name: Relación de la IS con los centros de salud
+definition: Colaboración con ambulatorios, módulos psicosociales y otros centros, centrada en la detección y derivación, la evaluación de las situaciones y la cooperación entre distintos profesionales.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: f4078072eeff681fa47fc54e547e6e565aab3a72be1bd5d138c7fa4be7685e79
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/relacion-de-la-is-con-los-centros-de-salud/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: f4078072eeff681fa47fc54e547e6e565aab3a72be1bd5d138c7fa4be7685e79
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: "Ante casos como el maltrato o la negligencia, la IS se relaciona con los centros de salud en dos procesos: la {{1}} de la situación y la {{2}} del caso hacia quien deba atenderlo."
+          gaps:
+              - detección
+              - derivación
+          distractors:
+              - sanción
+              - medicación
+              - hospitalización
+          explanation: La detección y la derivación son procesos importantes para la integración en situaciones como el maltrato, la negligencia o las agresiones.
+    - id: cis-03/relacion-de-la-is-con-los-centros-de-salud/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 6d6ba623bd3c68f87d29290015aac50cd2bdc2336c24aeaa587ec82378edc1f2
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Tras detectar un problema en campos como la discapacidad o el maltrato, es importante evaluar la situación.
+          correct: true
+          explanation: Uno de los aspectos de la relación con los centros de salud es el proceso de evaluación de las situaciones una vez detectado el problema.
+    - id: cis-03/relacion-de-la-is-con-los-centros-de-salud/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: df5b50c0e179b5a025f987dad47df0a391b1496785e340b3976d947333010f05
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un ambulatorio se atiende un caso que afecta a la salud y a la situación social de una persona. ¿Qué forma de trabajo es coherente con la relación entre la IS y los centros de salud?
+          options:
+              - text: Cooperar con profesionales de distintos colectivos
+                correct: true
+                explanation: La cooperación multidisciplinar es uno de los pilares de esta relación.
+              - text: Que el integrador social resuelva el caso en solitario
+                correct: false
+                explanation: Se plantea la cooperación entre diversos colectivos de profesionales, no el trabajo aislado.
+              - text: Que cada profesional actúe por su cuenta, sin compartir la evaluación
+                correct: false
+                explanation: Actuar por separado contradice la cooperación multidisciplinar.
+              - text: Limitar la actuación al personal sanitario, porque el caso se detecta en un centro de salud
+                correct: false
+                explanation: La IS sí participa en los centros de salud, junto con otros profesionales.

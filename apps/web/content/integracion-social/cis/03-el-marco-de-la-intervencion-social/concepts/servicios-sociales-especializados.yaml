@@ -1,0 +1,73 @@
+id: cis-03/servicios-sociales-especializados
+section: cis-03/9.3
+order: 1
+name: Servicios Sociales Especializados
+definition: Servicios dirigidos a determinados sectores de población que necesitan una atención específica y que, por su complejidad y especialización técnica, constituyen un nivel de intervención de segundo orden.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 36
+    quote_sha256: 4fa91276817eb655978025b1faaca35043c9dc4bb5e502a3be1d0bcdcc491731
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/servicios-sociales-especializados/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 5b2a655845b8ec751c72226346ac9830456a0e78e536d22c3ba14189ddde5a20
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué razones se consideran los Servicios Sociales Especializados un nivel de intervención de segundo orden?
+          options:
+              - text: Por la complejidad de la intervención que requieren
+                correct: true
+                explanation: La complejidad es una de las razones por las que se sitúan en un segundo nivel.
+              - text: Por el grado de especialización técnica que exigen
+                correct: true
+                explanation: Junto con la complejidad, la especialización técnica justifica que sean de segundo orden.
+              - text: Porque son la puerta de entrada a la red pública para toda la población
+                correct: false
+                explanation: Los especializados no se dirigen a toda la población, sino a sectores que necesitan una atención específica.
+              - text: Porque ofrecen una atención polivalente al conjunto de la ciudadanía
+                correct: false
+                explanation: Su atención es específica y se orienta a determinados sectores, no polivalente ni general.
+    - id: cis-03/servicios-sociales-especializados/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 57aff9758b958a5cc84834069e701c71e724fef2e60f871121de40ac95373865
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En la práctica, los Servicios Sociales Especializados suelen identificarse sobre todo por la especialización técnica de sus prestaciones, y no por los sectores de población que atienden.
+          correct: false
+          explanation: "Ocurre lo contrario: hay una acusada tendencia a identificarlos por la atención a sectores de población, en lugar de prevalecer el criterio de especialización técnica."
+    - id: cis-03/servicios-sociales-especializados/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 4fa91276817eb655978025b1faaca35043c9dc4bb5e502a3be1d0bcdcc491731
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un servicio social es especializado cuando se orienta a ciertos {{1}} de población que, debido a sus circunstancias o condiciones, precisan una atención {{2}}.
+          gaps:
+              - sectores
+              - específica
+          distractors:
+              - territorios
+              - polivalente
+              - ocasional
+          explanation: Estos servicios se dirigen a determinados sectores de población que necesitan una atención específica.

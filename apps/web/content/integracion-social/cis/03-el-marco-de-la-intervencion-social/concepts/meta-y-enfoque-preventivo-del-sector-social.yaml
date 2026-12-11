@@ -1,0 +1,73 @@
+id: cis-03/meta-y-enfoque-preventivo-del-sector-social
+section: cis-03/2.1
+order: 1
+name: Meta y enfoque preventivo del sector social
+definition: El sector social busca mejorar el bienestar y la calidad de vida, y capacitar a la comunidad para analizar y superar sus problemas, desde una perspectiva preventiva y proactiva.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 8
+    quote_sha256: 6e8b94c4570d2cf58e11594adb759ae3ea4f13240b7ac0fccc72e5fc235c1ce6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/meta-y-enfoque-preventivo-del-sector-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 6e8b94c4570d2cf58e11594adb759ae3ea4f13240b7ac0fccc72e5fc235c1ce6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué actuaciones son coherentes con la meta y el enfoque de la Intervención Social en su ámbito social?
+          options:
+              - text: Capacitar a la comunidad para que analice sus problemas y genere recursos para superarlos
+                correct: true
+                explanation: Promover la competencia de la comunidad forma parte de la meta del sector social.
+              - text: Intervenir sobre los factores que facilitan la exclusión o la xenofobia
+                correct: true
+                explanation: Es un aspecto importante de la intervención en el ámbito social.
+              - text: Esperar a que los problemas se consoliden antes de actuar sobre ellos
+                correct: false
+                explanation: El enfoque es preventivo y proactivo, no de simple reacción.
+              - text: Resolver los problemas desde fuera, sin que la comunidad participe en su análisis
+                correct: false
+                explanation: Se busca que la propia comunidad sea competente para analizar sus problemas.
+    - id: cis-03/meta-y-enfoque-preventivo-del-sector-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 1915068957436673f37cd948cba9fbe56e0305ff7e99c00b18dc94bfdd7b8286
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el ámbito social, la prevención se focaliza en grupos de riesgo o en grupos relevantes para el problema que se aborda.
+          correct: true
+          explanation: La prevención es una de las finalidades más importantes del ámbito social y se dirige a esos grupos.
+    - id: cis-03/meta-y-enfoque-preventivo-del-sector-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 8
+          quote_sha256: 6e8b94c4570d2cf58e11594adb759ae3ea4f13240b7ac0fccc72e5fc235c1ce6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una meta del sector social es que la propia {{1}} sea capaz de estudiar las dificultades que le afectan y de crear {{2}} para hacerles frente.
+          gaps:
+              - comunidad
+              - recursos
+          distractors:
+              - administración
+              - subsidios
+              - expedientes
+          explanation: El sector social busca promover la competencia de la comunidad para analizar sus problemas y generar recursos para superarlos, desde una perspectiva preventiva y proactiva.

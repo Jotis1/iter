@@ -1,0 +1,72 @@
+id: cis-03/responsabilidad-publica-y-descentralizacion
+section: cis-03/9.1
+order: 3
+name: Responsabilidad pública y descentralización
+definition: El Estado responde de regular y supervisar todos los servicios, y las competencias se trasladan a comunidades autónomas, diputaciones y administraciones locales para acercarlas al ciudadano.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 31
+    quote_sha256: 9c0920b6f036af4c838a6b633c4f1618b39f30db63bfb66bbc9a5c1c82ebf247
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/responsabilidad-publica-y-descentralizacion/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 34aedbbd7428664e5c8445603088a990f5ad34b5852c23a3d34e1961f146304c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué implica el principio de descentralización en los Servicios Sociales?
+          options:
+              - text: Trasladar competencias a comunidades autónomas, diputaciones y administraciones locales.
+                correct: true
+                explanation: Es lo que significa la descentralización según el material.
+              - text: Buscar respuestas más concretas y cercanas a la realidad de cada ciudadano.
+                correct: true
+                explanation: Es la finalidad del traslado de competencias.
+              - text: Concentrar todas las competencias en la Administración del Estado.
+                correct: false
+                explanation: "Es lo contrario de descentralizar: las competencias se trasladan a otras administraciones."
+              - text: Entregar la regulación de los servicios a las entidades privadas.
+                correct: false
+                explanation: El traslado es entre administraciones, y la regulación es una responsabilidad pública.
+    - id: cis-03/responsabilidad-publica-y-descentralizacion/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: d911abbe9bc1995cd37415dcce7604791ae55c4732faf64fc8daf60705a7186e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Cuando en los Servicios Sociales intervienen recursos privados, el Estado deja de ser responsable de supervisar esos servicios.
+          correct: false
+          explanation: "Es falsa: aunque existan recursos privados, el Estado es el responsable de regular y supervisar todos los servicios."
+    - id: cis-03/responsabilidad-publica-y-descentralizacion/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: d911abbe9bc1995cd37415dcce7604791ae55c4732faf64fc8daf60705a7186e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Por el principio de responsabilidad pública, la regulación y la {{1}} de todos los servicios sociales recaen en el {{2}}, aunque también haya recursos privados.
+          gaps:
+              - supervisión
+              - Estado
+          distractors:
+              - comercialización
+              - voluntariado
+          explanation: El material atribuye al Estado la regulación y la supervisión de todos los servicios.

@@ -1,0 +1,72 @@
+id: cis-03/participacion-y-globalidad
+section: cis-03/9.1
+order: 5
+name: Participación y globalidad
+definition: La participación permite a la ciudadanía intervenir en el control de los servicios mediante Consejos consultivos. La globalidad exige considerar a la persona y a los grupos en todos sus aspectos.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 32
+    quote_sha256: e01039aaf0c85d7e27ab84f1567a51171143ca18a13ca15d10ae4443a5e00424
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/participacion-y-globalidad/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: 29558a7f71882ea13c5079c58ef0aff0cb7749f845a726d4be6c6008d191f945
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cómo son los Consejos mediante los que se ejerce la participación ciudadana en los Servicios Sociales?
+          options:
+              - text: Son órganos de carácter consultivo.
+                correct: true
+                explanation: El material los define como órganos de carácter consultivo.
+              - text: Reúnen a las administraciones y a organizaciones representativas del tejido social.
+                correct: true
+                explanation: En ellos están representadas tanto las diferentes administraciones como un conjunto de organizaciones del tejido social.
+              - text: Están formados exclusivamente por representantes de las administraciones.
+                correct: false
+                explanation: También incluyen organizaciones representativas del tejido social.
+              - text: Se encargan de prestar directamente las ayudas a cada usuario.
+                correct: false
+                explanation: "Su papel es consultivo: detectar y definir necesidades, asesorar y elaborar propuestas."
+    - id: cis-03/participacion-y-globalidad/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 32
+          quote_sha256: 61edbb63bb2ba2fdeb0db1082fb3caf70828fc91469efb9187b65ea73c237d4c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El principio de globalidad aconseja intervenir de forma aislada sobre el único aspecto de la persona que ha motivado su demanda.
+          correct: false
+          explanation: "Es falsa: la globalidad considera todos los aspectos de la persona y rechaza intervenir de manera aislada en solo alguno de ellos."
+    - id: cis-03/participacion-y-globalidad/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 31
+          quote_sha256: f682cc7b9da1a8dadb1a29f8015641ae163ec61ad7a073de91e35df39c2d8f48
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el sistema de Servicios Sociales, la ciudadanía participa mediante los {{1}}, que son órganos de carácter {{2}}.
+          gaps:
+              - Consejos
+              - consultivo
+          distractors:
+              - sindicatos
+              - ejecutivo
+          explanation: La participación ciudadana se realiza a través de Consejos, definidos como órganos consultivos.

@@ -1,0 +1,77 @@
+id: cis-03/principios-del-trabajo-en-equipo
+section: cis-03/11.4
+order: 3
+name: Principios del trabajo en equipo
+definition: "Bases en las que se fundamenta el trabajo en equipo: complementariedad, coordinación, organización, comunicación, confianza, compañerismo y compromiso."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 50
+    quote_sha256: 449d71d68c32efe5d15111e96ec1dfaf5f43eea65c29b5f7ec05ea1f3e20f0a2
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/principios-del-trabajo-en-equipo/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: fc0dcd84e26389fc2716340ff7e61c30ec5c1652876f15a7eb07e593e386f0c3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada principio del trabajo en equipo con lo que implica.
+          pairs:
+              - left: Complementariedad
+                right: Sumar los puntos de vista de distintas especialidades
+              - left: Coordinación
+                right: Contar con una persona que lidere y dirija el trabajo de todos
+              - left: Comunicación
+                right: Intercambiar información de manera sincera y fluida
+              - left: Compañerismo
+                right: Mantener al menos un trato cordial entre profesionales
+              - left: Compromiso
+                right: Implicarse cada miembro con su propio trabajo
+          explanation: "Cada principio describe una condición para que el equipo funcione: sumar saberes, coordinarse con liderazgo, comunicarse bien, tratarse con cordialidad y comprometerse con la tarea."
+    - id: cis-03/principios-del-trabajo-en-equipo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: 2661d70fde0116e9c3ea4b6e5f9b4f651f36fecec3eb43f1dde52767e976627d
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: En un equipo hay especialistas en distintos campos que deben abordar un mismo problema social. ¿Qué actuación responde al principio de complementariedad?
+          options:
+              - text: Sumar las perspectivas de todos los profesionales para responder mejor al problema
+                correct: true
+                explanation: La complementariedad consiste en sumar y complementar los puntos de vista profesionales para dar una mejor respuesta.
+              - text: Elegir la especialidad más relacionada con el caso y prescindir de las demás
+                correct: false
+                explanation: El principio pide complementar todos los puntos de vista, no descartar especialidades.
+              - text: Repartir el problema para que cada especialista lo resuelva sin contrastar su visión
+                correct: false
+                explanation: Trabajar sin contrastar no suma ni complementa las distintas perspectivas.
+              - text: Pedir que todos adopten el mismo enfoque y dejen a un lado su especialidad
+                correct: false
+                explanation: La formación especializada de cada miembro es precisamente lo que se quiere aprovechar.
+    - id: cis-03/principios-del-trabajo-en-equipo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 50
+          quote_sha256: b01419599d33600db293658bba8308a13654410f86ec701cd0e5ad5dec190ae9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El principio de coordinación en un equipo de intervención social supone que no haya ninguna persona que dirija el grupo, para que cada miembro marque su propio rumbo.
+          correct: false
+          explanation: El trabajo de todos tiene que estar coordinado y dirigido por una persona que ejerza el liderazgo del grupo.

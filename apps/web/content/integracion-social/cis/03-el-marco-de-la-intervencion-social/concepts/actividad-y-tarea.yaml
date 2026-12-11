@@ -1,0 +1,70 @@
+id: cis-03/actividad-y-tarea
+section: cis-03/7
+order: 3
+name: Actividad y tarea
+definition: La actividad es el medio de intervención sobre la realidad para alcanzar los objetivos de un proyecto; la tarea es la acción de máxima concreción, y un conjunto de tareas forma una actividad.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 25
+    quote_sha256: 9480966b8ea77b3eda2aa1c3e5a4b44bfde772578e1baadd7447e8c18bbf2b6f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/actividad-y-tarea/ordering-1
+      type: ordering
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9480966b8ea77b3eda2aa1c3e5a4b44bfde772578e1baadd7447e8c18bbf2b6f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Ordena estos elementos de la planificación del más general al más concreto.
+          items:
+              - Plan
+              - Programa
+              - Proyecto
+              - Actividad
+              - Tarea
+          explanation: El plan engloba programas y proyectos, el programa se expresa en proyectos, el proyecto se concreta en actividades y las actividades se componen de tareas, que son lo más concreto.
+    - id: cis-03/actividad-y-tarea/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9480966b8ea77b3eda2aa1c3e5a4b44bfde772578e1baadd7447e8c18bbf2b6f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Una tarea está formada por un conjunto de actividades y tiene un carácter más general que ellas.
+          correct: false
+          explanation: "Es falso: la relación es la inversa. Un conjunto de tareas configura una actividad, y la tarea tiene el máximo grado de concreción."
+    - id: cis-03/actividad-y-tarea/gaps-1
+      type: gaps
+      status: draft
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 25
+          quote_sha256: 9480966b8ea77b3eda2aa1c3e5a4b44bfde772578e1baadd7447e8c18bbf2b6f
+      review:
+          verdict: rejected
+          reasons:
+              - "El hueco 2 no tiene ningún distractor plausible: proyecto, programa y plan están en singular y la frase exige plural."
+              - '"tareas" es la única palabra plural y se acierta solo por concordancia, así que no se evalúa la distinción entre actividad y tarea.'
+              - Hacen falta distractores en plural, o redactar la frase de modo que la gramática no delate la respuesta.
+      data:
+          text: Cada {{1}} se forma directamente al reunir un conjunto de {{2}}, que son las acciones con el grado más alto de concreción y especificidad.
+          gaps:
+              - actividad
+              - tareas
+          distractors:
+              - proyecto
+              - programa
+              - plan
+          explanation: La tarea es la acción con el máximo grado de concreción y especificidad, y un conjunto de tareas configura una actividad. El plan, el programa y el proyecto son niveles más amplios de la planificación.

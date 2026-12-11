@@ -1,0 +1,72 @@
+id: cis-03/recursos-existentes-y-potenciales
+section: cis-03/10
+order: 4
+name: Recursos existentes y potenciales
+definition: Los existentes ya están disponibles y se pueden usar directamente. Los potenciales pueden hacerse operativos a medida que avanza el trabajo, al descubrirlos y ponerlos en acción.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 39
+    quote_sha256: f7f7914a9dbf97d4d700d58b945f45e513026cad0b0b6fd5131e20899bfdae75
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/recursos-existentes-y-potenciales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: f7f7914a9dbf97d4d700d58b945f45e513026cad0b0b6fd5131e20899bfdae75
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué caracteriza a un recurso potencial?
+          options:
+              - text: Puede llegar a ser operativo a medida que avanza el trabajo
+                correct: true
+                explanation: Los recursos potenciales se van haciendo operativos con su descubrimiento y puesta en acción progresiva.
+              - text: Ya está disponible y se puede utilizar directamente
+                correct: false
+                explanation: Esa es la característica de los recursos existentes.
+              - text: Su titularidad corresponde siempre a la Administración Pública
+                correct: false
+                explanation: La titularidad de la Administración define a los recursos públicos.
+              - text: Consiste en los fondos asignados mediante subvenciones
+                correct: false
+                explanation: Los fondos son recursos económicos, no es lo que define a un recurso potencial.
+    - id: cis-03/recursos-existentes-y-potenciales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: 967eda9da5cfaaa7330b2a05afeab06197f13822b7e6e483d7d0962371afe364
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Con los recursos que ya están disponibles conviene revisar cómo se usan y si se pueden racionalizar, por ejemplo coordinándolos mejor.
+          correct: true
+          explanation: "Es verdadera: en los recursos existentes hay que analizar su utilización y la posibilidad de racionalizarlos, sobre todo mejorando la coordinación."
+    - id: cis-03/recursos-existentes-y-potenciales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 39
+          quote_sha256: f7f7914a9dbf97d4d700d58b945f45e513026cad0b0b6fd5131e20899bfdae75
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Un local del barrio que hoy no se puede usar, pero que podrá habilitarse a medida que avance la intervención, se considera un recurso {{1}}, aunque el edificio ya esté construido.
+          gaps:
+              - potencial
+          distractors:
+              - existente
+              - público
+              - privado
+          explanation: Es un recurso potencial porque puede hacerse operativo a medida que avanza el trabajo. No es existente, aunque el edificio esté construido, porque los existentes son los que ya están disponibles y se pueden utilizar directamente. Público y privado dependen de la titularidad, que aquí no se indica.

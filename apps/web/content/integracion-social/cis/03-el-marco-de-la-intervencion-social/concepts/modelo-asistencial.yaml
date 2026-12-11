@@ -1,0 +1,73 @@
+id: cis-03/modelo-asistencial
+section: cis-03/4
+order: 2
+name: Modelo asistencial
+definition: Modelo de intervención unidireccional, del rico o la institución al pobre o grupo marginal, que tiende a mantener las distancias y la dependencia.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 0391a2ba43ba41134acb9098147e9013f9f3eaeea827969c814ad2accb21691a
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/modelo-asistencial/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 0391a2ba43ba41134acb9098147e9013f9f3eaeea827969c814ad2accb21691a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas situaciones refleja mejor el modelo asistencial de intervención social?
+          options:
+              - text: Una institución entrega ayudas a un grupo marginal, que se limita a recibirlas y depende cada vez más de ellas
+                correct: true
+                explanation: La ayuda va en un solo sentido, de la institución al grupo marginal, y fomenta la dependencia.
+              - text: Los vecinos analizan los problemas de su barrio y participan en transformarlo
+                correct: false
+                explanation: El análisis de la realidad y la participación son propios del modelo comunitario.
+              - text: Las familias de un barrio pobre se implican activamente en una intervención hecha desde la propia comunidad
+                correct: false
+                explanation: La implicación activa de las familias y la intervención desde la comunidad definen el modelo comunitario.
+              - text: Un grupo toma conciencia de su situación y actúa para cambiar las condiciones sociales que le afectan
+                correct: false
+                explanation: La transformación mediante la toma de conciencia es propia del modelo comunitario.
+    - id: cis-03/modelo-asistencial/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 0391a2ba43ba41134acb9098147e9013f9f3eaeea827969c814ad2accb21691a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: En el modelo asistencial la ayuda es {{1}}, porque parte de quien tiene recursos y llega a quien carece de ellos, y con ello tiende a fomentar la {{2}}.
+          gaps:
+              - unidireccional
+              - dependencia
+          distractors:
+              - recíproca
+              - autonomía
+              - participativa
+          explanation: El modelo asistencial va del rico o la institución al pobre o grupo marginal, y tiende a mantener y fomentar las distancias y la dependencia.
+    - id: cis-03/modelo-asistencial/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 19
+          quote_sha256: 8c52a8d1f026be00806eef3dbf3af187cd7f41ef4229e79ed3a3118b94952378
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Uno de los rasgos del modelo asistencial es que elimina el complejo de culpa de quien da la ayuda.
+          correct: true
+          explanation: Entre las características del modelo asistencial figura que elimina el complejo de culpa del donante.

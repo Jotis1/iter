@@ -1,0 +1,73 @@
+id: cis-03/competencias-en-la-constitucion-y-leyes-autonomicas
+section: cis-03/8
+order: 1
+name: Competencias en la Constitución y leyes autonómicas
+definition: La Constitución Española atribuye la asistencia social a las Comunidades Autónomas y reconoce personalidad jurídica propia a las corporaciones locales. Cada comunidad ha desarrollado además su propia ley de servicios sociales.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: 6ad8c9751095b5cbb986a24bc483f93f02d3a08d410075081e833ede799cfa66
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/competencias-en-la-constitucion-y-leyes-autonomicas/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 5fe9d1ae8d36511fad25008468ee91461278ffa12ec175b8fe5576be7bac7c85
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué recoge la Constitución Española en relación con la asistencia social y los servicios sociales?
+          options:
+              - text: La asistencia social es competencia de las Comunidades Autónomas.
+                correct: true
+                explanation: "Correcta: así lo refleja la Constitución en su artículo 148."
+              - text: La asistencia social es una competencia reservada a la Administración del Estado.
+                correct: false
+                explanation: "Incorrecta: la Constitución la sitúa entre las competencias de las Comunidades Autónomas."
+              - text: Las corporaciones locales tienen personalidad jurídica propia, lo que permite que gestionen los servicios sociales.
+                correct: true
+                explanation: "Correcta: lo recoge el artículo 140, y esa personalidad jurídica garantiza la posibilidad de gestionarlos."
+              - text: Los ayuntamientos carecen de personalidad jurídica y dependen de su comunidad para actuar.
+                correct: false
+                explanation: "Incorrecta: la Constitución reconoce a los ayuntamientos personalidad jurídica propia."
+    - id: cis-03/competencias-en-la-constitucion-y-leyes-autonomicas/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: b11a897c0a5c77ad09cfb038e3e2511726aa7a5b809d530d435ed22f62f8e0e8
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Las comunidades autónomas cuentan con leyes propias de servicios sociales, elaboradas a partir de sus estatutos de autonomía.
+          correct: true
+          explanation: "Es verdadera: cada comunidad ha desarrollado su propia ley partiendo de su estatuto y dentro del marco de la Ley de Bases de Régimen Local."
+    - id: cis-03/competencias-en-la-constitucion-y-leyes-autonomicas/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: d9c068eb6e367479825bdebbb0ef98820cff5eeb770ae01223c77e8291a6fcac
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Constitución reconoce a los ayuntamientos una {{1}} propia, y con ello asegura que puedan {{2}} los servicios sociales.
+          gaps:
+              - personalidad jurídica
+              - gestionar
+          distractors:
+              - potestad legislativa
+              - privatizar
+              - suprimir
+          explanation: Según el material, las corporaciones locales tienen personalidad jurídica propia, lo que garantiza la posibilidad de gestionar los servicios sociales.

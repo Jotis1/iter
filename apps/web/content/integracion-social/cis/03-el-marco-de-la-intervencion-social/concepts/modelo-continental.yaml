@@ -1,0 +1,73 @@
+id: cis-03/modelo-continental
+section: cis-03/5
+order: 3
+name: Modelo continental
+definition: Modelo similar al nórdico, pero con más peso de las pensiones, basado en el principio de seguridad y con menor importancia de las políticas activas de empleo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 20
+    quote_sha256: 5e0e0cc33c19f7f89b0f710c6dbf7c77a8deeed1961951812a75b442d0b66a92
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/modelo-continental/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 5e0e0cc33c19f7f89b0f710c6dbf7c77a8deeed1961951812a75b442d0b66a92
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: El modelo social continental se parece al nórdico. ¿En qué se diferencia de él en cuanto al gasto?
+          options:
+              - text: Dedica una mayor proporción del gasto a las pensiones
+                correct: true
+                explanation: Es similar al nórdico, pero orienta una mayor proporción de gastos a las pensiones.
+              - text: Concede más importancia a las políticas activas de empleo
+                correct: false
+                explanation: En el modelo continental las políticas activas son menos importantes.
+              - text: Es el modelo social con menores gastos
+                correct: false
+                explanation: El modelo con menores gastos es el mediterráneo.
+              - text: Destina muy poco a las pensiones
+                correct: false
+                explanation: Al contrario, las pensiones pesan más en este modelo que en el nórdico.
+    - id: cis-03/modelo-continental/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: abf922a31c9c723bce8582ad6d5be7db7d18c7ba4f789190a3aa0d632e1841e4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: En el modelo continental, el sistema de subsidios no depende de la empleabilidad de la persona.
+          correct: true
+          explanation: El modelo continental se basa en el principio de seguridad y en un sistema de subsidios no condicionado a la empleabilidad.
+    - id: cis-03/modelo-continental/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 20
+          quote_sha256: 95440f25053923bc95abc5d39530dfb763d5fae8416de8557ec21b309ac92bce
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: El modelo continental se apoya en el principio de {{1}} y concede a las políticas activas de empleo {{2}} importancia que el modelo nórdico.
+          gaps:
+              - seguridad
+              - menos
+          distractors:
+              - ciudadanía
+              - más
+              - normalización
+          explanation: Este modelo se basa en el principio de seguridad y en él las políticas activas son menos importantes.

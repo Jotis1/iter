@@ -1,0 +1,73 @@
+id: cis-03/atencion-a-las-necesidades-en-la-intervencion-social
+section: cis-03/1
+order: 4
+name: Atención a las necesidades en la Intervención Social
+definition: Actividad dirigida sobre todo a personas y grupos vulnerables o en situación de carencia, que desarrolla sus capacidades y mejora su calidad de vida mediante promoción, prevención, compensación o reparación, actuando sobre las causas.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 3
+    quote_sha256: b07e8bb1baa340089d4fd9de1cd045fdd375891e4e55d15c006d8b72530cfba7
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/atencion-a-las-necesidades-en-la-intervencion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 391e8b1044b00dfda968872d7341fda99bc19ca41a8f8d2e9cf53ac0675fc1f0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Un equipo va a trabajar con un colectivo en situación de carencia. ¿Qué planteamientos son coherentes con la Intervención Social?
+          options:
+              - text: Crear o potenciar condiciones favorables para que mejore su calidad de vida.
+                correct: true
+                explanation: "Correcta: la Intervención Social crea o potencia las condiciones que mejoran la calidad de vida."
+              - text: Actuar sobre las causas de los problemas que sufre el colectivo.
+                correct: true
+                explanation: "Correcta: se actúa sobre la causa de los problemas."
+              - text: Centrarse en aliviar los síntomas sin abordar su origen.
+                correct: false
+                explanation: "Incorrecta: la actuación se dirige a las causas, no a los síntomas."
+              - text: Limitarse a reparar daños, descartando las actividades de promoción y prevención.
+                correct: false
+                explanation: "Incorrecta: se recurre a actividades de promoción, prevención, compensación o reparación."
+    - id: cis-03/atencion-a-las-necesidades-en-la-intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 07fe9f168c35d284769d9fcb8a063df1ef7532c9c2f0cf9f22092e91ae6fd340
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Intervención Social presta una atención principal a personas y grupos vulnerables o en desventaja, incluidos los que a veces suponen un peligro para la convivencia.
+          correct: true
+          explanation: "Es verdadera: sus esfuerzos se dirigen sobre todo a personas pobres, dependientes, vulnerables, en desventaja, rechazadas o que a veces constituyen un peligro para la convivencia ciudadana."
+    - id: cis-03/atencion-a-las-necesidades-en-la-intervencion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 3
+          quote_sha256: 586b13d390cc609a6dfd8ba33ff10265df3855bd72f1ee51a2ee683c9f0eaede
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Una persona acumula alquileres sin pagar porque no tiene la formación necesaria para acceder a un empleo. Según el criterio de la Intervención Social, los impagos son {{1}} del problema, por lo que la actuación debe centrarse en {{2}}.
+          gaps:
+              - un síntoma
+              - mejorar su formación
+          distractors:
+              - la causa
+              - saldar la deuda
+              - evitar el desahucio
+          explanation: La Intervención Social actúa sobre la causa de los problemas y no sobre sus síntomas. En este caso, la causa es la falta de formación, que impide acceder a un empleo, y los impagos son su manifestación. Saldar la deuda o evitar el desahucio, por sí solos, no resolverían lo que origina el problema.

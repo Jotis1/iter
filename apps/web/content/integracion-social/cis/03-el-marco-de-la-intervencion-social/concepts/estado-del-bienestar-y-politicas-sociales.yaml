@@ -1,0 +1,73 @@
+id: cis-03/estado-del-bienestar-y-politicas-sociales
+section: cis-03/4
+order: 1
+name: Estado del bienestar y políticas sociales
+definition: "Planteamiento por el que el Estado responde a las desigualdades garantizando el acceso a bienes básicos mediante tres ejes: servicios, regulación del mercado de trabajo y rentas mínimas."
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 18
+    quote_sha256: 55813fd49495c201ff84fa8b9783ed3a52deef95983a350e6a3e34d4ef5e51b6
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/estado-del-bienestar-y-politicas-sociales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: f8ea073482bdbcf9fe0b939fd82ee0be39f295873ee0a27e81b5e8f33a6967d3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Desde la perspectiva del Estado del bienestar, ¿por qué debe el Estado garantizar a las personas el acceso a bienes básicos?
+          options:
+              - text: Porque las desigualdades que genera el capitalismo limitan la capacidad real de las personas para ejercer derechos civiles y políticos
+                correct: true
+                explanation: "Es la razón que justifica la respuesta del Estado: la desigualdad restringe el ejercicio efectivo de esos derechos."
+              - text: Porque así se elimina el complejo de culpa de quienes hacen donativos
+                correct: false
+                explanation: Eliminar el complejo de culpa del donante es un rasgo del modelo asistencial, no el fundamento del Estado del bienestar.
+              - text: Porque los derechos civiles y políticos bastan por sí solos y los sociales son un complemento voluntario
+                correct: false
+                explanation: "Es lo contrario: sin derechos sociales básicos no pueden garantizarse los civiles ni los políticos."
+              - text: Porque la ayuda debe ir en un solo sentido, de la institución a los grupos marginales
+                correct: false
+                explanation: La unidireccionalidad describe el modelo asistencial, no la razón de ser del Estado del bienestar.
+    - id: cis-03/estado-del-bienestar-y-politicas-sociales/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 4c9e161d34585b559e38c42b3143504d09b4d92be668a265185dae1eb2cea07e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Relaciona cada eje de las políticas sociales con el ejemplo que le corresponde.
+          pairs:
+              - left: Prestación de servicios para necesidades básicas
+                right: Salud, educación y transporte público
+              - left: Regulación del mercado de trabajo
+                right: Leyes sobre salarios, horarios y sindicación
+              - left: Garantía de rentas mínimas
+                right: Subsidios de vejez, desempleo o discapacidad
+          explanation: "Las políticas sociales se articulan en tres ejes: ofrecer servicios, garantizar derechos laborales y asegurar ingresos a quienes no participan activamente en el mercado de trabajo."
+    - id: cis-03/estado-del-bienestar-y-politicas-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 18
+          quote_sha256: 475a5aff44c23cfe4be71b4e7de4ae171b7e1558a3551bb07f65b415a81d3568
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los derechos civiles y políticos pueden quedar plenamente garantizados aunque no exista ninguna garantía de derechos sociales básicos.
+          correct: false
+          explanation: Las luchas obreras pusieron en evidencia que sin una garantía de derechos sociales básicos no pueden garantizarse los derechos civiles ni los políticos.

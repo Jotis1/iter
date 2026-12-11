@@ -1,0 +1,76 @@
+id: cis-03/intervencion-social
+section: cis-03/1
+order: 1
+name: Intervención Social
+definition: Proceso de actuación sobre un contexto social determinado que busca desarrollar, cambiar o mejorar situaciones de individuos, grupos o colectivos con problemas o necesidades, para facilitar su participación social.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 2
+    quote_sha256: 363201a2ab5eca787255724a3417962c382681c368b5b99afd9b75ae180054be
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/intervencion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 363201a2ab5eca787255724a3417962c382681c368b5b99afd9b75ae180054be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué afirmaciones describen correctamente la finalidad y el alcance de la Intervención Social?
+          options:
+              - text: Busca desarrollar, cambiar o mejorar situaciones en las que existe algún problema o necesidad.
+                correct: true
+                explanation: "Correcta: la definición señala como finalidad el desarrollo, cambio o mejora de situaciones con algún tipo de problema o necesidad."
+              - text: Pretende facilitar la participación social, tanto en el plano personal como en el grupal o el institucional.
+                correct: true
+                explanation: "Correcta: la actuación se orienta a facilitar la participación social en esos tres ámbitos."
+              - text: Actúa cuando el problema ya ha aparecido, porque la prevención corresponde a otro tipo de actuaciones.
+                correct: false
+                explanation: "Incorrecta: según el material, la Intervención Social puede pretender tanto la prevención como la resolución de situaciones problemáticas."
+              - text: Se centra en aliviar los síntomas visibles de los problemas, sin entrar a actuar sobre sus causas.
+                correct: false
+                explanation: "Incorrecta: el material indica que se actúa sobre la causa de los problemas, no sobre sus síntomas."
+              - text: Se dirige a personas consideradas una a una, mientras que los colectivos quedan fuera de su campo.
+                correct: false
+                explanation: "Incorrecta: la definición incluye colectivos, grupos e individuos."
+    - id: cis-03/intervencion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 66f4f468ef42805b12adc751ccb7ff41fd16a21cc7af28c9ff9e2751e8a61ce6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Intervención Social solo puede actuar cuando un problema ya se ha producido, nunca para evitar que aparezca.
+          correct: false
+          explanation: "Es falsa: la Intervención Social puede pretender tanto la prevención como la resolución de situaciones problemáticas."
+    - id: cis-03/intervencion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 2
+          quote_sha256: 363201a2ab5eca787255724a3417962c382681c368b5b99afd9b75ae180054be
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La Intervención Social actúa ante problemas o necesidades para que las personas y colectivos afectados logren una mejor {{1}} social, ya sea en el ámbito personal, en el {{2}} o en el institucional.
+          gaps:
+              - participación
+              - grupal
+          distractors:
+              - asistencia
+              - familiar
+              - laboral
+          explanation: Según la definición, la Intervención Social busca el desarrollo, cambio o mejora de una situación para facilitar la participación social en el ámbito personal, grupal o institucional. La asistencia no es el fin que señala esa definición, y los ámbitos familiar y laboral no figuran entre los tres que menciona.

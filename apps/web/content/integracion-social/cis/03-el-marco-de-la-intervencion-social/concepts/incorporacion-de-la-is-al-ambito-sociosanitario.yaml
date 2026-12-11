@@ -1,0 +1,72 @@
+id: cis-03/incorporacion-de-la-is-al-ambito-sociosanitario
+section: cis-03/2.4
+order: 2
+name: Incorporación de la IS al ámbito sociosanitario
+definition: Entrada de profesionales de la Intervención Social para atender, junto al personal sanitario, las consecuencias de la enfermedad en la situación social de la persona y su entorno, dada la relación entre individuo y medio.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 14
+    quote_sha256: 7e935b132fcae6fd28c25020ca44ad82de504b247d81264fe3d62ea5d15af333
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/incorporacion-de-la-is-al-ambito-sociosanitario/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 5496525dc05d92538b16ba8f44395921d1e12186db5466da2b26e62905204ff6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué se considera necesario que, además del personal sanitario, intervengan profesionales de la Intervención Social?
+          options:
+              - text: Para atender las posibles consecuencias de la enfermedad en la situación social de la persona y su entorno
+                correct: true
+                explanation: Es la razón que justifica su presencia junto al personal sanitario.
+              - text: Para sustituir al personal sanitario en el tratamiento de las enfermedades
+                correct: false
+                explanation: Su intervención se añade a la del personal sanitario, no la reemplaza.
+              - text: Porque la salud depende únicamente de factores biológicos
+                correct: false
+                explanation: Se reconoce la interdependencia entre la salud y los factores sociales, personales y familiares.
+              - text: Para ocuparse solo de la persona enferma, sin considerar lo que ocurre a su alrededor
+                correct: false
+                explanation: La atención incluye las consecuencias sobre el individuo y también sobre su entorno.
+    - id: cis-03/incorporacion-de-la-is-al-ambito-sociosanitario/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 3b11f63a00857e0aa1f332596b581b58b0ff4fdd1e846a505006981efdfff32e
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: "La relación entre la salud y los factores sociales o familiares es de ida y vuelta: cada uno puede influir en el otro."
+          correct: true
+          explanation: "Existe interdependencia: los factores sociales, personales o familiares influyen en el estado de salud, y también ocurre a la inversa."
+    - id: cis-03/incorporacion-de-la-is-al-ambito-sociosanitario/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 14
+          quote_sha256: 7e935b132fcae6fd28c25020ca44ad82de504b247d81264fe3d62ea5d15af333
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los agentes de Intervención Social se incorporan al ámbito sociosanitario porque se considera que existe una interrelación entre el individuo y el {{1}}.
+          gaps:
+              - medio ambiente
+          distractors:
+              - sistema sanitario
+              - tratamiento médico
+              - componente genético
+          explanation: Según el material, la incorporación de los agentes de IS resulta de considerar la interrelación entre el individuo y el medio ambiente. Por eso, además del personal sanitario, se necesitan profesionales que atiendan las consecuencias de la enfermedad en la situación social de la persona y su entorno.

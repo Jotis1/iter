@@ -1,0 +1,73 @@
+id: cis-03/programa-de-intervencion-socioeducativa
+section: cis-03/2.3
+order: 3
+name: Programa de Intervención Socioeducativa
+definition: Programa que desarrolla competencias para desempeñar roles y funciones sociales mediante una red de profesionales, con el fin de integrar a menores y jóvenes en riesgo en recursos normalizados.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 12
+    quote_sha256: dd9ed4f9dd27ba34dafae46908c99329091bffbef92685fdbee50967a9f073ba
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/programa-de-intervencion-socioeducativa/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 13
+          quote_sha256: dbe937c3bb7d566eb445b6e8061b92635441a51addf15bad60db5be9450905e9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál es, en definitiva, la finalidad de los programas de intervención socioeducativa con menores y jóvenes en situación de riesgo?
+          options:
+              - text: Integrarlos en recursos normalizados, dirigidos a toda la población de menores y jóvenes
+                correct: true
+                explanation: La integración en recursos normalizados es la finalidad de todo programa de este tipo.
+              - text: Mantenerlos en recursos reservados solo para personas en riesgo
+                correct: false
+                explanation: "Se busca lo contrario: que accedan a recursos dirigidos a toda la población."
+              - text: Ingresarlos en centros residenciales apartados de su entorno
+                correct: false
+                explanation: La finalidad es la integración, también en contextos como la familia.
+              - text: Sustituir a las familias en el ejercicio de las funciones parentales
+                correct: false
+                explanation: El sector apoya a padres y madres en sus funciones, no los reemplaza.
+    - id: cis-03/programa-de-intervencion-socioeducativa/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: f42c516ff3cc11393ed53c2e3ba1327e56a44d15e4b197a28c5db9d0d3a5e30a
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los programas de intervención socioeducativa se limitan a actuaciones individuales, sin acciones grupales ni comunitarias.
+          correct: false
+          explanation: "Estos programas desarrollan intervenciones de tres tipos: individuales, grupales y comunitarias."
+    - id: cis-03/programa-de-intervencion-socioeducativa/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 12
+          quote_sha256: 8f421b95cf4a269540810ff9c5a8c6528424c3ada28f6d3066b44028953e3184
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Estos programas conectan en red a distintos profesionales en torno a un {{1}}, en el que todos los implicados comparten compromiso y {{2}}.
+          gaps:
+              - proyecto común
+              - corresponsabilidad
+          distractors:
+              - expediente individual
+              - jerarquía
+              - competitividad
+          explanation: La red de trabajo lleva a término un proyecto común caracterizado por la corresponsabilidad y el compromiso.

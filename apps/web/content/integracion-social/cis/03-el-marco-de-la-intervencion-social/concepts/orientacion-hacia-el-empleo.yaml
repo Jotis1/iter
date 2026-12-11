@@ -1,0 +1,77 @@
+id: cis-03/orientacion-hacia-el-empleo
+section: cis-03/2.2
+order: 5
+name: Orientación hacia el empleo
+definition: Proceso continuo y aplicado que interviene y previene las situaciones problema normales de la vida sociolaboral de las personas adultas, sobre todo de las que tienen más dificultades en el mercado de trabajo.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 10
+    quote_sha256: 4f50326748e7abbf10c8b1c512e484ecc8d3018f63ff2e4bf5bdca0d1729f39d
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/orientacion-hacia-el-empleo/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: cdaf0d434162ae5216aad8f49b9a17cdeb063caa0b041329bf34d35ddbff15bd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Sobre los colectivos a los que la orientación hacia el empleo presta especial atención, ¿qué afirmaciones son correctas?
+          options:
+              - text: Entre ellos están las personas paradas de larga duración y las mayores de 45 años.
+                correct: true
+                explanation: El material cita ambos grupos entre los que tienen mayores dificultades en el mercado de trabajo.
+              - text: Entre ellos están la juventud, las mujeres, las personas con discapacidad y las inmigrantes.
+                correct: true
+                explanation: Los cuatro grupos aparecen entre los colectivos a los que se presta especial atención.
+              - text: Sus dificultades pueden darse al acceder a un empleo, pero también al mantenerlo o al promocionar.
+                correct: true
+                explanation: El material habla de dificultades de inserción, mantenimiento y promoción en el mercado de trabajo.
+              - text: La atención especial se centra únicamente en las dificultades para conseguir el primer empleo.
+                correct: false
+                explanation: "No se limita al primer empleo: abarca la inserción, el mantenimiento y la promoción."
+              - text: La orientación se reserva a esos colectivos y deja fuera al resto de personas adultas.
+                correct: false
+                explanation: Se dirige a las personas en su etapa adulta y a esos colectivos les presta especial atención, no exclusiva.
+    - id: cis-03/orientacion-hacia-el-empleo/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 4ec7c3709ee2d40793acf64ab3699f216e4720b8abbed16b0a6ad152c0685529
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La orientación hacia el empleo se ocupa solo de conseguir el primer trabajo y deja fuera el mantenimiento y la promoción laboral.
+          correct: false
+          explanation: "Es falsa: atiende las dificultades de inserción, y también las de mantenimiento y promoción en el mercado de trabajo."
+    - id: cis-03/orientacion-hacia-el-empleo/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 10
+          quote_sha256: 571ab31ffb8922a8f9c45dcf00ac4ae974eb4f0304939e764aecd1aa5114f00c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: La orientación hacia el empleo es un proceso {{1}} que interviene y previene ante situaciones problema {{2}} de la vida sociolaboral. Atiende especialmente a quienes tienen más dificultades para insertarse, mantenerse y {{3}} en el mercado de trabajo.
+          gaps:
+              - continuo
+              - normales
+              - promocionar
+          distractors:
+              - puntual
+              - excepcionales
+              - reciclarse
+          explanation: Según el material, la orientación es un proceso continuo, no una acción aislada, que se ocupa de las situaciones problema normales de la vida sociolaboral, no de las extraordinarias. Presta especial atención a las dificultades de inserción, mantenimiento y promoción. El reciclaje pertenece a otra línea de actuación, la formación.

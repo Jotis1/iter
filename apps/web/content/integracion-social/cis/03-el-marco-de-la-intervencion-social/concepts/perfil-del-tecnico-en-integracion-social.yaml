@@ -1,0 +1,73 @@
+id: cis-03/perfil-del-tecnico-en-integracion-social
+section: cis-03/11
+order: 2
+name: Perfil del Técnico en Integración Social
+definition: Profesional capacitado para intervenir integrado en un equipo y desarrollar acciones que previenen y mejoran situaciones de exclusión social mediante estrategias socioeducativas.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 41
+    quote_sha256: 7a29844c281e5e6b1df5ef22c5e256a457065e2f918bdd8b8d349e9cb32ed251
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/perfil-del-tecnico-en-integracion-social/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 7a29844c281e5e6b1df5ef22c5e256a457065e2f918bdd8b8d349e9cb32ed251
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuál de estas actuaciones se ajusta mejor al perfil del Técnico en Integración Social?
+          options:
+              - text: Organizar en equipo talleres de habilidades sociales para prevenir la exclusión de un grupo de jóvenes
+                correct: true
+                explanation: "Reúne los rasgos del perfil: trabajo en equipo, prevención de la exclusión social y estrategias socioeducativas."
+              - text: Aplicar en equipo sesiones de psicoterapia para tratar los trastornos psicológicos de jóvenes en situación de exclusión
+                correct: false
+                explanation: Aunque se dirige a personas excluidas y se hace en equipo, el perfil actúa mediante estrategias socioeducativas, no mediante tratamientos clínicos.
+              - text: Gestionar en equipo la entrega de ayudas económicas como única respuesta a las familias en situación de exclusión
+                correct: false
+                explanation: "Cubrir carencias materiales no basta: el perfil busca prevenir y mejorar la exclusión a través de estrategias socioeducativas."
+              - text: Organizar en equipo talleres educativos solo cuando la exclusión ya está consolidada, sin acciones previas
+                correct: false
+                explanation: "El perfil no se limita a actuar sobre la exclusión ya producida: sus acciones se dirigen también a prevenirla."
+    - id: cis-03/perfil-del-tecnico-en-integracion-social/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 422fd3881e0222106c9f2a3731d5ff4f69e82a121df94d56f30de3996d518ed9
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El Técnico en Integración Social no solo actúa sobre situaciones de exclusión social ya existentes para mejorarlas, sino que también busca prevenirlas.
+          correct: true
+          explanation: "Es verdadero: sus acciones se dirigen tanto a prevenir como a mejorar situaciones de exclusión social."
+    - id: cis-03/perfil-del-tecnico-en-integracion-social/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 41
+          quote_sha256: 7a29844c281e5e6b1df5ef22c5e256a457065e2f918bdd8b8d349e9cb32ed251
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Integrado en un equipo, el Técnico en Integración Social actúa para prevenir y mejorar situaciones de {{1}} social, y para ello recurre a estrategias {{2}}.
+          gaps:
+              - exclusión
+              - socioeducativas
+          distractors:
+              - dependencia
+              - emergencia
+              - sanitarias
+          explanation: El perfil profesional sitúa la acción de este técnico en la prevención y mejora de situaciones de exclusión social, y señala que lo hace a través de estrategias socioeducativas.

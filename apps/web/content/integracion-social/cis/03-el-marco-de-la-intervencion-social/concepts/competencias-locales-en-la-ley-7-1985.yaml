@@ -1,0 +1,70 @@
+id: cis-03/competencias-locales-en-la-ley-7-1985
+section: cis-03/8
+order: 2
+name: Competencias locales en la Ley 7/1985
+definition: La Ley Reguladora de Bases de Régimen Local establece la competencia municipal en servicios sociales, obligatoria en municipios de más de 20.000 habitantes, y encarga a las diputaciones provinciales los de menos de 20.000.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 27
+    quote_sha256: b5c53610c74e74c34217c1d37e9266e41a58ca48c9b3910762c891c597ccf74c
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/competencias-locales-en-la-ley-7-1985/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: 5da53f69e3396150b522919a8ef5ddf4492793afd8084e4199129d247fafbfbb
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la Ley 7/1985, ¿quién se encarga de gestionar los servicios sociales de un municipio de 8.000 habitantes?
+          options:
+              - text: La diputación provincial.
+                correct: true
+                explanation: "Correcta: las diputaciones gestionan los servicios sociales de los municipios de menos de 20.000 habitantes."
+              - text: El propio municipio, que está obligado por superar el mínimo de población.
+                correct: false
+                explanation: "Incorrecta: el carácter obligatorio se señala para los municipios de más de 20.000 habitantes."
+              - text: La Administración del Estado de forma directa.
+                correct: false
+                explanation: "Incorrecta: la ley asigna esta gestión a las diputaciones provinciales."
+    - id: cis-03/competencias-locales-en-la-ley-7-1985/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: b5c53610c74e74c34217c1d37e9266e41a58ca48c9b3910762c891c597ccf74c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La Ley 7/1985 deja a los municipios sin competencias en la prestación de servicios sociales.
+          correct: false
+          explanation: "Es falsa: la ley establece la competencia municipal en esta materia y señala que es obligatoria en los municipios de más de 20.000 habitantes."
+    - id: cis-03/competencias-locales-en-la-ley-7-1985/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 27
+          quote_sha256: b5c53610c74e74c34217c1d37e9266e41a58ca48c9b3910762c891c597ccf74c
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: De acuerdo con la Ley de Bases de Régimen Local, la prestación de servicios sociales es {{1}} para los municipios que superan los {{2}} habitantes.
+          gaps:
+              - obligatoria
+              - "20.000"
+          distractors:
+              - voluntaria
+              - "5.000"
+              - "50.000"
+          explanation: La ley señala el carácter obligatorio de esta prestación en los municipios de más de 20.000 habitantes.

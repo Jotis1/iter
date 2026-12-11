@@ -1,0 +1,73 @@
+id: cis-03/equipo-comunitario
+section: cis-03/11.3
+order: 2
+name: Equipo comunitario
+definition: Equipo integrado, capaz de abordar el proceso desde una perspectiva global de lo social y lo económico. Idealmente reúne profesionales del área socio-educativa-cultural y del desarrollo local, y trabaja con horario flexible.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 48
+    quote_sha256: f1fc81ae9bbe9b5d4e08ae82b6842ab3512623705acb8c24c122244447914db0
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/equipo-comunitario/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: f1fc81ae9bbe9b5d4e08ae82b6842ab3512623705acb8c24c122244447914db0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Por qué se dice que el equipo comunitario es un equipo integrado?
+          options:
+              - text: Porque todos sus miembros tienen la misma formación profesional
+                correct: false
+                explanation: "Incorrecto: el equipo ideal reúne profesionales de áreas distintas, la socio-educativa-cultural y la del desarrollo local."
+              - text: Porque debe abordar el proceso uniendo de forma global los aspectos sociales y los económicos
+                correct: true
+                explanation: "Correcto: se le llama integrado por su perspectiva global e integradora de lo social y lo económico."
+              - text: Porque forma parte de la estructura administrativa y sigue su horario burocrático
+                correct: false
+                explanation: "Incorrecto: el equipo comunitario está liberado de la concepción administrativa y burocrática del horario."
+              - text: Porque se ocupa solo de los aspectos sociales y deja los económicos a otros equipos
+                correct: false
+                explanation: "Incorrecto: debe integrar tanto los aspectos sociales como los económicos."
+    - id: cis-03/equipo-comunitario/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: 15271156fc97d0b78a9613140c5a8710f4819ec0b5b5a8d9030320b22bcc1b87
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: El trabajador de calle es importante en el equipo comunitario porque puede llegar a sectores de la población que el proceso comunitario no alcanza.
+          correct: true
+          explanation: "Es verdadero: su capacidad para llegar a esos sectores lo convierte en un elemento muy importante del equipo."
+    - id: cis-03/equipo-comunitario/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 48
+          quote_sha256: f50aa2195c199feecda56ec6601abe53b0bf73b567f6d2613973e75ba9c3debd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: A diferencia de un esquema burocrático, el equipo comunitario organiza su tiempo con un horario {{1}}, que se acomoda a las necesidades del {{2}} y de quienes lo protagonizan.
+          gaps:
+              - flexible
+              - proceso
+          distractors:
+              - fijo
+              - reglamento
+              - partido
+          explanation: El equipo comunitario dispone de un horario flexible, acomodable a las necesidades del proceso y de sus protagonistas.

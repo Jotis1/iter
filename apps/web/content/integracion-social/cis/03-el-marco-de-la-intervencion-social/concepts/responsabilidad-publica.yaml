@@ -1,0 +1,73 @@
+id: cis-03/responsabilidad-publica
+section: cis-03/6
+order: 1
+name: Responsabilidad pública
+definition: Principio por el que lo público responde de la promoción, planificación, coordinación, control, ejecución y evaluación de los servicios sociales, con criterios de equidad y justicia social.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 22
+    quote_sha256: adc132eec921c245d8cea152d0cece3e10c6083ff787758c0c1ca080d7f1092f
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/responsabilidad-publica/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 0a03fc66fef940697a2895b9661d58c0dd8392ef3aea77ea386b4a202a776414
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué implica el principio de responsabilidad pública en los servicios sociales?
+          options:
+              - text: Que lo público responde también de planificar, controlar y evaluar los servicios, además de ejecutarlos
+                correct: true
+                explanation: El principio abarca la promoción, planificación, coordinación, control, ejecución y evaluación.
+              - text: Que las necesidades detectadas se atienden a partir de análisis objetivos
+                correct: true
+                explanation: La respuesta se basa en análisis objetivos, conforme a criterios de equidad y justicia social.
+              - text: Que lo público se ocupa solo de pagar los servicios y no de evaluarlos
+                correct: false
+                explanation: La evaluación y el control forman parte expresa de esta responsabilidad.
+              - text: Que la respuesta a las necesidades se decide según su rentabilidad económica
+                correct: false
+                explanation: Los criterios señalados son la equidad y la justicia social, no la rentabilidad.
+    - id: cis-03/responsabilidad-publica/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: adc132eec921c245d8cea152d0cece3e10c6083ff787758c0c1ca080d7f1092f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: La responsabilidad pública se limita a la ejecución de los servicios sociales, mientras que su planificación y evaluación quedan fuera de ella.
+          correct: false
+          explanation: "Es falsa: el principio incluye la promoción, planificación, coordinación, control, ejecución y evaluación de los servicios sociales."
+    - id: cis-03/responsabilidad-publica/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 22
+          quote_sha256: 43b7b715c99dc5fafa3b41ef6f0de8732d116f9b4919eadb9f6a7469223403fd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Al asumir su responsabilidad sobre los servicios sociales, lo público debe responder a las necesidades detectadas siguiendo criterios de {{1}} y de {{2}} social.
+          gaps:
+              - equidad
+              - justicia
+          distractors:
+              - rentabilidad
+              - caridad
+              - beneficio
+          explanation: La respuesta a las necesidades se realiza conforme a criterios de equidad y justicia social.

@@ -1,0 +1,73 @@
+id: cis-03/derechos-sociales
+section: cis-03/3
+order: 2
+name: Derechos sociales
+definition: Derechos que garantizan universalmente a la ciudadanía el acceso a los medios necesarios para vivir con dignidad, no como caridad. Equivalen a los derechos humanos de segunda generación.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 16
+    quote_sha256: 56b0579ce8ee54bf2e81d278237ba1139848e7d186a9e1de7ad0e3e9782a7550
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/derechos-sociales/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 56b0579ce8ee54bf2e81d278237ba1139848e7d186a9e1de7ad0e3e9782a7550
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué diferencia a un derecho social de una ayuda concedida por caridad?
+          options:
+              - text: Se garantiza a todos los ciudadanos por el hecho de serlo
+                correct: true
+                explanation: "Los derechos sociales se garantizan universalmente: basta la condición de ciudadano, y no se entienden como mera caridad."
+              - text: Se reserva a quienes demuestran una situación de pobreza extrema
+                correct: false
+                explanation: "La garantía es universal: alcanza a todos los ciudadanos, no solo a quienes viven en pobreza extrema."
+              - text: Es una medida asistencial dirigida solo a los grupos marginados
+                correct: false
+                explanation: El material descarta que se trate de mera política asistencial y señala que se garantiza a todos los ciudadanos.
+              - text: Es un favor que las instituciones pueden otorgar o negar en cada caso
+                correct: false
+                explanation: En un derecho social, el acceso a los medios para una vida digna está garantizado, no queda como un favor para cada caso.
+    - id: cis-03/derechos-sociales/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 2ee9dda2632720b9f3b98b11814e139bd67dfd44cff9ca073acf1bf5fa5251bd
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los derechos sociales contribuyen a que la libertad sea real, ya que las condiciones materiales de vida pueden impedir ejercerla.
+          correct: true
+          explanation: Son garantías de la igualdad y la libertad reales, porque la libertad no es posible si las condiciones materiales impiden ejercerla.
+    - id: cis-03/derechos-sociales/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 16
+          quote_sha256: 30f933df3fa6936ed9a9d894c4eacfd5c192d5db0950a1b1e5baafc24e829bb4
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los derechos sociales se corresponden con los derechos humanos de {{1}} generación y son característicos del {{2}}.
+          gaps:
+              - segunda
+              - Estado Social de Derecho
+          distractors:
+              - primera
+              - tercera
+              - Estado liberal
+          explanation: Son los derechos económicos, sociales y culturales, llamados de segunda generación, propios del Estado Social de Derecho.

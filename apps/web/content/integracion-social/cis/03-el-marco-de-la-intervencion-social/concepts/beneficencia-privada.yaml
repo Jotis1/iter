@@ -1,0 +1,73 @@
+id: cis-03/beneficencia-privada
+section: cis-03/1.1
+order: 1
+name: Beneficencia privada
+definition: Primera etapa de la evolución de la Intervención Social, en la que la ayuda procede de iniciativas como la protección de los gremios medievales a sus integrantes y la caridad cristiana hacia las personas marginadas.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 4
+    quote_sha256: 87de534f9d7fa1fc56d03cb2df54c69882e1a1d558f20b9384f0d9b56c24c649
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/beneficencia-privada/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 87de534f9d7fa1fc56d03cb2df54c69882e1a1d558f20b9384f0d9b56c24c649
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Cuáles de estas formas de ayuda son propias de la caridad cristiana dentro de la beneficencia privada?
+          options:
+              - text: Limosnas y albergues para personas marginadas
+                correct: true
+                explanation: La caridad cristiana ayudaba a las personas marginadas con limosnas y albergues, entre otros medios.
+              - text: Hospitales y casas de misericordia
+                correct: true
+                explanation: Ambos figuran entre los recursos propios de la caridad cristiana.
+              - text: Servicios de enseñanza y sanidad accesibles a todos los ciudadanos
+                correct: false
+                explanation: Los servicios accesibles a toda la ciudadanía son propios del Estado de bienestar, tras la II Guerra Mundial.
+              - text: Servicios mínimos regulados por el Estado
+                correct: false
+                explanation: Esto caracteriza al modelo asistencial, muy posterior y con intervención estatal.
+    - id: cis-03/beneficencia-privada/ordering-1
+      type: ordering
+      status: draft
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: 2b1cfec9ea3ca73899c8711b33296e7d6344dc51999f2668e6b046cac5bdd6e6
+      review:
+          verdict: rejected
+          reasons:
+              - 'El enunciado presenta el Humanismo como un momento de la beneficencia privada, pero en la tabla de la página 4 el Humanismo se asocia con "Beneficencia pública: filantropía, ayudas públicas, legislación".'
+              - Por eso el tercer elemento no evalúa el concepto "Beneficencia privada" y puede confundir al estudiante sobre qué pertenece a esa etapa.
+              - La cita se corta antes de "BENEFICENCIA PÚBLICA", que es la parte de la fila del Humanismo que contradice el enunciado.
+      data:
+          instruction: Ordena estos momentos de la beneficencia privada, del más antiguo al más reciente.
+          items:
+              - Gremios medievales, con una cuota para proteger a sus integrantes
+              - Caridad cristiana, con una visión teocéntrica de la ayuda
+              - Humanismo, con el cuestionamiento del teocentrismo
+          explanation: Los gremios pertenecen a la época medieval y abren la secuencia. Después viene la caridad cristiana del siglo XV, de carácter teocéntrico, y a continuación el Humanismo, que cuestiona ese teocentrismo.
+    - id: cis-03/beneficencia-privada/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 4
+          quote_sha256: d197bfb21b1d0e6fba27dc8ffce5b6d10e4386f70216eac6a629a682e2be09e0
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Durante la etapa de beneficencia privada, el Humanismo puso en cuestión la visión teocéntrica que había acompañado a la caridad cristiana.
+          correct: true
+          explanation: "Es verdadera: la caridad cristiana se asocia al teocentrismo, y con el Humanismo, junto al comercio y la concentración urbana, ese teocentrismo se cuestiona."

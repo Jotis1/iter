@@ -1,0 +1,73 @@
+id: cis-03/objetivos-de-los-servicios-sociales-especializados
+section: cis-03/9.3
+order: 2
+name: Objetivos de los Servicios Sociales Especializados
+definition: Diagnosticar situaciones, acercar los recursos a los sectores destinatarios, investigar sus problemas, hacer seguimiento y evaluación de los programas, y coordinarse con otros servicios y sistemas de protección.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 36
+    quote_sha256: 2a72077dcf61dfad25f9f3525be69c3c36ad1dde13b2139a26c4ade3a9381894
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/objetivos-de-los-servicios-sociales-especializados/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: d4b8022e308969884660e6272ca392178dc38284e2ac802145cfd674eede3952
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: ¿Qué alcance tiene el objetivo de coordinación y apoyo de los Servicios Sociales Especializados?
+          options:
+              - text: Abarca solo a otros servicios especializados, porque comparten el mismo nivel de intervención y el mismo grado de especialización técnica
+                correct: false
+                explanation: "La coordinación no se limita al mismo nivel: incluye también a los servicios comunitarios y a otros sistemas de protección."
+              - text: Abarca a otros servicios especializados y a los servicios comunitarios, pero no sale del sistema de servicios sociales
+                correct: false
+                explanation: El objetivo menciona además a otros sistemas de protección.
+              - text: Abarca a otros servicios especializados, a los servicios comunitarios y a otros sistemas de protección
+                correct: true
+                explanation: Son los tres ámbitos con los que este nivel de intervención debe coordinar y apoyar sus actuaciones.
+              - text: Abarca a otros servicios especializados y a otros sistemas de protección, mientras que la relación con los servicios comunitarios queda fuera por ser el primer nivel
+                correct: false
+                explanation: "Que los servicios comunitarios sean el primer nivel de atención no los excluye: figuran expresamente en este objetivo."
+    - id: cis-03/objetivos-de-los-servicios-sociales-especializados/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: c11a80c70ec69dfb2681de907900893fc3e3406b8404e2f4e77defd2fce9b30f
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Los Servicios Sociales Especializados buscan, entre otros fines, favorecer la rehabilitación personal y la reinserción social de los sectores a los que atienden.
+          correct: true
+          explanation: Al acercar los recursos sociales, propician la atención de necesidades, el tratamiento de la problemática, la rehabilitación personal y la reinserción social.
+    - id: cis-03/objetivos-de-los-servicios-sociales-especializados/gaps-1
+      type: gaps
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 36
+          quote_sha256: 948a47dfa7c19ea3f6c8c649e03f32f280e3b9089a86409b9ca1522e1afa2c94
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          text: Los Servicios Sociales Especializados se proponen la {{1}} de las circunstancias y problemas ligados a su campo de actuación, además del seguimiento y la {{2}} de sus propios programas.
+          gaps:
+              - investigación
+              - evaluación
+          distractors:
+              - tramitación
+              - difusión
+              - financiación
+          explanation: Entre sus objetivos están investigar las circunstancias y problemas relacionados con su objeto de actuación, y realizar el seguimiento y la evaluación de los programas y actuaciones que desarrollan. La tramitación, la difusión y la financiación no figuran entre esos objetivos.

@@ -1,0 +1,78 @@
+id: cis-03/finalidades-de-los-servicios-sociales-ley-11-2003
+section: cis-03/3
+order: 3
+name: Finalidades de los servicios sociales (Ley 11/2003)
+definition: Promover el bienestar de las personas, prevenir situaciones de riesgo y compensar déficits de apoyo social, para asegurar una vida digna en todas sus etapas con las necesidades sociales cubiertas.
+status: reviewed
+source:
+    file: CIS_03_Contenidos_VI.pdf
+    page: 17
+    quote_sha256: 528d6ab08f1cfad40a5d7fab492b60d89e9f485cca09e915befff437cb5524b3
+review:
+    verdict: approved
+    reasons: []
+activities:
+    - id: cis-03/finalidades-de-los-servicios-sociales-ley-11-2003/test-1
+      type: test
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 528d6ab08f1cfad40a5d7fab492b60d89e9f485cca09e915befff437cb5524b3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          question: Según la Ley 11/2003, ¿cuáles son finalidades de los servicios sociales?
+          options:
+              - text: Promover el bienestar de las personas
+                correct: true
+                explanation: Es una de las finalidades que fija la ley.
+              - text: Prevenir situaciones de riesgo
+                correct: true
+                explanation: La prevención figura expresamente entre las finalidades.
+              - text: Compensar déficits de apoyo social
+                correct: true
+                explanation: La compensación de estos déficits es otra de las finalidades.
+              - text: Intervenir solo cuando el problema personal ya es grave
+                correct: false
+                explanation: La ley incluye la prevención, por lo que no se espera a que el problema se agrave.
+              - text: Ofrecer caridad a quienes carecen de ingresos
+                correct: false
+                explanation: La ley habla de bienestar, prevención y compensación, no de caridad.
+    - id: cis-03/finalidades-de-los-servicios-sociales-ley-11-2003/matching-1
+      type: matching
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: 7008e4b4ae41b4c84c49ed1999578b2c172a9796904c5cbc345059d509f531d3
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          instruction: Según las finalidades que la Ley 11/2003 asigna a los servicios sociales, relaciona cada elemento de la izquierda con aquello a lo que se refiere.
+          pairs:
+              - left: Promoción
+                right: El bienestar de las personas
+              - left: Prevención
+                right: Las situaciones de riesgo
+              - left: Compensación
+                right: Los déficits de apoyo social
+              - left: Centro de interés
+                right: Los factores de vulnerabilidad o dependencia
+          explanation: La Ley 11/2003 fija como finalidad de los servicios sociales promover el bienestar de las personas, prevenir situaciones de riesgo y compensar déficits de apoyo social, con el interés centrado en los factores de vulnerabilidad o dependencia.
+    - id: cis-03/finalidades-de-los-servicios-sociales-ley-11-2003/true-false-1
+      type: true-false
+      status: reviewed
+      source:
+          file: CIS_03_Contenidos_VI.pdf
+          page: 17
+          quote_sha256: e1b23e4f9dda90883b36eaab0ef2dc9f1168419bb12eb41f6d3dc5fac74056e6
+      review:
+          verdict: approved
+          reasons: []
+      data:
+          statement: Para la Ley 11/2003, las necesidades sociales se reducen a la falta de recursos económicos.
+          correct: false
+          explanation: Son las derivadas del derecho de la persona a realizarse como ser social, en lo convivencial, interpersonal, familiar y en la relación con su entorno.
